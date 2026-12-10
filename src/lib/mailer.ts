@@ -68,18 +68,48 @@ export function resolveSmtpConfig(
   const enabledFlag = (settings.smtp_enabled ?? getEnvValue("SMTP_ENABLED") ?? "true")
     .trim()
     .toLowerCase();
-  const host = (settings.smtp_host || getEnvValue("SMTP_HOST")).trim();
-  const portRaw = Number((settings.smtp_port || getEnvValue("SMTP_PORT") || "587").trim());
+  const host = (
+    settings.smtp_host ||
+    getEnvValue("SMTP_HOST") ||
+    getEnvValue("MAIL_HOST")
+  ).trim();
+  const portRaw = Number(
+    (
+      settings.smtp_port ||
+      getEnvValue("SMTP_PORT") ||
+      getEnvValue("MAIL_PORT") ||
+      "587"
+    ).trim()
+  );
   const port = Number.isFinite(portRaw) && portRaw > 0 ? portRaw : 587;
-  const secureStr = (settings.smtp_secure || getEnvValue("SMTP_SECURE"))
+  const secureStr = (
+    settings.smtp_secure ||
+    getEnvValue("SMTP_SECURE") ||
+    getEnvValue("MAIL_SECURE")
+  )
     .trim()
     .toLowerCase();
   const secure = secureStr ? secureStr === "true" || secureStr === "1" : port === 465;
-  const user = (settings.smtp_user || getEnvValue("SMTP_USER")).trim();
-  const pass = (settings.smtp_pass || getEnvValue("SMTP_PASS")).trim();
-  const from = (settings.smtp_from || getEnvValue("SMTP_FROM") || user).trim();
+  const user = (
+    settings.smtp_user ||
+    getEnvValue("SMTP_USER") ||
+    getEnvValue("MAIL_USER")
+  ).trim();
+  const pass = (
+    settings.smtp_pass ||
+    getEnvValue("SMTP_PASS") ||
+    getEnvValue("MAIL_PASS")
+  ).trim();
+  const from = (
+    settings.smtp_from ||
+    getEnvValue("SMTP_FROM") ||
+    getEnvValue("MAIL_FROM") ||
+    user
+  ).trim();
   const notifyTo = (
     settings.inquiry_notify_email ||
+    settings.mail_to ||
+    getEnvValue("MAIL_TO") ||
     getEnvValue("INQUIRY_NOTIFY_EMAIL") ||
     user
   ).trim();
