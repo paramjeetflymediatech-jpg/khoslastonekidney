@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { getSiteSettings } from "@/lib/content";
 import { getPool } from "@/lib/db";
+import { sendInquiryNotificationEmails } from "@/lib/mailer";
 import { verifyTurnstileToken } from "@/lib/turnstile";
 
 export async function POST(request: Request) {
@@ -130,6 +131,20 @@ export async function POST(request: Request) {
       ]
     );
 
+    const mailResult = await sendInquiryNotificationEmails({
+      inquiryRef: inquiryId,
+      formType,
+      name,
+      phone: cleanPhone,
+      email,
+      city,
+      service,
+      preferredDate,
+      message,
+      payload,
+      settings,
+    });
+
     const webhookUrl = process.env.INQUIRY_WEBHOOK_URL;
     if (webhookUrl) {
       await fetch(webhookUrl, {
@@ -147,6 +162,7 @@ export async function POST(request: Request) {
       success: true,
       status: "success",
       inquiry_id: inquiryId,
+      mail_sent: mailResult.sent,
       message: `Thank you, ${name}! Your request has been logged (Ref #${inquiryId}). Our hospital coordinator will call you shortly.`,
     });
   } catch (err) {

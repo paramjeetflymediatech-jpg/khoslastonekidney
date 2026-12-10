@@ -344,6 +344,7 @@ export function AdminDashboard({
   const [settings, setSettings] = useState<Record<string, string>>({});
   const [settingsPage, setSettingsPage] = useState<0 | 1 | 2>(0);
   const [savingSettings, setSavingSettings] = useState(false);
+  const [testingSmtp, setTestingSmtp] = useState(false);
 
   const showToast = useCallback((type: "success" | "error", text: string) => {
     setToast({ type, text });
@@ -1222,6 +1223,33 @@ export function AdminDashboard({
       }
     } finally {
       setSavingSettings(false);
+    }
+  };
+
+  const handleTestSmtpEmail = async () => {
+    setTestingSmtp(true);
+    try {
+      const res = await fetch("/api/admin/settings/test-email/", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          to_email: settings.inquiry_notify_email || settings.smtp_user || "",
+          settings,
+        }),
+      });
+      const data = (await res.json().catch(() => ({}))) as {
+        ok?: boolean;
+        message?: string;
+      };
+      if (res.ok && data.ok) {
+        showToast("success", data.message || "Test email sent successfully.");
+      } else {
+        showToast("error", data.message || "Failed to send test email.");
+      }
+    } catch {
+      showToast("error", "Network error while testing SMTP.");
+    } finally {
+      setTestingSmtp(false);
     }
   };
 
@@ -4245,6 +4273,166 @@ export function AdminDashboard({
                     }}
                   >
                     <h2 style={{ marginTop: 0 }}>
+                      Nodemailer SMTP (Booking &amp; Contact Email Notifications)
+                    </h2>
+                    <p style={{ marginTop: 0, color: "#475569", fontSize: "13.5px" }}>
+                      Automatically sends clinic email alerts and optional patient confirmation
+                      emails whenever someone submits an Appointment Booking or Contact form via{" "}
+                      <code>/api/submit-inquiry/</code>. Values saved here override{" "}
+                      <code>.env</code>.
+                    </p>
+
+                    <div className="adm-grid-2">
+                      <div className="adm-field">
+                        <label htmlFor="set-smtp_enabled">Email Notifications</label>
+                        <select
+                          className="adm-select"
+                          id="set-smtp_enabled"
+                          value={settings.smtp_enabled ?? "true"}
+                          onChange={(e) =>
+                            setSettings({ ...settings, smtp_enabled: e.target.value })
+                          }
+                        >
+                          <option value="true">Enabled</option>
+                          <option value="false">Disabled</option>
+                        </select>
+                      </div>
+
+                      <div className="adm-field">
+                        <label htmlFor="set-inquiry_notify_email">
+                          Clinic Notification Recipient Email(s)
+                        </label>
+                        <input
+                          className="adm-input"
+                          id="set-inquiry_notify_email"
+                          placeholder="appointments@khoslastonekidney.com"
+                          value={settings.inquiry_notify_email ?? ""}
+                          onChange={(e) =>
+                            setSettings({
+                              ...settings,
+                              inquiry_notify_email: e.target.value,
+                            })
+                          }
+                        />
+                      </div>
+                    </div>
+
+                    <div className="adm-grid-2">
+                      <div className="adm-field">
+                        <label htmlFor="set-smtp_host">SMTP Host</label>
+                        <input
+                          className="adm-input"
+                          id="set-smtp_host"
+                          placeholder="smtp.gmail.com"
+                          value={settings.smtp_host ?? ""}
+                          onChange={(e) =>
+                            setSettings({ ...settings, smtp_host: e.target.value })
+                          }
+                        />
+                      </div>
+
+                      <div className="adm-field">
+                        <label htmlFor="set-smtp_port">SMTP Port</label>
+                        <input
+                          className="adm-input"
+                          id="set-smtp_port"
+                          placeholder="587 (STARTTLS) or 465 (SSL)"
+                          value={settings.smtp_port ?? ""}
+                          onChange={(e) =>
+                            setSettings({ ...settings, smtp_port: e.target.value })
+                          }
+                        />
+                      </div>
+                    </div>
+
+                    <div className="adm-grid-2">
+                      <div className="adm-field">
+                        <label htmlFor="set-smtp_user">SMTP Username / Email</label>
+                        <input
+                          autoComplete="off"
+                          className="adm-input"
+                          id="set-smtp_user"
+                          placeholder="your-email@gmail.com"
+                          value={settings.smtp_user ?? ""}
+                          onChange={(e) =>
+                            setSettings({ ...settings, smtp_user: e.target.value })
+                          }
+                        />
+                      </div>
+
+                      <div className="adm-field">
+                        <label htmlFor="set-smtp_pass">SMTP Password / App Password</label>
+                        <input
+                          autoComplete="new-password"
+                          className="adm-input"
+                          id="set-smtp_pass"
+                          placeholder="16-char App Password (or set SMTP_PASS in .env)"
+                          type="password"
+                          value={settings.smtp_pass ?? ""}
+                          onChange={(e) =>
+                            setSettings({ ...settings, smtp_pass: e.target.value })
+                          }
+                        />
+                      </div>
+                    </div>
+
+                    <div className="adm-grid-2">
+                      <div className="adm-field">
+                        <label htmlFor="set-smtp_from">From Address</label>
+                        <input
+                          className="adm-input"
+                          id="set-smtp_from"
+                          placeholder="Khosla Hospital <appointments@khoslastonekidney.com>"
+                          value={settings.smtp_from ?? ""}
+                          onChange={(e) =>
+                            setSettings({ ...settings, smtp_from: e.target.value })
+                          }
+                        />
+                      </div>
+
+                      <div className="adm-field">
+                        <label htmlFor="set-smtp_send_patient_confirmation">
+                          Patient Confirmation Auto-Reply
+                        </label>
+                        <select
+                          className="adm-select"
+                          id="set-smtp_send_patient_confirmation"
+                          value={settings.smtp_send_patient_confirmation ?? "true"}
+                          onChange={(e) =>
+                            setSettings({
+                              ...settings,
+                              smtp_send_patient_confirmation: e.target.value,
+                            })
+                          }
+                        >
+                          <option value="true">
+                            Enabled (send confirmation when patient supplies email)
+                          </option>
+                          <option value="false">Disabled (notify clinic only)</option>
+                        </select>
+                      </div>
+                    </div>
+
+                    <div className="adm-row-actions">
+                      <button
+                        className="adm-btn adm-btn-secondary adm-btn-sm"
+                        disabled={testingSmtp}
+                        type="button"
+                        onClick={handleTestSmtpEmail}
+                      >
+                        {testingSmtp ? "Sending Test..." : "Send Test Email"}
+                      </button>
+                    </div>
+                  </div>
+
+                  <div
+                    style={{
+                      marginTop: "22px",
+                      paddingTop: "18px",
+                      borderTop: "1px solid var(--adm-border)",
+                    }}
+                  >
+                    <h2 style={{ marginTop: 0 }}>
                       Dynamic <code>FAQPage</code> Schema (&lt;head&gt;) Behavior
                     </h2>
                     <div className="adm-field">
@@ -4286,6 +4474,15 @@ export function AdminDashboard({
                           "turnstile_enabled",
                           "turnstile_site_key",
                           "turnstile_secret_key",
+                          "smtp_enabled",
+                          "smtp_host",
+                          "smtp_port",
+                          "smtp_secure",
+                          "smtp_user",
+                          "smtp_pass",
+                          "smtp_from",
+                          "inquiry_notify_email",
+                          "smtp_send_patient_confirmation",
                           "faq_global_fallback",
                           "site_name",
                           "site_url",
