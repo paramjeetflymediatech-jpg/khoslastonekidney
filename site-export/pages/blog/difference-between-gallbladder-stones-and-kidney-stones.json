@@ -1,0 +1,618 @@
+{
+  "url": "https://khoslastonekidney.com/difference-between-gallbladder-stones-and-kidney-stones/",
+  "final_url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+  "slug": "difference-between-gallbladder-stones-and-kidney-stones",
+  "category": "blog",
+  "status_code": 200,
+  "sitemap": {
+    "url": "https://khoslastonekidney.com/difference-between-gallbladder-stones-and-kidney-stones/",
+    "slug": "difference-between-gallbladder-stones-and-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-10-07",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  "seo": {
+    "title": "Best Gallbladder Stone Treatment in Ludhiana, Punjab| Khosla",
+    "description": "Get expert gallbladder stone treatment in Ludhiana at Khosla Stone Kidney Centre. Consult experienced surgeons for Gallstones Surgery at affordable prices.",
+    "keywords": "Gallbladder Stone Treatment in Ludhiana, Gallbladder Surgeon in Ludhiana",
+    "canonical": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+    "robots": "",
+    "og": {
+      "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+      "og:type": "website",
+      "og:title": "Best Gallbladder Stone Treatment in Ludhiana, Punjab | Khosla",
+      "og:description": "Get expert gallbladder stone treatment in Ludhiana at Khosla Stone Kidney Centre.",
+      "og:url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+      "og:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:secure_url": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:type": "image/png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Best Gallbladder Stone Treatment in Ludhiana, Punjab| Khosla"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Best Gallbladder Stone Treatment in Ludhiana, Punjab | Khosla",
+      "twitter:description": "Get expert gallbladder stone treatment in Ludhiana at Khosla Stone Kidney Centre.",
+      "twitter:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png"
+    },
+    "other_meta": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "google-site-verification": "x1qHkGPcsywQ2Thds_I0-t8Kj9jSD2IvpKD61qPeKMA"
+    },
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
+        "@id": "https://khoslastonekidney.com/#hospital",
+        "name": "Khosla Stone Kidney & Surgical Centre",
+        "alternateName": "Khosla Hospital",
+        "url": "https://khoslastonekidney.com/",
+        "logo": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "description": "Find the best Kidney Hospital in Ludhiana, Punjab where the most trusted and Award winning Khosla Stone Kidney & Surgical Centre provides urology, nephrology, and kidney treatments at an affordable cost.",
+        "telephone": "+91-98158-25257",
+        "emergencyTelephone": "+91-98780-27290",
+        "priceRange": "₹10,000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141002",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59",
+            "description": "24/7 Emergency Service"
+          }
+        ],
+        "medicalSpecialty": [
+          "Urology",
+          "Nephrology",
+          "Surgical",
+          "LaparoscopicSurgery"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+          "https://twitter.com/khosla_stone",
+          "https://www.instagram.com/khoslastonekidney",
+          "https://in.pinterest.com/khoslastone/",
+          "https://www.youtube.com/@khoslastonekidney"
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Product",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "150"
+        },
+        "description": "Find the best urologist in Ludhiana, Punjab, where the most trusted and Award winning Urology Kidney Hospital in Ludhiana, Khosla Stone Kidney & Surgical Centre, provides urology, nephrology, and gallstones stones, kidney stones, and treatments at an affordable cost.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Khosla Stone Kidney & Surgical Centre"
+        },
+        "name": "Urologist Treatments",
+        "sku": "1",
+        "mpn": "1",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2000",
+          "highPrice": "200000",
+          "offerCount": "2"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jaspal Singh"
+            },
+            "datePublished": "2023-06-03",
+            "description": "Best doctor for urology. Dr Rajesh Khosla Urologist in Ludhiana is well qualified and very hard working. He has a very vast knowledge about his profession. This hospital has a very kind and generous staff. I would recommend this hospital for all your urology and general surgeries.",
+            "name": "Jaspal Singh",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "1",
+              "worstRating": "1"
+            }
+          },
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jas Pavan"
+            },
+            "datePublished": "2023-06-01",
+            "description": "Wonderful experience with khosla hospital. Dr.Rajesh khosla Urologist in Ludhiana is a wonderful surgeon, and the staff was always helpful and kind. They ensured I had a smooth prep, surgery, and follow-up. I am so glad I chose khosla hospital and would highly recommend to anyone.",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "4",
+              "worstRating": "1"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org/",
+        "@type": "Physician",
+        "name": "Dr. Rajesh Khosla",
+        "url": "https://khoslastonekidney.com/advanced-urology/",
+        "currenciesAccepted": "INR",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+        "photo": [
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+          },
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour8.jpg"
+          }
+        ],
+        "openingHours": [
+          "open 24 hours"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressRegion": "ludhiana"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "priceRange": 500,
+        "telephone": "+91-98158-25257",
+        "branchOf": {
+          "@type": "MedicalClinic",
+          "name": "Khosla Stone Kidney & Surgical Centre",
+          "url": "https://khoslastonekidney.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+            "addressRegion": "ludhiana"
+          },
+          "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+        },
+        "medicalSpecialty": "Urologist",
+        "availableService": {
+          "@type": "MedicalTherapy",
+          "name": "Urologist"
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": "Gallstones Surgery In Ludhiana | Gall bladder Stone Treatment in Punjab",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Gallstones Surgery In Ludhiana | Gall bladder Stone Treatment in Punjab",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Understanding Gallbladder Stones & Care",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Expert Surgical Supervision",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Gallbladder Stone Treatment",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "When do gallbladder stones require surgery?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Gallbladder pain that keeps coming back",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Gallbladder infection",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "What are the symptoms of gallbladder stones?",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "Nausea & Vomiting",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "Dark Urine",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "Back Pain Between Shoulder Blades",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "Sudden Acute Pain in Upper Abdomen",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "Indigestion or Acidity",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "Frequent Burping & Bloating",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "What are the causes of Gallbladder Stones?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "How does a doctor diagnose gallbladder stones?",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "What is the gallbladder stone removal treatment?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Laparoscopic Gallbladder Removal (Cholecystectomy)",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Non-Surgical Approach – Medications",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "What kind of diet is ideal for gallbladder stones?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Foods to Incorporate in Your Diet",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Foods to Strictly Avoid",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "FAQ’s",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Schedule Your Initial Consultation Today",
+        "id": null
+      }
+    ],
+    "breadcrumbs": [],
+    "word_count": 1429,
+    "text": "Home\n»\nTreatments\n»\nGallbladder Stone Treatment\nCentre of Surgical Distinction\nGallstones Surgery In Ludhiana | Gall bladder Stone Treatment in Punjab\nThe gallbladder is a pear-shaped organ located in the upper right abdomen beneath the liver, storing bile for optimal digestion. Get advanced, minimally invasive gallbladder stone removal under the expert surgical supervision of Dr. Rajesh Khosla.\nBook Consultation\nSurgical Helpline: +91-98780-27290\nMinimally Invasive Laparoscopy\nSame-Day Discharge Available\nAnatomy & Overview\nUnderstanding Gallbladder Stones & Care\nThe gallbladder is a pear-shaped organ that’s present on the upper right part of your abdomen, right below the liver. The gallbladder performs the important function of storage of bile juice that makes digestion better. There’s a possibility of undergoing gallbladder stone (Gallstones) Removal in Punjab when cholesterol deposits are much higher.\nThe gallbladder is of different sizes, and the count can be more than one. Therefore, it’s important to get medical supervision and get the symptoms addressed effectively.\nExpert Surgical Supervision\nIf you are going through a similar condition, then consult the experienced\ngallbladder surgeon\nat Khosla Stone Kidney & Surgical Centre. Under the supervision of\nDr. Rajesh Khosla\nwho makes an informed decision on what’s right for your medical condition and how to address the situation effectively with the required gallbladder stone treatment in Ludhiana.\nOver 25+ Years of Laparoscopic & Surgical Excellence\nHigh-Definition Laparoscopy Equipment & Modern OT\nRapid Recovery & Personal Patient Centric Protocol\nGallbladder Stone Treatment\nIn most cases, surgery is recommended when gallstones keep blocking the flow of bile or trigger inflammation. Gallbladder stone treatment in Ludhiana addresses the source of the problem and helps prevent future attacks.\nA gallbladder surgeon in Ludhiana recommends removing the entire gallbladder rather than simply taking out the stones. The reason is that the gallstones are formed inside the gallbladder. If they remove the stones, the gallbladder will allow new stones to develop over time, and this means the symptoms are likely to return.\nWhen do gallbladder stones require surgery?\nGallbladder pain that keeps coming back\nThe most common symptom is a gallstone attack, which causes severe pain in the upper right or centre abdomen.\nThis feeling is mostly felt after eating a heavy, fatty meal that causes the gallbladder to contract to release bile, which forces a stone against the duct opening and triggers a sharp pain.\nThe pain might go on its own, but repeated episodes usually indicate that they will keep causing problems.\nGallbladder infection\nWhen a gallstone gets stuck in the main tube leading to the gallbladder, the pressure inside the walls increases, which causes gallbladder tissue swelling.\nThese are the symptoms that you may feel\nSevere abdominal pain\nFever\nVomiting and fatigue\nClinical Signs\nWhat are the symptoms of gallbladder stones?\nThe gallbladder stone symptoms are not always visible immediately. However, if a stone blocks the bile duct, the chances of obstruction increase, causing several noticeable symptoms.\nNausea & Vomiting\nFrequent waves of nausea, stomach unease, and bilious vomiting after eating.\nDark Urine\nNoticeable discoloration or tea-colored dark urine caused by bile accumulation.\nBack Pain Between Shoulder Blades\nRadiating intense ache spreading to the mid-back and right shoulder area.\nSudden Acute Pain in Upper Abdomen\nSharp, sudden biliary colic in the right upper quadrant below ribs.\nIndigestion or Acidity\nPersistent heartburn, severe acid reflux, and heavy gastric discomfort.\nFrequent Burping & Bloating\nContinuous gas build-up, belching, and sensation of abdominal fullness.\nDuration & Intensity:\nThe pain can last for a few minutes to a few hours. There’s a possibility the pain occurs all of a sudden and can begin to intensify with time. Prompt medical evaluation is critical to avoid complications like acute cholecystitis.\nWhat are the causes of Gallbladder Stones?\nUntil now, the exact reason or cause of gallbladder stones is not known. It’s important to properly analyze the situation so that the specialist can suggest which treatment to opt for.\nThe primary factor is\nexcess cholesterol present in bile\nand\nexcess bilirubin in bile\n, which causes extreme problems. Additionally, the stone formation can also create problems with gallbladder health, making it not work effectively.\nWhen the gallbladder fails to empty completely or frequently enough, bile becomes highly concentrated, accelerating crystalline stone formation.\nHow does a doctor diagnose gallbladder stones?\nAccurate diagnosis of gallbladder stones requires advanced clinical procedures and imaging tests to determine stone size, quantity, and duct involvement:\nPhysical Examination\nAbdominal Ultrasound\nAbdominal CT Scan\nRadionuclide Scan (HIDA)\nComprehensive Blood Tests\nERCP Diagnostic Imaging\nProven Treatment Modalities\nWhat is the gallbladder stone removal treatment?\nThe gallbladder stone removal treatment plan depends on your condition, symptoms, and other clinical factors. Usually, surgical removal is the appropriate approach to control the condition on time.\nGold Standard Surgical Care\nLaparoscopic Gallbladder Removal (Cholecystectomy)\nThe procedure requires 3 to 4 tiny keyhole incisions by inserting the laparoscope safely and removing the gallstone-affected gallbladder from the body. It’s the precision and gentle approach of this procedure that makes a huge difference to the overall well-being.\nThe procedure requires\nminimal downtime\n, negligible scarring, less post-operative pain, and\nsame-day or next-day discharge\nfrom the hospital.\n3-4 Keyhole Incisions\nHD Camera Guided\nQuick Recovery\nSame-Day Discharge\nNon-Surgical Approach – Medications\nIn cases where surgery is not immediately appropriate due to other severe co-morbidities or high medical risks, the doctor suggests the necessary oral bile-acid medications to help dissolve cholesterol stones gradually under continuous ultrasound monitoring.\nNutrition & Lifestyle\nWhat kind of diet is ideal for gallbladder stones?\nThe food you consume directly impacts gallbladder health. Therefore, it’s essential to keep the diet balanced so that the body functions effectively without placing extra strain on bile production.\nFoods to Incorporate in Your Diet\nIncorporate healthy, fibre-rich, and nourishing foods into your daily meals:\nDark, leafy greens\nNuts & Seeds\nMilk & Low-fat dairy\nFish and shellfish\nBeans & Lentils\nTofu\nCitrus fruits\nSardines\nTomatoes\nBell peppers\nFoods to Strictly Avoid\nAvoid high-fat and processed foods that provoke biliary spasms and stone enlargement:\nRefined white foods (bread, pasta)\nPeanut oil\nHigh-level fat food content\nVegetable oil & fried items\nUltra-processed snacks\nFAQ’s\n1. Can a person survive with gallstones without surgery?\nYes, you can live a normal life with gallstones if they are silent or do not cause any problems to your health; there will be no need for surgery.\n2. Is it a good decision to remove the gallbladder from my body?\nYes, if the gallstones keep coming back after they have been removed, causing severe pain and interfering with your daily activities.\n3. What are the best foods that can be eaten by patients living with gallstones?\nYou should eat food that contains vitamins, minerals, and fibre, which can help maintain a healthy gallbladder. Eat fiber because it supports your digestive system and the movement of food through your bowel, which helps keep your gallbladder free from infections.\n4. Can people with gallstones poop them out?\nYes, small gallstones generally pass out of the body with stool. And for big gallstones, they get stuck in the bile, which needs medical help to get rid of them.\n5. How painful is the process of gallstone removal?\nDuring the surgery, you are under anesthesia, which helps you not feel any pain. But after surgery, you may feel discomfort in the abdomen and shoulder pain for the first 2 days.\n6. How do gallstones form inside the gallbladder?\nThey form inside the gallbladder when there is an imbalance in the chemical composition of bile, causing liquid components to build up together and become hard over time. Most stones do not cause harm to your body, but if they are big, they are usually stuck in the bile, causing pain and nausea.\n7. Which age groups usually get gallstones?\nPeople in their late 40s and 60s have a higher risk of having gallstones because, as they grow older, the liver decreases its function in the activity of cholesterol hydrolysis.\n8. What are the home remedies that I can use to get rid of gallstones?\nThere are no proven home remedies that can be used to dissolve or flush out the existing stones. But you can eat foods that help prevent existing stones from triggering painful gallbladder attacks, such as fruits and whole grains, which can maintain your digestive system and lower cholesterol levels in bile.\nSchedule Your Initial Consultation Today\nAt Khosla Stone Kidney & Surgical Centre, you will get the most advanced and effective approach to managing your condition. Feel free to discuss the required treatment plan for your condition with Dr. Rajesh Khosla.\nBook Doctor Consultation\nVisit Hospital in Ludhiana",
+    "main_html": "<div id=\"mainContent\"></div>\n<link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css\" rel=\"stylesheet\"/>\n<style>\n/* GALLBLADDER STONE TREATMENT CUSTOM STYLES */\n.gb-page-wrap {\n    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n    color: #1e293b;\n    background-color: #f8fafc;\n    line-height: 1.65;\n}\n\n.gb-page-wrap * {\n    box-sizing: border-box;\n}\n\n.gb-container {\n    max-width: 1200px;\n    margin: 0 auto;\n    padding: 0 20px;\n}\n\n/* TYPOGRAPHY OVERRIDES */\n.gb-page-wrap h1, \n.gb-page-wrap h2, \n.gb-page-wrap h3, \n.gb-page-wrap h4 {\n    font-family: 'Lora', Georgia, 'Times New Roman', serif !important;\n    font-weight: 700 !important;\n    color: #092532;\n    letter-spacing: -0.01em;\n}\n\n/* 1. HERO SECTION */\n.gb-hero-section {\n    background: linear-gradient(135deg, #061c28 0%, #0d3b4f 55%, #082836 100%);\n    color: #ffffff;\n    padding: 55px 0 70px;\n    position: relative;\n    overflow: hidden;\n}\n\n.gb-hero-section::before {\n    content: '';\n    position: absolute;\n    top: -50%;\n    right: -10%;\n    width: 600px;\n    height: 600px;\n    background: radial-gradient(circle, rgba(20, 184, 166, 0.15) 0%, transparent 70%);\n    border-radius: 50%;\n    pointer-events: none;\n}\n\n.gb-breadcrumb {\n    list-style: none;\n    padding: 0;\n    margin: 0 0 20px 0;\n    display: flex;\n    flex-wrap: wrap;\n    gap: 8px;\n    font-size: 13.5px;\n    color: #94a3b8;\n}\n\n.gb-breadcrumb a {\n    color: #94a3b8;\n    text-decoration: none;\n    transition: color 0.2s ease;\n}\n\n.gb-breadcrumb a:hover {\n    color: #2dd4bf;\n}\n\n.gb-hero-grid {\n    display: grid;\n    grid-template-columns: 1.15fr 0.85fr;\n    gap: 40px;\n    align-items: center;\n}\n\n.gb-hero-badge {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    background: rgba(20, 184, 166, 0.18);\n    color: #2dd4bf;\n    border: 1px solid rgba(45, 212, 191, 0.35);\n    padding: 6px 14px;\n    border-radius: 30px;\n    font-size: 12.5px;\n    font-weight: 700;\n    letter-spacing: 0.05em;\n    text-transform: uppercase;\n    margin-bottom: 18px;\n}\n\n.gb-hero-content h1 {\n    color: #ffffff !important;\n    font-size: 38px !important;\n    line-height: 1.25 !important;\n    margin-bottom: 18px;\n}\n\n.gb-hero-content p {\n    font-size: 16.5px;\n    color: #cbd5e1;\n    margin-bottom: 25px;\n    line-height: 1.7;\n}\n\n.gb-hero-actions {\n    display: flex;\n    flex-wrap: wrap;\n    gap: 15px;\n}\n\n.gb-btn-primary {\n    display: inline-flex;\n    align-items: center;\n    gap: 10px;\n    background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);\n    color: #ffffff !important;\n    padding: 14px 30px;\n    border-radius: 50px;\n    font-weight: 600;\n    font-size: 15px;\n    text-decoration: none;\n    box-shadow: 0 6px 20px rgba(20, 184, 166, 0.35);\n    transition: all 0.3s ease;\n}\n\n.gb-btn-primary:hover {\n    transform: translateY(-2px);\n    box-shadow: 0 10px 25px rgba(20, 184, 166, 0.45);\n}\n\n.gb-btn-outline {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    background: rgba(255, 255, 255, 0.08);\n    color: #ffffff !important;\n    border: 1px solid rgba(255, 255, 255, 0.25);\n    padding: 14px 26px;\n    border-radius: 50px;\n    font-weight: 600;\n    font-size: 15px;\n    text-decoration: none;\n    transition: all 0.3s ease;\n}\n\n.gb-btn-outline:hover {\n    background: rgba(255, 255, 255, 0.15);\n    border-color: #2dd4bf;\n    color: #2dd4bf !important;\n}\n\n.gb-hero-media {\n    position: relative;\n}\n\n.gb-hero-img-wrap {\n    position: relative;\n    border-radius: 16px;\n    overflow: hidden;\n    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);\n    border: 3px solid rgba(255, 255, 255, 0.12);\n}\n\n.gb-hero-img-wrap img {\n    width: 100%;\n    height: auto;\n    display: block;\n    object-fit: cover;\n}\n\n.gb-floating-badge {\n    position: absolute;\n    bottom: -15px;\n    left: 20px;\n    background: #ffffff;\n    color: #0f172a;\n    padding: 12px 20px;\n    border-radius: 12px;\n    box-shadow: 0 10px 25px rgba(0,0,0,0.15);\n    display: flex;\n    align-items: center;\n    gap: 12px;\n    border-left: 4px solid #0f766e;\n}\n\n.gb-floating-badge i {\n    font-size: 24px;\n    color: #0f766e;\n}\n\n.gb-floating-badge strong {\n    display: block;\n    font-size: 14px;\n    color: #092532;\n}\n\n.gb-floating-badge span {\n    font-size: 12px;\n    color: #64748b;\n}\n\n/* 2. MAIN SECTIONS */\n.gb-section {\n    padding: 70px 0;\n}\n\n.gb-section-light {\n    background-color: #ffffff;\n}\n\n.gb-section-header {\n    text-align: center;\n    max-width: 780px;\n    margin: 0 auto 50px;\n}\n\n.gb-section-tag {\n    display: inline-block;\n    color: #0f766e;\n    font-size: 13px;\n    font-weight: 700;\n    text-transform: uppercase;\n    letter-spacing: 0.08em;\n    margin-bottom: 10px;\n}\n\n.gb-section-title {\n    font-size: 32px !important;\n    margin-bottom: 15px !important;\n    line-height: 1.3 !important;\n}\n\n.gb-section-desc {\n    font-size: 16px;\n    color: #475569;\n    line-height: 1.75;\n}\n\n/* OVERVIEW CARD GRID */\n.gb-overview-grid {\n    display: grid;\n    grid-template-columns: 1.1fr 0.9fr;\n    gap: 40px;\n    align-items: center;\n}\n\n.gb-overview-card {\n    background: #ffffff;\n    padding: 35px;\n    border-radius: 16px;\n    border: 1px solid #e2e8f0;\n    box-shadow: 0 4px 20px rgba(0,0,0,0.03);\n}\n\n.gb-overview-card p {\n    font-size: 16px;\n    color: #334155;\n    line-height: 1.8;\n    margin-bottom: 18px;\n}\n\n.gb-overview-card p:last-child {\n    margin-bottom: 0;\n}\n\n.gb-doctor-spotlight {\n    background: linear-gradient(135deg, #092532 0%, #0d3b4f 100%);\n    color: #ffffff;\n    padding: 35px;\n    border-radius: 16px;\n    position: relative;\n    border-bottom: 4px solid #14b8a6;\n}\n\n.gb-doctor-spotlight h3 {\n    color: #ffffff !important;\n    font-size: 22px !important;\n    margin-bottom: 15px !important;\n    display: flex;\n    align-items: center;\n    gap: 12px;\n}\n\n.gb-doctor-spotlight p {\n    color: #cbd5e1;\n    font-size: 15.5px;\n    line-height: 1.75;\n    margin-bottom: 20px;\n}\n\n.gb-doctor-features {\n    list-style: none;\n    padding: 0;\n    margin: 0;\n    display: flex;\n    flex-direction: column;\n    gap: 10px;\n}\n\n.gb-doctor-features li {\n    display: flex;\n    align-items: center;\n    gap: 10px;\n    font-size: 14px;\n    color: #e2e8f0;\n}\n\n.gb-doctor-features i {\n    color: #2dd4bf;\n}\n\n/* SYMPTOMS GRID */\n.gb-symptoms-grid {\n    display: grid;\n    grid-template-columns: repeat(3, 1fr);\n    gap: 22px;\n    margin-bottom: 30px;\n}\n\n.gb-symptom-card {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 14px;\n    padding: 24px;\n    display: flex;\n    align-items: flex-start;\n    gap: 16px;\n    transition: all 0.3s ease;\n    box-shadow: 0 4px 12px rgba(0,0,0,0.02);\n}\n\n.gb-symptom-card:hover {\n    transform: translateY(-4px);\n    border-color: #0f766e;\n    box-shadow: 0 10px 25px rgba(15, 118, 110, 0.08);\n}\n\n.gb-symptom-icon {\n    width: 46px;\n    height: 46px;\n    border-radius: 12px;\n    background: #f0fdfa;\n    color: #0f766e;\n    border: 1px solid #ccfbf1;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    font-size: 18px;\n    flex-shrink: 0;\n}\n\n.gb-symptom-info h4 {\n    font-size: 17px !important;\n    margin-bottom: 6px !important;\n}\n\n.gb-symptom-info p {\n    font-size: 13.5px;\n    color: #64748b;\n    line-height: 1.5;\n    margin: 0;\n}\n\n.gb-callout-note {\n    background: #eff6ff;\n    border-left: 4px solid #3b82f6;\n    padding: 20px 25px;\n    border-radius: 10px;\n    color: #1e3a8a;\n    font-size: 15px;\n    line-height: 1.65;\n    display: flex;\n    align-items: center;\n    gap: 15px;\n}\n\n.gb-callout-note i {\n    font-size: 22px;\n    color: #3b82f6;\n    flex-shrink: 0;\n}\n\n/* CAUSES & DIAGNOSIS */\n.gb-two-col-grid {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 35px;\n}\n\n.gb-card-box {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 16px;\n    padding: 35px;\n    box-shadow: 0 4px 15px rgba(0,0,0,0.03);\n    height: 100%;\n}\n\n.gb-card-box h3 {\n    font-size: 22px !important;\n    margin-bottom: 18px !important;\n    padding-bottom: 12px;\n    border-bottom: 2px solid #f1f5f9;\n    display: flex;\n    align-items: center;\n    gap: 12px;\n}\n\n.gb-card-box h3 i {\n    color: #0f766e;\n}\n\n.gb-card-box p {\n    font-size: 15.5px;\n    color: #475569;\n    line-height: 1.75;\n    margin-bottom: 16px;\n}\n\n.gb-diag-list {\n    list-style: none;\n    padding: 0;\n    margin: 0;\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 12px;\n}\n\n.gb-diag-item {\n    background: #f8fafc;\n    border: 1px solid #e2e8f0;\n    padding: 12px 16px;\n    border-radius: 10px;\n    font-size: 14px;\n    font-weight: 600;\n    color: #1e293b;\n    display: flex;\n    align-items: center;\n    gap: 10px;\n}\n\n.gb-diag-item i {\n    color: #0f766e;\n    font-size: 14px;\n}\n\n/* TREATMENT APPROACHES */\n.gb-treatment-card {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 18px;\n    overflow: hidden;\n    box-shadow: 0 6px 20px rgba(0,0,0,0.04);\n    margin-bottom: 35px;\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    align-items: center;\n}\n\n.gb-treatment-card.reverse {\n    grid-template-columns: 1fr 1fr;\n}\n\n.gb-treatment-img {\n    height: 100%;\n    min-height: 320px;\n    position: relative;\n}\n\n.gb-treatment-img img {\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    display: block;\n}\n\n.gb-treatment-content {\n    padding: 40px;\n}\n\n.gb-treatment-tag {\n    font-size: 12px;\n    font-weight: 700;\n    text-transform: uppercase;\n    letter-spacing: 0.06em;\n    color: #0f766e;\n    background: #f0fdfa;\n    padding: 4px 12px;\n    border-radius: 20px;\n    display: inline-block;\n    margin-bottom: 12px;\n}\n\n.gb-treatment-content h3 {\n    font-size: 24px !important;\n    margin-bottom: 14px !important;\n}\n\n.gb-treatment-content p {\n    font-size: 15.5px;\n    color: #475569;\n    line-height: 1.75;\n    margin-bottom: 18px;\n}\n\n.gb-feature-pills {\n    display: flex;\n    flex-wrap: wrap;\n    gap: 10px;\n}\n\n.gb-pill {\n    background: #f1f5f9;\n    color: #334155;\n    padding: 6px 14px;\n    border-radius: 30px;\n    font-size: 13px;\n    font-weight: 600;\n    display: inline-flex;\n    align-items: center;\n    gap: 6px;\n}\n\n.gb-pill i {\n    color: #0f766e;\n}\n\n/* DIET SECTION */\n.gb-diet-grid {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 30px;\n}\n\n.gb-diet-card {\n    border-radius: 16px;\n    padding: 35px;\n    box-shadow: 0 4px 18px rgba(0,0,0,0.03);\n}\n\n.gb-diet-card.positive {\n    background: #f0fdf4;\n    border: 1px solid #bbf7d0;\n}\n\n.gb-diet-card.negative {\n    background: #fef2f2;\n    border: 1px solid #fecaca;\n}\n\n.gb-diet-card h3 {\n    font-size: 22px !important;\n    margin-bottom: 18px !important;\n    display: flex;\n    align-items: center;\n    gap: 10px;\n}\n\n.gb-diet-card.positive h3 {\n    color: #166534 !important;\n}\n\n.gb-diet-card.negative h3 {\n    color: #991b1b !important;\n}\n\n.gb-diet-tags {\n    display: flex;\n    flex-wrap: wrap;\n    gap: 10px;\n}\n\n.gb-diet-tag-item {\n    padding: 8px 16px;\n    border-radius: 30px;\n    font-size: 14px;\n    font-weight: 600;\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n}\n\n.gb-diet-card.positive .gb-diet-tag-item {\n    background: #ffffff;\n    border: 1px solid #86efac;\n    color: #15803d;\n}\n\n.gb-diet-card.negative .gb-diet-tag-item {\n    background: #ffffff;\n    border: 1px solid #fca5a5;\n    color: #b91c1c;\n}\n\n/* CTA BANNER */\n.gb-cta-section {\n    background: linear-gradient(135deg, #061c28 0%, #0d3b4f 100%);\n    color: #ffffff;\n    padding: 65px 0;\n    text-align: center;\n    position: relative;\n    border-bottom: 4px solid #14b8a6;\n}\n\n.gb-cta-box h2 {\n    color: #ffffff !important;\n    font-size: 34px !important;\n    margin-bottom: 15px !important;\n}\n\n.gb-cta-box p {\n    color: #cbd5e1;\n    font-size: 17px;\n    max-width: 680px;\n    margin: 0 auto 30px;\n    line-height: 1.7;\n}\n\n.gb-cta-buttons {\n    display: flex;\n    justify-content: center;\n    flex-wrap: wrap;\n    gap: 16px;\n}\n\n/* RESPONSIVE BREAKPOINTS */\n@media (max-width: 992px) {\n    .gb-hero-grid,\n    .gb-overview-grid,\n    .gb-two-col-grid,\n    .gb-treatment-card,\n    .gb-treatment-card.reverse,\n    .gb-diet-grid {\n        grid-template-columns: 1fr;\n    }\n    \n    .gb-symptoms-grid {\n        grid-template-columns: repeat(2, 1fr);\n    }\n\n    .gb-treatment-img {\n        min-height: 260px;\n    }\n}\n\n@media (max-width: 640px) {\n    .gb-hero-content h1 {\n        font-size: 28px !important;\n    }\n    \n    .gb-symptoms-grid,\n    .gb-diag-list {\n        grid-template-columns: 1fr;\n    }\n    \n    .gb-treatment-content,\n    .gb-diet-card,\n    .gb-card-box,\n    .gb-overview-card {\n        padding: 24px;\n    }\n}\n\n/* FAQ SECTION (CENTERED) */\n.gb-faq-section {\n    padding: 75px 0;\n    background: #f8fafc;\n    border-bottom: 1px solid #e2e8f0;\n}\n.gb-faq-header {\n    text-align: center;\n    margin-bottom: 40px;\n}\n.gb-faq-header .gb-section-title {\n    position: relative;\n    display: inline-block;\n}\n.gb-faq-header .gb-section-title::after {\n    content: '';\n    position: absolute;\n    left: 50%;\n    transform: translateX(-50%);\n    bottom: -6px;\n    width: 60px;\n    height: 4px;\n    background: #0f766e;\n    border-radius: 2px;\n}\n.gb-faq-list {\n    max-width: 900px;\n    margin: 0 auto;\n    display: flex;\n    flex-direction: column;\n    gap: 14px;\n}\n.gb-faq-card {\n    background: #ffffff;\n    border: 1px solid #cbd5e1;\n    border-radius: 12px;\n    overflow: hidden;\n    box-shadow: 0 2px 4px rgba(0,0,0,0.02);\n    transition: all 0.3s ease;\n}\n.gb-faq-card.active {\n    border-color: #0f766e;\n    box-shadow: 0 10px 25px rgba(15, 118, 110, 0.08);\n}\n.gb-faq-question-btn {\n    width: 100%;\n    background: none;\n    border: none;\n    padding: 20px 24px;\n    text-align: left;\n    font-family: 'Lora', Georgia, serif;\n    font-size: 1.08rem;\n    font-weight: 700;\n    color: #092532;\n    display: flex;\n    justify-content: space-between;\n    align-items: center;\n    cursor: pointer;\n    gap: 15px;\n}\n.gb-faq-question-btn i {\n    width: 32px;\n    height: 32px;\n    background: #ccfbf1;\n    color: #0f766e;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    border-radius: 50%;\n    font-size: 0.85rem;\n    transition: all 0.3s ease;\n    flex-shrink: 0;\n}\n.gb-faq-card.active .gb-faq-question-btn i {\n    transform: rotate(180deg);\n    background: #0f766e;\n    color: #ffffff;\n}\n.gb-faq-answer-content {\n    max-height: 0;\n    overflow: hidden;\n    transition: max-height 0.4s ease, padding 0.4s ease;\n    padding: 0 24px;\n    color: #475569;\n    font-size: 1.02rem;\n    line-height: 1.7;\n}\n.gb-faq-card.active .gb-faq-answer-content {\n    max-height: 500px;\n    padding-bottom: 24px;\n}\n</style>\n<main class=\"gb-page-wrap\">\n\n<section class=\"gb-hero-section\">\n<div class=\"gb-container\">\n<ul class=\"gb-breadcrumb\">\n<li><a href=\"/\">Home</a></li>\n<li>»</li>\n<li><a href=\"/laparoscopic-and-general-surgery/\">Treatments</a></li>\n<li>»</li>\n<li>Gallbladder Stone Treatment</li>\n</ul>\n<div class=\"gb-hero-grid\">\n<div class=\"gb-hero-content\">\n<div class=\"gb-hero-badge\">\n<i class=\"fa-solid fa-hospital\"></i> Centre of Surgical Distinction\n                    </div>\n<h1>Gallstones Surgery In Ludhiana | Gall bladder Stone Treatment in Punjab</h1>\n<p>The gallbladder is a pear-shaped organ located in the upper right abdomen beneath the liver, storing bile for optimal digestion. Get advanced, minimally invasive gallbladder stone removal under the expert surgical supervision of Dr. Rajesh Khosla.</p>\n<div class=\"gb-hero-actions\">\n<a class=\"gb-btn-primary\" href=\"/book-appointment/\">\n<i class=\"fa-regular fa-calendar-check\"></i> Book Consultation\n                        </a>\n<a class=\"gb-btn-outline\" href=\"tel:+919878027290\">\n<i class=\"fa-solid fa-phone\"></i> Surgical Helpline: +91-98780-27290                        </a>\n</div>\n</div>\n<div class=\"gb-hero-media\">\n<div class=\"gb-hero-img-wrap\">\n<img alt=\"Gallbladder Anatomy &amp; Gallstones Diagram\" src=\"../assets/images/gallbladder-anatomy-diagram.jpg\"/>\n</div>\n<div class=\"gb-floating-badge\">\n<i class=\"fa-solid fa-shield-heart\"></i>\n<div>\n<strong>Minimally Invasive Laparoscopy</strong>\n<span>Same-Day Discharge Available</span>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"gb-section\">\n<div class=\"gb-container\">\n<div class=\"gb-overview-grid\">\n<div class=\"gb-overview-card\">\n<span class=\"gb-section-tag\">Anatomy &amp; Overview</span>\n<h2 class=\"gb-section-title\" style=\"font-size: 26px !important; margin-bottom: 16px !important;\">Understanding Gallbladder Stones &amp; Care</h2>\n<p>The gallbladder is a pear-shaped organ that’s present on the upper right part of your abdomen, right below the liver. The gallbladder performs the important function of storage of bile juice that makes digestion better. There’s a possibility of undergoing gallbladder stone (Gallstones) Removal in Punjab when cholesterol deposits are much higher.</p>\n<p>The gallbladder is of different sizes, and the count can be more than one. Therefore, it’s important to get medical supervision and get the symptoms addressed effectively.</p>\n</div>\n<div class=\"gb-doctor-spotlight\">\n<h3><i class=\"fa-solid fa-user-doctor\"></i> Expert Surgical Supervision</h3>\n<p>If you are going through a similar condition, then consult the experienced <a href=\"/laparoscopic-cholecystectomy/\" style=\"color: #2dd4bf; text-decoration: underline;\">gallbladder surgeon</a> at Khosla Stone Kidney &amp; Surgical Centre. Under the supervision of <strong>Dr. Rajesh Khosla</strong> who makes an informed decision on what’s right for your medical condition and how to address the situation effectively with the required gallbladder stone treatment in Ludhiana.</p>\n<ul class=\"gb-doctor-features\">\n<li><i class=\"fa-solid fa-circle-check\"></i> Over 25+ Years of Laparoscopic &amp; Surgical Excellence</li>\n<li><i class=\"fa-solid fa-circle-check\"></i> High-Definition Laparoscopy Equipment &amp; Modern OT</li>\n<li><i class=\"fa-solid fa-circle-check\"></i> Rapid Recovery &amp; Personal Patient Centric Protocol</li>\n</ul>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"gb-section gb-section-light\">\n<div class=\"gb-container\">\n<h2 class=\"gb-section-title\">Gallbladder Stone Treatment</h2>\n<p class=\"gb-section-desc\">In most cases, surgery is recommended when gallstones keep blocking the flow of bile or trigger inflammation. Gallbladder stone treatment in Ludhiana addresses the source of the problem and helps prevent future attacks.</p>\n<p class=\"gb-section-desc\">A gallbladder surgeon in Ludhiana recommends removing the entire gallbladder rather than simply taking out the stones. The reason is that the gallstones are formed inside the gallbladder. If they remove the stones, the gallbladder will allow new stones to develop over time, and this means the symptoms are likely to return.</p>\n</div>\n</section>\n\n<section class=\"gb-section\">\n<div class=\"gb-container\">\n<h2 class=\"gb-section-title\">When do gallbladder stones require surgery?</h2>\n<div class=\"gb-two-col-grid\" style=\"display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 30px;\">\n<div class=\"gb-card-box\">\n<h3><i class=\"fa-solid fa-triangle-exclamation\" style=\"color: #0f766e;\"></i> Gallbladder pain that keeps coming back</h3>\n<p class=\"gb-section-desc\">The most common symptom is a gallstone attack, which causes severe pain in the upper right or centre abdomen.</p>\n<p class=\"gb-section-desc\">This feeling is mostly felt after eating a heavy, fatty meal that causes the gallbladder to contract to release bile, which forces a stone against the duct opening and triggers a sharp pain.</p>\n<p class=\"gb-section-desc\">The pain might go on its own, but repeated episodes usually indicate that they will keep causing problems.</p>\n</div>\n<div class=\"gb-card-box\">\n<h3><i class=\"fa-solid fa-virus\" style=\"color: #0f766e;\"></i> Gallbladder infection</h3>\n<p class=\"gb-section-desc\">When a gallstone gets stuck in the main tube leading to the gallbladder, the pressure inside the walls increases, which causes gallbladder tissue swelling.</p>\n<p class=\"gb-section-desc\"><strong>These are the symptoms that you may feel</strong></p>\n<ul class=\"gb-bullet-list\" style=\"list-style: none; padding: 0; display: flex; flex-direction: column; gap: 10px; margin-top: 10px;\">\n<li style=\"display: flex; align-items: center; gap: 10px; font-weight: 600; color: #1e293b; background: #f8fafc; padding: 10px 16px; border-radius: 8px; border: 1px solid #e2e8f0;\"><i class=\"fa-solid fa-check\" style=\"color: #0f766e;\"></i> Severe abdominal pain</li>\n<li style=\"display: flex; align-items: center; gap: 10px; font-weight: 600; color: #1e293b; background: #f8fafc; padding: 10px 16px; border-radius: 8px; border: 1px solid #e2e8f0;\"><i class=\"fa-solid fa-check\" style=\"color: #0f766e;\"></i> Fever</li>\n<li style=\"display: flex; align-items: center; gap: 10px; font-weight: 600; color: #1e293b; background: #f8fafc; padding: 10px 16px; border-radius: 8px; border: 1px solid #e2e8f0;\"><i class=\"fa-solid fa-check\" style=\"color: #0f766e;\"></i> Vomiting and fatigue</li>\n</ul>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"gb-section gb-section-light\">\n<div class=\"gb-container\">\n<div class=\"gb-section-header\">\n<span class=\"gb-section-tag\">Clinical Signs</span>\n<h2 class=\"gb-section-title\">What are the symptoms of gallbladder stones?</h2>\n<p class=\"gb-section-desc\">The gallbladder stone symptoms are not always visible immediately. However, if a stone blocks the bile duct, the chances of obstruction increase, causing several noticeable symptoms.</p>\n</div>\n<div class=\"gb-symptoms-grid\">\n\n<div class=\"gb-symptom-card\">\n<div class=\"gb-symptom-icon\"><i class=\"fa-solid fa-hand-holding-medical\"></i></div>\n<div class=\"gb-symptom-info\">\n<h4>Nausea &amp; Vomiting</h4>\n<p>Frequent waves of nausea, stomach unease, and bilious vomiting after eating.</p>\n</div>\n</div>\n\n<div class=\"gb-symptom-card\">\n<div class=\"gb-symptom-icon\"><i class=\"fa-solid fa-droplet\"></i></div>\n<div class=\"gb-symptom-info\">\n<h4>Dark Urine</h4>\n<p>Noticeable discoloration or tea-colored dark urine caused by bile accumulation.</p>\n</div>\n</div>\n\n<div class=\"gb-symptom-card\">\n<div class=\"gb-symptom-icon\"><i class=\"fa-solid fa-person-burst\"></i></div>\n<div class=\"gb-symptom-info\">\n<h4>Back Pain Between Shoulder Blades</h4>\n<p>Radiating intense ache spreading to the mid-back and right shoulder area.</p>\n</div>\n</div>\n\n<div class=\"gb-symptom-card\">\n<div class=\"gb-symptom-icon\"><i class=\"fa-solid fa-bolt\"></i></div>\n<div class=\"gb-symptom-info\">\n<h4>Sudden Acute Pain in Upper Abdomen</h4>\n<p>Sharp, sudden biliary colic in the right upper quadrant below ribs.</p>\n</div>\n</div>\n\n<div class=\"gb-symptom-card\">\n<div class=\"gb-symptom-icon\"><i class=\"fa-solid fa-fire-flame-curved\"></i></div>\n<div class=\"gb-symptom-info\">\n<h4>Indigestion or Acidity</h4>\n<p>Persistent heartburn, severe acid reflux, and heavy gastric discomfort.</p>\n</div>\n</div>\n\n<div class=\"gb-symptom-card\">\n<div class=\"gb-symptom-icon\"><i class=\"fa-solid fa-wind\"></i></div>\n<div class=\"gb-symptom-info\">\n<h4>Frequent Burping &amp; Bloating</h4>\n<p>Continuous gas build-up, belching, and sensation of abdominal fullness.</p>\n</div>\n</div>\n</div>\n<div class=\"gb-callout-note\">\n<i class=\"fa-solid fa-clock\"></i>\n<div>\n<strong>Duration &amp; Intensity:</strong> The pain can last for a few minutes to a few hours. There’s a possibility the pain occurs all of a sudden and can begin to intensify with time. Prompt medical evaluation is critical to avoid complications like acute cholecystitis.\n                </div>\n</div>\n</div>\n</section>\n\n<section class=\"gb-section\">\n<div class=\"gb-container\">\n<div class=\"gb-two-col-grid\">\n\n<div class=\"gb-card-box\">\n<h3><i class=\"fa-solid fa-circle-question\"></i> What are the causes of Gallbladder Stones?</h3>\n<p>Until now, the exact reason or cause of gallbladder stones is not known. It’s important to properly analyze the situation so that the specialist can suggest which treatment to opt for.</p>\n<p>The primary factor is <strong>excess cholesterol present in bile</strong> and <strong>excess bilirubin in bile</strong>, which causes extreme problems. Additionally, the stone formation can also create problems with gallbladder health, making it not work effectively.</p>\n<p>When the gallbladder fails to empty completely or frequently enough, bile becomes highly concentrated, accelerating crystalline stone formation.</p>\n</div>\n\n<div class=\"gb-card-box\">\n<h3><i class=\"fa-solid fa-stethoscope\"></i> How does a doctor diagnose gallbladder stones?</h3>\n<p>Accurate diagnosis of gallbladder stones requires advanced clinical procedures and imaging tests to determine stone size, quantity, and duct involvement:</p>\n<div class=\"gb-diag-list\">\n<div class=\"gb-diag-item\"><i class=\"fa-solid fa-user-check\"></i> Physical Examination</div>\n<div class=\"gb-diag-item\"><i class=\"fa-solid fa-wave-square\"></i> Abdominal Ultrasound</div>\n<div class=\"gb-diag-item\"><i class=\"fa-solid fa-x-ray\"></i> Abdominal CT Scan</div>\n<div class=\"gb-diag-item\"><i class=\"fa-solid fa-atom\"></i> Radionuclide Scan (HIDA)</div>\n<div class=\"gb-diag-item\"><i class=\"fa-solid fa-vial\"></i> Comprehensive Blood Tests</div>\n<div class=\"gb-diag-item\"><i class=\"fa-solid fa-microscope\"></i> ERCP Diagnostic Imaging</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"gb-section gb-section-light\">\n<div class=\"gb-container\">\n<div class=\"gb-section-header\">\n<span class=\"gb-section-tag\">Proven Treatment Modalities</span>\n<h2 class=\"gb-section-title\">What is the gallbladder stone removal treatment?</h2>\n<p class=\"gb-section-desc\">The gallbladder stone removal treatment plan depends on your condition, symptoms, and other clinical factors. Usually, surgical removal is the appropriate approach to control the condition on time.</p>\n</div>\n\n<div class=\"gb-treatment-card\">\n<div class=\"gb-treatment-content\">\n<span class=\"gb-treatment-tag\">Gold Standard Surgical Care</span>\n<h3>Laparoscopic Gallbladder Removal (Cholecystectomy)</h3>\n<p>The procedure requires 3 to 4 tiny keyhole incisions by inserting the laparoscope safely and removing the gallstone-affected gallbladder from the body. It’s the precision and gentle approach of this procedure that makes a huge difference to the overall well-being.</p>\n<p>The procedure requires <strong>minimal downtime</strong>, negligible scarring, less post-operative pain, and <strong>same-day or next-day discharge</strong> from the hospital.</p>\n<div class=\"gb-feature-pills\">\n<span class=\"gb-pill\"><i class=\"fa-solid fa-check\"></i> 3-4 Keyhole Incisions</span>\n<span class=\"gb-pill\"><i class=\"fa-solid fa-check\"></i> HD Camera Guided</span>\n<span class=\"gb-pill\"><i class=\"fa-solid fa-check\"></i> Quick Recovery</span>\n<span class=\"gb-pill\"><i class=\"fa-solid fa-check\"></i> Same-Day Discharge</span>\n</div>\n</div>\n<div class=\"gb-treatment-img\">\n<img alt=\"Laparoscopic Gallbladder Removal Surgery in OT\" src=\"../assets/images/laparoscopic-gallbladder-surgery.jpg\"/>\n</div>\n</div>\n\n<div class=\"gb-card-box\" style=\"margin-top: 25px;\">\n<h3><i class=\"fa-solid fa-pills\"></i> Non-Surgical Approach – Medications</h3>\n<p>In cases where surgery is not immediately appropriate due to other severe co-morbidities or high medical risks, the doctor suggests the necessary oral bile-acid medications to help dissolve cholesterol stones gradually under continuous ultrasound monitoring.</p>\n</div>\n</div>\n</section>\n\n<section class=\"gb-section\">\n<div class=\"gb-container\">\n<div class=\"gb-section-header\">\n<span class=\"gb-section-tag\">Nutrition &amp; Lifestyle</span>\n<h2 class=\"gb-section-title\">What kind of diet is ideal for gallbladder stones?</h2>\n<p class=\"gb-section-desc\">The food you consume directly impacts gallbladder health. Therefore, it’s essential to keep the diet balanced so that the body functions effectively without placing extra strain on bile production.</p>\n</div>\n<div class=\"gb-diet-grid\">\n\n<div class=\"gb-diet-card positive\">\n<h3><i class=\"fa-solid fa-circle-check\"></i> Foods to Incorporate in Your Diet</h3>\n<p style=\"font-size: 14.5px; color: #166534; margin-bottom: 18px;\">Incorporate healthy, fibre-rich, and nourishing foods into your daily meals:</p>\n<div class=\"gb-diet-tags\">\n<span class=\"gb-diet-tag-item\"><i class=\"fa-solid fa-leaf\"></i> Dark, leafy greens</span>\n<span class=\"gb-diet-tag-item\"><i class=\"fa-solid fa-seedling\"></i> Nuts &amp; Seeds</span>\n<span class=\"gb-diet-tag-item\"><i class=\"fa-solid fa-glass-water\"></i> Milk &amp; Low-fat dairy</span>\n<span class=\"gb-diet-tag-item\"><i class=\"fa-solid fa-fish\"></i> Fish and shellfish</span>\n<span class=\"gb-diet-tag-item\"><i class=\"fa-solid fa-bowl-food\"></i> Beans &amp; Lentils</span>\n<span class=\"gb-diet-tag-item\"><i class=\"fa-solid fa-cubes\"></i> Tofu</span>\n<span class=\"gb-diet-tag-item\"><i class=\"fa-solid fa-lemon\"></i> Citrus fruits</span>\n<span class=\"gb-diet-tag-item\"><i class=\"fa-solid fa-fish-fins\"></i> Sardines</span>\n<span class=\"gb-diet-tag-item\"><i class=\"fa-solid fa-apple-whole\"></i> Tomatoes</span>\n<span class=\"gb-diet-tag-item\"><i class=\"fa-solid fa-pepper-hot\"></i> Bell peppers</span>\n</div>\n</div>\n\n<div class=\"gb-diet-card negative\">\n<h3><i class=\"fa-solid fa-circle-xmark\"></i> Foods to Strictly Avoid</h3>\n<p style=\"font-size: 14.5px; color: #991b1b; margin-bottom: 18px;\">Avoid high-fat and processed foods that provoke biliary spasms and stone enlargement:</p>\n<div class=\"gb-diet-tags\">\n<span class=\"gb-diet-tag-item\"><i class=\"fa-solid fa-ban\"></i> Refined white foods (bread, pasta)</span>\n<span class=\"gb-diet-tag-item\"><i class=\"fa-solid fa-ban\"></i> Peanut oil</span>\n<span class=\"gb-diet-tag-item\"><i class=\"fa-solid fa-ban\"></i> High-level fat food content</span>\n<span class=\"gb-diet-tag-item\"><i class=\"fa-solid fa-ban\"></i> Vegetable oil &amp; fried items</span>\n<span class=\"gb-diet-tag-item\"><i class=\"fa-solid fa-ban\"></i> Ultra-processed snacks</span>\n</div>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"gb-faq-section\" id=\"faq\">\n<div class=\"gb-container\">\n<div class=\"gb-faq-header\">\n<h2 class=\"gb-section-title\">FAQ’s</h2>\n</div>\n<div class=\"gb-faq-list\">\n<div class=\"gb-faq-card\">\n<button class=\"gb-faq-question-btn\" type=\"button\">1. Can a person survive with gallstones without surgery? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"gb-faq-answer-content\">Yes, you can live a normal life with gallstones if they are silent or do not cause any problems to your health; there will be no need for surgery.</div>\n</div>\n<div class=\"gb-faq-card\">\n<button class=\"gb-faq-question-btn\" type=\"button\">2. Is it a good decision to remove the gallbladder from my body? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"gb-faq-answer-content\">Yes, if the gallstones keep coming back after they have been removed, causing severe pain and interfering with your daily activities.</div>\n</div>\n<div class=\"gb-faq-card\">\n<button class=\"gb-faq-question-btn\" type=\"button\">3. What are the best foods that can be eaten by patients living with gallstones? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"gb-faq-answer-content\">You should eat food that contains vitamins, minerals, and fibre, which can help maintain a healthy gallbladder. Eat fiber because it supports your digestive system and the movement of food through your bowel, which helps keep your gallbladder free from infections.</div>\n</div>\n<div class=\"gb-faq-card\">\n<button class=\"gb-faq-question-btn\" type=\"button\">4. Can people with gallstones poop them out? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"gb-faq-answer-content\">Yes, small gallstones generally pass out of the body with stool. And for big gallstones, they get stuck in the bile, which needs medical help to get rid of them.</div>\n</div>\n<div class=\"gb-faq-card\">\n<button class=\"gb-faq-question-btn\" type=\"button\">5. How painful is the process of gallstone removal? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"gb-faq-answer-content\">During the surgery, you are under anesthesia, which helps you not feel any pain. But after surgery, you may feel discomfort in the abdomen and shoulder pain for the first 2 days.</div>\n</div>\n<div class=\"gb-faq-card\">\n<button class=\"gb-faq-question-btn\" type=\"button\">6. How do gallstones form inside the gallbladder? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"gb-faq-answer-content\">They form inside the gallbladder when there is an imbalance in the chemical composition of bile, causing liquid components to build up together and become hard over time. Most stones do not cause harm to your body, but if they are big, they are usually stuck in the bile, causing pain and nausea.</div>\n</div>\n<div class=\"gb-faq-card\">\n<button class=\"gb-faq-question-btn\" type=\"button\">7. Which age groups usually get gallstones? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"gb-faq-answer-content\">People in their late 40s and 60s have a higher risk of having gallstones because, as they grow older, the liver decreases its function in the activity of cholesterol hydrolysis.</div>\n</div>\n<div class=\"gb-faq-card\">\n<button class=\"gb-faq-question-btn\" type=\"button\">8. What are the home remedies that I can use to get rid of gallstones? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"gb-faq-answer-content\">There are no proven home remedies that can be used to dissolve or flush out the existing stones. But you can eat foods that help prevent existing stones from triggering painful gallbladder attacks, such as fruits and whole grains, which can maintain your digestive system and lower cholesterol levels in bile.</div>\n</div>\n</div>\n</div>\n</section>\n\n<script>\n        document.querySelectorAll('.gb-faq-question-btn').forEach(button => {\n            button.addEventListener('click', () => {\n                const card = button.parentElement;\n                const isActive = card.classList.contains('active');\n                \n                // Close all cards\n                document.querySelectorAll('.gb-faq-card').forEach(c => c.classList.remove('active'));\n                \n                // Open clicked card if it wasn't already active\n                if (!isActive) {\n                    card.classList.add('active');\n                }\n            });\n        });\n    </script>\n\n<section class=\"gb-cta-section\">\n<div class=\"gb-container\">\n<div class=\"gb-cta-box\">\n<h2>Schedule Your Initial Consultation Today</h2>\n<p>At Khosla Stone Kidney &amp; Surgical Centre, you will get the most advanced and effective approach to managing your condition. Feel free to discuss the required treatment plan for your condition with Dr. Rajesh Khosla.</p>\n<div class=\"gb-cta-buttons\">\n<a class=\"gb-btn-primary\" href=\"/book-appointment/\">\n<i class=\"fa-regular fa-calendar-check\"></i> Book Doctor Consultation\n                    </a>\n<a class=\"gb-btn-outline\" href=\"/contact-us/\">\n<i class=\"fa-solid fa-location-dot\"></i> Visit Hospital in Ludhiana\n                    </a>\n</div>\n</div>\n</div>\n</section>\n</main>",
+    "inline_styles": [
+      "/* GALLBLADDER STONE TREATMENT CUSTOM STYLES */\n.gb-page-wrap {\n    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n    color: #1e293b;\n    background-color: #f8fafc;\n    line-height: 1.65;\n}\n\n.gb-page-wrap * {\n    box-sizing: border-box;\n}\n\n.gb-container {\n    max-width: 1200px;\n    margin: 0 auto;\n    padding: 0 20px;\n}\n\n/* TYPOGRAPHY OVERRIDES */\n.gb-page-wrap h1, \n.gb-page-wrap h2, \n.gb-page-wrap h3, \n.gb-page-wrap h4 {\n    font-family: 'Lora', Georgia, 'Times New Roman', serif !important;\n    font-weight: 700 !important;\n    color: #092532;\n    letter-spacing: -0.01em;\n}\n\n/* 1. HERO SECTION */\n.gb-hero-section {\n    background: linear-gradient(135deg, #061c28 0%, #0d3b4f 55%, #082836 100%);\n    color: #ffffff;\n    padding: 55px 0 70px;\n    position: relative;\n    overflow: hidden;\n}\n\n.gb-hero-section::before {\n    content: '';\n    position: absolute;\n    top: -50%;\n    right: -10%;\n    width: 600px;\n    height: 600px;\n    background: radial-gradient(circle, rgba(20, 184, 166, 0.15) 0%, transparent 70%);\n    border-radius: 50%;\n    pointer-events: none;\n}\n\n.gb-breadcrumb {\n    list-style: none;\n    padding: 0;\n    margin: 0 0 20px 0;\n    display: flex;\n    flex-wrap: wrap;\n    gap: 8px;\n    font-size: 13.5px;\n    color: #94a3b8;\n}\n\n.gb-breadcrumb a {\n    color: #94a3b8;\n    text-decoration: none;\n    transition: color 0.2s ease;\n}\n\n.gb-breadcrumb a:hover {\n    color: #2dd4bf;\n}\n\n.gb-hero-grid {\n    display: grid;\n    grid-template-columns: 1.15fr 0.85fr;\n    gap: 40px;\n    align-items: center;\n}\n\n.gb-hero-badge {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    background: rgba(20, 184, 166, 0.18);\n    color: #2dd4bf;\n    border: 1px solid rgba(45, 212, 191, 0.35);\n    padding: 6px 14px;\n    border-radius: 30px;\n    font-size: 12.5px;\n    font-weight: 700;\n    letter-spacing: 0.05em;\n    text-transform: uppercase;\n    margin-bottom: 18px;\n}\n\n.gb-hero-content h1 {\n    color: #ffffff !important;\n    font-size: 38px !important;\n    line-height: 1.25 !important;\n    margin-bottom: 18px;\n}\n\n.gb-hero-content p {\n    font-size: 16.5px;\n    color: #cbd5e1;\n    margin-bottom: 25px;\n    line-height: 1.7;\n}\n\n.gb-hero-actions {\n    display: flex;\n    flex-wrap: wrap;\n    gap: 15px;\n}\n\n.gb-btn-primary {\n    display: inline-flex;\n    align-items: center;\n    gap: 10px;\n    background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);\n    color: #ffffff !important;\n    padding: 14px 30px;\n    border-radius: 50px;\n    font-weight: 600;\n    font-size: 15px;\n    text-decoration: none;\n    box-shadow: 0 6px 20px rgba(20, 184, 166, 0.35);\n    transition: all 0.3s ease;\n}\n\n.gb-btn-primary:hover {\n    transform: translateY(-2px);\n    box-shadow: 0 10px 25px rgba(20, 184, 166, 0.45);\n}\n\n.gb-btn-outline {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    background: rgba(255, 255, 255, 0.08);\n    color: #ffffff !important;\n    border: 1px solid rgba(255, 255, 255, 0.25);\n    padding: 14px 26px;\n    border-radius: 50px;\n    font-weight: 600;\n    font-size: 15px;\n    text-decoration: none;\n    transition: all 0.3s ease;\n}\n\n.gb-btn-outline:hover {\n    background: rgba(255, 255, 255, 0.15);\n    border-color: #2dd4bf;\n    color: #2dd4bf !important;\n}\n\n.gb-hero-media {\n    position: relative;\n}\n\n.gb-hero-img-wrap {\n    position: relative;\n    border-radius: 16px;\n    overflow: hidden;\n    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);\n    border: 3px solid rgba(255, 255, 255, 0.12);\n}\n\n.gb-hero-img-wrap img {\n    width: 100%;\n    height: auto;\n    display: block;\n    object-fit: cover;\n}\n\n.gb-floating-badge {\n    position: absolute;\n    bottom: -15px;\n    left: 20px;\n    background: #ffffff;\n    color: #0f172a;\n    padding: 12px 20px;\n    border-radius: 12px;\n    box-shadow: 0 10px 25px rgba(0,0,0,0.15);\n    display: flex;\n    align-items: center;\n    gap: 12px;\n    border-left: 4px solid #0f766e;\n}\n\n.gb-floating-badge i {\n    font-size: 24px;\n    color: #0f766e;\n}\n\n.gb-floating-badge strong {\n    display: block;\n    font-size: 14px;\n    color: #092532;\n}\n\n.gb-floating-badge span {\n    font-size: 12px;\n    color: #64748b;\n}\n\n/* 2. MAIN SECTIONS */\n.gb-section {\n    padding: 70px 0;\n}\n\n.gb-section-light {\n    background-color: #ffffff;\n}\n\n.gb-section-header {\n    text-align: center;\n    max-width: 780px;\n    margin: 0 auto 50px;\n}\n\n.gb-section-tag {\n    display: inline-block;\n    color: #0f766e;\n    font-size: 13px;\n    font-weight: 700;\n    text-transform: uppercase;\n    letter-spacing: 0.08em;\n    margin-bottom: 10px;\n}\n\n.gb-section-title {\n    font-size: 32px !important;\n    margin-bottom: 15px !important;\n    line-height: 1.3 !important;\n}\n\n.gb-section-desc {\n    font-size: 16px;\n    color: #475569;\n    line-height: 1.75;\n}\n\n/* OVERVIEW CARD GRID */\n.gb-overview-grid {\n    display: grid;\n    grid-template-columns: 1.1fr 0.9fr;\n    gap: 40px;\n    align-items: center;\n}\n\n.gb-overview-card {\n    background: #ffffff;\n    padding: 35px;\n    border-radius: 16px;\n    border: 1px solid #e2e8f0;\n    box-shadow: 0 4px 20px rgba(0,0,0,0.03);\n}\n\n.gb-overview-card p {\n    font-size: 16px;\n    color: #334155;\n    line-height: 1.8;\n    margin-bottom: 18px;\n}\n\n.gb-overview-card p:last-child {\n    margin-bottom: 0;\n}\n\n.gb-doctor-spotlight {\n    background: linear-gradient(135deg, #092532 0%, #0d3b4f 100%);\n    color: #ffffff;\n    padding: 35px;\n    border-radius: 16px;\n    position: relative;\n    border-bottom: 4px solid #14b8a6;\n}\n\n.gb-doctor-spotlight h3 {\n    color: #ffffff !important;\n    font-size: 22px !important;\n    margin-bottom: 15px !important;\n    display: flex;\n    align-items: center;\n    gap: 12px;\n}\n\n.gb-doctor-spotlight p {\n    color: #cbd5e1;\n    font-size: 15.5px;\n    line-height: 1.75;\n    margin-bottom: 20px;\n}\n\n.gb-doctor-features {\n    list-style: none;\n    padding: 0;\n    margin: 0;\n    display: flex;\n    flex-direction: column;\n    gap: 10px;\n}\n\n.gb-doctor-features li {\n    display: flex;\n    align-items: center;\n    gap: 10px;\n    font-size: 14px;\n    color: #e2e8f0;\n}\n\n.gb-doctor-features i {\n    color: #2dd4bf;\n}\n\n/* SYMPTOMS GRID */\n.gb-symptoms-grid {\n    display: grid;\n    grid-template-columns: repeat(3, 1fr);\n    gap: 22px;\n    margin-bottom: 30px;\n}\n\n.gb-symptom-card {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 14px;\n    padding: 24px;\n    display: flex;\n    align-items: flex-start;\n    gap: 16px;\n    transition: all 0.3s ease;\n    box-shadow: 0 4px 12px rgba(0,0,0,0.02);\n}\n\n.gb-symptom-card:hover {\n    transform: translateY(-4px);\n    border-color: #0f766e;\n    box-shadow: 0 10px 25px rgba(15, 118, 110, 0.08);\n}\n\n.gb-symptom-icon {\n    width: 46px;\n    height: 46px;\n    border-radius: 12px;\n    background: #f0fdfa;\n    color: #0f766e;\n    border: 1px solid #ccfbf1;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    font-size: 18px;\n    flex-shrink: 0;\n}\n\n.gb-symptom-info h4 {\n    font-size: 17px !important;\n    margin-bottom: 6px !important;\n}\n\n.gb-symptom-info p {\n    font-size: 13.5px;\n    color: #64748b;\n    line-height: 1.5;\n    margin: 0;\n}\n\n.gb-callout-note {\n    background: #eff6ff;\n    border-left: 4px solid #3b82f6;\n    padding: 20px 25px;\n    border-radius: 10px;\n    color: #1e3a8a;\n    font-size: 15px;\n    line-height: 1.65;\n    display: flex;\n    align-items: center;\n    gap: 15px;\n}\n\n.gb-callout-note i {\n    font-size: 22px;\n    color: #3b82f6;\n    flex-shrink: 0;\n}\n\n/* CAUSES & DIAGNOSIS */\n.gb-two-col-grid {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 35px;\n}\n\n.gb-card-box {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 16px;\n    padding: 35px;\n    box-shadow: 0 4px 15px rgba(0,0,0,0.03);\n    height: 100%;\n}\n\n.gb-card-box h3 {\n    font-size: 22px !important;\n    margin-bottom: 18px !important;\n    padding-bottom: 12px;\n    border-bottom: 2px solid #f1f5f9;\n    display: flex;\n    align-items: center;\n    gap: 12px;\n}\n\n.gb-card-box h3 i {\n    color: #0f766e;\n}\n\n.gb-card-box p {\n    font-size: 15.5px;\n    color: #475569;\n    line-height: 1.75;\n    margin-bottom: 16px;\n}\n\n.gb-diag-list {\n    list-style: none;\n    padding: 0;\n    margin: 0;\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 12px;\n}\n\n.gb-diag-item {\n    background: #f8fafc;\n    border: 1px solid #e2e8f0;\n    padding: 12px 16px;\n    border-radius: 10px;\n    font-size: 14px;\n    font-weight: 600;\n    color: #1e293b;\n    display: flex;\n    align-items: center;\n    gap: 10px;\n}\n\n.gb-diag-item i {\n    color: #0f766e;\n    font-size: 14px;\n}\n\n/* TREATMENT APPROACHES */\n.gb-treatment-card {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 18px;\n    overflow: hidden;\n    box-shadow: 0 6px 20px rgba(0,0,0,0.04);\n    margin-bottom: 35px;\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    align-items: center;\n}\n\n.gb-treatment-card.reverse {\n    grid-template-columns: 1fr 1fr;\n}\n\n.gb-treatment-img {\n    height: 100%;\n    min-height: 320px;\n    position: relative;\n}\n\n.gb-treatment-img img {\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    display: block;\n}\n\n.gb-treatment-content {\n    padding: 40px;\n}\n\n.gb-treatment-tag {\n    font-size: 12px;\n    font-weight: 700;\n    text-transform: uppercase;\n    letter-spacing: 0.06em;\n    color: #0f766e;\n    background: #f0fdfa;\n    padding: 4px 12px;\n    border-radius: 20px;\n    display: inline-block;\n    margin-bottom: 12px;\n}\n\n.gb-treatment-content h3 {\n    font-size: 24px !important;\n    margin-bottom: 14px !important;\n}\n\n.gb-treatment-content p {\n    font-size: 15.5px;\n    color: #475569;\n    line-height: 1.75;\n    margin-bottom: 18px;\n}\n\n.gb-feature-pills {\n    display: flex;\n    flex-wrap: wrap;\n    gap: 10px;\n}\n\n.gb-pill {\n    background: #f1f5f9;\n    color: #334155;\n    padding: 6px 14px;\n    border-radius: 30px;\n    font-size: 13px;\n    font-weight: 600;\n    display: inline-flex;\n    align-items: center;\n    gap: 6px;\n}\n\n.gb-pill i {\n    color: #0f766e;\n}\n\n/* DIET SECTION */\n.gb-diet-grid {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 30px;\n}\n\n.gb-diet-card {\n    border-radius: 16px;\n    padding: 35px;\n    box-shadow: 0 4px 18px rgba(0,0,0,0.03);\n}\n\n.gb-diet-card.positive {\n    background: #f0fdf4;\n    border: 1px solid #bbf7d0;\n}\n\n.gb-diet-card.negative {\n    background: #fef2f2;\n    border: 1px solid #fecaca;\n}\n\n.gb-diet-card h3 {\n    font-size: 22px !important;\n    margin-bottom: 18px !important;\n    display: flex;\n    align-items: center;\n    gap: 10px;\n}\n\n.gb-diet-card.positive h3 {\n    color: #166534 !important;\n}\n\n.gb-diet-card.negative h3 {\n    color: #991b1b !important;\n}\n\n.gb-diet-tags {\n    display: flex;\n    flex-wrap: wrap;\n    gap: 10px;\n}\n\n.gb-diet-tag-item {\n    padding: 8px 16px;\n    border-radius: 30px;\n    font-size: 14px;\n    font-weight: 600;\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n}\n\n.gb-diet-card.positive .gb-diet-tag-item {\n    background: #ffffff;\n    border: 1px solid #86efac;\n    color: #15803d;\n}\n\n.gb-diet-card.negative .gb-diet-tag-item {\n    background: #ffffff;\n    border: 1px solid #fca5a5;\n    color: #b91c1c;\n}\n\n/* CTA BANNER */\n.gb-cta-section {\n    background: linear-gradient(135deg, #061c28 0%, #0d3b4f 100%);\n    color: #ffffff;\n    padding: 65px 0;\n    text-align: center;\n    position: relative;\n    border-bottom: 4px solid #14b8a6;\n}\n\n.gb-cta-box h2 {\n    color: #ffffff !important;\n    font-size: 34px !important;\n    margin-bottom: 15px !important;\n}\n\n.gb-cta-box p {\n    color: #cbd5e1;\n    font-size: 17px;\n    max-width: 680px;\n    margin: 0 auto 30px;\n    line-height: 1.7;\n}\n\n.gb-cta-buttons {\n    display: flex;\n    justify-content: center;\n    flex-wrap: wrap;\n    gap: 16px;\n}\n\n/* RESPONSIVE BREAKPOINTS */\n@media (max-width: 992px) {\n    .gb-hero-grid,\n    .gb-overview-grid,\n    .gb-two-col-grid,\n    .gb-treatment-card,\n    .gb-treatment-card.reverse,\n    .gb-diet-grid {\n        grid-template-columns: 1fr;\n    }\n    \n    .gb-symptoms-grid {\n        grid-template-columns: repeat(2, 1fr);\n    }\n\n    .gb-treatment-img {\n        min-height: 260px;\n    }\n}\n\n@media (max-width: 640px) {\n    .gb-hero-content h1 {\n        font-size: 28px !important;\n    }\n    \n    .gb-symptoms-grid,\n    .gb-diag-list {\n        grid-template-columns: 1fr;\n    }\n    \n    .gb-treatment-content,\n    .gb-diet-card,\n    .gb-card-box,\n    .gb-overview-card {\n        padding: 24px;\n    }\n}\n\n/* FAQ SECTION (CENTERED) */\n.gb-faq-section {\n    padding: 75px 0;\n    background: #f8fafc;\n    border-bottom: 1px solid #e2e8f0;\n}\n.gb-faq-header {\n    text-align: center;\n    margin-bottom: 40px;\n}\n.gb-faq-header .gb-section-title {\n    position: relative;\n    display: inline-block;\n}\n.gb-faq-header .gb-section-title::after {\n    content: '';\n    position: absolute;\n    left: 50%;\n    transform: translateX(-50%);\n    bottom: -6px;\n    width: 60px;\n    height: 4px;\n    background: #0f766e;\n    border-radius: 2px;\n}\n.gb-faq-list {\n    max-width: 900px;\n    margin: 0 auto;\n    display: flex;\n    flex-direction: column;\n    gap: 14px;\n}\n.gb-faq-card {\n    background: #ffffff;\n    border: 1px solid #cbd5e1;\n    border-radius: 12px;\n    overflow: hidden;\n    box-shadow: 0 2px 4px rgba(0,0,0,0.02);\n    transition: all 0.3s ease;\n}\n.gb-faq-card.active {\n    border-color: #0f766e;\n    box-shadow: 0 10px 25px rgba(15, 118, 110, 0.08);\n}\n.gb-faq-question-btn {\n    width: 100%;\n    background: none;\n    border: none;\n    padding: 20px 24px;\n    text-align: left;\n    font-family: 'Lora', Georgia, serif;\n    font-size: 1.08rem;\n    font-weight: 700;\n    color: #092532;\n    display: flex;\n    justify-content: space-between;\n    align-items: center;\n    cursor: pointer;\n    gap: 15px;\n}\n.gb-faq-question-btn i {\n    width: 32px;\n    height: 32px;\n    background: #ccfbf1;\n    color: #0f766e;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    border-radius: 50%;\n    font-size: 0.85rem;\n    transition: all 0.3s ease;\n    flex-shrink: 0;\n}\n.gb-faq-card.active .gb-faq-question-btn i {\n    transform: rotate(180deg);\n    background: #0f766e;\n    color: #ffffff;\n}\n.gb-faq-answer-content {\n    max-height: 0;\n    overflow: hidden;\n    transition: max-height 0.4s ease, padding 0.4s ease;\n    padding: 0 24px;\n    color: #475569;\n    font-size: 1.02rem;\n    line-height: 1.7;\n}\n.gb-faq-card.active .gb-faq-answer-content {\n    max-height: 500px;\n    padding-bottom: 24px;\n}"
+    ],
+    "inline_scripts": [
+      {
+        "src": null,
+        "content": "document.querySelectorAll('.gb-faq-question-btn').forEach(button => {\n            button.addEventListener('click', () => {\n                const card = button.parentElement;\n                const isActive = card.classList.contains('active');\n                \n                // Close all cards\n                document.querySelectorAll('.gb-faq-card').forEach(c => c.classList.remove('active'));\n                \n                // Open clicked card if it wasn't already active\n                if (!isActive) {\n                    card.classList.add('active');\n                }\n            });\n        });"
+      }
+    ],
+    "article_meta": {
+      "title": "Gallstones Surgery In Ludhiana | Gall bladder Stone Treatment in Punjab",
+      "author": "Dr. Rajesh Khosla",
+      "published_date": null,
+      "modified_date": null,
+      "reading_time": null,
+      "category_badge": null,
+      "featured_image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+      "featured_image_local": "/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+      "hero_meta_text": ""
+    }
+  },
+  "media": {
+    "images": [
+      {
+        "src": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "resolved_url": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "local_path": "/external-media/www.facebook.com/tr",
+        "alt": "",
+        "title": "",
+        "width": "1",
+        "height": "1",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/logo/logo-khosla.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "local_path": "/assets/images/logo/logo-khosla.webp",
+        "alt": "Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": "280",
+        "height": "86",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/gallbladder-anatomy-diagram.jpg",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/gallbladder-anatomy-diagram.jpg",
+        "local_path": "/assets/images/gallbladder-anatomy-diagram.jpg",
+        "alt": "Gallbladder Anatomy & Gallstones Diagram",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/laparoscopic-gallbladder-surgery.jpg",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/laparoscopic-gallbladder-surgery.jpg",
+        "local_path": "/assets/images/laparoscopic-gallbladder-surgery.jpg",
+        "alt": "Laparoscopic Gallbladder Removal Surgery in OT",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      }
+    ],
+    "background_images": [],
+    "embeds": [],
+    "documents": [],
+    "video_links_in_scripts": [],
+    "stylesheets": [
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621"
+    ]
+  },
+  "links": {
+    "internal": [
+      {
+        "href": "/",
+        "resolved_url": "https://khoslastonekidney.com/",
+        "text": ""
+      },
+      {
+        "href": "/about-us/",
+        "resolved_url": "https://khoslastonekidney.com/about-us/",
+        "text": "About Us"
+      },
+      {
+        "href": "/endourology/",
+        "resolved_url": "https://khoslastonekidney.com/endourology/",
+        "text": "Endourology"
+      },
+      {
+        "href": "/rirs/",
+        "resolved_url": "https://khoslastonekidney.com/rirs/",
+        "text": "RIRS"
+      },
+      {
+        "href": "/mini-pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/mini-pcnl/",
+        "text": "Mini PCNL"
+      },
+      {
+        "href": "/pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/pcnl/",
+        "text": "PCNL"
+      },
+      {
+        "href": "/semirigid-ureteroscopy/",
+        "resolved_url": "https://khoslastonekidney.com/semirigid-ureteroscopy/",
+        "text": "Semirigid Ureteroscopy"
+      },
+      {
+        "href": "/trans-urethral-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/trans-urethral-surgery/",
+        "text": "Trans Urethral Surgery"
+      },
+      {
+        "href": "/holep-for-prostate-enlargement/",
+        "resolved_url": "https://khoslastonekidney.com/holep-for-prostate-enlargement/",
+        "text": "HOLEP for Prostate Enlargement"
+      },
+      {
+        "href": "/laparoscopic-urology/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-urology/",
+        "text": "Laparoscopic Urology"
+      },
+      {
+        "href": "/erectile-dysfunction-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/erectile-dysfunction-treatment/",
+        "text": "Erectile Dysfunction Treatment"
+      },
+      {
+        "href": "/gallbladder-stone-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+        "text": "Gallbladder Stone Treatment"
+      },
+      {
+        "href": "/laparoscopic-and-general-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-and-general-surgery/",
+        "text": "Laparoscopic and General Surgery"
+      },
+      {
+        "href": "/laparoscopic-cholecystectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+        "text": "Laparoscopic Cholecystectomy"
+      },
+      {
+        "href": "/laparoscopic-appendicectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-appendicectomy/",
+        "text": "Laparoscopic Appendicectomy"
+      },
+      {
+        "href": "/laparoscopic-hysterectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hysterectomy/",
+        "text": "Laparoscopic Hysterectomy"
+      },
+      {
+        "href": "/laparoscopic-hernia-repair/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+        "text": "Laparoscopic Hernia Repair"
+      },
+      {
+        "href": "/our-team/",
+        "resolved_url": "https://khoslastonekidney.com/our-team/",
+        "text": "Our Team"
+      },
+      {
+        "href": "/blog/",
+        "resolved_url": "https://khoslastonekidney.com/blog/",
+        "text": "Blog"
+      },
+      {
+        "href": "/empanelments/",
+        "resolved_url": "https://khoslastonekidney.com/empanelments/",
+        "text": "Empanelments"
+      },
+      {
+        "href": "/virtual-tour/",
+        "resolved_url": "https://khoslastonekidney.com/virtual-tour/",
+        "text": "Virtual Tour"
+      },
+      {
+        "href": "/video/",
+        "resolved_url": "https://khoslastonekidney.com/video/",
+        "text": "Video"
+      },
+      {
+        "href": "/contact-us/",
+        "resolved_url": "https://khoslastonekidney.com/contact-us/",
+        "text": "Contact Us"
+      },
+      {
+        "href": "/book-appointment/",
+        "resolved_url": "https://khoslastonekidney.com/book-appointment/",
+        "text": "Book Appointment"
+      },
+      {
+        "href": "/best-urologist-near-moga/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-moga/",
+        "text": "› Best Urologist Near Moga"
+      },
+      {
+        "href": "/urologist-in-srinagar/",
+        "resolved_url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+        "text": "› Best Urologist in Srinagar"
+      },
+      {
+        "href": "/best-urologist-near-bathinda/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-bathinda/",
+        "text": "› Best Urologist Near Bathinda"
+      },
+      {
+        "href": "/best-urologist-near-patiala/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-patiala/",
+        "text": "› Best Urologist Near Patiala"
+      },
+      {
+        "href": "/best-urologist-near-jagraon/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-jagraon/",
+        "text": "› Best Urologist Near Jagraon"
+      }
+    ],
+    "external": [
+      {
+        "href": "https://wa.me/919878027290",
+        "text": ""
+      },
+      {
+        "href": "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/@khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://twitter.com/khosla_stone",
+        "text": ""
+      },
+      {
+        "href": "https://in.pinterest.com/khoslastone/",
+        "text": ""
+      }
+    ]
+  }
+}

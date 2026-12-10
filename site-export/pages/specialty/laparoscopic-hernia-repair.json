@@ -1,0 +1,1090 @@
+{
+  "url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+  "final_url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+  "slug": "laparoscopic-hernia-repair",
+  "category": "specialty",
+  "status_code": 200,
+  "sitemap": {
+    "url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+    "slug": "laparoscopic-hernia-repair",
+    "category": "specialty",
+    "lastmod": "2026-10-07",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  "seo": {
+    "title": "Hernia Repair Cost in Ludhiana, Punjab | Best Doctor for Laparoscopic Inguinal",
+    "description": "Khosla Stone Kidney & Surgical Centre is Punjab's best and preferred place to get hernia treatment in Ludhiana with 100% successful results at an affordable cost.",
+    "keywords": "",
+    "canonical": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+    "robots": "",
+    "og": {
+      "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+      "og:type": "website",
+      "og:title": "Hernia Repair Cost in Ludhiana, Punjab | Best Doctor for Laparoscopic Inguinal",
+      "og:description": "Khosla Stone Kidney & Surgical Centre is Punjab's best and preferred place to get hernia treatment in Ludhiana with 100% successful results at an affordable cost.",
+      "og:url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+      "og:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:secure_url": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:type": "image/png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Hernia Repair Cost in Ludhiana, Punjab | Best Doctor for Laparoscopic Inguinal"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Hernia Repair Cost in Ludhiana, Punjab | Best Doctor for Laparoscopic Inguinal",
+      "twitter:description": "Khosla Stone Kidney & Surgical Centre is Punjab's best and preferred place to get hernia treatment in Ludhiana with 100% successful results at an affordable cost.",
+      "twitter:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png"
+    },
+    "other_meta": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "google-site-verification": "x1qHkGPcsywQ2Thds_I0-t8Kj9jSD2IvpKD61qPeKMA"
+    },
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
+        "@id": "https://khoslastonekidney.com/#hospital",
+        "name": "Khosla Stone Kidney & Surgical Centre",
+        "alternateName": "Khosla Hospital",
+        "url": "https://khoslastonekidney.com/",
+        "logo": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "description": "Find the best Kidney Hospital in Ludhiana, Punjab where the most trusted and Award winning Khosla Stone Kidney & Surgical Centre provides urology, nephrology, and kidney treatments at an affordable cost.",
+        "telephone": "+91-98158-25257",
+        "emergencyTelephone": "+91-98780-27290",
+        "priceRange": "₹10,000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141002",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59",
+            "description": "24/7 Emergency Service"
+          }
+        ],
+        "medicalSpecialty": [
+          "Urology",
+          "Nephrology",
+          "Surgical",
+          "LaparoscopicSurgery"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+          "https://twitter.com/khosla_stone",
+          "https://www.instagram.com/khoslastonekidney",
+          "https://in.pinterest.com/khoslastone/",
+          "https://www.youtube.com/@khoslastonekidney"
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Product",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "150"
+        },
+        "description": "Find the best urologist in Ludhiana, Punjab, where the most trusted and Award winning Urology Kidney Hospital in Ludhiana, Khosla Stone Kidney & Surgical Centre, provides urology, nephrology, and gallstones stones, kidney stones, and treatments at an affordable cost.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Khosla Stone Kidney & Surgical Centre"
+        },
+        "name": "Urologist Treatments",
+        "sku": "1",
+        "mpn": "1",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2000",
+          "highPrice": "200000",
+          "offerCount": "2"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jaspal Singh"
+            },
+            "datePublished": "2023-06-03",
+            "description": "Best doctor for urology. Dr Rajesh Khosla Urologist in Ludhiana is well qualified and very hard working. He has a very vast knowledge about his profession. This hospital has a very kind and generous staff. I would recommend this hospital for all your urology and general surgeries.",
+            "name": "Jaspal Singh",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "1",
+              "worstRating": "1"
+            }
+          },
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jas Pavan"
+            },
+            "datePublished": "2023-06-01",
+            "description": "Wonderful experience with khosla hospital. Dr.Rajesh khosla Urologist in Ludhiana is a wonderful surgeon, and the staff was always helpful and kind. They ensured I had a smooth prep, surgery, and follow-up. I am so glad I chose khosla hospital and would highly recommend to anyone.",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "4",
+              "worstRating": "1"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org/",
+        "@type": "Physician",
+        "name": "Dr. Rajesh Khosla",
+        "url": "https://khoslastonekidney.com/advanced-urology/",
+        "currenciesAccepted": "INR",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+        "photo": [
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+          },
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour8.jpg"
+          }
+        ],
+        "openingHours": [
+          "open 24 hours"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressRegion": "ludhiana"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "priceRange": 500,
+        "telephone": "+91-98158-25257",
+        "branchOf": {
+          "@type": "MedicalClinic",
+          "name": "Khosla Stone Kidney & Surgical Centre",
+          "url": "https://khoslastonekidney.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+            "addressRegion": "ludhiana"
+          },
+          "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+        },
+        "medicalSpecialty": "Urologist",
+        "availableService": {
+          "@type": "MedicalTherapy",
+          "name": "Urologist"
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": "Laparoscopic Hernia Repair in Ludhiana, Punjab",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Laparoscopic Hernia Repair in Ludhiana, Punjab",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Overview & Centre Expertise",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Khosla Kidney Stone & Surgical Centre",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Reasons & Preparation",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Reasons to Perform Laparoscopic Hernia Repair",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Preparation for Laparoscopic Hernia Repair",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Treatment & Benefits",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Treatment of Laparoscopic Hernia Repair Surgery in Punjab",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Benefits of Laparoscopic hernia repair surgery",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Post-Recovery",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Post-recovery laparoscopic hernia repair",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "FAQs",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Are there any risks associated with hernia repair?",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "How do we reduce the risk of complications during hernia repair?",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Schedule your initial consultation",
+        "id": null
+      }
+    ],
+    "breadcrumbs": [],
+    "word_count": 878,
+    "text": "Advanced Surgical Centre\nLaparoscopic Hernia Repair in Ludhiana, Punjab\nThe hernia repair surgery corrects the hernia. A hernia is a medical state when an organ or other structure comes out from the weak part of muscle or tissue.\nSchedule Consultation\nCashless Insurance & TPA Network Partners\nOverview & Centre Expertise\nLaparoscopic Hernia Repair in Ludhiana, Punjab, The hernia repair surgery corrects the hernia. A hernia is a medical state when an organ or other structure comes out from the weak part of muscle or tissue. Moreover, the problem can even cause a bulge or a visible lump in the skin. The Hernia Treatment in Ludhiana corrects the problem and helps the patient’s overall well-being to be in a much better state.\nKhosla Kidney Stone & Surgical Centre\nAdvanced laparoscopic surgery making the most effective choice for patients looking for a hernia repair specialist in Ludhiana, Punjab.\nReasons & Preparation\nReasons to Perform Laparoscopic Hernia Repair\nLaparoscopic Hernia Surgery is MIS (Minimally invasive surgery) used to correct various hernia types. During surgery, around 3 to 4 small incisions are required to perform the approach and put in the needed instruments.\nThe hernia creates a gap in the abdominal wall, which weakens the muscles. Due to weakness, the abdominal tissues or intestine can protrude. Over time, the condition worsens and triggers severe health issues like infection or blood loss in the intestine. The ideal candidate to undergo laparoscopic hernia repair surgery are who have:\nVentral hernia\nRecurrent hernia\nGroin hernia\nPreparation for Laparoscopic Hernia Repair\nThe Laparoscopic Hernia Surgery in Ludhiana, Punjab, makes the patient feel better and healthy. Now, before the surgery, there are a few necessary instructions that you need to follow before undergoing surgery:\nDo not eat and drink anything for at least 8 hours before surgery.\nMake sure to take all necessary prescription medications as told by the surgeon. Please ask the surgeon whether you can take other medications you take because there are a few medications that trigger several health issues.\nNo matter what doubt you have on your mind, consult the medical expert about the same and accordingly plan for the entire process.\nTreatment & Benefits\nTreatment of Laparoscopic Hernia Repair Surgery in Punjab\nLaparoscopic surgery is categorized as minimally invasive surgery. During Laparoscopic hernia repair, the surgeon puts a thin telescope-like instrument through a small incision. The surgery requires general anesthesia. Before the surgery, the doctor will check your overall health, including medical history and physical examination.\nThe anesthesia puts you off to sleep through the surgery. The doctor puts a laparoscope through an incision with a small camera attached to one end. Additionally, the doctor puts harmless gas (CO2) into the abdomen to visually see everything and analyze the weakness in the abdominal wall. The doctor places the mesh to cover the abdominal wall defects and strengthen the tissue.\nDepending on the situation, the surgeon closes abdominal incisions through stitches or surgical tape. After a few months, the incisions are not visible.\nBenefits of Laparoscopic hernia repair surgery\nLaparoscopy is a minimally invasive surgery that makes it much easier for the patients to feel better and safely undergo surgery. Here are some of the significant benefits of laparoscopic hernia repair surgery:\nThree tiny incisions that are barely visible. Because the conventional hernia repairs one large incision properly visible.\nMinimal downtime after the surgery\nReduce hospital stay\nFewer complications\nGet back to a regular working routine within a few days.\nDuring recovery, just make sure to take care of yourself properly. Follow the surgeon’s necessary instructions, and you will notice the essential results within less period.\nPost-Recovery\nPost-recovery laparoscopic hernia repair\nThe laparoscopic hernia repair is a minimally invasive surgery, so most patients can go back home on the same day. Some might need to stay in the hospital, but that depends on the patient’s overall well-being. It takes around one week to get back to the daily regime. In this period, you need to follow all necessary advice given by the surgeon and visit for follow-ups from time to time.\nFAQs\nAre there any risks associated with hernia repair?\nThe hernia repair treatment performed under the advanced approach of medical specialists reduces the factor of complications. The procedure is safe to perform. However, being a surgical approach, there are a few risks and complications that might occur, and some of them are:\nAnesthesia reaction\nInfection\nHernia recurrence\nHow do we reduce the risk of complications during hernia repair?\nSome of the necessary measures that you should take to limit the complications during hernia repair are:\nBe careful about following a healthy lifestyle, diet, and proper workout regime. Be it before or after recovery.\nTell the doctor if you are pregnant or nursing as these conditions demand special attention.\nYou should always tell the doctor if you have any concerns like increased pain, bleeding, fever, wound redness, swelling, or drainage.\nPlease take all the medications as suggested by the doctor.\nDo inform the doctor if you have any kind of allergy.\nKhosla Kidney Stone & Surgical Centre\nSchedule your initial consultation\nAre you looking for a hernia repair doctor in Ludhiana, Punjab? Khosla Kidney Stone & Surgical Centre gives you an advanced setup and personalized approach to address the problem.\nContact Us Today",
+    "main_html": "<div id=\"mainContent\"></div>\n<link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css\" rel=\"stylesheet\"/>\n<link href=\"https://fonts.googleapis.com\" rel=\"preconnect\"/>\n<link crossorigin=\"\" href=\"https://fonts.gstatic.com\" rel=\"preconnect\"/>\n<link href=\"https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;family=Lora:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap\" rel=\"stylesheet\"/>\n\n<link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css\" rel=\"stylesheet\"/>\n<link href=\"../assets/css/laparoscopic-hernia-repair.css\" rel=\"stylesheet\"/>\n<main>\n\n<section class=\"app-hero-section\">\n<div class=\"app-container\">\n<div class=\"app-hero-grid\">\n<div class=\"app-hero-content\">\n<div class=\"app-hero-badge\"><i class=\"fa-solid fa-hospital\"></i> Advanced Surgical Centre</div>\n<h1>Laparoscopic Hernia Repair in Ludhiana, Punjab</h1>\n<p>The hernia repair surgery corrects the hernia. A hernia is a medical state when an organ or other structure comes out from the weak part of muscle or tissue.</p>\n<a class=\"app-btn-primary\" href=\"/contact-us\">\n<i class=\"fa-solid fa-phone\"></i> Schedule Consultation\n                    </a>\n</div>\n<div class=\"app-hero-image-wrapper\">\n<img alt=\"Laparoscopic Hernia Repair Illustration\" src=\"../assets/images/treatments/Lap-Hernia-Repair.avif\"/>\n</div>\n</div>\n</div>\n</section>\n\n<div class=\"container\" style=\"padding-top: 15px; padding-bottom: 10px; text-align: center;\">\n<span style=\"display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:#0f766e; margin-bottom:4px;\">\n<i class=\"fa-solid fa-handshake-angle me-1\"></i> Cashless Insurance &amp; TPA Network Partners\n    </span>\n</div>\n\n<link href=\"/assets/css/logo-marquee.css?v=1791364239\" rel=\"stylesheet\"/>\n<div aria-label=\"Insurance &amp; Corporate Partner Logos\" class=\"ks-marquee-wrapper\">\n<div aria-hidden=\"true\" class=\"ks-marquee-fader-left\"></div>\n<div aria-hidden=\"true\" class=\"ks-marquee-fader-right\"></div>\n<div class=\"ks-marquee-container\">\n<div class=\"ks-marquee-viewport\">\n\n<div class=\"ks-marquee-track\">\n<div class=\"ks-marquee-item\">\n<img alt=\"Good Health TPA Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/12.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"UnitedHealthcare PAREKH TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/22.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Aditya Birla Capital Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/37.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Health Insurance TPA of India Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/39.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"AVIVA Life Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/4.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"MedSave Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/40.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Go Digit General Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/44.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Volo Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/45.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Corporate Insurance Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/46.avif\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"IFFCO-TOKIO General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/Thumbnail_378_IFFCO TOKIO LOGO 250x275.jpg\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Apollo DKV Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/apollo-dkv.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Apollo Munich Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/apollo-munich.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Bajaj Allianz Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/bajaj.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Bharti AXA General Insurance Co Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/bharti-axa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Cigna TTK Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/cigna-ttk.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Dedicated Health Care Services TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/dedicated-healthcare.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"E-Meditek TPA Services\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/e-meditek.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Ericson Insurance TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/ericson-insurance.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Family Health Plan Limited (FHPL) Cashless Surgery\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/family-health-plan.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Focus Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/focus-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Happy Insurance TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/happy-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"HDFC ERGO General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/hdfc-ergo.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Health Insurance TPA Services\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/health-insurance-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"ICICI Lombard Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/icici-lombard.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"ICICI Prudential Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/icici-pridential.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Kotak Mahindra General Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/kotak.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"L&amp;T General Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/l-and-t.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Liberty General Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/liberty-videocon.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Max Bupa (Niva Bupa) Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/max-bupa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Medi Assist TPA Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/medi-assist.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Paramount Health: Cashless Treatment Facility\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/paramount-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Park Mediclaim TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/park-1.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Prestige Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/prestige.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Raksha TPA - Cashless Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/raksha.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Reliance General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/reliance.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Religare Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/religare.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Royal Sundaram Alliance Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/royal-sundaram.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Safeway TPA Services Pvt Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/safeway.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"SBI General Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/sbi.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Spurthi Meditech TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/spurthi.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Star Health Insurance - Cashless Treatments Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/star-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Tata AIG General Insurance Logo\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/tata-aig.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Universal Sompo General Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/universal-sompo.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Vidal Health TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/vidal-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Vipul Medcorp TPA - Cashless Facility\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/vipul.webp\"/>\n</div>\n</div>\n\n<div aria-hidden=\"true\" class=\"ks-marquee-track\">\n<div class=\"ks-marquee-item\">\n<img alt=\"Good Health TPA Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/12.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"UnitedHealthcare PAREKH TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/22.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Aditya Birla Capital Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/37.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Health Insurance TPA of India Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/39.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"AVIVA Life Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/4.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"MedSave Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/40.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Go Digit General Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/44.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Volo Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/45.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Corporate Insurance Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/46.avif\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"IFFCO-TOKIO General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/Thumbnail_378_IFFCO TOKIO LOGO 250x275.jpg\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Apollo DKV Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/apollo-dkv.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Apollo Munich Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/apollo-munich.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Bajaj Allianz Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/bajaj.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Bharti AXA General Insurance Co Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/bharti-axa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Cigna TTK Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/cigna-ttk.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Dedicated Health Care Services TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/dedicated-healthcare.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"E-Meditek TPA Services\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/e-meditek.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Ericson Insurance TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/ericson-insurance.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Family Health Plan Limited (FHPL) Cashless Surgery\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/family-health-plan.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Focus Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/focus-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Happy Insurance TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/happy-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"HDFC ERGO General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/hdfc-ergo.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Health Insurance TPA Services\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/health-insurance-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"ICICI Lombard Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/icici-lombard.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"ICICI Prudential Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/icici-pridential.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Kotak Mahindra General Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/kotak.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"L&amp;T General Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/l-and-t.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Liberty General Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/liberty-videocon.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Max Bupa (Niva Bupa) Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/max-bupa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Medi Assist TPA Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/medi-assist.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Paramount Health: Cashless Treatment Facility\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/paramount-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Park Mediclaim TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/park-1.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Prestige Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/prestige.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Raksha TPA - Cashless Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/raksha.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Reliance General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/reliance.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Religare Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/religare.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Royal Sundaram Alliance Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/royal-sundaram.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Safeway TPA Services Pvt Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/safeway.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"SBI General Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/sbi.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Spurthi Meditech TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/spurthi.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Star Health Insurance - Cashless Treatments Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/star-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Tata AIG General Insurance Logo\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/tata-aig.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Universal Sompo General Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/universal-sompo.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Vidal Health TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/vidal-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Vipul Medcorp TPA - Cashless Facility\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/vipul.webp\"/>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<section class=\"app-content-section\">\n<div class=\"app-container\">\n<h2 class=\"app-section-title\">Overview &amp; Centre Expertise</h2>\n<div class=\"app-overview-grid\">\n<div>\n<p class=\"app-section-desc\">Laparoscopic Hernia Repair in Ludhiana, Punjab, The hernia repair surgery corrects the hernia. A hernia is a medical state when an organ or other structure comes out from the weak part of muscle or tissue. Moreover, the problem can even cause a bulge or a visible lump in the skin. The Hernia Treatment in Ludhiana corrects the problem and helps the patient’s overall well-being to be in a much better state.</p>\n</div>\n<div class=\"app-center-spotlight\">\n<h3><i class=\"fa-solid fa-user-doctor\"></i> Khosla Kidney Stone &amp; Surgical Centre</h3>\n<p>Advanced laparoscopic surgery making the most effective choice for patients looking for a hernia repair specialist in Ludhiana, Punjab.</p>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"app-content-section\">\n<div class=\"app-container\">\n<h2 class=\"app-section-title\">Reasons &amp; Preparation</h2>\n<div class=\"app-card-grid-2\">\n<div class=\"app-info-card\">\n<h3><i class=\"fa-solid fa-file-medical\"></i> Reasons to Perform Laparoscopic Hernia Repair</h3>\n<p class=\"app-section-desc\">Laparoscopic Hernia Surgery is MIS (Minimally invasive surgery) used to correct various hernia types. During surgery, around 3 to 4 small incisions are required to perform the approach and put in the needed instruments.</p>\n<p class=\"app-section-desc\">The hernia creates a gap in the abdominal wall, which weakens the muscles. Due to weakness, the abdominal tissues or intestine can protrude. Over time, the condition worsens and triggers severe health issues like infection or blood loss in the intestine. The ideal candidate to undergo laparoscopic hernia repair surgery are who have:</p>\n<ul class=\"app-bullet-list\">\n<li><i class=\"fa-solid fa-check\"></i> Ventral hernia</li>\n<li><i class=\"fa-solid fa-check\"></i> Recurrent hernia</li>\n<li><i class=\"fa-solid fa-check\"></i> Groin hernia</li>\n</ul>\n</div>\n<div class=\"app-info-card\">\n<h3><i class=\"fa-solid fa-clipboard-list\"></i> Preparation for Laparoscopic Hernia Repair</h3>\n<p class=\"app-section-desc\">The Laparoscopic Hernia Surgery in Ludhiana, Punjab, makes the patient feel better and healthy. Now, before the surgery, there are a few necessary instructions that you need to follow before undergoing surgery:</p>\n<ul class=\"app-bullet-list\">\n<li><i class=\"fa-solid fa-check\"></i> Do not eat and drink anything for at least 8 hours before surgery.</li>\n<li><i class=\"fa-solid fa-check\"></i> Make sure to take all necessary prescription medications as told by the surgeon. Please ask the surgeon whether you can take other medications you take because there are a few medications that trigger several health issues.</li>\n</ul>\n<p class=\"app-section-desc\" style=\"margin-top: 15px;\">No matter what doubt you have on your mind, consult the medical expert about the same and accordingly plan for the entire process.</p>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"app-content-section\">\n<div class=\"app-container\">\n<h2 class=\"app-section-title\">Treatment &amp; Benefits</h2>\n<div class=\"app-card-grid-2\">\n<div class=\"app-info-card\">\n<h3><i class=\"fa-solid fa-stethoscope\"></i> Treatment of Laparoscopic Hernia Repair Surgery in Punjab</h3>\n<p class=\"app-section-desc\">Laparoscopic surgery is categorized as minimally invasive surgery. During Laparoscopic hernia repair, the surgeon puts a thin telescope-like instrument through a small incision. The surgery requires general anesthesia. Before the surgery, the doctor will check your overall health, including medical history and physical examination.</p>\n<p class=\"app-section-desc\">The anesthesia puts you off to sleep through the surgery. The doctor puts a laparoscope through an incision with a small camera attached to one end. Additionally, the doctor puts harmless gas (CO2) into the abdomen to visually see everything and analyze the weakness in the abdominal wall. The doctor places the mesh to cover the abdominal wall defects and strengthen the tissue.</p>\n<p class=\"app-section-desc\">Depending on the situation, the surgeon closes abdominal incisions through stitches or surgical tape. After a few months, the incisions are not visible.</p>\n</div>\n<div class=\"app-info-card\">\n<h3><i class=\"fa-solid fa-shield-heart\"></i> Benefits of Laparoscopic hernia repair surgery</h3>\n<p class=\"app-section-desc\">Laparoscopy is a minimally invasive surgery that makes it much easier for the patients to feel better and safely undergo surgery. Here are some of the significant benefits of laparoscopic hernia repair surgery:</p>\n<ul class=\"app-bullet-list\">\n<li><i class=\"fa-solid fa-check\"></i> Three tiny incisions that are barely visible. Because the conventional hernia repairs one large incision properly visible.</li>\n<li><i class=\"fa-solid fa-check\"></i> Minimal downtime after the surgery</li>\n<li><i class=\"fa-solid fa-check\"></i> Reduce hospital stay</li>\n<li><i class=\"fa-solid fa-check\"></i> Fewer complications</li>\n<li><i class=\"fa-solid fa-check\"></i> Get back to a regular working routine within a few days.</li>\n</ul>\n<p class=\"app-section-desc\" style=\"margin-top: 15px;\">During recovery, just make sure to take care of yourself properly. Follow the surgeon’s necessary instructions, and you will notice the essential results within less period.</p>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"app-content-section\">\n<div class=\"app-container\">\n<h2 class=\"app-section-title\">Post-Recovery</h2>\n<div class=\"app-info-card\" style=\"margin-top: 30px;\">\n<h3><i class=\"fa-solid fa-notes-medical\"></i> Post-recovery laparoscopic hernia repair</h3>\n<p class=\"app-section-desc\" style=\"margin-bottom: 0;\">The laparoscopic hernia repair is a minimally invasive surgery, so most patients can go back home on the same day. Some might need to stay in the hospital, but that depends on the patient’s overall well-being. It takes around one week to get back to the daily regime. In this period, you need to follow all necessary advice given by the surgeon and visit for follow-ups from time to time.</p>\n</div>\n</div>\n</section>\n\n<section class=\"app-content-section\">\n<div class=\"app-container\">\n<h2 class=\"app-section-title\">FAQs</h2>\n<div class=\"app-faq-container\">\n<div class=\"app-faq-card app-danger-card\">\n<h3><i class=\"fa-solid fa-triangle-exclamation\"></i> Are there any risks associated with hernia repair?</h3>\n<p style=\"color: #881337; margin-bottom: 12px;\">The hernia repair treatment performed under the advanced approach of medical specialists reduces the factor of complications. The procedure is safe to perform. However, being a surgical approach, there are a few risks and complications that might occur, and some of them are:</p>\n<ul class=\"app-danger-list\">\n<li><i class=\"fa-solid fa-xmark\"></i> Anesthesia reaction</li>\n<li><i class=\"fa-solid fa-xmark\"></i> Infection</li>\n<li><i class=\"fa-solid fa-xmark\"></i> Hernia recurrence</li>\n</ul>\n</div>\n<div class=\"app-faq-card\">\n<h4><i class=\"fa-solid fa-circle-question\"></i> How do we reduce the risk of complications during hernia repair?</h4>\n<p>Some of the necessary measures that you should take to limit the complications during hernia repair are:</p>\n<ul class=\"app-bullet-list\" style=\"margin-top: 10px;\">\n<li><i class=\"fa-solid fa-check\"></i> Be careful about following a healthy lifestyle, diet, and proper workout regime. Be it before or after recovery.</li>\n<li><i class=\"fa-solid fa-check\"></i> Tell the doctor if you are pregnant or nursing as these conditions demand special attention.</li>\n<li><i class=\"fa-solid fa-check\"></i> You should always tell the doctor if you have any concerns like increased pain, bleeding, fever, wound redness, swelling, or drainage.</li>\n<li><i class=\"fa-solid fa-check\"></i> Please take all the medications as suggested by the doctor.</li>\n<li><i class=\"fa-solid fa-check\"></i> Do inform the doctor if you have any kind of allergy.</li>\n</ul>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"app-cta-section\">\n<div class=\"app-container\">\n<div class=\"app-cta-box\">\n<div class=\"app-cta-badge\"><i class=\"fa-solid fa-calendar-check\"></i> Khosla Kidney Stone &amp; Surgical Centre</div>\n<h2>Schedule your initial consultation</h2>\n<p>Are you looking for a hernia repair doctor in Ludhiana, Punjab? Khosla Kidney Stone &amp; Surgical Centre gives you an advanced setup and personalized approach to address the problem.</p>\n<a class=\"app-btn-primary\" href=\"/contact-us\">\n<i class=\"fa-solid fa-phone\"></i> Contact Us Today\n                </a>\n</div>\n</div>\n</section>\n</main>",
+    "inline_styles": [],
+    "inline_scripts": []
+  },
+  "media": {
+    "images": [
+      {
+        "src": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "resolved_url": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "local_path": "/external-media/www.facebook.com/tr",
+        "alt": "",
+        "title": "",
+        "width": "1",
+        "height": "1",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/logo/logo-khosla.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "local_path": "/assets/images/logo/logo-khosla.webp",
+        "alt": "Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": "280",
+        "height": "86",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/treatments/Lap-Hernia-Repair.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/treatments/Lap-Hernia-Repair.avif",
+        "local_path": "/assets/images/treatments/Lap-Hernia-Repair.avif",
+        "alt": "Laparoscopic Hernia Repair Illustration",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/12.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/12.webp",
+        "local_path": "/assets/images/images/12.webp",
+        "alt": "Good Health TPA Cashless Network",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/22.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/22.webp",
+        "local_path": "/assets/images/images/22.webp",
+        "alt": "UnitedHealthcare PAREKH TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/37.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/37.webp",
+        "local_path": "/assets/images/images/37.webp",
+        "alt": "Aditya Birla Capital Health Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/39.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/39.webp",
+        "local_path": "/assets/images/images/39.webp",
+        "alt": "Health Insurance TPA of India Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/4.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/4.webp",
+        "local_path": "/assets/images/images/4.webp",
+        "alt": "AVIVA Life Insurance Cashless Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/40.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/40.webp",
+        "local_path": "/assets/images/images/40.webp",
+        "alt": "MedSave Health Insurance TPA",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/44.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/44.webp",
+        "local_path": "/assets/images/images/44.webp",
+        "alt": "Go Digit General Insurance Cashless Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/45.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/45.webp",
+        "local_path": "/assets/images/images/45.webp",
+        "alt": "Volo Health Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/46.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/46.avif",
+        "local_path": "/assets/images/images/46.avif",
+        "alt": "Corporate Insurance Cashless Network",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/Thumbnail_378_IFFCO TOKIO LOGO 250x275.jpg",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/Thumbnail_378_IFFCO TOKIO LOGO 250x275.jpg",
+        "local_path": "/assets/images/images/Thumbnail_378_IFFCO TOKIO LOGO 250x275.jpg",
+        "alt": "IFFCO-TOKIO General Insurance Co. Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/apollo-dkv.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/apollo-dkv.webp",
+        "local_path": "/assets/images/images/apollo-dkv.webp",
+        "alt": "Apollo DKV Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/apollo-munich.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/apollo-munich.webp",
+        "local_path": "/assets/images/images/apollo-munich.webp",
+        "alt": "Apollo Munich Health Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/bajaj.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/bajaj.webp",
+        "local_path": "/assets/images/images/bajaj.webp",
+        "alt": "Bajaj Allianz Health Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/bharti-axa.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/bharti-axa.webp",
+        "local_path": "/assets/images/images/bharti-axa.webp",
+        "alt": "Bharti AXA General Insurance Co Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/cigna-ttk.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/cigna-ttk.webp",
+        "local_path": "/assets/images/images/cigna-ttk.webp",
+        "alt": "Cigna TTK Health Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/dedicated-healthcare.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/dedicated-healthcare.webp",
+        "local_path": "/assets/images/images/dedicated-healthcare.webp",
+        "alt": "Dedicated Health Care Services TPA",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/e-meditek.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/e-meditek.webp",
+        "local_path": "/assets/images/images/e-meditek.webp",
+        "alt": "E-Meditek TPA Services",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/ericson-insurance.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/ericson-insurance.webp",
+        "local_path": "/assets/images/images/ericson-insurance.webp",
+        "alt": "Ericson Insurance TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/family-health-plan.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/family-health-plan.webp",
+        "local_path": "/assets/images/images/family-health-plan.webp",
+        "alt": "Family Health Plan Limited (FHPL) Cashless Surgery",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/focus-tpa.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/focus-tpa.webp",
+        "local_path": "/assets/images/images/focus-tpa.webp",
+        "alt": "Focus Health Insurance TPA",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/happy-tpa.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/happy-tpa.webp",
+        "local_path": "/assets/images/images/happy-tpa.webp",
+        "alt": "Happy Insurance TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/hdfc-ergo.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/hdfc-ergo.webp",
+        "local_path": "/assets/images/images/hdfc-ergo.webp",
+        "alt": "HDFC ERGO General Insurance Co. Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/health-insurance-tpa.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/health-insurance-tpa.webp",
+        "local_path": "/assets/images/images/health-insurance-tpa.webp",
+        "alt": "Health Insurance TPA Services",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/icici-lombard.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/icici-lombard.webp",
+        "local_path": "/assets/images/images/icici-lombard.webp",
+        "alt": "ICICI Lombard Health Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/icici-pridential.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/icici-pridential.webp",
+        "local_path": "/assets/images/images/icici-pridential.webp",
+        "alt": "ICICI Prudential Health Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/kotak.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/kotak.webp",
+        "local_path": "/assets/images/images/kotak.webp",
+        "alt": "Kotak Mahindra General Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/l-and-t.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/l-and-t.webp",
+        "local_path": "/assets/images/images/l-and-t.webp",
+        "alt": "L&T General Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/liberty-videocon.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/liberty-videocon.webp",
+        "local_path": "/assets/images/images/liberty-videocon.webp",
+        "alt": "Liberty General Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/max-bupa.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/max-bupa.webp",
+        "local_path": "/assets/images/images/max-bupa.webp",
+        "alt": "Max Bupa (Niva Bupa) Health Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/medi-assist.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/medi-assist.webp",
+        "local_path": "/assets/images/images/medi-assist.webp",
+        "alt": "Medi Assist TPA Cashless Network",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/paramount-health.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/paramount-health.webp",
+        "local_path": "/assets/images/images/paramount-health.webp",
+        "alt": "Paramount Health: Cashless Treatment Facility",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/park-1.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/park-1.webp",
+        "local_path": "/assets/images/images/park-1.webp",
+        "alt": "Park Mediclaim TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/prestige.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/prestige.webp",
+        "local_path": "/assets/images/images/prestige.webp",
+        "alt": "Prestige Health Insurance TPA",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/raksha.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/raksha.webp",
+        "local_path": "/assets/images/images/raksha.webp",
+        "alt": "Raksha TPA - Cashless Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/reliance.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/reliance.webp",
+        "local_path": "/assets/images/images/reliance.webp",
+        "alt": "Reliance General Insurance Co. Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/religare.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/religare.webp",
+        "local_path": "/assets/images/images/religare.webp",
+        "alt": "Religare Health Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/royal-sundaram.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/royal-sundaram.webp",
+        "local_path": "/assets/images/images/royal-sundaram.webp",
+        "alt": "Royal Sundaram Alliance Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/safeway.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/safeway.webp",
+        "local_path": "/assets/images/images/safeway.webp",
+        "alt": "Safeway TPA Services Pvt Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/sbi.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/sbi.webp",
+        "local_path": "/assets/images/images/sbi.webp",
+        "alt": "SBI General Insurance Cashless Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/spurthi.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/spurthi.webp",
+        "local_path": "/assets/images/images/spurthi.webp",
+        "alt": "Spurthi Meditech TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/star-health.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/star-health.webp",
+        "local_path": "/assets/images/images/star-health.webp",
+        "alt": "Star Health Insurance - Cashless Treatments Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/tata-aig.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/tata-aig.webp",
+        "local_path": "/assets/images/images/tata-aig.webp",
+        "alt": "Tata AIG General Insurance Logo",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/universal-sompo.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/universal-sompo.webp",
+        "local_path": "/assets/images/images/universal-sompo.webp",
+        "alt": "Universal Sompo General Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/vidal-health.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/vidal-health.webp",
+        "local_path": "/assets/images/images/vidal-health.webp",
+        "alt": "Vidal Health TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/vipul.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/vipul.webp",
+        "local_path": "/assets/images/images/vipul.webp",
+        "alt": "Vipul Medcorp TPA - Cashless Facility",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      }
+    ],
+    "background_images": [],
+    "embeds": [],
+    "documents": [],
+    "video_links_in_scripts": [],
+    "stylesheets": [
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/laparoscopic-hernia-repair.css",
+      "https://khoslastonekidney.com/assets/css/logo-marquee.css?v=1791364239"
+    ]
+  },
+  "links": {
+    "internal": [
+      {
+        "href": "/",
+        "resolved_url": "https://khoslastonekidney.com/",
+        "text": ""
+      },
+      {
+        "href": "/about-us/",
+        "resolved_url": "https://khoslastonekidney.com/about-us/",
+        "text": "About Us"
+      },
+      {
+        "href": "/endourology/",
+        "resolved_url": "https://khoslastonekidney.com/endourology/",
+        "text": "Endourology"
+      },
+      {
+        "href": "/rirs/",
+        "resolved_url": "https://khoslastonekidney.com/rirs/",
+        "text": "RIRS"
+      },
+      {
+        "href": "/mini-pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/mini-pcnl/",
+        "text": "Mini PCNL"
+      },
+      {
+        "href": "/pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/pcnl/",
+        "text": "PCNL"
+      },
+      {
+        "href": "/semirigid-ureteroscopy/",
+        "resolved_url": "https://khoslastonekidney.com/semirigid-ureteroscopy/",
+        "text": "Semirigid Ureteroscopy"
+      },
+      {
+        "href": "/trans-urethral-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/trans-urethral-surgery/",
+        "text": "Trans Urethral Surgery"
+      },
+      {
+        "href": "/holep-for-prostate-enlargement/",
+        "resolved_url": "https://khoslastonekidney.com/holep-for-prostate-enlargement/",
+        "text": "HOLEP for Prostate Enlargement"
+      },
+      {
+        "href": "/laparoscopic-urology/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-urology/",
+        "text": "Laparoscopic Urology"
+      },
+      {
+        "href": "/erectile-dysfunction-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/erectile-dysfunction-treatment/",
+        "text": "Erectile Dysfunction Treatment"
+      },
+      {
+        "href": "/gallbladder-stone-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+        "text": "Gallbladder Stone Treatment"
+      },
+      {
+        "href": "/laparoscopic-and-general-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-and-general-surgery/",
+        "text": "Laparoscopic and General Surgery"
+      },
+      {
+        "href": "/laparoscopic-cholecystectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+        "text": "Laparoscopic Cholecystectomy"
+      },
+      {
+        "href": "/laparoscopic-appendicectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-appendicectomy/",
+        "text": "Laparoscopic Appendicectomy"
+      },
+      {
+        "href": "/laparoscopic-hysterectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hysterectomy/",
+        "text": "Laparoscopic Hysterectomy"
+      },
+      {
+        "href": "/laparoscopic-hernia-repair/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+        "text": "Laparoscopic Hernia Repair"
+      },
+      {
+        "href": "/our-team/",
+        "resolved_url": "https://khoslastonekidney.com/our-team/",
+        "text": "Our Team"
+      },
+      {
+        "href": "/blog/",
+        "resolved_url": "https://khoslastonekidney.com/blog/",
+        "text": "Blog"
+      },
+      {
+        "href": "/empanelments/",
+        "resolved_url": "https://khoslastonekidney.com/empanelments/",
+        "text": "Empanelments"
+      },
+      {
+        "href": "/virtual-tour/",
+        "resolved_url": "https://khoslastonekidney.com/virtual-tour/",
+        "text": "Virtual Tour"
+      },
+      {
+        "href": "/video/",
+        "resolved_url": "https://khoslastonekidney.com/video/",
+        "text": "Video"
+      },
+      {
+        "href": "/contact-us/",
+        "resolved_url": "https://khoslastonekidney.com/contact-us/",
+        "text": "Contact Us"
+      },
+      {
+        "href": "/book-appointment/",
+        "resolved_url": "https://khoslastonekidney.com/book-appointment/",
+        "text": "Book Appointment"
+      },
+      {
+        "href": "/contact-us",
+        "resolved_url": "https://khoslastonekidney.com/contact-us",
+        "text": "Schedule Consultation"
+      },
+      {
+        "href": "/best-urologist-near-moga/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-moga/",
+        "text": "› Best Urologist Near Moga"
+      },
+      {
+        "href": "/urologist-in-srinagar/",
+        "resolved_url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+        "text": "› Best Urologist in Srinagar"
+      },
+      {
+        "href": "/best-urologist-near-bathinda/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-bathinda/",
+        "text": "› Best Urologist Near Bathinda"
+      },
+      {
+        "href": "/best-urologist-near-patiala/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-patiala/",
+        "text": "› Best Urologist Near Patiala"
+      },
+      {
+        "href": "/best-urologist-near-jagraon/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-jagraon/",
+        "text": "› Best Urologist Near Jagraon"
+      }
+    ],
+    "external": [
+      {
+        "href": "https://wa.me/919878027290",
+        "text": ""
+      },
+      {
+        "href": "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/@khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://twitter.com/khosla_stone",
+        "text": ""
+      },
+      {
+        "href": "https://in.pinterest.com/khoslastone/",
+        "text": ""
+      }
+    ]
+  }
+}

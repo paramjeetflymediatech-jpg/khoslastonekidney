@@ -1,0 +1,515 @@
+{
+  "url": "https://khoslastonekidney.com/contact",
+  "final_url": "https://khoslastonekidney.com/contact-us/",
+  "slug": "contact",
+  "category": "other",
+  "status_code": 200,
+  "sitemap": null,
+  "seo": {
+    "title": "Contact us: Khosla Stone Kidney & Surgical Centre",
+    "description": "Contact us for any kind of urology, kidney treatments and surgery related queries by just filling form or call, Our experienced team will be happy to help you.",
+    "keywords": "contact urologist ludhiana",
+    "canonical": "https://khoslastonekidney.com/contact-us/",
+    "robots": "",
+    "og": {
+      "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+      "og:type": "website",
+      "og:title": "Contact us: Khosla Stone Kidney & Surgical Centre",
+      "og:description": "Contact us for any kind of urology, kidney treatments and surgery related queries by just filling form or call.",
+      "og:url": "https://khoslastonekidney.com/contact-us/",
+      "og:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:secure_url": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:type": "image/png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Contact us: Khosla Stone Kidney & Surgical Centre"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Contact us: Khosla Stone Kidney & Surgical Centre",
+      "twitter:description": "Contact us for any kind of urology, kidney treatments and surgery related queries by just filling form or call.",
+      "twitter:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png"
+    },
+    "other_meta": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "google-site-verification": "x1qHkGPcsywQ2Thds_I0-t8Kj9jSD2IvpKD61qPeKMA"
+    },
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
+        "@id": "https://khoslastonekidney.com/#hospital",
+        "name": "Khosla Stone Kidney & Surgical Centre",
+        "alternateName": "Khosla Hospital",
+        "url": "https://khoslastonekidney.com/",
+        "logo": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "description": "Find the best Kidney Hospital in Ludhiana, Punjab where the most trusted and Award winning Khosla Stone Kidney & Surgical Centre provides urology, nephrology, and kidney treatments at an affordable cost.",
+        "telephone": "+91-98158-25257",
+        "emergencyTelephone": "+91-98780-27290",
+        "priceRange": "₹10,000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141002",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59",
+            "description": "24/7 Emergency Service"
+          }
+        ],
+        "medicalSpecialty": [
+          "Urology",
+          "Nephrology",
+          "Surgical",
+          "LaparoscopicSurgery"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+          "https://twitter.com/khosla_stone",
+          "https://www.instagram.com/khoslastonekidney",
+          "https://in.pinterest.com/khoslastone/",
+          "https://www.youtube.com/@khoslastonekidney"
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Product",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "150"
+        },
+        "description": "Find the best urologist in Ludhiana, Punjab, where the most trusted and Award winning Urology Kidney Hospital in Ludhiana, Khosla Stone Kidney & Surgical Centre, provides urology, nephrology, and gallstones stones, kidney stones, and treatments at an affordable cost.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Khosla Stone Kidney & Surgical Centre"
+        },
+        "name": "Urologist Treatments",
+        "sku": "1",
+        "mpn": "1",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2000",
+          "highPrice": "200000",
+          "offerCount": "2"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jaspal Singh"
+            },
+            "datePublished": "2023-06-03",
+            "description": "Best doctor for urology. Dr Rajesh Khosla Urologist in Ludhiana is well qualified and very hard working. He has a very vast knowledge about his profession. This hospital has a very kind and generous staff. I would recommend this hospital for all your urology and general surgeries.",
+            "name": "Jaspal Singh",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "1",
+              "worstRating": "1"
+            }
+          },
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jas Pavan"
+            },
+            "datePublished": "2023-06-01",
+            "description": "Wonderful experience with khosla hospital. Dr.Rajesh khosla Urologist in Ludhiana is a wonderful surgeon, and the staff was always helpful and kind. They ensured I had a smooth prep, surgery, and follow-up. I am so glad I chose khosla hospital and would highly recommend to anyone.",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "4",
+              "worstRating": "1"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org/",
+        "@type": "Physician",
+        "name": "Dr. Rajesh Khosla",
+        "url": "https://khoslastonekidney.com/advanced-urology/",
+        "currenciesAccepted": "INR",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+        "photo": [
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+          },
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour8.jpg"
+          }
+        ],
+        "openingHours": [
+          "open 24 hours"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressRegion": "ludhiana"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "priceRange": 500,
+        "telephone": "+91-98158-25257",
+        "branchOf": {
+          "@type": "MedicalClinic",
+          "name": "Khosla Stone Kidney & Surgical Centre",
+          "url": "https://khoslastonekidney.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+            "addressRegion": "ludhiana"
+          },
+          "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+        },
+        "medicalSpecialty": "Urologist",
+        "availableService": {
+          "@type": "MedicalTherapy",
+          "name": "Urologist"
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": "Contact Us",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Contact Us",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Hospital Address",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "24/7 Surgical Helpline",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Email Inquiries",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Consultation Timings",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Send Us a Message",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Hospital Location Map",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "Follow Us Online",
+        "id": null
+      }
+    ],
+    "breadcrumbs": [
+      "Home",
+      "Contact Us"
+    ],
+    "word_count": 206,
+    "text": "Home\n»\nContact Us\n24/7 SURGICAL HELPLINE & PATIENT CARE DESK\nNABH PRE-ACCREDITED\nContact Us\nGet in touch with Khosla Stone Kidney & Surgical Centre for expert urology consultations, kidney stone treatments, and round-the-clock emergency surgical care in Model Town, Ludhiana.\n24/7 Surgical Helpline:\n+91-98780-27290\nDirect Line:\n+91-98158-25257\nLocation:\nModel Town, Ludhiana\nOPD:\nMon - Sat (9 AM - 2 PM)\nHospital Address\n451, Khosla Hospital, Near Char Khamba Chowk, Model Town, Ludhiana-141002\nGet Directions\n24/7 Surgical Helpline\nDirect Emergency Support:\n+91-98780-27290\nAlso available:\n+91-98158-25257\nEmail Inquiries\nSend reports and consultation queries to:\nkhosladeepika@rocketmail.com\nConsultation Timings\nMon - Sat:\n9:00 AM - 2:00 PM\nAfter 2 PM:\nBy Appointment\nSunday:\nTill 1 PM (By Appt)\nEmergency: 24x7 Open\nQUICK CONSULTATION\nSend Us a Message\nFill out the form below and our medical coordinator will contact you promptly.\nLeave this empty\nFull Name *\nPhone Number *\nEmail Address (Optional)\nDepartment / Treatment\nLaser Kidney Stone Treatment\nPCNL / Mini PCNL / Micro PCNL\nRIRS (Laser Stone Surgery)\nLaparoscopic Gallbladder / Hernia / Appendix\nProstate Enlargement Treatment\nGeneral Urology Consultation\nYour Message or Query *\nSend Message\nHospital Location Map\nKhosla Stone Kidney & Surgical Centre, Model Town, Ludhiana\nFollow Us Online\nFacebook\nInstagram\nYouTube\nTwitter\nPinterest",
+    "main_html": "<div id=\"mainContent\"></div>\n<style>\n/* ============================================================\n   INTERNAL RESPONSIVE CSS - CONTACT US PAGE\n   ============================================================ */\n.contact-page {\n    overflow-x: hidden;\n}\n\n@media (max-width: 768px) {\n    .page-main-wrap {\n        padding: 35px 0 60px !important;\n    }\n    .page-main-wrap .container {\n        padding: 0 15px !important;\n        box-sizing: border-box !important;\n        max-width: 100% !important;\n    }\n    \n    /* Contact Cards: Strictly 1 card per row on mobile (resolves x-overflow) */\n    .contact-cards-grid {\n        grid-template-columns: 1fr !important;\n        gap: 16px !important;\n        margin-bottom: 32px !important;\n    }\n    \n    .contact-info-card {\n        padding: 22px 18px !important;\n        border-radius: 14px !important;\n        box-sizing: border-box !important;\n        width: 100% !important;\n        max-width: 100% !important;\n    }\n    \n    .contact-card-title {\n        font-size: 17px !important;\n    }\n    \n    .contact-card-text {\n        font-size: 13.5px !important;\n        word-break: break-word !important;\n        overflow-wrap: anywhere !important;\n    }\n    \n    .contact-card-link,\n    .contact-card-highlight-link,\n    .contact-card-subtext,\n    .contact-card-subtext a {\n        word-break: break-word !important;\n        overflow-wrap: anywhere !important;\n    }\n    \n    .contact-card-highlight-link {\n        font-size: 18px !important;\n    }\n    \n    /* Hero Quick Pills */\n    .hero-stats-strip.contact-hero-pills {\n        display: flex !important;\n        flex-direction: column !important;\n        width: 100% !important;\n        gap: 10px !important;\n        margin-top: 20px !important;\n    }\n    \n    .hero-stats-strip.contact-hero-pills .hero-stat-pill {\n        width: 100% !important;\n        display: flex !important;\n        align-items: center !important;\n        justify-content: flex-start !important;\n        padding: 10px 14px !important;\n        font-size: 13px !important;\n        box-sizing: border-box !important;\n        word-break: break-word !important;\n    }\n    \n    /* Split Grid Form + Map */\n    .contact-split-grid {\n        grid-template-columns: 1fr !important;\n        gap: 28px !important;\n        width: 100% !important;\n    }\n    \n    .contact-form-card {\n        padding: 22px 16px !important;\n        border-radius: 14px !important;\n        box-sizing: border-box !important;\n        width: 100% !important;\n    }\n    \n    .form-row-2col {\n        grid-template-columns: 1fr !important;\n        gap: 16px !important;\n    }\n    \n    .form-item-input,\n    .form-item-select,\n    .form-item-textarea {\n        font-size: 16px !important; /* Prevents auto-zoom on mobile safari */\n        box-sizing: border-box !important;\n        width: 100% !important;\n    }\n    \n    .map-card-box {\n        padding: 18px 14px !important;\n        box-sizing: border-box !important;\n        width: 100% !important;\n    }\n    \n    .map-frame-wrapper iframe {\n        height: 260px !important;\n        width: 100% !important;\n    }\n    \n    .sidebar-social-pills {\n        display: grid !important;\n        grid-template-columns: repeat(2, 1fr) !important;\n        gap: 8px !important;\n    }\n    \n    .sidebar-social-pills .social-pill {\n        width: 100% !important;\n        box-sizing: border-box !important;\n        justify-content: center !important;\n    }\n}\n\n@media (max-width: 480px) {\n    .banner-badge-row {\n        flex-direction: column !important;\n        align-items: flex-start !important;\n        gap: 8px !important;\n    }\n    .contact-title-main {\n        font-size: 26px !important;\n    }\n    .sidebar-social-pills {\n        grid-template-columns: 1fr !important;\n    }\n}\n</style>\n<main class=\"page-main contact-page\" id=\"mainContent\">\n\n<section class=\"about-hero-banner contact-hero-banner\" id=\"contactBanner\">\n<div aria-hidden=\"true\" class=\"banner-overlay-glow\"></div>\n<div class=\"container banner-container\">\n<nav aria-label=\"Breadcrumb\" class=\"breadcrumb-nav\">\n<ol class=\"breadcrumb-list\">\n<li class=\"breadcrumb-item\"><a class=\"breadcrumb-link\" href=\"/\">\n<svg fill=\"none\" height=\"13\" stroke=\"currentColor\" stroke-width=\"2.2\" style=\"vertical-align: -1px; margin-right: 3px;\" viewbox=\"0 0 24 24\" width=\"13\"><path d=\"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"></path><polyline points=\"9 22 9 12 15 12 15 22\"></polyline></svg>Home</a>\n</li>\n<li aria-hidden=\"true\" class=\"breadcrumb-separator\">»</li>\n<li aria-current=\"page\" class=\"breadcrumb-item is-active\">Contact Us</li>\n</ol>\n</nav>\n<div class=\"banner-content-wrap\">\n<div class=\"banner-badge-row\">\n<span class=\"banner-badge contact-live-badge\">\n<span aria-hidden=\"true\" class=\"pulse-indicator-dot\"></span>\n                        24/7 SURGICAL HELPLINE &amp; PATIENT CARE DESK\n                    </span>\n<span class=\"banner-badge-secondary\">\n<svg fill=\"none\" height=\"13\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"13\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path></svg>\n                        NABH PRE-ACCREDITED\n                    </span>\n</div>\n<h1 class=\"banner-page-title contact-title-main\">Contact Us</h1>\n<p class=\"banner-page-subtitle\">\n                    Get in touch with Khosla Stone Kidney &amp; Surgical Centre for expert urology consultations, kidney stone treatments, and round-the-clock emergency surgical care in Model Town, Ludhiana.\n                </p>\n\n<div class=\"hero-stats-strip contact-hero-pills\">\n<a class=\"hero-stat-pill pill-emergency\" href=\"tel:+919878027290\">\n<div class=\"hero-stat-icon icon-emergency\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n</div>\n<span class=\"pill-label\">24/7 Surgical Helpline:</span>\n<strong class=\"pill-value\">+91-98780-27290</strong>\n</a>\n<a class=\"hero-stat-pill\" href=\"tel:+919815825257\">\n<div class=\"hero-stat-icon\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n</div>\n<span class=\"pill-label\">Direct Line:</span>\n<strong class=\"pill-value\">+91-98158-25257</strong>\n</a>\n<div class=\"hero-stat-pill\">\n<div class=\"hero-stat-icon\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle></svg>\n</div>\n<span class=\"pill-label\">Location:</span>\n<strong class=\"pill-value\">Model Town, Ludhiana</strong>\n</div>\n<div class=\"hero-stat-pill\">\n<div class=\"hero-stat-icon\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"15\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n</div>\n<span class=\"pill-label\">OPD:</span>\n<strong class=\"pill-value\">Mon - Sat (9 AM - 2 PM)</strong>\n</div>\n</div>\n</div>\n</div>\n</section>\n\n<div class=\"page-main-wrap\">\n<div class=\"container\">\n\n<div class=\"contact-cards-grid\">\n\n<div class=\"contact-info-card\">\n<div class=\"contact-card-icon\">\n<svg fill=\"none\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2.2\" viewbox=\"0 0 24 24\" width=\"24\"><path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle></svg>\n</div>\n<div class=\"contact-card-body\">\n<h3 class=\"contact-card-title\">Hospital Address</h3>\n<p class=\"contact-card-text\">451, Khosla Hospital, Near Char Khamba Chowk, Model Town, Ludhiana-141002</p>\n<a class=\"contact-card-link\" href=\"https://maps.google.com/?q=Khosla+Stone+Kidney+Surgical+Centre+Ludhiana\" rel=\"noopener noreferrer\" target=\"_blank\">\n<span>Get Directions</span>\n<svg fill=\"none\" height=\"13\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"13\"><line x1=\"7\" x2=\"17\" y1=\"17\" y2=\"7\"></line><polyline points=\"7 7 17 7 17 17\"></polyline></svg>\n</a>\n</div>\n</div>\n\n<div class=\"contact-info-card highlight-card\">\n<div class=\"contact-card-icon icon-glow\">\n<svg fill=\"none\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2.2\" viewbox=\"0 0 24 24\" width=\"24\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n</div>\n<div class=\"contact-card-body\">\n<h3 class=\"contact-card-title\">24/7 Surgical Helpline</h3>\n<p class=\"contact-card-text\">Direct Emergency Support:</p>\n<a class=\"contact-card-highlight-link\" href=\"tel:+919878027290\">\n                            +91-98780-27290                        </a>\n<p class=\"contact-card-subtext\">Also available: <a href=\"tel:+919815825257\">+91-98158-25257</a></p>\n</div>\n</div>\n\n<div class=\"contact-info-card\">\n<div class=\"contact-card-icon\">\n<svg fill=\"none\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2.2\" viewbox=\"0 0 24 24\" width=\"24\"><path d=\"M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z\"></path><polyline points=\"22,6 12,13 2,6\"></polyline></svg>\n</div>\n<div class=\"contact-card-body\">\n<h3 class=\"contact-card-title\">Email Inquiries</h3>\n<p class=\"contact-card-text\">Send reports and consultation queries to:</p>\n<a class=\"contact-card-link\" href=\"mailto:khosladeepika@rocketmail.com\">\n                            khosladeepika@rocketmail.com                        </a>\n</div>\n</div>\n\n<div class=\"contact-info-card\">\n<div class=\"contact-card-icon\">\n<svg fill=\"none\" height=\"24\" stroke=\"currentColor\" stroke-width=\"2.2\" viewbox=\"0 0 24 24\" width=\"24\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n</div>\n<div class=\"contact-card-body\">\n<h3 class=\"contact-card-title\">Consultation Timings</h3>\n<p class=\"contact-card-text\">\n<strong>Mon - Sat:</strong> 9:00 AM - 2:00 PM<br/>\n<strong>After 2 PM:</strong> By Appointment<br/>\n<strong>Sunday:</strong> Till 1 PM (By Appt)<br/>\n<span class=\"emergency-tag-inline\">Emergency: 24x7 Open</span>\n</p>\n</div>\n</div>\n</div>\n\n<div class=\"contact-split-grid\">\n\n<div class=\"contact-form-card\">\n<div class=\"contact-form-header\">\n<span class=\"article-pill-tag\">\n<svg fill=\"none\" height=\"13\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"13\"><polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"></polygon></svg>\n                            QUICK CONSULTATION\n                        </span>\n<h2 class=\"contact-form-title\">Send Us a Message</h2>\n<p class=\"contact-form-subtitle\">Fill out the form below and our medical coordinator will contact you promptly.</p>\n</div>\n<form action=\"/api/submit-inquiry.php\" class=\"main-inquiry-form\" id=\"mainContactForm\" method=\"POST\">\n<input name=\"form_type\" type=\"hidden\" value=\"Contact Us Page\"/>\n<input name=\"page_url\" type=\"hidden\" value=\"/contact-us/\"/>\n\n<div aria-hidden=\"true\" style=\"display:none !important; position:absolute !important; left:-9999px !important;\">\n<label for=\"website_url\">Leave this empty</label>\n<input autocomplete=\"off\" id=\"website_url\" name=\"website_url\" tabindex=\"-1\" type=\"text\"/>\n<input autocomplete=\"off\" id=\"hospital_dept_hp\" name=\"hospital_dept_hp\" tabindex=\"-1\" type=\"text\"/>\n</div>\n<div class=\"form-row-2col\">\n<div class=\"form-group-item\">\n<label class=\"form-item-label\" for=\"cName\">Full Name *</label>\n<input class=\"form-item-input\" id=\"cName\" minlength=\"3\" name=\"name\" placeholder=\"e.g. Gurpreet Singh\" required=\"\" type=\"text\"/>\n</div>\n<div class=\"form-group-item\">\n<label class=\"form-item-label\" for=\"cPhone\">Phone Number *</label>\n<input class=\"form-item-input\" id=\"cPhone\" maxlength=\"10\" minlength=\"10\" name=\"phone\" pattern=\"[6-9][0-9]{9}\" placeholder=\"e.g. 9815825257\" required=\"\" title=\"Please enter a valid 10-digit mobile number\" type=\"tel\"/>\n</div>\n</div>\n<div class=\"form-row-2col\">\n<div class=\"form-group-item\">\n<label class=\"form-item-label\" for=\"cEmail\">Email Address (Optional)</label>\n<input class=\"form-item-input\" id=\"cEmail\" name=\"email\" placeholder=\"e.g. name@example.com\" type=\"email\"/>\n</div>\n<div class=\"form-group-item\">\n<label class=\"form-item-label\" for=\"cService\">Department / Treatment</label>\n<select class=\"form-item-select\" id=\"cService\" name=\"service\">\n<option value=\"Laser Kidney Stone Treatment\">Laser Kidney Stone Treatment</option>\n<option value=\"PCNL / Mini PCNL / Micro PCNL\">PCNL / Mini PCNL / Micro PCNL</option>\n<option value=\"RIRS (Laser Stone Surgery)\">RIRS (Laser Stone Surgery)</option>\n<option value=\"Laparoscopic Surgery\">Laparoscopic Gallbladder / Hernia / Appendix</option>\n<option value=\"Prostate Treatment (TURP/HOLEP)\">Prostate Enlargement Treatment</option>\n<option value=\"General Urology Consultation\">General Urology Consultation</option>\n</select>\n</div>\n</div>\n<div class=\"form-group-item\">\n<label class=\"form-item-label\" for=\"cMessage\">Your Message or Query *</label>\n<textarea class=\"form-item-textarea\" id=\"cMessage\" name=\"message\" placeholder=\"Describe your symptoms, previous medical reports, or requested appointment time...\" required=\"\" rows=\"4\"></textarea>\n</div>\n<div class=\"cf-turnstile-wrap\" style=\"margin: 14px 0;\">\n<div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"light\"></div>\n</div>\n<button class=\"btn-main-submit\" id=\"mainSubmitBtn\" type=\"submit\">\n<span>Send Message</span>\n<svg fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"20\"><line x1=\"22\" x2=\"11\" y1=\"2\" y2=\"13\"></line><polygon points=\"22 2 15 22 11 13 2 9 22 2\"></polygon></svg>\n</button>\n<div class=\"form-status-msg\" id=\"mainFormStatus\" style=\"display: none;\"></div>\n</form>\n</div>\n\n<div class=\"contact-side-info\">\n\n<div class=\"map-card-box\">\n<div class=\"map-card-header\">\n<h3 class=\"map-card-title\">Hospital Location Map</h3>\n<p class=\"map-card-desc\">Khosla Stone Kidney &amp; Surgical Centre, Model Town, Ludhiana</p>\n</div>\n<div class=\"map-frame-wrapper\">\n<iframe allowfullscreen=\"\" height=\"340\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\" src=\"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d407.38431297755164!2d75.84065912021426!3d30.88569588285711!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391a824d91961be5%3A0xd140b37c9daf4a04!2sKhosla%20Stone%20Kidney%20%26%20Surgical%20Centre!5e1!3m2!1sen!2sin!4v1791280519106!5m2!1sen!2sin\" style=\"border:0;\" title=\"Khosla Stone Kidney Centre Google Maps\" width=\"100%\"></iframe>\n</div>\n</div>\n\n<div class=\"sidebar-social-card\" style=\"margin-top: 26px;\">\n<h4 class=\"sidebar-social-title\">Follow Us Online</h4>\n<div class=\"sidebar-social-pills\">\n<a aria-label=\"Facebook\" class=\"social-pill fb\" href=\"https://www.facebook.com/Khosla.Stone.Kidney.Centre\" rel=\"noopener noreferrer\" target=\"_blank\">\n<svg fill=\"currentColor\" height=\"15\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95C18.05 21.45 22 17.19 22 12z\"></path></svg>\n<span>Facebook</span>\n</a>\n<a aria-label=\"Instagram\" class=\"social-pill insta\" href=\"https://www.instagram.com/khoslastonekidney\" rel=\"noopener noreferrer\" target=\"_blank\">\n<svg fill=\"currentColor\" height=\"15\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z\"></path></svg>\n<span>Instagram</span>\n</a>\n<a aria-label=\"YouTube\" class=\"social-pill yt\" href=\"https://www.youtube.com/@khoslastonekidney\" rel=\"noopener noreferrer\" target=\"_blank\">\n<svg fill=\"currentColor\" height=\"15\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z\"></path></svg>\n<span>YouTube</span>\n</a>\n<a aria-label=\"Twitter X\" class=\"social-pill tw\" href=\"https://twitter.com/khosla_stone\" rel=\"noopener noreferrer\" target=\"_blank\">\n<svg fill=\"currentColor\" height=\"14\" viewbox=\"0 0 24 24\" width=\"14\"><path d=\"M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z\"></path></svg>\n<span>Twitter</span>\n</a>\n<a aria-label=\"Pinterest\" class=\"social-pill pt\" href=\"https://in.pinterest.com/khoslastone/\" rel=\"noopener noreferrer\" target=\"_blank\">\n<svg fill=\"currentColor\" height=\"15\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M12 0a12 12 0 0 0-4.37 23.17c-.07-.94-.13-2.39.03-3.42.14-.94.94-3.99.94-3.99s-.24-.48-.24-1.19c0-1.12.65-1.95 1.46-1.95.69 0 1.02.52 1.02 1.14 0 .69-.44 1.73-.67 2.69-.19.81.41 1.47 1.2 1.47 1.45 0 2.56-1.53 2.56-3.73 0-1.95-1.4-3.32-3.41-3.32-2.49 0-3.95 1.87-3.95 3.8 0 .75.29 1.56.65 2 .07.09.08.17.06.26-.07.28-.22.89-.25 1.02-.04.17-.14.21-.32.13-1.2-.56-1.95-2.31-1.95-3.72 0-3.03 2.2-5.81 6.35-5.81 3.33 0 5.92 2.38 5.92 5.55 0 3.31-2.09 5.98-4.99 5.98-.97 0-1.89-.51-2.2-1.11l-.6 2.28c-.22.83-.8 1.88-1.2 2.51A12 12 0 1 0 12 0z\"></path></svg>\n<span>Pinterest</span>\n</a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</main>\n<script>\ndocument.addEventListener('DOMContentLoaded', function() {\n    const contactForm = document.getElementById('mainContactForm');\n    const statusDiv = document.getElementById('mainFormStatus');\n    const submitBtn = document.getElementById('mainSubmitBtn');\n\n    if (contactForm) {\n        contactForm.addEventListener('submit', function(e) {\n            e.preventDefault();\n            \n            const phoneInput = document.getElementById('cPhone');\n            const nameInput = document.getElementById('cName');\n            const cleanPhone = (phoneInput.value || '').replace(/\\D/g, '');\n\n            if (!/^[6-9]\\d{9}$/.test(cleanPhone)) {\n                statusDiv.style.display = 'block';\n                statusDiv.className = 'form-status-msg is-error';\n                statusDiv.innerHTML = 'Please enter a valid 10-digit mobile number starting with 6, 7, 8, or 9.';\n                phoneInput.focus();\n                return;\n            }\n\n            if (/^(test|testing|trial|dummy|asdf)$/i.test((nameInput.value || '').trim())) {\n                statusDiv.style.display = 'block';\n                statusDiv.className = 'form-status-msg is-error';\n                statusDiv.innerHTML = 'Please enter your actual full name.';\n                nameInput.focus();\n                return;\n            }\n\n            const formData = new FormData(contactForm);\n            const turnstileWidget = contactForm.querySelector('.cf-turnstile');\n            if (turnstileWidget && !formData.get('cf-turnstile-response')) {\n                statusDiv.style.display = 'block';\n                statusDiv.className = 'form-status-msg is-error';\n                statusDiv.innerHTML = 'Please complete the security verification (CAPTCHA) before submitting.';\n                return;\n            }\n\n            const originalBtnText = submitBtn.innerHTML;\n            submitBtn.disabled = true;\n            submitBtn.innerHTML = '<span>Sending Message...</span>';\n            \n            statusDiv.style.display = 'none';\n            statusDiv.className = 'form-status-msg';\n\n            fetch(contactForm.action, {\n                method: 'POST',\n                body: formData\n            })\n            .then(res => res.json())\n            .then(data => {\n                statusDiv.style.display = 'block';\n                if (data.success || data.status === 'success') {\n                    statusDiv.className = 'form-status-msg is-success';\n                    statusDiv.innerHTML = data.message || 'Thank you! Your message has been sent successfully. Our medical team will contact you shortly.';\n                    contactForm.reset();\n                } else {\n                    statusDiv.className = 'form-status-msg is-error';\n                    statusDiv.innerHTML = data.message || 'Something went wrong. Please call our surgical helpline directly.';\n                }\n            })\n            .catch(err => {\n                statusDiv.style.display = 'block';\n                statusDiv.className = 'form-status-msg is-error';\n                statusDiv.innerHTML = 'Network error. Please call our 24x7 helpline directly at +91-98780-27290.';\n            })\n            .finally(() => {\n                submitBtn.disabled = false;\n                submitBtn.innerHTML = originalBtnText;\n                if (window.turnstile) { try { window.turnstile.reset(); } catch(err) {} }\n            });\n        });\n    }\n});\n</script>\n<script async=\"\" defer=\"\" src=\"https://challenges.cloudflare.com/turnstile/v0/api.js\"></script>",
+    "inline_styles": [
+      "/* ============================================================\n   INTERNAL RESPONSIVE CSS - CONTACT US PAGE\n   ============================================================ */\n.contact-page {\n    overflow-x: hidden;\n}\n\n@media (max-width: 768px) {\n    .page-main-wrap {\n        padding: 35px 0 60px !important;\n    }\n    .page-main-wrap .container {\n        padding: 0 15px !important;\n        box-sizing: border-box !important;\n        max-width: 100% !important;\n    }\n    \n    /* Contact Cards: Strictly 1 card per row on mobile (resolves x-overflow) */\n    .contact-cards-grid {\n        grid-template-columns: 1fr !important;\n        gap: 16px !important;\n        margin-bottom: 32px !important;\n    }\n    \n    .contact-info-card {\n        padding: 22px 18px !important;\n        border-radius: 14px !important;\n        box-sizing: border-box !important;\n        width: 100% !important;\n        max-width: 100% !important;\n    }\n    \n    .contact-card-title {\n        font-size: 17px !important;\n    }\n    \n    .contact-card-text {\n        font-size: 13.5px !important;\n        word-break: break-word !important;\n        overflow-wrap: anywhere !important;\n    }\n    \n    .contact-card-link,\n    .contact-card-highlight-link,\n    .contact-card-subtext,\n    .contact-card-subtext a {\n        word-break: break-word !important;\n        overflow-wrap: anywhere !important;\n    }\n    \n    .contact-card-highlight-link {\n        font-size: 18px !important;\n    }\n    \n    /* Hero Quick Pills */\n    .hero-stats-strip.contact-hero-pills {\n        display: flex !important;\n        flex-direction: column !important;\n        width: 100% !important;\n        gap: 10px !important;\n        margin-top: 20px !important;\n    }\n    \n    .hero-stats-strip.contact-hero-pills .hero-stat-pill {\n        width: 100% !important;\n        display: flex !important;\n        align-items: center !important;\n        justify-content: flex-start !important;\n        padding: 10px 14px !important;\n        font-size: 13px !important;\n        box-sizing: border-box !important;\n        word-break: break-word !important;\n    }\n    \n    /* Split Grid Form + Map */\n    .contact-split-grid {\n        grid-template-columns: 1fr !important;\n        gap: 28px !important;\n        width: 100% !important;\n    }\n    \n    .contact-form-card {\n        padding: 22px 16px !important;\n        border-radius: 14px !important;\n        box-sizing: border-box !important;\n        width: 100% !important;\n    }\n    \n    .form-row-2col {\n        grid-template-columns: 1fr !important;\n        gap: 16px !important;\n    }\n    \n    .form-item-input,\n    .form-item-select,\n    .form-item-textarea {\n        font-size: 16px !important; /* Prevents auto-zoom on mobile safari */\n        box-sizing: border-box !important;\n        width: 100% !important;\n    }\n    \n    .map-card-box {\n        padding: 18px 14px !important;\n        box-sizing: border-box !important;\n        width: 100% !important;\n    }\n    \n    .map-frame-wrapper iframe {\n        height: 260px !important;\n        width: 100% !important;\n    }\n    \n    .sidebar-social-pills {\n        display: grid !important;\n        grid-template-columns: repeat(2, 1fr) !important;\n        gap: 8px !important;\n    }\n    \n    .sidebar-social-pills .social-pill {\n        width: 100% !important;\n        box-sizing: border-box !important;\n        justify-content: center !important;\n    }\n}\n\n@media (max-width: 480px) {\n    .banner-badge-row {\n        flex-direction: column !important;\n        align-items: flex-start !important;\n        gap: 8px !important;\n    }\n    .contact-title-main {\n        font-size: 26px !important;\n    }\n    .sidebar-social-pills {\n        grid-template-columns: 1fr !important;\n    }\n}"
+    ],
+    "inline_scripts": [
+      {
+        "src": null,
+        "content": "document.addEventListener('DOMContentLoaded', function() {\n    const contactForm = document.getElementById('mainContactForm');\n    const statusDiv = document.getElementById('mainFormStatus');\n    const submitBtn = document.getElementById('mainSubmitBtn');\n\n    if (contactForm) {\n        contactForm.addEventListener('submit', function(e) {\n            e.preventDefault();\n            \n            const phoneInput = document.getElementById('cPhone');\n            const nameInput = document.getElementById('cName');\n            const cleanPhone = (phoneInput.value || '').replace(/\\D/g, '');\n\n            if (!/^[6-9]\\d{9}$/.test(cleanPhone)) {\n                statusDiv.style.display = 'block';\n                statusDiv.className = 'form-status-msg is-error';\n                statusDiv.innerHTML = 'Please enter a valid 10-digit mobile number starting with 6, 7, 8, or 9.';\n                phoneInput.focus();\n                return;\n            }\n\n            if (/^(test|testing|trial|dummy|asdf)$/i.test((nameInput.value || '').trim())) {\n                statusDiv.style.display = 'block';\n                statusDiv.className = 'form-status-msg is-error';\n                statusDiv.innerHTML = 'Please enter your actual full name.';\n                nameInput.focus();\n                return;\n            }\n\n            const formData = new FormData(contactForm);\n            const turnstileWidget = contactForm.querySelector('.cf-turnstile');\n            if (turnstileWidget && !formData.get('cf-turnstile-response')) {\n                statusDiv.style.display = 'block';\n                statusDiv.className = 'form-status-msg is-error';\n                statusDiv.innerHTML = 'Please complete the security verification (CAPTCHA) before submitting.';\n                return;\n            }\n\n            const originalBtnText = submitBtn.innerHTML;\n            submitBtn.disabled = true;\n            submitBtn.innerHTML = '<span>Sending Message...</span>';\n            \n            statusDiv.style.display = 'none';\n            statusDiv.className = 'form-status-msg';\n\n            fetch(contactForm.action, {\n                method: 'POST',\n                body: formData\n            })\n            .then(res => res.json())\n            .then(data => {\n                statusDiv.style.display = 'block';\n                if (data.success || data.status === 'success') {\n                    statusDiv.className = 'form-status-msg is-success';\n                    statusDiv.innerHTML = data.message || 'Thank you! Your message has been sent successfully. Our medical team will contact you shortly.';\n                    contactForm.reset();\n                } else {\n                    statusDiv.className = 'form-status-msg is-error';\n                    statusDiv.innerHTML = data.message || 'Something went wrong. Please call our surgical helpline directly.';\n                }\n            })\n            .catch(err => {\n                statusDiv.style.display = 'block';\n                statusDiv.className = 'form-status-msg is-error';\n                statusDiv.innerHTML = 'Network error. Please call our 24x7 helpline directly at +91-98780-27290.';\n            })\n            .finally(() => {\n                submitBtn.disabled = false;\n                submitBtn.innerHTML = originalBtnText;\n                if (window.turnstile) { try { window.turnstile.reset(); } catch(err) {} }\n            });\n        });\n    }\n});"
+      },
+      {
+        "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+        "content": ""
+      }
+    ]
+  },
+  "media": {
+    "images": [
+      {
+        "src": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "resolved_url": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "local_path": "/external-media/www.facebook.com/tr",
+        "alt": "",
+        "title": "",
+        "width": "1",
+        "height": "1",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/logo/logo-khosla.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "local_path": "/assets/images/logo/logo-khosla.webp",
+        "alt": "Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": "280",
+        "height": "86",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      }
+    ],
+    "background_images": [],
+    "embeds": [
+      {
+        "tag": "iframe",
+        "src": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d407.38431297755164!2d75.84065912021426!3d30.88569588285711!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391a824d91961be5%3A0xd140b37c9daf4a04!2sKhosla%20Stone%20Kidney%20%26%20Surgical%20Centre!5e1!3m2!1sen!2sin!4v1791280519106!5m2!1sen!2sin",
+        "resolved_url": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d407.38431297755164!2d75.84065912021426!3d30.88569588285711!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391a824d91961be5%3A0xd140b37c9daf4a04!2sKhosla%20Stone%20Kidney%20%26%20Surgical%20Centre!5e1!3m2!1sen!2sin!4v1791280519106!5m2!1sen!2sin",
+        "title": "Khosla Stone Kidney Centre Google Maps",
+        "id": null
+      }
+    ],
+    "documents": [],
+    "video_links_in_scripts": [],
+    "stylesheets": [
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621"
+    ]
+  },
+  "links": {
+    "internal": [
+      {
+        "href": "/",
+        "resolved_url": "https://khoslastonekidney.com/",
+        "text": ""
+      },
+      {
+        "href": "/about-us/",
+        "resolved_url": "https://khoslastonekidney.com/about-us/",
+        "text": "About Us"
+      },
+      {
+        "href": "/endourology/",
+        "resolved_url": "https://khoslastonekidney.com/endourology/",
+        "text": "Endourology"
+      },
+      {
+        "href": "/rirs/",
+        "resolved_url": "https://khoslastonekidney.com/rirs/",
+        "text": "RIRS"
+      },
+      {
+        "href": "/mini-pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/mini-pcnl/",
+        "text": "Mini PCNL"
+      },
+      {
+        "href": "/pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/pcnl/",
+        "text": "PCNL"
+      },
+      {
+        "href": "/semirigid-ureteroscopy/",
+        "resolved_url": "https://khoslastonekidney.com/semirigid-ureteroscopy/",
+        "text": "Semirigid Ureteroscopy"
+      },
+      {
+        "href": "/trans-urethral-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/trans-urethral-surgery/",
+        "text": "Trans Urethral Surgery"
+      },
+      {
+        "href": "/holep-for-prostate-enlargement/",
+        "resolved_url": "https://khoslastonekidney.com/holep-for-prostate-enlargement/",
+        "text": "HOLEP for Prostate Enlargement"
+      },
+      {
+        "href": "/laparoscopic-urology/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-urology/",
+        "text": "Laparoscopic Urology"
+      },
+      {
+        "href": "/erectile-dysfunction-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/erectile-dysfunction-treatment/",
+        "text": "Erectile Dysfunction Treatment"
+      },
+      {
+        "href": "/gallbladder-stone-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+        "text": "Gallbladder Stone Treatment"
+      },
+      {
+        "href": "/laparoscopic-and-general-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-and-general-surgery/",
+        "text": "Laparoscopic and General Surgery"
+      },
+      {
+        "href": "/laparoscopic-cholecystectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+        "text": "Laparoscopic Cholecystectomy"
+      },
+      {
+        "href": "/laparoscopic-appendicectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-appendicectomy/",
+        "text": "Laparoscopic Appendicectomy"
+      },
+      {
+        "href": "/laparoscopic-hysterectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hysterectomy/",
+        "text": "Laparoscopic Hysterectomy"
+      },
+      {
+        "href": "/laparoscopic-hernia-repair/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+        "text": "Laparoscopic Hernia Repair"
+      },
+      {
+        "href": "/our-team/",
+        "resolved_url": "https://khoslastonekidney.com/our-team/",
+        "text": "Our Team"
+      },
+      {
+        "href": "/blog/",
+        "resolved_url": "https://khoslastonekidney.com/blog/",
+        "text": "Blog"
+      },
+      {
+        "href": "/empanelments/",
+        "resolved_url": "https://khoslastonekidney.com/empanelments/",
+        "text": "Empanelments"
+      },
+      {
+        "href": "/virtual-tour/",
+        "resolved_url": "https://khoslastonekidney.com/virtual-tour/",
+        "text": "Virtual Tour"
+      },
+      {
+        "href": "/video/",
+        "resolved_url": "https://khoslastonekidney.com/video/",
+        "text": "Video"
+      },
+      {
+        "href": "/contact-us/",
+        "resolved_url": "https://khoslastonekidney.com/contact-us/",
+        "text": "Contact Us"
+      },
+      {
+        "href": "/book-appointment/",
+        "resolved_url": "https://khoslastonekidney.com/book-appointment/",
+        "text": "Book Appointment"
+      },
+      {
+        "href": "/best-urologist-near-moga/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-moga/",
+        "text": "› Best Urologist Near Moga"
+      },
+      {
+        "href": "/urologist-in-srinagar/",
+        "resolved_url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+        "text": "› Best Urologist in Srinagar"
+      },
+      {
+        "href": "/best-urologist-near-bathinda/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-bathinda/",
+        "text": "› Best Urologist Near Bathinda"
+      },
+      {
+        "href": "/best-urologist-near-patiala/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-patiala/",
+        "text": "› Best Urologist Near Patiala"
+      },
+      {
+        "href": "/best-urologist-near-jagraon/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-jagraon/",
+        "text": "› Best Urologist Near Jagraon"
+      }
+    ],
+    "external": [
+      {
+        "href": "https://maps.google.com/?q=Khosla+Stone+Kidney+Surgical+Centre+Ludhiana",
+        "text": "Get Directions"
+      },
+      {
+        "href": "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+        "text": "Facebook"
+      },
+      {
+        "href": "https://www.instagram.com/khoslastonekidney",
+        "text": "Instagram"
+      },
+      {
+        "href": "https://www.youtube.com/@khoslastonekidney",
+        "text": "YouTube"
+      },
+      {
+        "href": "https://twitter.com/khosla_stone",
+        "text": "Twitter"
+      },
+      {
+        "href": "https://in.pinterest.com/khoslastone/",
+        "text": "Pinterest"
+      },
+      {
+        "href": "https://wa.me/919878027290",
+        "text": ""
+      }
+    ]
+  }
+}

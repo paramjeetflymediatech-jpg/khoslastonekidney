@@ -1,0 +1,2202 @@
+[
+  {
+    "url": "https://khoslastonekidney.com/",
+    "slug": "index",
+    "category": "core",
+    "lastmod": "2026-11-20",
+    "changefreq": "daily",
+    "priority": "1.0"
+  },
+  {
+    "url": "https://khoslastonekidney.com/about-us/",
+    "slug": "about-us",
+    "category": "core",
+    "lastmod": "2026-11-20",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  {
+    "url": "https://khoslastonekidney.com/contact-us/",
+    "slug": "contact-us",
+    "category": "core",
+    "lastmod": "2026-12-05",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  {
+    "url": "https://khoslastonekidney.com/our-team/",
+    "slug": "our-team",
+    "category": "core",
+    "lastmod": "2026-11-17",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/blog/",
+    "slug": "blog",
+    "category": "core",
+    "lastmod": "2026-12-08",
+    "changefreq": "daily",
+    "priority": "0.9"
+  },
+  {
+    "url": "https://khoslastonekidney.com/empanelments/",
+    "slug": "empanelments",
+    "category": "core",
+    "lastmod": "2026-10-10",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/virtual-tour/",
+    "slug": "virtual-tour",
+    "category": "core",
+    "lastmod": "2026-11-19",
+    "changefreq": "monthly",
+    "priority": "0.7"
+  },
+  {
+    "url": "https://khoslastonekidney.com/video/",
+    "slug": "video",
+    "category": "core",
+    "lastmod": "2026-10-10",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/book-appointment/",
+    "slug": "book-appointment",
+    "category": "core",
+    "lastmod": "2026-12-05",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  {
+    "url": "https://khoslastonekidney.com/best-urologist-near-moga/",
+    "slug": "best-urologist-near-moga",
+    "category": "location",
+    "lastmod": "2026-12-05",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  {
+    "url": "https://khoslastonekidney.com/best-urologist-near-bathinda/",
+    "slug": "best-urologist-near-bathinda",
+    "category": "location",
+    "lastmod": "2026-12-05",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  {
+    "url": "https://khoslastonekidney.com/best-urologist-near-barnala/",
+    "slug": "best-urologist-near-barnala",
+    "category": "location",
+    "lastmod": "2026-12-05",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  {
+    "url": "https://khoslastonekidney.com/best-urologist-near-patiala/",
+    "slug": "best-urologist-near-patiala",
+    "category": "location",
+    "lastmod": "2026-12-05",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  {
+    "url": "https://khoslastonekidney.com/best-urologist-near-jagraon/",
+    "slug": "best-urologist-near-jagraon",
+    "category": "location",
+    "lastmod": "2026-12-05",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  {
+    "url": "https://khoslastonekidney.com/best-urologist-near-firozpur/",
+    "slug": "best-urologist-near-firozpur",
+    "category": "location",
+    "lastmod": "2026-12-05",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  {
+    "url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+    "slug": "urologist-in-srinagar",
+    "category": "location",
+    "lastmod": "2026-12-05",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  {
+    "url": "https://khoslastonekidney.com/rirs/",
+    "slug": "rirs",
+    "category": "specialty",
+    "lastmod": "2026-10-07",
+    "changefreq": "weekly",
+    "priority": "0.95"
+  },
+  {
+    "url": "https://khoslastonekidney.com/mini-pcnl/",
+    "slug": "mini-pcnl",
+    "category": "specialty",
+    "lastmod": "2026-11-20",
+    "changefreq": "weekly",
+    "priority": "0.90"
+  },
+  {
+    "url": "https://khoslastonekidney.com/pcnl/",
+    "slug": "pcnl",
+    "category": "specialty",
+    "lastmod": "2026-11-20",
+    "changefreq": "weekly",
+    "priority": "0.90"
+  },
+  {
+    "url": "https://khoslastonekidney.com/holep-for-prostate-enlargement/",
+    "slug": "holep-for-prostate-enlargement",
+    "category": "specialty",
+    "lastmod": "2026-10-07",
+    "changefreq": "weekly",
+    "priority": "0.95"
+  },
+  {
+    "url": "https://khoslastonekidney.com/semirigid-ureteroscopy/",
+    "slug": "semirigid-ureteroscopy",
+    "category": "specialty",
+    "lastmod": "2026-10-07",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  {
+    "url": "https://khoslastonekidney.com/trans-urethral-surgery/",
+    "slug": "trans-urethral-surgery",
+    "category": "specialty",
+    "lastmod": "2026-10-07",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  {
+    "url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+    "slug": "laparoscopic-cholecystectomy",
+    "category": "specialty",
+    "lastmod": "2026-10-07",
+    "changefreq": "weekly",
+    "priority": "0.95"
+  },
+  {
+    "url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+    "slug": "gallbladder-stone-treatment",
+    "category": "specialty",
+    "lastmod": "2026-11-20",
+    "changefreq": "weekly",
+    "priority": "0.90"
+  },
+  {
+    "url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+    "slug": "laparoscopic-hernia-repair",
+    "category": "specialty",
+    "lastmod": "2026-10-07",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  {
+    "url": "https://khoslastonekidney.com/laparoscopic-appendicectomy/",
+    "slug": "laparoscopic-appendicectomy",
+    "category": "specialty",
+    "lastmod": "2026-10-07",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  {
+    "url": "https://khoslastonekidney.com/laparoscopic-hysterectomy/",
+    "slug": "laparoscopic-hysterectomy",
+    "category": "specialty",
+    "lastmod": "2026-10-07",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  {
+    "url": "https://khoslastonekidney.com/laparoscopic-urology/",
+    "slug": "laparoscopic-urology",
+    "category": "specialty",
+    "lastmod": "2026-11-20",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  {
+    "url": "https://khoslastonekidney.com/endourology/",
+    "slug": "endourology",
+    "category": "specialty",
+    "lastmod": "2026-10-07",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  {
+    "url": "https://khoslastonekidney.com/erectile-dysfunction-treatment/",
+    "slug": "erectile-dysfunction-treatment",
+    "category": "specialty",
+    "lastmod": "2026-11-20",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  {
+    "url": "https://khoslastonekidney.com/advanced-urology/",
+    "slug": "advanced-urology",
+    "category": "specialty",
+    "lastmod": "2026-10-06",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  {
+    "url": "https://khoslastonekidney.com/laparoscopic-and-general-surgery/",
+    "slug": "laparoscopic-and-general-surgery",
+    "category": "specialty",
+    "lastmod": "2026-10-07",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  {
+    "url": "https://khoslastonekidney.com/kidney-stone-with-fever-why-infection-with-obstruction-can-become-an-emergency/",
+    "slug": "kidney-stone-with-fever-why-infection-with-obstruction-can-become-an-emergency",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/erectile-dysfunction-a-sign-of-vascular-health-or-just-a-sexual-concern/",
+    "slug": "erectile-dysfunction-a-sign-of-vascular-health-or-just-a-sexual-concern",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/can-a-ureter-stone-pass-on-its-own-how-can-i-prevent-kidney-stones-at-home-with-natural-remedies/",
+    "slug": "can-a-ureter-stone-pass-on-its-own-how-can-i-prevent-kidney-stones-at-home-with-natural-remedies",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/rirs-vs-mini-pcnl-how-surgeons-choose-a-procedure-for-kidney-stones/",
+    "slug": "rirs-vs-mini-pcnl-how-surgeons-choose-a-procedure-for-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-metabolic-evaluation-helps-to-eliminate-recurrent-kidney-stones/",
+    "slug": "how-metabolic-evaluation-helps-to-eliminate-recurrent-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/are-kidney-stones-common-during-pregnancy-which-symptoms-need-serious-medical-evaluation/",
+    "slug": "are-kidney-stones-common-during-pregnancy-which-symptoms-need-serious-medical-evaluation",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/urinary-retention-from-enlarged-prostate-when-bph-becomes-urgent/",
+    "slug": "urinary-retention-from-enlarged-prostate-when-bph-becomes-urgent",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-kidney-stones-here-are-its-different-types/",
+    "slug": "what-are-kidney-stones-here-are-its-different-types",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-long-does-a-kidney-stone-take-to-pass-and-how-can-you-make-this-process-faster/",
+    "slug": "how-long-does-a-kidney-stone-take-to-pass-and-how-can-you-make-this-process-faster",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-kidney-stones-and-how-can-i-prevent-kidney-stones-at-home-with-natural-remedies/",
+    "slug": "what-are-kidney-stones-and-how-can-i-prevent-kidney-stones-at-home-with-natural-remedies",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-gallbladder-attacks-among-women-why-are-women-more-likely-to-have-gallstones/",
+    "slug": "what-are-gallbladder-attacks-among-women-why-are-women-more-likely-to-have-gallstones",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-the-best-foods-to-eat-when-receiving-gallstone-treatment/",
+    "slug": "what-are-the-best-foods-to-eat-when-receiving-gallstone-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-the-causes-of-gallstones-during-adulthood/",
+    "slug": "what-are-the-causes-of-gallstones-during-adulthood",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/why-have-laparoscopic-cholecystectomy-rates-been-increasing-among-women/",
+    "slug": "why-have-laparoscopic-cholecystectomy-rates-been-increasing-among-women",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-the-symptoms-of-gallstones-and-how-can-they-be-prevented-read-to-know/",
+    "slug": "what-are-the-symptoms-of-gallstones-and-how-can-they-be-prevented-read-to-know",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/does-persistent-abdominal-pain-signal-gallstones-what-are-its-actual-symptoms/",
+    "slug": "does-persistent-abdominal-pain-signal-gallstones-what-are-its-actual-symptoms",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-the-causes-and-symptoms-of-bladder-cancer-and-how-to-manage-it/",
+    "slug": "what-are-the-causes-and-symptoms-of-bladder-cancer-and-how-to-manage-it",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/do-you-urinate-repeatedly-during-nighttime-is-it-something-to-worry-about-read-to-know/",
+    "slug": "do-you-urinate-repeatedly-during-nighttime-is-it-something-to-worry-about-read-to-know",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-post-care-tips-after-a-kidney-transplant-read-along-to-know/",
+    "slug": "what-are-post-care-tips-after-a-kidney-transplant-read-along-to-know",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/stress-anxiety-and-frequent-urination-bladder-mind-connection/",
+    "slug": "stress-anxiety-and-frequent-urination-bladder-mind-connection",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/laser-prostate-vs-turp-for-bph-treatment/",
+    "slug": "laser-prostate-vs-turp-for-bph-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/when-is-gallbladder-removal-surgery-necessary/",
+    "slug": "when-is-gallbladder-removal-surgery-necessary",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/so-which-fruits-should-kidney-patients-avoid-during-the-summer/",
+    "slug": "so-which-fruits-should-kidney-patients-avoid-during-the-summer",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/does-excessive-salt-consumption-really-damage-childrens-kidneys/",
+    "slug": "does-excessive-salt-consumption-really-damage-childrens-kidneys",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-symptoms-may-appear-in-the-eyes-in-cases-of-kidney-damage/",
+    "slug": "what-symptoms-may-appear-in-the-eyes-in-cases-of-kidney-damage",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-do-painkillers-taken-for-every-headache-affect-the-kidneys/",
+    "slug": "how-do-painkillers-taken-for-every-headache-affect-the-kidneys",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/why-does-the-problem-of-kidney-stones-worsen-during-the-summer/",
+    "slug": "why-does-the-problem-of-kidney-stones-worsen-during-the-summer",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-exactly-do-kidney-stones-form/",
+    "slug": "how-exactly-do-kidney-stones-form",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/ultimately-what-is-the-maximum-size-of-a-kidney-stone-that-can-pass-naturally-and-when-does-surgery-become-necessary/",
+    "slug": "ultimately-what-is-the-maximum-size-of-a-kidney-stone-that-can-pass-naturally-and-when-does-surgery-become-necessary",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/which-foods-can-be-highly-beneficial-for-dissolving-kidney-stones/",
+    "slug": "which-foods-can-be-highly-beneficial-for-dissolving-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/can-excessive-vitamin-c-intake-cause-kidney-stones/",
+    "slug": "can-excessive-vitamin-c-intake-cause-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/where-in-the-body-can-kidney-stone-pain-occur/",
+    "slug": "where-in-the-body-can-kidney-stone-pain-occur",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/can-eating-too-much-sugar-cause-kidney-stones/",
+    "slug": "can-eating-too-much-sugar-cause-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-many-glasses-of-water-is-it-important-to-drink-to-prevent-kidney-damage/",
+    "slug": "how-many-glasses-of-water-is-it-important-to-drink-to-prevent-kidney-damage",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-the-four-ways-gallstones-can-be-treated/",
+    "slug": "what-are-the-four-ways-gallstones-can-be-treated",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/who-is-most-at-risk-of-developing-gallstones-can-fasting-and-rapid-weight-loss-cause-gallstones/",
+    "slug": "who-is-most-at-risk-of-developing-gallstones-can-fasting-and-rapid-weight-loss-cause-gallstones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-has-robotic-assisted-surgery-improved-the-outcomes-of-prostate-cancer-surgery-read-along-to-know/",
+    "slug": "how-has-robotic-assisted-surgery-improved-the-outcomes-of-prostate-cancer-surgery-read-along-to-know",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/could-these-two-home-remedies-be-a-miracle-cure-for-gallstones/",
+    "slug": "could-these-two-home-remedies-be-a-miracle-cure-for-gallstones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/can-an-x-ray-detect-kidney-stones-lets-ascertain-the-veracity-of-the-statement/",
+    "slug": "can-an-x-ray-detect-kidney-stones-lets-ascertain-the-veracity-of-the-statement",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-the-questions-related-to-prostate-cancer-found-in-men/",
+    "slug": "what-are-the-questions-related-to-prostate-cancer-found-in-men",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-is-prostate-cancer-learn-about-its-symptoms-treatment-and-treatment-options-for-cancer/",
+    "slug": "what-is-prostate-cancer-learn-about-its-symptoms-treatment-and-treatment-options-for-cancer",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/which-size-of-gallstone-is-most-dangerous-learn-from-your-doctor/",
+    "slug": "which-size-of-gallstone-is-most-dangerous-learn-from-your-doctor",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/why-is-prostate-cancer-screening-crucial-lets-break-the-ice/",
+    "slug": "why-is-prostate-cancer-screening-crucial-lets-break-the-ice",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/get-familiar-with-some-myths-regarding-prostate-cancer/",
+    "slug": "get-familiar-with-some-myths-regarding-prostate-cancer",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/can-hard-water-cause-kidney-stones-learn-from-experts/",
+    "slug": "can-hard-water-cause-kidney-stones-learn-from-experts",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/eating-mulberries-during-kidney-stones-provides-these-5-amazing-benefits-learn-how-to-consume-mulberries-from-a-doctor/",
+    "slug": "eating-mulberries-during-kidney-stones-provides-these-5-amazing-benefits-learn-how-to-consume-mulberries-from-a-doctor",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/does-eating-neem-seeds-really-cure-kidney-stones-learn-from-a-doctor/",
+    "slug": "does-eating-neem-seeds-really-cure-kidney-stones-learn-from-a-doctor",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/kidney-stone-problems-can-damage-your-kidneys-try-these-3-tips-to-prevent-them/",
+    "slug": "kidney-stone-problems-can-damage-your-kidneys-try-these-3-tips-to-prevent-them",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/why-is-it-necessary-to-remove-the-bladder-if-you-have-gallstones/",
+    "slug": "why-is-it-necessary-to-remove-the-bladder-if-you-have-gallstones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/recognising-the-early-symptoms-of-stomach-ulcer/",
+    "slug": "recognising-the-early-symptoms-of-stomach-ulcer",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/symptoms-of-diabetic-kidney-disease-and-its-treatment/",
+    "slug": "symptoms-of-diabetic-kidney-disease-and-its-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/follow-some-useful-recovery-tips-after-gallbladder-removal-surgery/",
+    "slug": "follow-some-useful-recovery-tips-after-gallbladder-removal-surgery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/5-reasons-to-address-the-issue-of-enlarged-prostate/",
+    "slug": "5-reasons-to-address-the-issue-of-enlarged-prostate",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/four-methods-to-prevent-the-recurrence-of-5mm-kidney-stones/",
+    "slug": "four-methods-to-prevent-the-recurrence-of-5mm-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/5-reasons-to-visit-your-urologist/",
+    "slug": "5-reasons-to-visit-your-urologist",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/4-points-to-manage-agonising-kidney-stones/",
+    "slug": "4-points-to-manage-agonising-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-can-you-cure-erectile-dysfunction/",
+    "slug": "how-can-you-cure-erectile-dysfunction",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/can-eating-eggs-really-cause-kidney-stone-problem-know-from-the-doctor/",
+    "slug": "can-eating-eggs-really-cause-kidney-stone-problem-know-from-the-doctor",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/do-not-ignore-kidney-stone-it-can-cause-these-5-problems-know-when-to-see-a-doctor/",
+    "slug": "do-not-ignore-kidney-stone-it-can-cause-these-5-problems-know-when-to-see-a-doctor",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/is-it-necessary-to-remove-the-bladder-during-gallstones-know-from-the-doctor/",
+    "slug": "is-it-necessary-to-remove-the-bladder-during-gallstones-know-from-the-doctor",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/eat-mulberry-in-the-problem-of-kidney-stones-you-will-get-many-benefits/",
+    "slug": "eat-mulberry-in-the-problem-of-kidney-stones-you-will-get-many-benefits",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/major-lifestyle-changes-that-one-should-know-about-during-ed/",
+    "slug": "major-lifestyle-changes-that-one-should-know-about-during-ed",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/kidney-stones-how-are-they-hampering-the-lives-of-children/",
+    "slug": "kidney-stones-how-are-they-hampering-the-lives-of-children",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/causes-of-kidney-stones-in-children/",
+    "slug": "causes-of-kidney-stones-in-children",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/understand-how-prostate-health-screening-works/",
+    "slug": "understand-how-prostate-health-screening-works",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/understanding-kidney-stones-and-their-treatment/",
+    "slug": "understanding-kidney-stones-and-their-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/is-it-true-that-eating-neem-seeds-cures-kidney-stones-know-the-truth-from-the-doctor/",
+    "slug": "is-it-true-that-eating-neem-seeds-cures-kidney-stones-know-the-truth-from-the-doctor",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/are-you-also-suffering-from-kidney-stones-then-follow-these-6-tips-that-can-save-your-kidneys-from-damage/",
+    "slug": "are-you-also-suffering-from-kidney-stones-then-follow-these-6-tips-that-can-save-your-kidneys-from-damage",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/revolutionizing-kidney-care-from-diagnosis-to-recovery/",
+    "slug": "revolutionizing-kidney-care-from-diagnosis-to-recovery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/understanding-the-difference-between-kidney-stones-and-kidney-cancer-and-their-treatment/",
+    "slug": "understanding-the-difference-between-kidney-stones-and-kidney-cancer-and-their-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/cost-of-pile-surgery-and-the-factors-affecting-that/",
+    "slug": "cost-of-pile-surgery-and-the-factors-affecting-that",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/chronic-kidney-disease-everything-to-know-about-it/",
+    "slug": "chronic-kidney-disease-everything-to-know-about-it",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/why-are-regular-urological-check-ups-important/",
+    "slug": "why-are-regular-urological-check-ups-important",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/appendicitis-everything-to-know-about-its-types-causes-and-treatment/",
+    "slug": "appendicitis-everything-to-know-about-its-types-causes-and-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-is-cloudy-urine-its-causes-symptoms-treatment/",
+    "slug": "what-is-cloudy-urine-its-causes-symptoms-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/everything-to-know-about-leukocytes-in-urine/",
+    "slug": "everything-to-know-about-leukocytes-in-urine",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/causes-and-treatment-of-male-yeast-infection/",
+    "slug": "causes-and-treatment-of-male-yeast-infection",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/when-and-why-urinary-catheter-is-used-doctor-explains/",
+    "slug": "when-and-why-urinary-catheter-is-used-doctor-explains",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-to-eat-after-kidney-surgery-for-fast-recovery/",
+    "slug": "what-to-eat-after-kidney-surgery-for-fast-recovery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-the-causes-symptoms-and-treatments-of-foamy-urine/",
+    "slug": "what-are-the-causes-symptoms-and-treatments-of-foamy-urine",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/does-drinking-more-water-really-remove-kidney-stones/",
+    "slug": "does-drinking-more-water-really-remove-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/understand-urinary-tract-infection-in-men-causes-symptoms-and-treatment/",
+    "slug": "understand-urinary-tract-infection-in-men-causes-symptoms-and-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/5-prevention-tips-of-urinary-tract-infections/",
+    "slug": "5-prevention-tips-of-urinary-tract-infections",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/understand-everything-to-know-about-kidney-stones/",
+    "slug": "understand-everything-to-know-about-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/signs-of-urinary-bladder-cancer-no-one-should-ignore/",
+    "slug": "signs-of-urinary-bladder-cancer-no-one-should-ignore",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/various-causes-of-kidney-stone/",
+    "slug": "various-causes-of-kidney-stone",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/essential-diet-plan-to-follow-after-a-kidney-stone-removal-surgery/",
+    "slug": "essential-diet-plan-to-follow-after-a-kidney-stone-removal-surgery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/dealing-with-erectile-dysfunction-heres-how-to-recognise-it-and-find-relief/",
+    "slug": "dealing-with-erectile-dysfunction-heres-how-to-recognise-it-and-find-relief",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/prostate-cancer-symptoms-causes-risks-and-treatment/",
+    "slug": "prostate-cancer-symptoms-causes-risks-and-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/prevention-tips-which-food-should-you-eat-and-avoid-if-you-have-kidney-stones/",
+    "slug": "prevention-tips-which-food-should-you-eat-and-avoid-if-you-have-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/difference-between-gallbladder-stones-and-kidney-stones/",
+    "slug": "difference-between-gallbladder-stones-and-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-10-07",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/understanding-cystitis-signs-triggers-and-treatment-options/",
+    "slug": "understanding-cystitis-signs-triggers-and-treatment-options",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-is-turp-operation-and-what-problem-is-diagnosed-by-this-procedure/",
+    "slug": "what-is-turp-operation-and-what-problem-is-diagnosed-by-this-procedure",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-is-hernia-know-from-experts-how-hernia-is-treated/",
+    "slug": "what-is-hernia-know-from-experts-how-hernia-is-treated",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/which-doctor-should-be-consulted-to-remove-gall-bladder-stones/",
+    "slug": "which-doctor-should-be-consulted-to-remove-gall-bladder-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/are-you-also-getting-blood-in-your-stool-while-passing-stool-know-what-is-the-reason-and-how-to-treat-it/",
+    "slug": "are-you-also-getting-blood-in-your-stool-while-passing-stool-know-what-is-the-reason-and-how-to-treat-it",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-is-kidney-transplant-its-risk-factors-complications-and-recovery/",
+    "slug": "what-is-kidney-transplant-its-risk-factors-complications-and-recovery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-is-testicular-pain-its-main-symptoms-and-how-to-get-the-diagnosis/",
+    "slug": "what-is-testicular-pain-its-main-symptoms-and-how-to-get-the-diagnosis",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/the-problem-of-bladder-leakage-with-increasing-age-embarrasses-women-know-what-is-the-reason/",
+    "slug": "the-problem-of-bladder-leakage-with-increasing-age-embarrasses-women-know-what-is-the-reason",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/before-kidney-failure-these-5-symptoms-start-appearing-in-urine-know-how-to-identify/",
+    "slug": "before-kidney-failure-these-5-symptoms-start-appearing-in-urine-know-how-to-identify",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-the-main-symptoms-and-causes-of-urinary-tract-infection/",
+    "slug": "what-are-the-main-symptoms-and-causes-of-urinary-tract-infection",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/can-kidney-stones-be-treated-by-consuming-beer/",
+    "slug": "can-kidney-stones-be-treated-by-consuming-beer",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/accurate-and-effective-treatment-of-urology-diseases/",
+    "slug": "accurate-and-effective-treatment-of-urology-diseases",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/urinary-problems-symptoms-causes-treatment-prevention/",
+    "slug": "urinary-problems-symptoms-causes-treatment-prevention",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/mr-sukhdev-singh-told-how-his-kidney-stone-problem-was-treated/",
+    "slug": "mr-sukhdev-singh-told-how-his-kidney-stone-problem-was-treated",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/pandit-shri-cham-mishra-told-how-dr-rajesh-khosla-freed-him-from-the-problem-of-kidney-stones/",
+    "slug": "pandit-shri-cham-mishra-told-how-dr-rajesh-khosla-freed-him-from-the-problem-of-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/the-patient-told-how-khosla-stone-kidney-and-surgical-center-treated-his-15-mm-kidney-stone/",
+    "slug": "the-patient-told-how-khosla-stone-kidney-and-surgical-center-treated-his-15-mm-kidney-stone",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-is-rirs-treatment-and-how-are-kidney-stones-treated-with-its-help/",
+    "slug": "what-is-rirs-treatment-and-how-are-kidney-stones-treated-with-its-help",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/have-you-also-experienced-severe-back-pain-know-how-stone-formation-in-the-pulp-can-cause-back-pain/",
+    "slug": "have-you-also-experienced-severe-back-pain-know-how-stone-formation-in-the-pulp-can-cause-back-pain",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-to-get-rid-of-gall-bladder-stones/",
+    "slug": "how-to-get-rid-of-gall-bladder-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-is-laparoscopic-appendectomy-surgery/",
+    "slug": "what-is-laparoscopic-appendectomy-surgery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/symptoms-of-kidney-stone/",
+    "slug": "symptoms-of-kidney-stone",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/five-such-reasons-which-can-become-the-main-reason-for-blood-in-urine/",
+    "slug": "five-such-reasons-which-can-become-the-main-reason-for-blood-in-urine",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/10-signs-of-back-pain-that-indicate-kidney-stone/",
+    "slug": "10-signs-of-back-pain-that-indicate-kidney-stone",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/functions-disorders-and-treatment-of-the-prostate-gland/",
+    "slug": "functions-disorders-and-treatment-of-the-prostate-gland",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-causes-of-gallstones-and-how-to-get-rid-of-them/",
+    "slug": "what-are-causes-of-gallstones-and-how-to-get-rid-of-them",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/why-does-hernia-disease-occur-and-how-many-types-are-there/",
+    "slug": "why-does-hernia-disease-occur-and-how-many-types-are-there",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/get-rid-of-the-problem-of-erectile-dysfunction/",
+    "slug": "get-rid-of-the-problem-of-erectile-dysfunction",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/urinary-retention-in-men/",
+    "slug": "urinary-retention-in-men",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/adopt-this-home-remedy-and-get-relief-from-kidney-stone-painthis-problem/",
+    "slug": "adopt-this-home-remedy-and-get-relief-from-kidney-stone-painthis-problem",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/successful-urology-treatment-at-khosla-stone-kidney-surgical-centre/",
+    "slug": "successful-urology-treatment-at-khosla-stone-kidney-surgical-centre",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/successful-multiple-kidney-stone-treatment-at-khosla-stone-kidney-surgical-centre/",
+    "slug": "successful-multiple-kidney-stone-treatment-at-khosla-stone-kidney-surgical-centre",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/khosla-stone-kidney-hospital-success-story-successful-15mm-kidney-stone-removal/",
+    "slug": "khosla-stone-kidney-hospital-success-story-successful-15mm-kidney-stone-removal",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-does-process-of-formation-of-gallstones-to-operation-take-place-in-human-body/",
+    "slug": "how-does-process-of-formation-of-gallstones-to-operation-take-place-in-human-body",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/are-you-afraid-of-kidney-stones-in-summer-what-could-be-reason-for-this/",
+    "slug": "are-you-afraid-of-kidney-stones-in-summer-what-could-be-reason-for-this",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/can-bladder-infection-be-cured-at-home/",
+    "slug": "can-bladder-infection-be-cured-at-home",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-is-peritoneal-dialysis-what-are-its-various-benefits-and-drawbacks/",
+    "slug": "what-is-peritoneal-dialysis-what-are-its-various-benefits-and-drawbacks",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/are-gallstones-harmful-to-body/",
+    "slug": "are-gallstones-harmful-to-body",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/the-simple-guide-for-urology-and-nephrology/",
+    "slug": "the-simple-guide-for-urology-and-nephrology",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/understanding-common-urologic-concerns-protecting-your-health/",
+    "slug": "understanding-common-urologic-concerns-protecting-your-health",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/exploring-common-urinary-problems-in-older-adults/",
+    "slug": "exploring-common-urinary-problems-in-older-adults",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/which-five-natural-drinks-can-remove-kidney-stones-easily/",
+    "slug": "which-five-natural-drinks-can-remove-kidney-stones-easily",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/comprehensive-note-on-the-importance-of-kidneys-for-the-human-body/",
+    "slug": "comprehensive-note-on-the-importance-of-kidneys-for-the-human-body",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/why-and-what-causes-stones-and-how-to-avoid-them/",
+    "slug": "why-and-what-causes-stones-and-how-to-avoid-them",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/understanding-kidney-stone-surgery-expectations/",
+    "slug": "understanding-kidney-stone-surgery-expectations",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/symptoms-of-kidney-stones-increasing-in-today-youth-save/",
+    "slug": "symptoms-of-kidney-stones-increasing-in-today-youth-save",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/kidney-stones-causes-symptoms-treatment-and-time-to-see-a-doctor/",
+    "slug": "kidney-stones-causes-symptoms-treatment-and-time-to-see-a-doctor",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-the-causes-of-kidney-stones-2/",
+    "slug": "what-are-the-causes-of-kidney-stones-2",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/most-common-kidney-problems/",
+    "slug": "most-common-kidney-problems",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/things-you-should-know-about-kidney-stones/",
+    "slug": "things-you-should-know-about-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/a-comprehensive-and-brief-note-on-chronic-kidney-disease/",
+    "slug": "a-comprehensive-and-brief-note-on-chronic-kidney-disease",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/procedure-of-the-gallbladder-surgery-and-precautionary-measures-after-surgery/",
+    "slug": "procedure-of-the-gallbladder-surgery-and-precautionary-measures-after-surgery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/procedure-of-the-gallbladder-surgery-and-the-possible-risks/",
+    "slug": "procedure-of-the-gallbladder-surgery-and-the-possible-risks",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-is-a-kidney-cyst/",
+    "slug": "what-is-a-kidney-cyst",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-the-causes-of-kidney-stones/",
+    "slug": "what-are-the-causes-of-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/10-symptoms-of-kidney-failure/",
+    "slug": "10-symptoms-of-kidney-failure",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/due-to-which-reasons-the-risk-of-gallbladder-stone-increases-know-how-to-prevent-it/",
+    "slug": "due-to-which-reasons-the-risk-of-gallbladder-stone-increases-know-how-to-prevent-it",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-can-the-problem-of-high-bp-and-sugar-affect-your-kidneys/",
+    "slug": "how-can-the-problem-of-high-bp-and-sugar-affect-your-kidneys",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/know-how-drinking-less-water-in-winter-can-cause-kidney-problems/",
+    "slug": "know-how-drinking-less-water-in-winter-can-cause-kidney-problems",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-to-identify-kidney-stones-are-forming-and-also-know-the-ways-to-prevent-it/",
+    "slug": "how-to-identify-kidney-stones-are-forming-and-also-know-the-ways-to-prevent-it",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/know-how-dangerous-eating-tomatoes-in-case-of-stones-and-diarrhea/",
+    "slug": "know-how-dangerous-eating-tomatoes-in-case-of-stones-and-diarrhea",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-black-tea-dangerous-for-your-kidneys/",
+    "slug": "how-black-tea-dangerous-for-your-kidneys",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-kind-food-items-increases-risk-kidney-stones/",
+    "slug": "what-kind-food-items-increases-risk-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/know-why-kidney-stones-start-forming-most-people-are-unaware-of-these-facts/",
+    "slug": "know-why-kidney-stones-start-forming-most-people-are-unaware-of-these-facts",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/the-comprehensive-guidance-to-understand-each-and-everything-about-kidney-stones/",
+    "slug": "the-comprehensive-guidance-to-understand-each-and-everything-about-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/the-basic-explain-to-understand-erectile-dysfunction/",
+    "slug": "the-basic-explain-to-understand-erectile-dysfunction",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/get-treatment-for-severe-kidney-stones-with-insurance-scheme/",
+    "slug": "get-treatment-for-severe-kidney-stones-with-insurance-scheme",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/understanding-bph-signs-treatment/",
+    "slug": "understanding-bph-signs-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/men-prostate-enlargement-symptoms/",
+    "slug": "men-prostate-enlargement-symptoms",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/back-pain-or-kidney-pain-signs/",
+    "slug": "back-pain-or-kidney-pain-signs",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-are-gallbladder-diseases-ho-dietary-advice-help-to-reduce-gallbladder-diseases/",
+    "slug": "what-are-gallbladder-diseases-ho-dietary-advice-help-to-reduce-gallbladder-diseases",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/kidney-stone-symptoms-causes-treatment/",
+    "slug": "kidney-stone-symptoms-causes-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/is-hematuria-or-blood-in-the-urine-a-serious-health-issue/",
+    "slug": "is-hematuria-or-blood-in-the-urine-a-serious-health-issue",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/gallbladder-pain-symptoms-causes-treatment/",
+    "slug": "gallbladder-pain-symptoms-causes-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/everything-you-need-to-know-about-uterine-incontinence-enuresis/",
+    "slug": "everything-you-need-to-know-about-uterine-incontinence-enuresis",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/transgender-and-gender-neutral-urologic-care/",
+    "slug": "transgender-and-gender-neutral-urologic-care",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/signs-that-are-telling-you-to-visit-a-urologist-for-enlarged-prostate-and-its-cure/",
+    "slug": "signs-that-are-telling-you-to-visit-a-urologist-for-enlarged-prostate-and-its-cure",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/tips-to-maintain-a-good-and-functioning-gallbladder-for-your-future/",
+    "slug": "tips-to-maintain-a-good-and-functioning-gallbladder-for-your-future",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/why-is-it-a-high-time-to-meet-a-urologist/",
+    "slug": "why-is-it-a-high-time-to-meet-a-urologist",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/tomatoes-kidney-stones-explained/",
+    "slug": "tomatoes-kidney-stones-explained",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/home-remedies-kidney-stone-pain-relief/",
+    "slug": "home-remedies-kidney-stone-pain-relief",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-causes-the-risk-of-stone-disease-to-return/",
+    "slug": "what-causes-the-risk-of-stone-disease-to-return",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/kidney-stone-relief-suggestions/",
+    "slug": "kidney-stone-relief-suggestions",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/diet-kidney-stones-foods-to-eat-avoid/",
+    "slug": "diet-kidney-stones-foods-to-eat-avoid",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/reduce-risk-kidney-stones-diet-changes/",
+    "slug": "reduce-risk-kidney-stones-diet-changes",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/remedies-dissolve-kidney-stones-naturally/",
+    "slug": "remedies-dissolve-kidney-stones-naturally",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/kidney-stones-will-be-eliminated-with-the-help-of-home-remedies/",
+    "slug": "kidney-stones-will-be-eliminated-with-the-help-of-home-remedies",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/natural-remedies-eliminate-kidney-stones/",
+    "slug": "natural-remedies-eliminate-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/complete-cost-for-kidney-stone-removal-surgery/",
+    "slug": "complete-cost-for-kidney-stone-removal-surgery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/erectile-dysfunction-awareness-in-men-and-its-treatment/",
+    "slug": "erectile-dysfunction-awareness-in-men-and-its-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/all-you-need-to-know-about-frequent-urination-and-its-treatment/",
+    "slug": "all-you-need-to-know-about-frequent-urination-and-its-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/causes-kidney-stones-its-symptoms/",
+    "slug": "causes-kidney-stones-its-symptoms",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-is-gallstones-or-cholelithiasis-in-children/",
+    "slug": "what-is-gallstones-or-cholelithiasis-in-children",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/home-remedies-kidney-stone-pain/",
+    "slug": "home-remedies-kidney-stone-pain",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/difference-kidney-stones-gallstones/",
+    "slug": "difference-kidney-stones-gallstones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/ureteroscopy-purpose-benefits-medical-assistance/",
+    "slug": "ureteroscopy-purpose-benefits-medical-assistance",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/treatment-kidney-stones-without-surgery-expert-advice/",
+    "slug": "treatment-kidney-stones-without-surgery-expert-advice",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/prostate-enlargement-in-men-causes-symptoms-treatment/",
+    "slug": "prostate-enlargement-in-men-causes-symptoms-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-is-it-possible-to-get-kidney-stone-treated-without-surgery/",
+    "slug": "how-is-it-possible-to-get-kidney-stone-treated-without-surgery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/role-of-urologists-in-taking-charge-of-urinary-and-reproductive-health/",
+    "slug": "role-of-urologists-in-taking-charge-of-urinary-and-reproductive-health",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/get-rid-of-kidney-stones-without-surgery/",
+    "slug": "get-rid-of-kidney-stones-without-surgery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/get-relief-from-kidney-stones/",
+    "slug": "get-relief-from-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/get-rid-of-gallstones-with-the-help-of-natural-remedies/",
+    "slug": "get-rid-of-gallstones-with-the-help-of-natural-remedies",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/symptoms-causes-and-treatment-of-blood-in-urine/",
+    "slug": "symptoms-causes-and-treatment-of-blood-in-urine",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/painful-urination-dysuria-causes-treatment-diagnosis/",
+    "slug": "painful-urination-dysuria-causes-treatment-diagnosis",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/rirs-surgery-step-by-step-procedure-benefits-recovery/",
+    "slug": "rirs-surgery-step-by-step-procedure-benefits-recovery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/kidney-stone-types-symptoms-causes-and-treatment/",
+    "slug": "kidney-stone-types-symptoms-causes-and-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/prostate-cancer-symptoms-treatment-tips-prevention/",
+    "slug": "prostate-cancer-symptoms-treatment-tips-prevention",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/urology-problems-causes-symptoms-know-from-urologist-punjab/",
+    "slug": "urology-problems-causes-symptoms-know-from-urologist-punjab",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/everything-you-need-to-know-about-laparoscopic-urologic-surgery/",
+    "slug": "everything-you-need-to-know-about-laparoscopic-urologic-surgery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/kidney-stone-causes-prevention-diagnosis-treatment/",
+    "slug": "kidney-stone-causes-prevention-diagnosis-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/health-conditions-your-urologist-can-treat/",
+    "slug": "health-conditions-your-urologist-can-treat",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/everything-you-should-know-about-gallstones/",
+    "slug": "everything-you-should-know-about-gallstones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/ways-to-keep-kidney-healthy/",
+    "slug": "ways-to-keep-kidney-healthy",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/gallstones-treatment-options-surgical-and-non-surgical/",
+    "slug": "gallstones-treatment-options-surgical-and-non-surgical",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/gall-bladder-stones-what-foods-to-avoid-and-which-to-embrace/",
+    "slug": "gall-bladder-stones-what-foods-to-avoid-and-which-to-embrace",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/which-test-and-procedure-are-useful-in-order-to-diagnose-gallstone/",
+    "slug": "which-test-and-procedure-are-useful-in-order-to-diagnose-gallstone",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/information-about-gallbladder-stone-removal-without-getting-an-operation/",
+    "slug": "information-about-gallbladder-stone-removal-without-getting-an-operation",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/gallstones-blocking-the-bile-what-is-the-gallstone-treatment/",
+    "slug": "gallstones-blocking-the-bile-what-is-the-gallstone-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/whats-it-like-to-undergo-gallbladder-surgery-what-is-the-recovery-timeline/",
+    "slug": "whats-it-like-to-undergo-gallbladder-surgery-what-is-the-recovery-timeline",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/everything-you-need-to-know-about-the-gallstone-treatment-plan/",
+    "slug": "everything-you-need-to-know-about-the-gallstone-treatment-plan",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/urological-health-deserves-the-utmost-attention-and-the-right-care/",
+    "slug": "urological-health-deserves-the-utmost-attention-and-the-right-care",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-is-the-common-difference-between-rirs-and-pcnl-surgery/",
+    "slug": "what-is-the-common-difference-between-rirs-and-pcnl-surgery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/signs-of-kidney-failure-and-how-to-prevent/",
+    "slug": "signs-of-kidney-failure-and-how-to-prevent",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-is-the-need-for-percutaneous-nephrolithotomy-how-is-it-done/",
+    "slug": "what-is-the-need-for-percutaneous-nephrolithotomy-how-is-it-done",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/ureteroscopy-transforming-and-improving-the-treatment-of-ureter-stone/",
+    "slug": "ureteroscopy-transforming-and-improving-the-treatment-of-ureter-stone",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/gallbladder-surgery-how-to-prepare-before-during-and-after-surgery/",
+    "slug": "gallbladder-surgery-how-to-prepare-before-during-and-after-surgery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/treatment-plan-for-ed/",
+    "slug": "treatment-plan-for-ed",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/is-rirs-surgery-an-ideal-option-to-eliminate-your-kidney-stones/",
+    "slug": "is-rirs-surgery-an-ideal-option-to-eliminate-your-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/get-productive-in-my-life-after-kidney-failure/",
+    "slug": "get-productive-in-my-life-after-kidney-failure",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/major-reasons-for-prostate-cancer/",
+    "slug": "major-reasons-for-prostate-cancer",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/what-to-expect-before-during-and-after-the-surgery-of-ureteroscopy/",
+    "slug": "what-to-expect-before-during-and-after-the-surgery-of-ureteroscopy",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/turp-surgery-to-perform-enlarged-prostate-correction-surgery/",
+    "slug": "turp-surgery-to-perform-enlarged-prostate-correction-surgery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/causes-of-kidney-stones-and-how-they-are-treated/",
+    "slug": "causes-of-kidney-stones-and-how-they-are-treated",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/frequently-asked-questions-about-turp-surgery/",
+    "slug": "frequently-asked-questions-about-turp-surgery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/kidney-stone-to-ease-out-your-treatment-journey/",
+    "slug": "kidney-stone-to-ease-out-your-treatment-journey",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/incontinence-after-prostate-surgery/",
+    "slug": "incontinence-after-prostate-surgery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/heart-and-kidney-disease-related-to-each-other/",
+    "slug": "heart-and-kidney-disease-related-to-each-other",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/gallbladder-stone-removed-surgery/",
+    "slug": "gallbladder-stone-removed-surgery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/doctor-guide-gallbladder-stone-removal/",
+    "slug": "doctor-guide-gallbladder-stone-removal",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/evolving-medical-science-makes-kidney-stone-disease-treatment-better/",
+    "slug": "evolving-medical-science-makes-kidney-stone-disease-treatment-better",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/percutaneous-nephrolithotomy-procedure/",
+    "slug": "percutaneous-nephrolithotomy-procedure",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-is-appendectomy-surgery-performed/",
+    "slug": "how-is-appendectomy-surgery-performed",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/innovations-in-kidney-stone-treatment/",
+    "slug": "innovations-in-kidney-stone-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-is-laparoscopy-surgery-beneficial-over-open-surgery/",
+    "slug": "how-is-laparoscopy-surgery-beneficial-over-open-surgery",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/laser-prostatectomy-procedure-treatment-for-benign-prostate-hypertrophy/",
+    "slug": "laser-prostatectomy-procedure-treatment-for-benign-prostate-hypertrophy",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/stages-of-bladder-tumor-diagnose-and-test/",
+    "slug": "stages-of-bladder-tumor-diagnose-and-test",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/rirs-retrograde-intrarenal-surgery-for-renal-or-kidney-stones/",
+    "slug": "rirs-retrograde-intrarenal-surgery-for-renal-or-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/kidney-stones-causes-symptoms-management-and-its-treatment/",
+    "slug": "kidney-stones-causes-symptoms-management-and-its-treatment",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/how-to-keep-the-prostate-healthy/",
+    "slug": "how-to-keep-the-prostate-healthy",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/the-first-consultation-with-the-urologist/",
+    "slug": "the-first-consultation-with-the-urologist",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/3-minimally-invasive-procedures-for-kidney-stones/",
+    "slug": "3-minimally-invasive-procedures-for-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  {
+    "url": "https://khoslastonekidney.com/advanced-laser-kidney-stone-surgery-rirs-guide/",
+    "slug": "advanced-laser-kidney-stone-surgery-rirs-guide",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  }
+]

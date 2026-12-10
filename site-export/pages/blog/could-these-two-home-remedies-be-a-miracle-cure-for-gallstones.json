@@ -1,0 +1,543 @@
+{
+  "url": "https://khoslastonekidney.com/could-these-two-home-remedies-be-a-miracle-cure-for-gallstones/",
+  "final_url": "https://khoslastonekidney.com/could-these-two-home-remedies-be-a-miracle-cure-for-gallstones/",
+  "slug": "could-these-two-home-remedies-be-a-miracle-cure-for-gallstones",
+  "category": "blog",
+  "status_code": 200,
+  "sitemap": {
+    "url": "https://khoslastonekidney.com/could-these-two-home-remedies-be-a-miracle-cure-for-gallstones/",
+    "slug": "could-these-two-home-remedies-be-a-miracle-cure-for-gallstones",
+    "category": "blog",
+    "lastmod": "2026-12-09",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  "seo": {
+    "title": "पित्त की पथरी के घरेलू इलाज: क्या ये 2 चीजें मदद कर सकती हैं? | Khosla Stone Kidney & Surgical Centre",
+    "description": "जानिए पित्त की पथरी के लिए दो असरदार घरेलू उपाय क्या हैं और डॉक्टर की सलाह अनुसार इन्हें कैसे इस्तेमाल किया जा सकता है।",
+    "keywords": "",
+    "canonical": "https://khoslastonekidney.com/could-these-two-home-remedies-be-a-miracle-cure-for-gallstones/",
+    "robots": "",
+    "og": {
+      "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+      "og:type": "website",
+      "og:title": "पित्त की पथरी के घरेलू इलाज: क्या ये 2 चीजें मदद कर सकती हैं? | Khosla Stone Kidney & Surgical Centre",
+      "og:description": "जानिए पित्त की पथरी के लिए दो असरदार घरेलू उपाय क्या हैं और डॉक्टर की सलाह अनुसार इन्हें कैसे इस्तेमाल किया जा सकता है।",
+      "og:url": "https://khoslastonekidney.com/could-these-two-home-remedies-be-a-miracle-cure-for-gallstones/",
+      "og:image": "https://khoslastonekidney.com/assets/images/blog/could-these-two-home-remedies-be-a-miracle-cure-for-gallstones.jpg",
+      "og:image:secure_url": "https://khoslastonekidney.com/assets/images/blog/could-these-two-home-remedies-be-a-miracle-cure-for-gallstones.jpg",
+      "og:image:type": "image/png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "पित्त की पथरी के घरेलू इलाज: क्या ये 2 चीजें मदद कर सकती हैं? | Khosla Stone Kidney & Surgical Centre"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "पित्त की पथरी के घरेलू इलाज: क्या ये 2 चीजें मदद कर सकती हैं? | Khosla Stone Kidney & Surgical Centre",
+      "twitter:description": "जानिए पित्त की पथरी के लिए दो असरदार घरेलू उपाय क्या हैं और डॉक्टर की सलाह अनुसार इन्हें कैसे इस्तेमाल किया जा सकता है।",
+      "twitter:image": "https://khoslastonekidney.com/assets/images/blog/could-these-two-home-remedies-be-a-miracle-cure-for-gallstones.jpg"
+    },
+    "other_meta": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "google-site-verification": "x1qHkGPcsywQ2Thds_I0-t8Kj9jSD2IvpKD61qPeKMA"
+    },
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
+        "@id": "https://khoslastonekidney.com/#hospital",
+        "name": "Khosla Stone Kidney & Surgical Centre",
+        "alternateName": "Khosla Hospital",
+        "url": "https://khoslastonekidney.com/",
+        "logo": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "description": "Find the best Kidney Hospital in Ludhiana, Punjab where the most trusted and Award winning Khosla Stone Kidney & Surgical Centre provides urology, nephrology, and kidney treatments at an affordable cost.",
+        "telephone": "+91-98158-25257",
+        "emergencyTelephone": "+91-98780-27290",
+        "priceRange": "₹10,000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141002",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59",
+            "description": "24/7 Emergency Service"
+          }
+        ],
+        "medicalSpecialty": [
+          "Urology",
+          "Nephrology",
+          "Surgical",
+          "LaparoscopicSurgery"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+          "https://twitter.com/khosla_stone",
+          "https://www.instagram.com/khoslastonekidney",
+          "https://in.pinterest.com/khoslastone/",
+          "https://www.youtube.com/@khoslastonekidney"
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Product",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "150"
+        },
+        "description": "Find the best urologist in Ludhiana, Punjab, where the most trusted and Award winning Urology Kidney Hospital in Ludhiana, Khosla Stone Kidney & Surgical Centre, provides urology, nephrology, and gallstones stones, kidney stones, and treatments at an affordable cost.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Khosla Stone Kidney & Surgical Centre"
+        },
+        "name": "Urologist Treatments",
+        "sku": "1",
+        "mpn": "1",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2000",
+          "highPrice": "200000",
+          "offerCount": "2"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jaspal Singh"
+            },
+            "datePublished": "2023-06-03",
+            "description": "Best doctor for urology. Dr Rajesh Khosla Urologist in Ludhiana is well qualified and very hard working. He has a very vast knowledge about his profession. This hospital has a very kind and generous staff. I would recommend this hospital for all your urology and general surgeries.",
+            "name": "Jaspal Singh",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "1",
+              "worstRating": "1"
+            }
+          },
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jas Pavan"
+            },
+            "datePublished": "2023-06-01",
+            "description": "Wonderful experience with khosla hospital. Dr.Rajesh khosla Urologist in Ludhiana is a wonderful surgeon, and the staff was always helpful and kind. They ensured I had a smooth prep, surgery, and follow-up. I am so glad I chose khosla hospital and would highly recommend to anyone.",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "4",
+              "worstRating": "1"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org/",
+        "@type": "Physician",
+        "name": "Dr. Rajesh Khosla",
+        "url": "https://khoslastonekidney.com/advanced-urology/",
+        "currenciesAccepted": "INR",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+        "photo": [
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+          },
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour8.jpg"
+          }
+        ],
+        "openingHours": [
+          "open 24 hours"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressRegion": "ludhiana"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "priceRange": 500,
+        "telephone": "+91-98158-25257",
+        "branchOf": {
+          "@type": "MedicalClinic",
+          "name": "Khosla Stone Kidney & Surgical Centre",
+          "url": "https://khoslastonekidney.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+            "addressRegion": "ludhiana"
+          },
+          "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+        },
+        "medicalSpecialty": "Urologist",
+        "availableService": {
+          "@type": "MedicalTherapy",
+          "name": "Urologist"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "name": "क्या यह 2 घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं? जानें डॉक्टर से",
+        "description": "जानिए पित्त की पथरी के लिए दो असरदार घरेलू उपाय क्या हैं और डॉक्टर की सलाह अनुसार इन्हें कैसे इस्तेमाल किया जा सकता है।",
+        "url": "https://khoslastonekidney.com/could-these-two-home-remedies-be-a-miracle-cure-for-gallstones/",
+        "author": {
+          "@type": "Physician",
+          "name": "Dr. Rajesh Khosla",
+          "medicalSpecialty": "Urology",
+          "worksFor": {
+            "@type": "Hospital",
+            "name": "Khosla Stone Kidney & Surgical Centre",
+            "telephone": "+91-98780-27290",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+              "addressLocality": "Ludhiana",
+              "addressRegion": "Punjab",
+              "postalCode": "141002",
+              "addressCountry": "IN"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": "क्या यह 2 घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं? जानें डॉक्टर से",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "क्या यह 2 घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं? जानें डॉक्टर से",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "Medically Reviewed by Dr. Rajesh Khosla",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Need Surgical Advice?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Clinical Super-Specialties",
+        "id": null
+      }
+    ],
+    "breadcrumbs": [
+      "Home",
+      "Clinical Blogs",
+      "क्या यह 2 घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं? जानें डॉक्टर से"
+    ],
+    "word_count": 1017,
+    "text": "Home\n»\nClinical Blogs\n»\nक्या यह 2 घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं? जानें डॉक्टर से\nUrology Insights\nMedically Verified Publication\nक्या यह 2 घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं? जानें डॉक्टर से\nBy\nDr. Rajesh Khosla\n(Senior Urologist)\nMay 19, 2026\n5 min read\n6 views\nआज के समय ज्यादातर लोग काम में व्यस्त होने की वजह से अपने खानपान पर बिलकुल भी ध्यान नहीं दे पाते हैं और कई तरह की समस्याओं का शिकार हो जाते हैं, जिसमें पित्ताशय की पथरी होना शामिल है। आपकी जानकारी के लिए आपको बता दें, कि पित्ताशय, जिस को पित्त की थैली या फिर गॉलब्लैडर भी कहा जाता है, दरअसल यह शरीर का एक छोटा सा अंग होता है, जो आम तौर पर, लिवर के पीछे स्थित होता है। दरअसल, हमारे शरीर में पित्ताशय का मुख्य काम विशेष तौर पर पित्त या फिर पाचन तरल को इकट्ठा करना होता है और फिर इस को बाद में, पित्त की नली के माध्यम से छोटी आंत तक पहुँचाना होता है।\nआम तौर पर, पाचन तरल जिसे डाइजेस्टिव फ्लूइड के नाम से भी जाना जाता है, जिसका निर्माण लिवर में होता है और आकार में एक नाशपाती की तरह दिखाई देता है। कई बार गलत खान -पान और जीवन शैली में गलत आदतों को अपनाने के कारण ज्यादातर लोगों को पित्ताशय में पथरी जैसी गंभीर समस्या का सामना करना पड़ सकता है। हालांकि, पित्ताशय में पथरी होना एक आम समस्या है, पर काफी ज्यादा दर्दनाक साबित होती है। आज के समय में ज्यादातर लोग ऐसे हैं, जिनको यह पता ही नहीं है, कि पित्ताशय में पथरी का निर्माण कैसे होता है? दरअसल, आपकी जानकारी के लिए आपको बता दें, कि जब बाइल या फिर पित्त की बनावट में केमिकल असंतुलन हो जाता है, तो पित्ताशय में पथरी का निर्माण हो सकता है। इसके अलावा, पित्ताशय में कोलेस्ट्रॉल की मात्रा काफी ज्यादा जमा होने की वजह से भी पित्ताशय में पथरी का निर्माण हो सकता है।\nआपको बता दें, कि पित्ताशय की पथरी का आकार न केवल एक मटर के दाने की तरह होता है, बल्कि यह कई बार एक गोल्फ बॉल की तरह भी दिखाई दे सकता है। दरअसल, शरीर में पथरी की समस्या होना एक आम बात होती है, पर इसमें एक पीड़ित व्यक्ति को असहनीय दर्द का सामना करना पड़ सकता है, जिसकी वजह से उसके सभी काम प्रभावित होते हैं। आम तौर पर, पथरी का निर्माण किडनी और गाल ब्लैडर दोनों में ही हो सकता है, पर पित्ताशय की पथरी गुर्दे की पथरी के मुकाबले किसी व्यक्ति के लिए काफी ज्यादा दर्दनाक साबित हो सकती है। दरअसल, पित्ताशय की पथरी से छुटकारा पाने के लिए आप कुछ घरेलू चीजों का भी इस्तेमाल कर सकते हैं, जिस में सेब का सिरका, नींबू पानी और इसके साथ ही कैस्टर ऑयल शामिल हो सकता है, दरअसल, यह घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं। आइये इस लेख के माध्यम से इसके बारे में इस के डॉक्टर से और विस्तार से जानकारी प्राप्त करते हैं।\nसेब का सिरका\nदरअसल, सेब का सिरका शरीर को बहुत सारे फायदे प्रदान कर सकता है, जैसे कि यह पित्ताशय में मौजूद पथरी को गलाकर शरीर से बाहर निकालने में काफी ज्यादा सहायता प्रदान करता है। इससे शरीर में मौजूद पित्ताशय और लिवर अपना काम अच्छे तरीके से कर पाते हैं। इसका इस्तेमाल करने के लिए सबसे पहले आप एक गिलास गुनगुने पानी में एक चम्मच सेब का सिरका मिलाएं और इसके बाद इसमें एक चम्मच नींबू का रस मिलकर इसको अच्छे से घुमाएँ और इसे पी लें। दरअसल, नियमित रूप से इसका सेवन करने से पथरी की वजह से लिवर के आसपास होने वाला दर्द काफी कम हो जाएगा और धीरे-धीरे पथरी गलकर शरीर से बाहर निकल जाएगी।\nकैस्टर ऑयल\nआम तौर पर, कैस्टर ऑयल जिसे अरंडी का तेल भी कहा जाता है। दरअसल, इसमें कई तरह के औषधीय पाए जाते हैं, जो पित्ताशय की पथरी को गलाने और उसको बाहर निकालने में काफी ज्यादा सहायता प्रदान करते हैं। इसका इस्तेमाल करने के लिए आप आधा कप अरंडी का तेल गर्म करें। इसके बाद एक कपड़े में इस तेल को लगाएं और अच्छे तरीके से निचोड़ लें। पेट के लिवर वाले हिस्से पर इस कपड़े को रखें और कपड़े को किसी दूसरे कपड़े या फिर प्लास्टिक शीट से अच्छी तरीके से ढक दें। इसके बाद, हॉट वाटर बैग से पेट की अच्छे तरीके से सिकाई करें।\nनिष्कर्ष:\nअसल में, रोज़मर्रा की ज़िंदगी में अपनाई जाने वाली गलत आदतों की वजह से लोग पित्ताशय की पथरी का शिकार हो जाते हैं। यह समस्या आम होने के साथ -साथ काफी ज्यादा दर्दनाक भी होती है। अगर वक्त रहते इस समस्या का समाधान न किया जाये, तो यह सेहत के लिए बहुत ही ज्यादा खतरनाक साबित हो सकती है। इस समस्या का समाधान करने के लिए आप कुछ घरेलू चीजों का इस्तेमाल कर सकते हैं, जैसे कि सेब का सिरका, नींबू पानी और कैस्टर ऑयल आदि। यह इस समस्या का रामभाण इलाज हो सकते हैं। अगर इन घरेलू चीजों का इस्तेमाल करने के बावजूद भी आपकी समस्या कम नहीं हो रही है, तो आपको तुरंत अपने डॉक्टर से संपर्क करना चाहिए। अगर आप भी इसके बारे में ज्यादा जानकारी प्राप्त करना चाहते हैं, या फिर अगर आपको भी पित्त में पथरी जैसी किसी गंभीर समस्या का सामना करना पड़ रहा है और आप इसका तुरंत समाधान चाहते हैं, तो आप आज ही खोसला स्टोन किडनी एंड सर्जिकल सेंटर में जाकर अपनी अपॉइंटमेंट को बुक करवा सकते हैं और इसके विशेषज्ञों से इसके इलाज के बारे में जानकारी प्राप्त कर सकते हैं।\nMedically Reviewed by Dr. Rajesh Khosla\nSenior Urologist & Laser Surgeon with over 20+ years of clinical excellence in RIRS, HoLEP, Mini-PCNL, and Laparoscopic Surgeries at Khosla Stone Kidney & Surgical Centre, Ludhiana.\nNeed Surgical Advice?\nConsult Senior Urologist Dr. Rajesh Khosla for precision laser kidney stone & prostate treatments.\nBook Direct Consultation →\nClinical Super-Specialties\nRIRS Laser Stone Surgery\nMini-PCNL Keyhole Surgery\nHoLEP Laser Prostate Surgery\nLaparoscopic Cholecystectomy\nHernia & Laparoscopic Surgery\nCashless Insurance Empanelments\nSurgical Helpline 24/7\n+91-98780-27290\n24/7 direct access for acute renal colic, painful urinary retention, and emergency laser admissions.",
+    "main_html": "<div id=\"mainContent\"></div>\n<style>\n/* ==========================================================================\n   BLOG DETAIL PAGE — PREMIUM HERO TITLE SECTION & EXPANDED CONTENT\n   ========================================================================== */\n\n/* 1. HERO TITLE BANNER */\n.blog-hero-banner {\n    width: 100%;\n    background: #081d28 linear-gradient(135deg, #081d28 0%, #0d3b4f 50%, #082836 100%);\n    color: #ffffff;\n    padding: 50px 0 65px;\n    position: relative;\n    overflow: hidden;\n    border-bottom: 1px solid rgba(255, 255, 255, 0.08);\n}\n\n.blog-hero-overlay-glow {\n    position: absolute;\n    top: -40%;\n    right: -10%;\n    width: 600px;\n    height: 600px;\n    background: radial-gradient(circle, rgba(20, 184, 166, 0.15) 0%, rgba(15, 118, 110, 0) 70%);\n    pointer-events: none;\n    z-index: 1;\n}\n\n.blog-hero-container {\n    max-width: 1420px;\n    margin: 0 auto;\n    padding: 0 24px;\n    position: relative;\n    z-index: 2;\n}\n\n/* Breadcrumb Navigation */\n.blog-breadcrumb-nav {\n    margin-bottom: 22px;\n}\n\n.blog-breadcrumb-list {\n    display: flex;\n    align-items: center;\n    gap: 8px;\n    list-style: none;\n    padding: 0;\n    margin: 0;\n    font-size: 13.5px;\n    color: #94a3b8;\n    flex-wrap: wrap;\n}\n\n.blog-breadcrumb-list a {\n    color: #2dd4bf;\n    text-decoration: none;\n    transition: color 0.2s ease;\n}\n\n.blog-breadcrumb-list a:hover {\n    color: #ffffff;\n    text-decoration: underline;\n}\n\n.blog-breadcrumb-separator {\n    color: #64748b;\n    font-size: 12px;\n}\n\n.blog-breadcrumb-current {\n    color: #e2e8f0;\n    font-weight: 500;\n    max-width: 500px;\n    white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis;\n}\n\n/* Badge Row */\n.blog-hero-badge-row {\n    display: flex;\n    align-items: center;\n    gap: 12px;\n    margin-bottom: 18px;\n    flex-wrap: wrap;\n}\n\n.blog-hero-cat-tag {\n    display: inline-flex;\n    align-items: center;\n    gap: 6px;\n    background: rgba(20, 184, 166, 0.2);\n    border: 1px solid rgba(45, 212, 191, 0.4);\n    color: #2dd4bf;\n    font-size: 12.5px;\n    font-weight: 700;\n    text-transform: uppercase;\n    letter-spacing: 0.06em;\n    padding: 5px 14px;\n    border-radius: 30px;\n}\n\n.blog-hero-verified-tag {\n    display: inline-flex;\n    align-items: center;\n    gap: 6px;\n    background: rgba(255, 255, 255, 0.08);\n    border: 1px solid rgba(255, 255, 255, 0.18);\n    color: #e2e8f0;\n    font-size: 12.5px;\n    font-weight: 600;\n    padding: 5px 14px;\n    border-radius: 30px;\n}\n\n/* Hero H1 Title */\n.blog-hero-main-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 38px;\n    font-weight: 700;\n    color: #ffffff;\n    line-height: 1.35;\n    margin: 0 0 24px;\n    max-width: 1100px;\n    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);\n}\n\n/* Author & Meta Bar in Hero */\n.blog-hero-meta-bar {\n    display: flex;\n    align-items: center;\n    gap: 24px;\n    font-size: 14.5px;\n    color: #cbd5e1;\n    flex-wrap: wrap;\n    padding-top: 8px;\n}\n\n.blog-hero-author-group {\n    display: flex;\n    align-items: center;\n    gap: 10px;\n}\n\n.blog-hero-author-avatar {\n    width: 38px;\n    height: 38px;\n    border-radius: 50%;\n    object-fit: cover;\n    border: 2px solid #2dd4bf;\n    flex-shrink: 0;\n}\n\n.blog-hero-meta-item {\n    display: inline-flex;\n    align-items: center;\n    gap: 7px;\n}\n\n/* ==========================================================================\n   2. MAIN CONTENT AREA (EXPANDED WIDE LAYOUT — MINIMAL EMPTY MARGINS)\n   ========================================================================== */\n.post-main-container {\n    background-color: #f8fafc;\n    padding: 45px 0 90px;\n    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n    color: #334155;\n    line-height: 1.85;\n}\n\n.post-wrap {\n    max-width: 1420px;\n    margin: 0 auto;\n    padding: 0 24px;\n    width: 100%;\n}\n\n.post-layout-grid {\n    display: grid;\n    grid-template-columns: 1fr 380px;\n    gap: 42px;\n    align-items: start;\n}\n\n/* Article Card */\n.post-article-card {\n    background: #ffffff;\n    border-radius: 18px;\n    border: 1px solid #e2e8f0;\n    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);\n    padding: 48px 55px;\n}\n\n.post-featured-media {\n    margin-bottom: 35px;\n    border-radius: 14px;\n    overflow: hidden;\n    background: #f1f5f9;\n    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);\n}\n\n.post-featured-img {\n    width: 100%;\n    height: auto;\n    max-height: 520px;\n    object-fit: cover;\n    display: block;\n}\n\n/* Content Typography */\n.post-content-body {\n    font-size: 17px;\n    color: #334155;\n}\n\n.post-content-body p {\n    margin-bottom: 22px;\n}\n\n.post-content-body .lead-text {\n    font-size: 18.5px;\n    color: #1e293b;\n    line-height: 1.8;\n    font-weight: 450;\n}\n\n.post-content-body h2 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 27px;\n    color: #0a2540;\n    margin: 40px 0 18px;\n    padding-bottom: 10px;\n    border-bottom: 2px solid #e0f2fe;\n}\n\n.post-content-body h3 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 21px;\n    color: #0f766e;\n    margin: 28px 0 14px;\n}\n\n.post-content-body ul, .post-content-body ol {\n    margin-bottom: 26px;\n    padding-left: 28px;\n}\n\n.post-content-body li {\n    margin-bottom: 10px;\n}\n\n.post-content-body img {\n    max-width: 100%;\n    height: auto;\n    border-radius: 12px;\n    margin: 25px 0;\n    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);\n}\n\n.clinical-highlight-box {\n    background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);\n    border-left: 4px solid #14b8a6;\n    border-radius: 10px;\n    padding: 26px 30px;\n    margin: 32px 0;\n}\n\n.clinical-highlight-box h3 {\n    margin-top: 0;\n    color: #0f766e;\n}\n\n/* ==========================================================================\n   2.1 FREQUENTLY ASKED QUESTIONS (FAQS) ACCORDION\n   ========================================================================== */\n.post-faqs-wrapper {\n    margin-top: 48px;\n    padding-top: 36px;\n    border-top: 2px dashed #e2e8f0;\n}\n\n.post-faqs-header {\n    display: flex;\n    align-items: center;\n    gap: 14px;\n    margin-bottom: 22px;\n}\n\n.faq-header-icon {\n    width: 44px;\n    height: 44px;\n    border-radius: 50%;\n    background: #e0f2fe;\n    color: #0284c7;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    font-size: 20px;\n    flex-shrink: 0;\n}\n\n.faq-header-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 24px;\n    color: #0a2540;\n    margin: 0;\n}\n\n.faq-header-subtitle {\n    font-size: 13.5px;\n    color: #64748b;\n    margin: 2px 0 0;\n}\n\n.faq-accordion-group {\n    display: flex;\n    flex-direction: column;\n    gap: 14px;\n}\n\n.faq-accordion-item {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 12px;\n    overflow: hidden;\n    transition: all 0.25s ease;\n    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);\n}\n\n.faq-accordion-item:hover {\n    border-color: #cbd5e1;\n}\n\n.faq-accordion-item[open] {\n    border-color: #14b8a6;\n    box-shadow: 0 4px 16px rgba(20, 184, 166, 0.08);\n}\n\n.faq-accordion-summary {\n    list-style: none;\n    padding: 16px 20px;\n    cursor: pointer;\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    gap: 14px;\n    font-weight: 700;\n    color: #0a2540;\n    font-size: 16.5px;\n    user-select: none;\n}\n\n.faq-accordion-summary::-webkit-details-marker {\n    display: none;\n}\n\n.faq-accordion-summary i {\n    color: #0f766e;\n    font-size: 14px;\n    transition: transform 0.25s ease;\n}\n\n.faq-accordion-item[open] .faq-accordion-summary i {\n    transform: rotate(180deg);\n}\n\n.faq-accordion-body {\n    padding: 0 20px 18px;\n    font-size: 15.5px;\n    color: #475569;\n    line-height: 1.75;\n}\n\n.faq-accordion-body p {\n    margin: 0;\n}\n\n/* Author Bio Card */\n.post-author-box {\n    display: flex;\n    align-items: center;\n    gap: 22px;\n    background: #f8fafc;\n    border: 1px solid #e2e8f0;\n    border-radius: 14px;\n    padding: 26px;\n    margin-top: 50px;\n}\n\n.author-avatar {\n    width: 80px;\n    height: 80px;\n    border-radius: 50%;\n    object-fit: cover;\n    border: 2.5px solid #14b8a6;\n    flex-shrink: 0;\n}\n\n.author-info h4 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 19px;\n    color: #0a2540;\n    margin: 0 0 5px;\n}\n\n.author-info p {\n    font-size: 14px;\n    color: #64748b;\n    margin: 0;\n    line-height: 1.6;\n}\n\n/* ==========================================================================\n   3. SIDEBAR WIDGETS\n   ========================================================================== */\n.post-sidebar {\n    display: flex;\n    flex-direction: column;\n    gap: 28px;\n    position: sticky;\n    top: 100px;\n}\n\n.sidebar-widget {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 16px;\n    padding: 28px;\n    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.03);\n}\n\n.widget-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 20px;\n    color: #0a2540;\n    margin: 0 0 18px;\n    padding-bottom: 12px;\n    border-bottom: 2px solid #0f766e;\n}\n\n/* CTA Card */\n.cta-widget-box {\n    background: linear-gradient(135deg, #0a2540 0%, #0f766e 100%);\n    color: #ffffff;\n    text-align: center;\n    padding: 34px 26px;\n    border-radius: 16px;\n    box-shadow: 0 8px 24px rgba(10, 37, 64, 0.2);\n}\n\n.cta-widget-box h3 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 22px;\n    color: #ffffff;\n    margin: 0 0 12px;\n}\n\n.cta-widget-box p {\n    font-size: 14px;\n    color: #cbd5e1;\n    margin-bottom: 22px;\n    line-height: 1.6;\n}\n\n.cta-widget-btn {\n    display: inline-block;\n    background: #ffffff;\n    color: #0f766e !important;\n    font-weight: 700;\n    font-size: 14.5px;\n    padding: 13px 26px;\n    border-radius: 30px;\n    text-decoration: none;\n    transition: all 0.3s ease;\n    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);\n}\n\n.cta-widget-btn:hover {\n    background: #2dd4bf;\n    color: #082836 !important;\n    transform: translateY(-2px);\n    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);\n}\n\n.sidebar-links-list {\n    list-style: none;\n    padding: 0;\n    margin: 0;\n    display: flex;\n    flex-direction: column;\n    gap: 12px;\n}\n\n.sidebar-links-list a {\n    color: #334155;\n    text-decoration: none;\n    font-size: 14.5px;\n    display: flex;\n    align-items: center;\n    gap: 10px;\n    padding: 8px 10px;\n    border-radius: 8px;\n    transition: all 0.2s ease;\n}\n\n.sidebar-links-list a:hover {\n    background: #f0fdf4;\n    color: #0f766e;\n    font-weight: 600;\n    transform: translateX(4px);\n}\n\n@media (max-width: 1200px) {\n    .post-layout-grid {\n        grid-template-columns: 1fr 340px;\n        gap: 30px;\n    }\n    .post-article-card {\n        padding: 36px 32px;\n    }\n}\n\n@media (max-width: 991px) {\n    .blog-hero-main-title {\n        font-size: 28px;\n    }\n    .post-layout-grid {\n        grid-template-columns: 1fr;\n    }\n    .post-article-card {\n        padding: 28px 20px;\n    }\n    .post-sidebar {\n        position: static;\n    }\n}\n</style>\n\n\n\n\n<section class=\"blog-hero-banner\" id=\"blogHeroBanner\">\n<div aria-hidden=\"true\" class=\"blog-hero-overlay-glow\"></div>\n<div class=\"blog-hero-container\">\n\n<nav aria-label=\"Breadcrumb\" class=\"blog-breadcrumb-nav\">\n<ol class=\"blog-breadcrumb-list\">\n<li><a href=\"/\">Home</a></li>\n<li aria-hidden=\"true\" class=\"blog-breadcrumb-separator\">»</li>\n<li><a href=\"/blog/\">Clinical Blogs</a></li>\n<li aria-hidden=\"true\" class=\"blog-breadcrumb-separator\">»</li>\n<li aria-current=\"page\" class=\"blog-breadcrumb-current\">क्या यह 2 घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं? जानें डॉक्टर से</li>\n</ol>\n</nav>\n\n<div class=\"blog-hero-badge-row\">\n<span class=\"blog-hero-cat-tag\">\n<i class=\"fa-solid fa-notes-medical\"></i> Urology Insights            </span>\n<span class=\"blog-hero-verified-tag\">\n<i class=\"fa-solid fa-circle-check\" style=\"color:#2dd4bf;\"></i> Medically Verified Publication\n            </span>\n</div>\n\n<h1 class=\"blog-hero-main-title\">क्या यह 2 घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं? जानें डॉक्टर से</h1>\n\n<div class=\"blog-hero-meta-bar\">\n<div class=\"blog-hero-author-group\">\n<img alt=\"Dr. Rajesh Khosla\" class=\"blog-hero-author-avatar\" src=\"/assets/images/doctor.jpeg\"/>\n<span>By <strong>Dr. Rajesh Khosla</strong> (Senior Urologist)</span>\n</div>\n<div class=\"blog-hero-meta-item\">\n<i class=\"fa-regular fa-calendar\" style=\"color:#2dd4bf;\"></i>\n<span>May 19, 2026</span>\n</div>\n<div class=\"blog-hero-meta-item\">\n<i class=\"fa-regular fa-clock\" style=\"color:#2dd4bf;\"></i>\n<span>5 min read</span>\n</div>\n<div class=\"blog-hero-meta-item\">\n<i class=\"fa-regular fa-eye\" style=\"color:#2dd4bf;\"></i>\n<span>6 views</span>\n</div>\n</div>\n</div>\n</section>\n\n<main class=\"post-main-container\" id=\"mainContent\">\n<div class=\"post-wrap\">\n<div class=\"post-layout-grid\">\n\n<article class=\"post-article-card\">\n<div class=\"post-featured-media\">\n<img alt=\"क्या यह 2 घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं? जानें डॉक्टर से\" class=\"post-featured-img\" loading=\"lazy\" src=\"/assets/images/blog/could-these-two-home-remedies-be-a-miracle-cure-for-gallstones.jpg\"/>\n</div>\n<div class=\"post-content-body\">\n<span style=\"font-weight: 400;\">आज के समय ज्यादातर लोग काम में व्यस्त होने की वजह से अपने खानपान पर बिलकुल भी ध्यान नहीं दे पाते हैं और कई तरह की समस्याओं का शिकार हो जाते हैं, जिसमें पित्ताशय की पथरी होना शामिल है। आपकी जानकारी के लिए आपको बता दें, कि पित्ताशय, जिस को पित्त की थैली या फिर गॉलब्लैडर भी कहा जाता है, दरअसल यह शरीर का एक छोटा सा अंग होता है, जो आम तौर पर, लिवर के पीछे स्थित होता है। दरअसल, हमारे शरीर में पित्ताशय का मुख्य काम विशेष तौर पर पित्त या फिर पाचन तरल को इकट्ठा करना होता है और फिर इस को बाद में, पित्त की नली के माध्यम से छोटी आंत तक पहुँचाना होता है। </span><span style=\"font-weight: 400;\">आम तौर पर, पाचन तरल जिसे डाइजेस्टिव फ्लूइड के नाम से भी जाना जाता है, जिसका निर्माण लिवर में होता है और आकार में एक नाशपाती की तरह दिखाई देता है। कई बार गलत खान -पान और जीवन शैली में गलत आदतों को अपनाने के कारण ज्यादातर लोगों को पित्ताशय में पथरी जैसी गंभीर समस्या का सामना करना पड़ सकता है। हालांकि, पित्ताशय में पथरी होना एक आम समस्या है, पर काफी ज्यादा दर्दनाक साबित होती है। आज के समय में ज्यादातर लोग ऐसे हैं, जिनको यह पता ही नहीं है, कि पित्ताशय में पथरी का निर्माण कैसे होता है? दरअसल, आपकी जानकारी के लिए आपको बता दें, कि जब बाइल या फिर पित्त की बनावट में केमिकल असंतुलन हो जाता है, तो पित्ताशय में पथरी का निर्माण हो सकता है। इसके अलावा, पित्ताशय में कोलेस्ट्रॉल की मात्रा काफी ज्यादा जमा होने की वजह से भी पित्ताशय में पथरी का निर्माण हो सकता है। </span><span style=\"font-weight: 400;\">आपको बता दें, कि पित्ताशय की पथरी का आकार न केवल एक मटर के दाने की तरह होता है, बल्कि यह कई बार एक गोल्फ बॉल की तरह भी दिखाई दे सकता है। दरअसल, शरीर में पथरी की समस्या होना एक आम बात होती है, पर इसमें एक पीड़ित व्यक्ति को असहनीय दर्द का सामना करना पड़ सकता है, जिसकी वजह से उसके सभी काम प्रभावित होते हैं। आम तौर पर, पथरी का निर्माण किडनी और गाल ब्लैडर दोनों में ही हो सकता है, पर पित्ताशय की पथरी गुर्दे की पथरी के मुकाबले किसी व्यक्ति के लिए काफी ज्यादा दर्दनाक साबित हो सकती है। दरअसल, पित्ताशय की पथरी से छुटकारा पाने के लिए आप कुछ घरेलू चीजों का भी इस्तेमाल कर सकते हैं, जिस में सेब का सिरका, नींबू पानी और इसके साथ ही कैस्टर ऑयल शामिल हो सकता है, दरअसल, यह घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं। आइये इस लेख के माध्यम से इसके बारे में इस के डॉक्टर से और विस्तार से जानकारी प्राप्त करते हैं। </span><ol><li><b> सेब का सिरका</b></li></ol><span style=\"font-weight: 400;\">दरअसल, सेब का सिरका शरीर को बहुत सारे फायदे प्रदान कर सकता है, जैसे कि यह पित्ताशय में मौजूद पथरी को गलाकर शरीर से बाहर निकालने में काफी ज्यादा सहायता प्रदान करता है। इससे शरीर में मौजूद पित्ताशय और लिवर अपना काम अच्छे तरीके से कर पाते हैं। इसका इस्तेमाल करने के लिए सबसे पहले आप एक गिलास गुनगुने पानी में एक चम्मच सेब का सिरका मिलाएं और इसके बाद इसमें एक चम्मच नींबू का रस मिलकर इसको अच्छे से घुमाएँ और इसे पी लें। दरअसल, नियमित रूप से इसका सेवन करने से पथरी की वजह से लिवर के आसपास होने वाला दर्द काफी कम हो जाएगा और धीरे-धीरे पथरी गलकर शरीर से बाहर निकल जाएगी। </span><ol start=\"2\"><li><b> कैस्टर ऑयल</b></li></ol><span style=\"font-weight: 400;\">आम तौर पर, कैस्टर ऑयल जिसे अरंडी का तेल भी कहा जाता है। दरअसल, इसमें कई तरह के औषधीय पाए जाते हैं, जो पित्ताशय की पथरी को गलाने और उसको बाहर निकालने में काफी ज्यादा सहायता प्रदान करते हैं। इसका इस्तेमाल करने के लिए आप आधा कप अरंडी का तेल गर्म करें। इसके बाद एक कपड़े में इस तेल को लगाएं और अच्छे तरीके से निचोड़ लें। पेट के लिवर वाले हिस्से पर इस कपड़े को रखें और कपड़े को किसी दूसरे कपड़े या फिर प्लास्टिक शीट से अच्छी तरीके से ढक दें। इसके बाद, हॉट वाटर बैग से पेट की अच्छे तरीके से सिकाई करें। </span><b>निष्कर्ष: </b><span style=\"font-weight: 400;\">असल में, रोज़मर्रा की ज़िंदगी में अपनाई जाने वाली गलत आदतों की वजह से लोग पित्ताशय की पथरी का शिकार हो जाते हैं। यह समस्या आम होने के साथ -साथ काफी ज्यादा दर्दनाक भी होती है। अगर वक्त रहते इस समस्या का समाधान न किया जाये, तो यह सेहत के लिए बहुत ही ज्यादा खतरनाक साबित हो सकती है। इस समस्या का समाधान करने के लिए आप कुछ घरेलू चीजों का इस्तेमाल कर सकते हैं, जैसे कि सेब का सिरका, नींबू पानी और कैस्टर ऑयल आदि। यह इस समस्या का रामभाण इलाज हो सकते हैं। अगर इन घरेलू चीजों का इस्तेमाल करने के बावजूद भी आपकी समस्या कम नहीं हो रही है, तो आपको तुरंत अपने डॉक्टर से संपर्क करना चाहिए। अगर आप भी इसके बारे में ज्यादा जानकारी प्राप्त करना चाहते हैं, या फिर अगर आपको भी पित्त में पथरी जैसी किसी गंभीर समस्या का सामना करना पड़ रहा है और आप इसका तुरंत समाधान चाहते हैं, तो आप आज ही खोसला स्टोन किडनी एंड सर्जिकल सेंटर में जाकर अपनी अपॉइंटमेंट को बुक करवा सकते हैं और इसके विशेषज्ञों से इसके इलाज के बारे में जानकारी प्राप्त कर सकते हैं। </span> </div>\n\n\n<div class=\"post-author-box\">\n<img alt=\"Dr. Rajesh Khosla\" class=\"author-avatar\" src=\"/assets/images/doctor.jpeg\"/>\n<div class=\"author-info\">\n<h4>Medically Reviewed by Dr. Rajesh Khosla</h4>\n<p>Senior Urologist &amp; Laser Surgeon with over 20+ years of clinical excellence in RIRS, HoLEP, Mini-PCNL, and Laparoscopic Surgeries at Khosla Stone Kidney &amp; Surgical Centre, Ludhiana.</p>\n</div>\n</div>\n</article>\n\n<aside class=\"post-sidebar\">\n\n<div class=\"cta-widget-box\">\n<i class=\"fa-solid fa-calendar-check\" style=\"font-size:34px; color:#2dd4bf; margin-bottom:14px;\"></i>\n<h3>Need Surgical Advice?</h3>\n<p>Consult Senior Urologist Dr. Rajesh Khosla for precision laser kidney stone &amp; prostate treatments.</p>\n<a class=\"cta-widget-btn\" href=\"/book-appointment/\">Book Direct Consultation →</a>\n</div>\n\n<div class=\"sidebar-widget\">\n<h3 class=\"widget-title\">Clinical Super-Specialties</h3>\n<ul class=\"sidebar-links-list\">\n<li><a href=\"/rirs/\"><i class=\"fa-solid fa-chevron-right\" style=\"color:#0f766e; font-size:11px;\"></i> RIRS Laser Stone Surgery</a></li>\n<li><a href=\"/mini-pcnl/\"><i class=\"fa-solid fa-chevron-right\" style=\"color:#0f766e; font-size:11px;\"></i> Mini-PCNL Keyhole Surgery</a></li>\n<li><a href=\"/holep-for-prostate-enlargement/\"><i class=\"fa-solid fa-chevron-right\" style=\"color:#0f766e; font-size:11px;\"></i> HoLEP Laser Prostate Surgery</a></li>\n<li><a href=\"/gallbladder-stone-treatment/\"><i class=\"fa-solid fa-chevron-right\" style=\"color:#0f766e; font-size:11px;\"></i> Laparoscopic Cholecystectomy</a></li>\n<li><a href=\"/laparoscopic-and-general-surgery/\"><i class=\"fa-solid fa-chevron-right\" style=\"color:#0f766e; font-size:11px;\"></i> Hernia &amp; Laparoscopic Surgery</a></li>\n<li><a href=\"/empanelments/\"><i class=\"fa-solid fa-chevron-right\" style=\"color:#0f766e; font-size:11px;\"></i> Cashless Insurance Empanelments</a></li>\n</ul>\n</div>\n\n<div class=\"sidebar-widget\" style=\"background:#f0fdf4; border-color:#bbf7d0;\">\n<div style=\"display:flex; align-items:center; gap:14px; margin-bottom:12px;\">\n<i class=\"fa-solid fa-phone-volume\" style=\"font-size:26px; color:#0f766e;\"></i>\n<div>\n<strong style=\"color:#0a2540; font-size:15px; display:block;\">Surgical Helpline 24/7</strong>\n<a href=\"tel:+919878027290\" style=\"color:#0f766e; font-weight:700; font-size:17px; text-decoration:none;\">+91-98780-27290</a>\n</div>\n</div>\n<p style=\"font-size:13px; color:#64748b; margin:0; line-height:1.5;\">24/7 direct access for acute renal colic, painful urinary retention, and emergency laser admissions.</p>\n</div>\n</aside>\n</div>\n</div>\n</main>",
+    "inline_styles": [
+      "/* ==========================================================================\n   BLOG DETAIL PAGE — PREMIUM HERO TITLE SECTION & EXPANDED CONTENT\n   ========================================================================== */\n\n/* 1. HERO TITLE BANNER */\n.blog-hero-banner {\n    width: 100%;\n    background: #081d28 linear-gradient(135deg, #081d28 0%, #0d3b4f 50%, #082836 100%);\n    color: #ffffff;\n    padding: 50px 0 65px;\n    position: relative;\n    overflow: hidden;\n    border-bottom: 1px solid rgba(255, 255, 255, 0.08);\n}\n\n.blog-hero-overlay-glow {\n    position: absolute;\n    top: -40%;\n    right: -10%;\n    width: 600px;\n    height: 600px;\n    background: radial-gradient(circle, rgba(20, 184, 166, 0.15) 0%, rgba(15, 118, 110, 0) 70%);\n    pointer-events: none;\n    z-index: 1;\n}\n\n.blog-hero-container {\n    max-width: 1420px;\n    margin: 0 auto;\n    padding: 0 24px;\n    position: relative;\n    z-index: 2;\n}\n\n/* Breadcrumb Navigation */\n.blog-breadcrumb-nav {\n    margin-bottom: 22px;\n}\n\n.blog-breadcrumb-list {\n    display: flex;\n    align-items: center;\n    gap: 8px;\n    list-style: none;\n    padding: 0;\n    margin: 0;\n    font-size: 13.5px;\n    color: #94a3b8;\n    flex-wrap: wrap;\n}\n\n.blog-breadcrumb-list a {\n    color: #2dd4bf;\n    text-decoration: none;\n    transition: color 0.2s ease;\n}\n\n.blog-breadcrumb-list a:hover {\n    color: #ffffff;\n    text-decoration: underline;\n}\n\n.blog-breadcrumb-separator {\n    color: #64748b;\n    font-size: 12px;\n}\n\n.blog-breadcrumb-current {\n    color: #e2e8f0;\n    font-weight: 500;\n    max-width: 500px;\n    white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis;\n}\n\n/* Badge Row */\n.blog-hero-badge-row {\n    display: flex;\n    align-items: center;\n    gap: 12px;\n    margin-bottom: 18px;\n    flex-wrap: wrap;\n}\n\n.blog-hero-cat-tag {\n    display: inline-flex;\n    align-items: center;\n    gap: 6px;\n    background: rgba(20, 184, 166, 0.2);\n    border: 1px solid rgba(45, 212, 191, 0.4);\n    color: #2dd4bf;\n    font-size: 12.5px;\n    font-weight: 700;\n    text-transform: uppercase;\n    letter-spacing: 0.06em;\n    padding: 5px 14px;\n    border-radius: 30px;\n}\n\n.blog-hero-verified-tag {\n    display: inline-flex;\n    align-items: center;\n    gap: 6px;\n    background: rgba(255, 255, 255, 0.08);\n    border: 1px solid rgba(255, 255, 255, 0.18);\n    color: #e2e8f0;\n    font-size: 12.5px;\n    font-weight: 600;\n    padding: 5px 14px;\n    border-radius: 30px;\n}\n\n/* Hero H1 Title */\n.blog-hero-main-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 38px;\n    font-weight: 700;\n    color: #ffffff;\n    line-height: 1.35;\n    margin: 0 0 24px;\n    max-width: 1100px;\n    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);\n}\n\n/* Author & Meta Bar in Hero */\n.blog-hero-meta-bar {\n    display: flex;\n    align-items: center;\n    gap: 24px;\n    font-size: 14.5px;\n    color: #cbd5e1;\n    flex-wrap: wrap;\n    padding-top: 8px;\n}\n\n.blog-hero-author-group {\n    display: flex;\n    align-items: center;\n    gap: 10px;\n}\n\n.blog-hero-author-avatar {\n    width: 38px;\n    height: 38px;\n    border-radius: 50%;\n    object-fit: cover;\n    border: 2px solid #2dd4bf;\n    flex-shrink: 0;\n}\n\n.blog-hero-meta-item {\n    display: inline-flex;\n    align-items: center;\n    gap: 7px;\n}\n\n/* ==========================================================================\n   2. MAIN CONTENT AREA (EXPANDED WIDE LAYOUT — MINIMAL EMPTY MARGINS)\n   ========================================================================== */\n.post-main-container {\n    background-color: #f8fafc;\n    padding: 45px 0 90px;\n    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n    color: #334155;\n    line-height: 1.85;\n}\n\n.post-wrap {\n    max-width: 1420px;\n    margin: 0 auto;\n    padding: 0 24px;\n    width: 100%;\n}\n\n.post-layout-grid {\n    display: grid;\n    grid-template-columns: 1fr 380px;\n    gap: 42px;\n    align-items: start;\n}\n\n/* Article Card */\n.post-article-card {\n    background: #ffffff;\n    border-radius: 18px;\n    border: 1px solid #e2e8f0;\n    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);\n    padding: 48px 55px;\n}\n\n.post-featured-media {\n    margin-bottom: 35px;\n    border-radius: 14px;\n    overflow: hidden;\n    background: #f1f5f9;\n    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);\n}\n\n.post-featured-img {\n    width: 100%;\n    height: auto;\n    max-height: 520px;\n    object-fit: cover;\n    display: block;\n}\n\n/* Content Typography */\n.post-content-body {\n    font-size: 17px;\n    color: #334155;\n}\n\n.post-content-body p {\n    margin-bottom: 22px;\n}\n\n.post-content-body .lead-text {\n    font-size: 18.5px;\n    color: #1e293b;\n    line-height: 1.8;\n    font-weight: 450;\n}\n\n.post-content-body h2 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 27px;\n    color: #0a2540;\n    margin: 40px 0 18px;\n    padding-bottom: 10px;\n    border-bottom: 2px solid #e0f2fe;\n}\n\n.post-content-body h3 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 21px;\n    color: #0f766e;\n    margin: 28px 0 14px;\n}\n\n.post-content-body ul, .post-content-body ol {\n    margin-bottom: 26px;\n    padding-left: 28px;\n}\n\n.post-content-body li {\n    margin-bottom: 10px;\n}\n\n.post-content-body img {\n    max-width: 100%;\n    height: auto;\n    border-radius: 12px;\n    margin: 25px 0;\n    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);\n}\n\n.clinical-highlight-box {\n    background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);\n    border-left: 4px solid #14b8a6;\n    border-radius: 10px;\n    padding: 26px 30px;\n    margin: 32px 0;\n}\n\n.clinical-highlight-box h3 {\n    margin-top: 0;\n    color: #0f766e;\n}\n\n/* ==========================================================================\n   2.1 FREQUENTLY ASKED QUESTIONS (FAQS) ACCORDION\n   ========================================================================== */\n.post-faqs-wrapper {\n    margin-top: 48px;\n    padding-top: 36px;\n    border-top: 2px dashed #e2e8f0;\n}\n\n.post-faqs-header {\n    display: flex;\n    align-items: center;\n    gap: 14px;\n    margin-bottom: 22px;\n}\n\n.faq-header-icon {\n    width: 44px;\n    height: 44px;\n    border-radius: 50%;\n    background: #e0f2fe;\n    color: #0284c7;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    font-size: 20px;\n    flex-shrink: 0;\n}\n\n.faq-header-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 24px;\n    color: #0a2540;\n    margin: 0;\n}\n\n.faq-header-subtitle {\n    font-size: 13.5px;\n    color: #64748b;\n    margin: 2px 0 0;\n}\n\n.faq-accordion-group {\n    display: flex;\n    flex-direction: column;\n    gap: 14px;\n}\n\n.faq-accordion-item {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 12px;\n    overflow: hidden;\n    transition: all 0.25s ease;\n    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);\n}\n\n.faq-accordion-item:hover {\n    border-color: #cbd5e1;\n}\n\n.faq-accordion-item[open] {\n    border-color: #14b8a6;\n    box-shadow: 0 4px 16px rgba(20, 184, 166, 0.08);\n}\n\n.faq-accordion-summary {\n    list-style: none;\n    padding: 16px 20px;\n    cursor: pointer;\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    gap: 14px;\n    font-weight: 700;\n    color: #0a2540;\n    font-size: 16.5px;\n    user-select: none;\n}\n\n.faq-accordion-summary::-webkit-details-marker {\n    display: none;\n}\n\n.faq-accordion-summary i {\n    color: #0f766e;\n    font-size: 14px;\n    transition: transform 0.25s ease;\n}\n\n.faq-accordion-item[open] .faq-accordion-summary i {\n    transform: rotate(180deg);\n}\n\n.faq-accordion-body {\n    padding: 0 20px 18px;\n    font-size: 15.5px;\n    color: #475569;\n    line-height: 1.75;\n}\n\n.faq-accordion-body p {\n    margin: 0;\n}\n\n/* Author Bio Card */\n.post-author-box {\n    display: flex;\n    align-items: center;\n    gap: 22px;\n    background: #f8fafc;\n    border: 1px solid #e2e8f0;\n    border-radius: 14px;\n    padding: 26px;\n    margin-top: 50px;\n}\n\n.author-avatar {\n    width: 80px;\n    height: 80px;\n    border-radius: 50%;\n    object-fit: cover;\n    border: 2.5px solid #14b8a6;\n    flex-shrink: 0;\n}\n\n.author-info h4 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 19px;\n    color: #0a2540;\n    margin: 0 0 5px;\n}\n\n.author-info p {\n    font-size: 14px;\n    color: #64748b;\n    margin: 0;\n    line-height: 1.6;\n}\n\n/* ==========================================================================\n   3. SIDEBAR WIDGETS\n   ========================================================================== */\n.post-sidebar {\n    display: flex;\n    flex-direction: column;\n    gap: 28px;\n    position: sticky;\n    top: 100px;\n}\n\n.sidebar-widget {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 16px;\n    padding: 28px;\n    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.03);\n}\n\n.widget-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 20px;\n    color: #0a2540;\n    margin: 0 0 18px;\n    padding-bottom: 12px;\n    border-bottom: 2px solid #0f766e;\n}\n\n/* CTA Card */\n.cta-widget-box {\n    background: linear-gradient(135deg, #0a2540 0%, #0f766e 100%);\n    color: #ffffff;\n    text-align: center;\n    padding: 34px 26px;\n    border-radius: 16px;\n    box-shadow: 0 8px 24px rgba(10, 37, 64, 0.2);\n}\n\n.cta-widget-box h3 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 22px;\n    color: #ffffff;\n    margin: 0 0 12px;\n}\n\n.cta-widget-box p {\n    font-size: 14px;\n    color: #cbd5e1;\n    margin-bottom: 22px;\n    line-height: 1.6;\n}\n\n.cta-widget-btn {\n    display: inline-block;\n    background: #ffffff;\n    color: #0f766e !important;\n    font-weight: 700;\n    font-size: 14.5px;\n    padding: 13px 26px;\n    border-radius: 30px;\n    text-decoration: none;\n    transition: all 0.3s ease;\n    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);\n}\n\n.cta-widget-btn:hover {\n    background: #2dd4bf;\n    color: #082836 !important;\n    transform: translateY(-2px);\n    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);\n}\n\n.sidebar-links-list {\n    list-style: none;\n    padding: 0;\n    margin: 0;\n    display: flex;\n    flex-direction: column;\n    gap: 12px;\n}\n\n.sidebar-links-list a {\n    color: #334155;\n    text-decoration: none;\n    font-size: 14.5px;\n    display: flex;\n    align-items: center;\n    gap: 10px;\n    padding: 8px 10px;\n    border-radius: 8px;\n    transition: all 0.2s ease;\n}\n\n.sidebar-links-list a:hover {\n    background: #f0fdf4;\n    color: #0f766e;\n    font-weight: 600;\n    transform: translateX(4px);\n}\n\n@media (max-width: 1200px) {\n    .post-layout-grid {\n        grid-template-columns: 1fr 340px;\n        gap: 30px;\n    }\n    .post-article-card {\n        padding: 36px 32px;\n    }\n}\n\n@media (max-width: 991px) {\n    .blog-hero-main-title {\n        font-size: 28px;\n    }\n    .post-layout-grid {\n        grid-template-columns: 1fr;\n    }\n    .post-article-card {\n        padding: 28px 20px;\n    }\n    .post-sidebar {\n        position: static;\n    }\n}"
+    ],
+    "inline_scripts": [],
+    "article_meta": {
+      "title": "क्या यह 2 घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं? जानें डॉक्टर से",
+      "author": "Dr. Rajesh Khosla",
+      "published_date": "May 19, 2026",
+      "modified_date": null,
+      "reading_time": "5 min read",
+      "category_badge": null,
+      "featured_image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+      "featured_image_local": "/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+      "hero_meta_text": "Home | » | Clinical Blogs | » | क्या यह 2 घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं? जानें डॉक्टर से | Urology Insights | Medically Verified Publication | क्या यह 2 घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं? जानें डॉक्टर से | By | Dr. Rajesh Khosla | (Senior Urologist) | May 19, 2026 | 5 min read | 6 views"
+    },
+    "article_html": "<article class=\"post-article-card\">\n<div class=\"post-featured-media\">\n<img alt=\"क्या यह 2 घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं? जानें डॉक्टर से\" class=\"post-featured-img\" loading=\"lazy\" src=\"/assets/images/blog/could-these-two-home-remedies-be-a-miracle-cure-for-gallstones.jpg\"/>\n</div>\n<div class=\"post-content-body\">\n<span style=\"font-weight: 400;\">आज के समय ज्यादातर लोग काम में व्यस्त होने की वजह से अपने खानपान पर बिलकुल भी ध्यान नहीं दे पाते हैं और कई तरह की समस्याओं का शिकार हो जाते हैं, जिसमें पित्ताशय की पथरी होना शामिल है। आपकी जानकारी के लिए आपको बता दें, कि पित्ताशय, जिस को पित्त की थैली या फिर गॉलब्लैडर भी कहा जाता है, दरअसल यह शरीर का एक छोटा सा अंग होता है, जो आम तौर पर, लिवर के पीछे स्थित होता है। दरअसल, हमारे शरीर में पित्ताशय का मुख्य काम विशेष तौर पर पित्त या फिर पाचन तरल को इकट्ठा करना होता है और फिर इस को बाद में, पित्त की नली के माध्यम से छोटी आंत तक पहुँचाना होता है। </span><span style=\"font-weight: 400;\">आम तौर पर, पाचन तरल जिसे डाइजेस्टिव फ्लूइड के नाम से भी जाना जाता है, जिसका निर्माण लिवर में होता है और आकार में एक नाशपाती की तरह दिखाई देता है। कई बार गलत खान -पान और जीवन शैली में गलत आदतों को अपनाने के कारण ज्यादातर लोगों को पित्ताशय में पथरी जैसी गंभीर समस्या का सामना करना पड़ सकता है। हालांकि, पित्ताशय में पथरी होना एक आम समस्या है, पर काफी ज्यादा दर्दनाक साबित होती है। आज के समय में ज्यादातर लोग ऐसे हैं, जिनको यह पता ही नहीं है, कि पित्ताशय में पथरी का निर्माण कैसे होता है? दरअसल, आपकी जानकारी के लिए आपको बता दें, कि जब बाइल या फिर पित्त की बनावट में केमिकल असंतुलन हो जाता है, तो पित्ताशय में पथरी का निर्माण हो सकता है। इसके अलावा, पित्ताशय में कोलेस्ट्रॉल की मात्रा काफी ज्यादा जमा होने की वजह से भी पित्ताशय में पथरी का निर्माण हो सकता है। </span><span style=\"font-weight: 400;\">आपको बता दें, कि पित्ताशय की पथरी का आकार न केवल एक मटर के दाने की तरह होता है, बल्कि यह कई बार एक गोल्फ बॉल की तरह भी दिखाई दे सकता है। दरअसल, शरीर में पथरी की समस्या होना एक आम बात होती है, पर इसमें एक पीड़ित व्यक्ति को असहनीय दर्द का सामना करना पड़ सकता है, जिसकी वजह से उसके सभी काम प्रभावित होते हैं। आम तौर पर, पथरी का निर्माण किडनी और गाल ब्लैडर दोनों में ही हो सकता है, पर पित्ताशय की पथरी गुर्दे की पथरी के मुकाबले किसी व्यक्ति के लिए काफी ज्यादा दर्दनाक साबित हो सकती है। दरअसल, पित्ताशय की पथरी से छुटकारा पाने के लिए आप कुछ घरेलू चीजों का भी इस्तेमाल कर सकते हैं, जिस में सेब का सिरका, नींबू पानी और इसके साथ ही कैस्टर ऑयल शामिल हो सकता है, दरअसल, यह घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं। आइये इस लेख के माध्यम से इसके बारे में इस के डॉक्टर से और विस्तार से जानकारी प्राप्त करते हैं। </span><ol><li><b> सेब का सिरका</b></li></ol><span style=\"font-weight: 400;\">दरअसल, सेब का सिरका शरीर को बहुत सारे फायदे प्रदान कर सकता है, जैसे कि यह पित्ताशय में मौजूद पथरी को गलाकर शरीर से बाहर निकालने में काफी ज्यादा सहायता प्रदान करता है। इससे शरीर में मौजूद पित्ताशय और लिवर अपना काम अच्छे तरीके से कर पाते हैं। इसका इस्तेमाल करने के लिए सबसे पहले आप एक गिलास गुनगुने पानी में एक चम्मच सेब का सिरका मिलाएं और इसके बाद इसमें एक चम्मच नींबू का रस मिलकर इसको अच्छे से घुमाएँ और इसे पी लें। दरअसल, नियमित रूप से इसका सेवन करने से पथरी की वजह से लिवर के आसपास होने वाला दर्द काफी कम हो जाएगा और धीरे-धीरे पथरी गलकर शरीर से बाहर निकल जाएगी। </span><ol start=\"2\"><li><b> कैस्टर ऑयल</b></li></ol><span style=\"font-weight: 400;\">आम तौर पर, कैस्टर ऑयल जिसे अरंडी का तेल भी कहा जाता है। दरअसल, इसमें कई तरह के औषधीय पाए जाते हैं, जो पित्ताशय की पथरी को गलाने और उसको बाहर निकालने में काफी ज्यादा सहायता प्रदान करते हैं। इसका इस्तेमाल करने के लिए आप आधा कप अरंडी का तेल गर्म करें। इसके बाद एक कपड़े में इस तेल को लगाएं और अच्छे तरीके से निचोड़ लें। पेट के लिवर वाले हिस्से पर इस कपड़े को रखें और कपड़े को किसी दूसरे कपड़े या फिर प्लास्टिक शीट से अच्छी तरीके से ढक दें। इसके बाद, हॉट वाटर बैग से पेट की अच्छे तरीके से सिकाई करें। </span><b>निष्कर्ष: </b><span style=\"font-weight: 400;\">असल में, रोज़मर्रा की ज़िंदगी में अपनाई जाने वाली गलत आदतों की वजह से लोग पित्ताशय की पथरी का शिकार हो जाते हैं। यह समस्या आम होने के साथ -साथ काफी ज्यादा दर्दनाक भी होती है। अगर वक्त रहते इस समस्या का समाधान न किया जाये, तो यह सेहत के लिए बहुत ही ज्यादा खतरनाक साबित हो सकती है। इस समस्या का समाधान करने के लिए आप कुछ घरेलू चीजों का इस्तेमाल कर सकते हैं, जैसे कि सेब का सिरका, नींबू पानी और कैस्टर ऑयल आदि। यह इस समस्या का रामभाण इलाज हो सकते हैं। अगर इन घरेलू चीजों का इस्तेमाल करने के बावजूद भी आपकी समस्या कम नहीं हो रही है, तो आपको तुरंत अपने डॉक्टर से संपर्क करना चाहिए। अगर आप भी इसके बारे में ज्यादा जानकारी प्राप्त करना चाहते हैं, या फिर अगर आपको भी पित्त में पथरी जैसी किसी गंभीर समस्या का सामना करना पड़ रहा है और आप इसका तुरंत समाधान चाहते हैं, तो आप आज ही खोसला स्टोन किडनी एंड सर्जिकल सेंटर में जाकर अपनी अपॉइंटमेंट को बुक करवा सकते हैं और इसके विशेषज्ञों से इसके इलाज के बारे में जानकारी प्राप्त कर सकते हैं। </span> </div>\n\n\n<div class=\"post-author-box\">\n<img alt=\"Dr. Rajesh Khosla\" class=\"author-avatar\" src=\"/assets/images/doctor.jpeg\"/>\n<div class=\"author-info\">\n<h4>Medically Reviewed by Dr. Rajesh Khosla</h4>\n<p>Senior Urologist &amp; Laser Surgeon with over 20+ years of clinical excellence in RIRS, HoLEP, Mini-PCNL, and Laparoscopic Surgeries at Khosla Stone Kidney &amp; Surgical Centre, Ludhiana.</p>\n</div>\n</div>\n</article>"
+  },
+  "media": {
+    "images": [
+      {
+        "src": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "resolved_url": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "local_path": "/external-media/www.facebook.com/tr",
+        "alt": "",
+        "title": "",
+        "width": "1",
+        "height": "1",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/logo/logo-khosla.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "local_path": "/assets/images/logo/logo-khosla.webp",
+        "alt": "Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": "280",
+        "height": "86",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/doctor.jpeg",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/doctor.jpeg",
+        "local_path": "/assets/images/doctor.jpeg",
+        "alt": "Dr. Rajesh Khosla",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/blog/could-these-two-home-remedies-be-a-miracle-cure-for-gallstones.jpg",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/blog/could-these-two-home-remedies-be-a-miracle-cure-for-gallstones.jpg",
+        "local_path": "/assets/images/blog/could-these-two-home-remedies-be-a-miracle-cure-for-gallstones.jpg",
+        "alt": "क्या यह 2 घरेलू चीजें पित्त की पथरी का रामबाण इलाज हो सकती हैं? जानें डॉक्टर से",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      }
+    ],
+    "background_images": [],
+    "embeds": [],
+    "documents": [],
+    "video_links_in_scripts": [],
+    "stylesheets": [
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621"
+    ]
+  },
+  "links": {
+    "internal": [
+      {
+        "href": "/",
+        "resolved_url": "https://khoslastonekidney.com/",
+        "text": ""
+      },
+      {
+        "href": "/about-us/",
+        "resolved_url": "https://khoslastonekidney.com/about-us/",
+        "text": "About Us"
+      },
+      {
+        "href": "/endourology/",
+        "resolved_url": "https://khoslastonekidney.com/endourology/",
+        "text": "Endourology"
+      },
+      {
+        "href": "/rirs/",
+        "resolved_url": "https://khoslastonekidney.com/rirs/",
+        "text": "RIRS"
+      },
+      {
+        "href": "/mini-pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/mini-pcnl/",
+        "text": "Mini PCNL"
+      },
+      {
+        "href": "/pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/pcnl/",
+        "text": "PCNL"
+      },
+      {
+        "href": "/semirigid-ureteroscopy/",
+        "resolved_url": "https://khoslastonekidney.com/semirigid-ureteroscopy/",
+        "text": "Semirigid Ureteroscopy"
+      },
+      {
+        "href": "/trans-urethral-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/trans-urethral-surgery/",
+        "text": "Trans Urethral Surgery"
+      },
+      {
+        "href": "/holep-for-prostate-enlargement/",
+        "resolved_url": "https://khoslastonekidney.com/holep-for-prostate-enlargement/",
+        "text": "HOLEP for Prostate Enlargement"
+      },
+      {
+        "href": "/laparoscopic-urology/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-urology/",
+        "text": "Laparoscopic Urology"
+      },
+      {
+        "href": "/erectile-dysfunction-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/erectile-dysfunction-treatment/",
+        "text": "Erectile Dysfunction Treatment"
+      },
+      {
+        "href": "/gallbladder-stone-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+        "text": "Gallbladder Stone Treatment"
+      },
+      {
+        "href": "/laparoscopic-and-general-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-and-general-surgery/",
+        "text": "Laparoscopic and General Surgery"
+      },
+      {
+        "href": "/laparoscopic-cholecystectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+        "text": "Laparoscopic Cholecystectomy"
+      },
+      {
+        "href": "/laparoscopic-appendicectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-appendicectomy/",
+        "text": "Laparoscopic Appendicectomy"
+      },
+      {
+        "href": "/laparoscopic-hysterectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hysterectomy/",
+        "text": "Laparoscopic Hysterectomy"
+      },
+      {
+        "href": "/laparoscopic-hernia-repair/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+        "text": "Laparoscopic Hernia Repair"
+      },
+      {
+        "href": "/our-team/",
+        "resolved_url": "https://khoslastonekidney.com/our-team/",
+        "text": "Our Team"
+      },
+      {
+        "href": "/blog/",
+        "resolved_url": "https://khoslastonekidney.com/blog/",
+        "text": "Blog"
+      },
+      {
+        "href": "/empanelments/",
+        "resolved_url": "https://khoslastonekidney.com/empanelments/",
+        "text": "Empanelments"
+      },
+      {
+        "href": "/virtual-tour/",
+        "resolved_url": "https://khoslastonekidney.com/virtual-tour/",
+        "text": "Virtual Tour"
+      },
+      {
+        "href": "/video/",
+        "resolved_url": "https://khoslastonekidney.com/video/",
+        "text": "Video"
+      },
+      {
+        "href": "/contact-us/",
+        "resolved_url": "https://khoslastonekidney.com/contact-us/",
+        "text": "Contact Us"
+      },
+      {
+        "href": "/book-appointment/",
+        "resolved_url": "https://khoslastonekidney.com/book-appointment/",
+        "text": "Book Appointment"
+      },
+      {
+        "href": "/best-urologist-near-moga/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-moga/",
+        "text": "› Best Urologist Near Moga"
+      },
+      {
+        "href": "/urologist-in-srinagar/",
+        "resolved_url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+        "text": "› Best Urologist in Srinagar"
+      },
+      {
+        "href": "/best-urologist-near-bathinda/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-bathinda/",
+        "text": "› Best Urologist Near Bathinda"
+      },
+      {
+        "href": "/best-urologist-near-patiala/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-patiala/",
+        "text": "› Best Urologist Near Patiala"
+      },
+      {
+        "href": "/best-urologist-near-jagraon/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-jagraon/",
+        "text": "› Best Urologist Near Jagraon"
+      }
+    ],
+    "external": [
+      {
+        "href": "https://wa.me/919878027290",
+        "text": ""
+      },
+      {
+        "href": "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/@khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://twitter.com/khosla_stone",
+        "text": ""
+      },
+      {
+        "href": "https://in.pinterest.com/khoslastone/",
+        "text": ""
+      }
+    ]
+  }
+}

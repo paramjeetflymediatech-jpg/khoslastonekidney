@@ -1,0 +1,588 @@
+{
+  "url": "https://khoslastonekidney.com/our-team/",
+  "final_url": "https://khoslastonekidney.com/our-team/",
+  "slug": "our-team",
+  "category": "core",
+  "status_code": 200,
+  "sitemap": {
+    "url": "https://khoslastonekidney.com/our-team/",
+    "slug": "our-team",
+    "category": "core",
+    "lastmod": "2026-11-17",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  "seo": {
+    "title": "Team of The Best Urology Surgeons in Ludhiana, Punjab",
+    "description": "Our centre has experienced teams of urology surgeons, consultant pediatricians, and consultant physicians in Ludhiana, Punjab, Offering best urology treatments.",
+    "keywords": "",
+    "canonical": "https://khoslastonekidney.com/our-team/",
+    "robots": "",
+    "og": {
+      "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+      "og:type": "website",
+      "og:title": "Urology Doctors, Consultant Physicians, and Pediatricians in Ludhiana, Punjab",
+      "og:description": "Our centre has one of the best teams of urology doctors, consultant pediatricians, and consultant physicians in Ludhiana, Punjab, that are committed to providing the best urology treatments with a high success ratio.",
+      "og:url": "https://khoslastonekidney.com/our-team/",
+      "og:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:secure_url": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:type": "image/png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Team of The Best Urology Surgeons in Ludhiana, Punjab"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Urology Doctors, Consultant Physicians, and Pediatricians in Ludhiana, Punjab",
+      "twitter:description": "Our centre has one of the best teams of urology doctors, consultant pediatricians, and consultant physicians in Ludhiana, Punjab, that are committed to providing the best urology treatments with a high success ratio.",
+      "twitter:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png"
+    },
+    "other_meta": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "google-site-verification": "x1qHkGPcsywQ2Thds_I0-t8Kj9jSD2IvpKD61qPeKMA"
+    },
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
+        "@id": "https://khoslastonekidney.com/#hospital",
+        "name": "Khosla Stone Kidney & Surgical Centre",
+        "alternateName": "Khosla Hospital",
+        "url": "https://khoslastonekidney.com/",
+        "logo": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "description": "Find the best Kidney Hospital in Ludhiana, Punjab where the most trusted and Award winning Khosla Stone Kidney & Surgical Centre provides urology, nephrology, and kidney treatments at an affordable cost.",
+        "telephone": "+91-98158-25257",
+        "emergencyTelephone": "+91-98780-27290",
+        "priceRange": "₹10,000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141002",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59",
+            "description": "24/7 Emergency Service"
+          }
+        ],
+        "medicalSpecialty": [
+          "Urology",
+          "Nephrology",
+          "Surgical",
+          "LaparoscopicSurgery"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+          "https://twitter.com/khosla_stone",
+          "https://www.instagram.com/khoslastonekidney",
+          "https://in.pinterest.com/khoslastone/",
+          "https://www.youtube.com/@khoslastonekidney"
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Product",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "150"
+        },
+        "description": "Find the best urologist in Ludhiana, Punjab, where the most trusted and Award winning Urology Kidney Hospital in Ludhiana, Khosla Stone Kidney & Surgical Centre, provides urology, nephrology, and gallstones stones, kidney stones, and treatments at an affordable cost.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Khosla Stone Kidney & Surgical Centre"
+        },
+        "name": "Urologist Treatments",
+        "sku": "1",
+        "mpn": "1",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2000",
+          "highPrice": "200000",
+          "offerCount": "2"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jaspal Singh"
+            },
+            "datePublished": "2023-06-03",
+            "description": "Best doctor for urology. Dr Rajesh Khosla Urologist in Ludhiana is well qualified and very hard working. He has a very vast knowledge about his profession. This hospital has a very kind and generous staff. I would recommend this hospital for all your urology and general surgeries.",
+            "name": "Jaspal Singh",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "1",
+              "worstRating": "1"
+            }
+          },
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jas Pavan"
+            },
+            "datePublished": "2023-06-01",
+            "description": "Wonderful experience with khosla hospital. Dr.Rajesh khosla Urologist in Ludhiana is a wonderful surgeon, and the staff was always helpful and kind. They ensured I had a smooth prep, surgery, and follow-up. I am so glad I chose khosla hospital and would highly recommend to anyone.",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "4",
+              "worstRating": "1"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org/",
+        "@type": "Physician",
+        "name": "Dr. Rajesh Khosla",
+        "url": "https://khoslastonekidney.com/advanced-urology/",
+        "currenciesAccepted": "INR",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+        "photo": [
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+          },
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour8.jpg"
+          }
+        ],
+        "openingHours": [
+          "open 24 hours"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressRegion": "ludhiana"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "priceRange": 500,
+        "telephone": "+91-98158-25257",
+        "branchOf": {
+          "@type": "MedicalClinic",
+          "name": "Khosla Stone Kidney & Surgical Centre",
+          "url": "https://khoslastonekidney.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+            "addressRegion": "ludhiana"
+          },
+          "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+        },
+        "medicalSpecialty": "Urologist",
+        "availableService": {
+          "@type": "MedicalTherapy",
+          "name": "Urologist"
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": "Get Answers, Find Relief With Our Expert Urological Team",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Get Answers, Find Relief With Our Expert Urological Team",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Get Answers, Find Relief With Our Expert Urological Team",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Care That Starts With Listening",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Meet Our Specialists",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "DR. H. M. KHOSLA",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "DR. RAJESH KHOSLA",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "DR. DEEPIKA KHOSLA",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "DR. BINISH KATHURIA",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Role of a Strong Urological Team: Keep Your Urological Care in Control",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Our Strong Four Pillars' Role in Urological Care",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "Dr. H.M Khosla",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "Dr. Rajesh Khosla",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "Dr. Deepika Khosla",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "Dr. Binish Kathuria",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Looking for guidance for a urological concern?",
+        "id": null
+      }
+    ],
+    "breadcrumbs": [
+      "Home",
+      "Our Team"
+    ],
+    "word_count": 682,
+    "text": "Home\n»\nOur Team\nCENTRE OF CLINICAL DISTINCTION\nGet Answers, Find Relief With Our Expert Urological Team\nPremier NABH Pre-Accredited Super-Specialty Urology & Surgical Hospital in Model Town, Ludhiana.\nExpert Urological Care\nGet Answers, Find Relief With Our Expert Urological Team\nCombining urological care with surgical intervention and long-term care can play a vital role in analyzing your urological health. Utilizing advanced technology along with the perfect blend of comprehensive analysis of your urological health remains the core aspect of our surgeons' approach. Our team of experienced\nsurgeons in Punjab\nis committed to assuring you of a comfortable and relaxing environment to address your prostate, kidney or other urological issues.\nA positive and comprehensive approach is adopted at Khosla Stone Kidney and Surgical Centre, providing a strong aim for managing urological health precisely. We make sure to stand like a strong pillar throughout our patients’ urological journey, from the initial consultation to long-term recovery. Being attentive listeners to our patients' urological problems is the key to providing them with an advanced and appropriate treatment approach.\nCare That Starts With Listening\nFrom the initial consultation to long-term recovery, our approach focuses on understanding each patient's concerns and considering appropriate medical, conservative and surgical care options.\nMedical Leadership\nMeet Our Specialists\nDR. H. M. KHOSLA\nMD (Medicine)\nConsultant Physician\nDR. RAJESH KHOSLA\nM.S. (General Surgery), DMC Ludhiana\nDNB (Urology), MMHRC Madurai\nSr. Consultant Urologist, Gen. Surgery & Andrology\nDR. DEEPIKA KHOSLA\nMBBS, DCH (Paediatrics)\nConsultant Pediatrician\nDR. BINISH KATHURIA\nMD Anaesthesia\nConsultant Anaesthesiologist\nCoordinated Treatment\nRole of a Strong Urological Team: Keep Your Urological Care in Control\nCurating the medical, conservative, and surgical options in your urological care remains our chief concern. What defines the\nbest surgeon in Ludhiana\nin performing urological surgeries is their coordinated and comprehensive approach towards adding non-surgical and surgical treatment options.\nUrinary tract health is prioritized with the purpose of assessing the ureters, along with the kidneys, for an appropriate treatment plan.\nThe qualified and experienced surgeons believe that different urological conditions require a different treatment plan, thus providing minimally invasive surgery only when necessary.\nProstate conditions among men are also thoroughly managed by the urological team with the right treatment approach.\nDue to managing urological issues among females, urologists work closely with the gynaecologist, along with nephrologists as well.\nThe first approach utilises conservative methods, including pelvic floor strengthening, along with other therapeutic sessions for better urological care.\nThe previous medical records are also analysed with the purpose of getting a detailed understanding of your urological condition.\nOur Strong Four Pillars' Role in Urological Care\nDr. H.M Khosla\nDue to their highly qualified background in managing urological conditions, our experts have developed proficiency in managing medical and surgical treatment precisely. With profound knowledge in handling simple to complex urological problems, our expert ensures urological care with a blend of both non-surgical and surgical intervention. If you are struggling with pelvic pain or difficulty with erection, you can mention it to him to get access to an accurate treatment plan.\nDr. Rajesh Khosla\nHis higher qualifications, M.S. (General Surgery) and DNB (Urology), reflect his profound knowledge in comprehensive urological care. He has been determined to provide conservative methods as a first choice for different urological problems. Further, the right surgical approach is opted for with the purpose of improving your urinary and reproductive health.\nDr. Deepika Khosla\nShe has gained deep practical insights into urological care, including different surgeries and long-term recovery management. Urological care begins with the proper analysis of the condition, including symptom evaluation and providing non-surgical treatment options. Through laparoscopic and robotic surgeries, the right urological care is provided.\nDr. Binish Kathuria\nHer credentials in handling urological care best define her as being capable of assessing the specific urological problem along with providing the right treatment options. Different urological concerns are thoroughly addressed with the aim of maintaining your urinary and reproductive health.\nLooking for guidance for a urological concern?\nDiscuss your concerns with the care team at Khosla Stone Kidney and Surgical Centre to understand the next appropriate step for your health.\nContact Our Team",
+    "main_html": "<div id=\"mainContent\"></div>\n<link href=\"../assets/css/our-team.css\" rel=\"stylesheet\"/>\n<main>\n<div class=\"kst-team-wrapper\">\n\n<section class=\"kst-hero-banner\" id=\"kstBanner\">\n<div aria-hidden=\"true\" class=\"kst-banner-glow\"></div>\n<div class=\"kst-container\">\n<nav aria-label=\"Breadcrumb\" class=\"kst-breadcrumb-nav\">\n<ol class=\"kst-breadcrumb-list\">\n<li><a class=\"kst-breadcrumb-link\" href=\"/\">Home</a></li>\n<li aria-hidden=\"true\" class=\"kst-breadcrumb-sep\">»</li>\n<li aria-current=\"page\" class=\"kst-breadcrumb-active\">Our Team</li>\n</ol>\n</nav>\n<div class=\"kst-banner-content\">\n<div class=\"kst-badge-group\">\n<span class=\"kst-badge-distinction\">CENTRE OF CLINICAL DISTINCTION</span>\n</div>\n<h1 class=\"kst-banner-title\">Get Answers, Find Relief With Our Expert Urological Team</h1>\n<p class=\"kst-banner-subtitle\">\n                    Premier NABH Pre-Accredited Super-Specialty Urology &amp; Surgical Hospital in Model Town, Ludhiana.\n                </p>\n</div>\n</div>\n</section>\n\n<section class=\"kst-team-intro-section\">\n<div class=\"kst-container\">\n<div class=\"kst-intro-grid\">\n<div class=\"kst-intro-copy\">\n<span class=\"kst-eyebrow\">Expert Urological Care</span>\n<h2 class=\"kst-intro-title\">Get Answers, Find Relief With Our Expert Urological Team</h2>\n<p>Combining urological care with surgical intervention and long-term care can play a vital role in analyzing your urological health. Utilizing advanced technology along with the perfect blend of comprehensive analysis of your urological health remains the core aspect of our surgeons' approach. Our team of experienced <strong>surgeons in Punjab</strong> is committed to assuring you of a comfortable and relaxing environment to address your prostate, kidney or other urological issues.</p>\n<p>A positive and comprehensive approach is adopted at Khosla Stone Kidney and Surgical Centre, providing a strong aim for managing urological health precisely. We make sure to stand like a strong pillar throughout our patients’ urological journey, from the initial consultation to long-term recovery. Being attentive listeners to our patients' urological problems is the key to providing them with an advanced and appropriate treatment approach.</p>\n</div>\n<aside class=\"kst-intro-aside\">\n<div aria-hidden=\"true\" class=\"kst-aside-mark\">\n<svg fill=\"none\" height=\"25\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.8\" viewbox=\"0 0 24 24\" width=\"25\">\n<path d=\"M12 3v18M3 12h18\"></path>\n<circle cx=\"12\" cy=\"12\" r=\"9\"></circle>\n</svg>\n</div>\n<h3>Care That Starts With Listening</h3>\n<p>From the initial consultation to long-term recovery, our approach focuses on understanding each patient's concerns and considering appropriate medical, conservative and surgical care options.</p>\n</aside>\n</div>\n</div>\n</section>\n\n<section class=\"kst-team-section\">\n<div class=\"kst-container\">\n<div class=\"kst-section-header\">\n<span class=\"kst-section-tag\">Medical Leadership</span>\n<h2 class=\"kst-section-title\">Meet Our Specialists</h2>\n<div class=\"kst-title-divider\"></div>\n</div>\n<div class=\"kst-team-grid\">\n\n<article class=\"kst-doc-card\">\n<div class=\"kst-img-frame\">\n<img alt=\"Dr. H. M. Khosla\" class=\"kst-doc-img\" loading=\"lazy\" src=\"../assets/images/our team/blankimage.webp\"/>\n</div>\n<div class=\"kst-card-info\">\n<h3 class=\"kst-doc-name\">DR. H. M. KHOSLA</h3>\n<div class=\"kst-doc-qual\">MD (Medicine)</div>\n<div class=\"kst-doc-designation\">Consultant Physician</div>\n</div>\n</article>\n\n<article class=\"kst-doc-card\">\n<div class=\"kst-img-frame\">\n<img alt=\"Dr. Rajesh Khosla\" class=\"kst-doc-img\" loading=\"lazy\" src=\"../assets/images/our team/our-team..rajesh-khosla.avif\"/>\n</div>\n<div class=\"kst-card-info\">\n<h3 class=\"kst-doc-name\">DR. RAJESH KHOSLA</h3>\n<div class=\"kst-doc-qual\">M.S. (General Surgery), DMC Ludhiana<br/>DNB (Urology), MMHRC Madurai</div>\n<div class=\"kst-doc-designation\">Sr. Consultant Urologist, Gen. Surgery &amp; Andrology</div>\n</div>\n</article>\n\n<article class=\"kst-doc-card\">\n<div class=\"kst-img-frame\">\n<img alt=\"Dr. Deepika Khosla\" class=\"kst-doc-img\" loading=\"lazy\" src=\"../assets/images/our team/dr-deepika.avif\"/>\n</div>\n<div class=\"kst-card-info\">\n<h3 class=\"kst-doc-name\">DR. DEEPIKA KHOSLA</h3>\n<div class=\"kst-doc-qual\">MBBS, DCH (Paediatrics)</div>\n<div class=\"kst-doc-designation\">Consultant Pediatrician</div>\n</div>\n</article>\n\n<article class=\"kst-doc-card\">\n<div class=\"kst-img-frame\">\n<img alt=\"Dr. Binish Kathuria\" class=\"kst-doc-img\" loading=\"lazy\" src=\"../assets/images/our team/DR-BANISH.avif\"/>\n</div>\n<div class=\"kst-card-info\">\n<h3 class=\"kst-doc-name\">DR. BINISH KATHURIA</h3>\n<div class=\"kst-doc-qual\">MD Anaesthesia</div>\n<div class=\"kst-doc-designation\">Consultant Anaesthesiologist</div>\n</div>\n</article>\n</div>\n</div>\n</section>\n\n<section class=\"kst-care-section\">\n<div class=\"kst-container\">\n<div class=\"kst-content-copy\">\n<span class=\"kst-eyebrow\">Coordinated Treatment</span>\n<h2>Role of a Strong Urological Team: Keep Your Urological Care in Control</h2>\n<p>Curating the medical, conservative, and surgical options in your urological care remains our chief concern. What defines the <strong>best surgeon in Ludhiana</strong> in performing urological surgeries is their coordinated and comprehensive approach towards adding non-surgical and surgical treatment options.</p>\n<ul class=\"kst-care-list\">\n<li>Urinary tract health is prioritized with the purpose of assessing the ureters, along with the kidneys, for an appropriate treatment plan.</li>\n<li>The qualified and experienced surgeons believe that different urological conditions require a different treatment plan, thus providing minimally invasive surgery only when necessary.</li>\n<li>Prostate conditions among men are also thoroughly managed by the urological team with the right treatment approach.</li>\n<li>Due to managing urological issues among females, urologists work closely with the gynaecologist, along with nephrologists as well.</li>\n<li>The first approach utilises conservative methods, including pelvic floor strengthening, along with other therapeutic sessions for better urological care.</li>\n<li>The previous medical records are also analysed with the purpose of getting a detailed understanding of your urological condition.</li>\n</ul>\n<h3>Our Strong Four Pillars' Role in Urological Care</h3>\n<div class=\"kst-pillar-grid\">\n<article class=\"kst-pillar-card\">\n<h4>Dr. H.M Khosla</h4>\n<p>Due to their highly qualified background in managing urological conditions, our experts have developed proficiency in managing medical and surgical treatment precisely. With profound knowledge in handling simple to complex urological problems, our expert ensures urological care with a blend of both non-surgical and surgical intervention. If you are struggling with pelvic pain or difficulty with erection, you can mention it to him to get access to an accurate treatment plan.</p>\n</article>\n<article class=\"kst-pillar-card\">\n<h4>Dr. Rajesh Khosla</h4>\n<p>His higher qualifications, M.S. (General Surgery) and DNB (Urology), reflect his profound knowledge in comprehensive urological care. He has been determined to provide conservative methods as a first choice for different urological problems. Further, the right surgical approach is opted for with the purpose of improving your urinary and reproductive health.</p>\n</article>\n<article class=\"kst-pillar-card\">\n<h4>Dr. Deepika Khosla</h4>\n<p>She has gained deep practical insights into urological care, including different surgeries and long-term recovery management. Urological care begins with the proper analysis of the condition, including symptom evaluation and providing non-surgical treatment options. Through laparoscopic and robotic surgeries, the right urological care is provided.</p>\n</article>\n<article class=\"kst-pillar-card\">\n<h4>Dr. Binish Kathuria</h4>\n<p>Her credentials in handling urological care best define her as being capable of assessing the specific urological problem along with providing the right treatment options. Different urological concerns are thoroughly addressed with the aim of maintaining your urinary and reproductive health.</p>\n</article>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"kst-team-closing\">\n<div class=\"kst-container\">\n<div class=\"kst-closing-panel\">\n<div>\n<h2>Looking for guidance for a urological concern?</h2>\n<p>Discuss your concerns with the care team at Khosla Stone Kidney and Surgical Centre to understand the next appropriate step for your health.</p>\n</div>\n<a class=\"kst-closing-link\" href=\"/contact-us.php\">Contact Our Team</a>\n</div>\n</div>\n</section>\n</div>\n</main>",
+    "inline_styles": [],
+    "inline_scripts": []
+  },
+  "media": {
+    "images": [
+      {
+        "src": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "resolved_url": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "local_path": "/external-media/www.facebook.com/tr",
+        "alt": "",
+        "title": "",
+        "width": "1",
+        "height": "1",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/logo/logo-khosla.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "local_path": "/assets/images/logo/logo-khosla.webp",
+        "alt": "Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": "280",
+        "height": "86",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/our team/blankimage.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/our team/blankimage.webp",
+        "local_path": "/assets/images/our team/blankimage.webp",
+        "alt": "Dr. H. M. Khosla",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/our team/our-team..rajesh-khosla.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/our team/our-team..rajesh-khosla.avif",
+        "local_path": "/assets/images/our team/our-team..rajesh-khosla.avif",
+        "alt": "Dr. Rajesh Khosla",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/our team/dr-deepika.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/our team/dr-deepika.avif",
+        "local_path": "/assets/images/our team/dr-deepika.avif",
+        "alt": "Dr. Deepika Khosla",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/our team/DR-BANISH.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/our team/DR-BANISH.avif",
+        "local_path": "/assets/images/our team/DR-BANISH.avif",
+        "alt": "Dr. Binish Kathuria",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      }
+    ],
+    "background_images": [],
+    "embeds": [],
+    "documents": [],
+    "video_links_in_scripts": [],
+    "stylesheets": [
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/our-team.css"
+    ]
+  },
+  "links": {
+    "internal": [
+      {
+        "href": "/",
+        "resolved_url": "https://khoslastonekidney.com/",
+        "text": ""
+      },
+      {
+        "href": "/about-us/",
+        "resolved_url": "https://khoslastonekidney.com/about-us/",
+        "text": "About Us"
+      },
+      {
+        "href": "/endourology/",
+        "resolved_url": "https://khoslastonekidney.com/endourology/",
+        "text": "Endourology"
+      },
+      {
+        "href": "/rirs/",
+        "resolved_url": "https://khoslastonekidney.com/rirs/",
+        "text": "RIRS"
+      },
+      {
+        "href": "/mini-pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/mini-pcnl/",
+        "text": "Mini PCNL"
+      },
+      {
+        "href": "/pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/pcnl/",
+        "text": "PCNL"
+      },
+      {
+        "href": "/semirigid-ureteroscopy/",
+        "resolved_url": "https://khoslastonekidney.com/semirigid-ureteroscopy/",
+        "text": "Semirigid Ureteroscopy"
+      },
+      {
+        "href": "/trans-urethral-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/trans-urethral-surgery/",
+        "text": "Trans Urethral Surgery"
+      },
+      {
+        "href": "/holep-for-prostate-enlargement/",
+        "resolved_url": "https://khoslastonekidney.com/holep-for-prostate-enlargement/",
+        "text": "HOLEP for Prostate Enlargement"
+      },
+      {
+        "href": "/laparoscopic-urology/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-urology/",
+        "text": "Laparoscopic Urology"
+      },
+      {
+        "href": "/erectile-dysfunction-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/erectile-dysfunction-treatment/",
+        "text": "Erectile Dysfunction Treatment"
+      },
+      {
+        "href": "/gallbladder-stone-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+        "text": "Gallbladder Stone Treatment"
+      },
+      {
+        "href": "/laparoscopic-and-general-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-and-general-surgery/",
+        "text": "Laparoscopic and General Surgery"
+      },
+      {
+        "href": "/laparoscopic-cholecystectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+        "text": "Laparoscopic Cholecystectomy"
+      },
+      {
+        "href": "/laparoscopic-appendicectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-appendicectomy/",
+        "text": "Laparoscopic Appendicectomy"
+      },
+      {
+        "href": "/laparoscopic-hysterectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hysterectomy/",
+        "text": "Laparoscopic Hysterectomy"
+      },
+      {
+        "href": "/laparoscopic-hernia-repair/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+        "text": "Laparoscopic Hernia Repair"
+      },
+      {
+        "href": "/our-team/",
+        "resolved_url": "https://khoslastonekidney.com/our-team/",
+        "text": "Our Team"
+      },
+      {
+        "href": "/blog/",
+        "resolved_url": "https://khoslastonekidney.com/blog/",
+        "text": "Blog"
+      },
+      {
+        "href": "/empanelments/",
+        "resolved_url": "https://khoslastonekidney.com/empanelments/",
+        "text": "Empanelments"
+      },
+      {
+        "href": "/virtual-tour/",
+        "resolved_url": "https://khoslastonekidney.com/virtual-tour/",
+        "text": "Virtual Tour"
+      },
+      {
+        "href": "/video/",
+        "resolved_url": "https://khoslastonekidney.com/video/",
+        "text": "Video"
+      },
+      {
+        "href": "/contact-us/",
+        "resolved_url": "https://khoslastonekidney.com/contact-us/",
+        "text": "Contact Us"
+      },
+      {
+        "href": "/book-appointment/",
+        "resolved_url": "https://khoslastonekidney.com/book-appointment/",
+        "text": "Book Appointment"
+      },
+      {
+        "href": "/contact-us.php",
+        "resolved_url": "https://khoslastonekidney.com/contact-us.php",
+        "text": "Contact Our Team"
+      },
+      {
+        "href": "/best-urologist-near-moga/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-moga/",
+        "text": "› Best Urologist Near Moga"
+      },
+      {
+        "href": "/urologist-in-srinagar/",
+        "resolved_url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+        "text": "› Best Urologist in Srinagar"
+      },
+      {
+        "href": "/best-urologist-near-bathinda/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-bathinda/",
+        "text": "› Best Urologist Near Bathinda"
+      },
+      {
+        "href": "/best-urologist-near-patiala/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-patiala/",
+        "text": "› Best Urologist Near Patiala"
+      },
+      {
+        "href": "/best-urologist-near-jagraon/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-jagraon/",
+        "text": "› Best Urologist Near Jagraon"
+      }
+    ],
+    "external": [
+      {
+        "href": "https://wa.me/919878027290",
+        "text": ""
+      },
+      {
+        "href": "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/@khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://twitter.com/khosla_stone",
+        "text": ""
+      },
+      {
+        "href": "https://in.pinterest.com/khoslastone/",
+        "text": ""
+      }
+    ]
+  }
+}

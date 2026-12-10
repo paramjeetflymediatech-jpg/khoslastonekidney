@@ -1,0 +1,1100 @@
+{
+  "url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+  "final_url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+  "slug": "laparoscopic-cholecystectomy",
+  "category": "specialty",
+  "status_code": 200,
+  "sitemap": {
+    "url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+    "slug": "laparoscopic-cholecystectomy",
+    "category": "specialty",
+    "lastmod": "2026-10-07",
+    "changefreq": "weekly",
+    "priority": "0.95"
+  },
+  "seo": {
+    "title": "Gallbladder Removal Surgery in Ludhiana | Khosla Stone Kidney",
+    "description": "Get laparoscopic gallbladder removal surgery in Ludhiana at Khosla stone kidney centre at in affordable cost. Consult best gallbladder Surgeon in Punjab today!",
+    "keywords": "",
+    "canonical": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+    "robots": "",
+    "og": {
+      "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+      "og:type": "website",
+      "og:title": "Gallbladder Removal Surgery Cost in Ludhiana | Best Gall Bladder Surgeon in Punjab",
+      "og:description": "Contact our centre if you're looking for the best gallbladder surgeon in Ludhiana for your gallbladder removal surgery. We have a team of experienced urologists who provide every possible treatment at an affordable cost.",
+      "og:url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+      "og:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:secure_url": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:type": "image/png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Gallbladder Removal Surgery in Ludhiana | Khosla Stone Kidney"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Gallbladder Removal Surgery Cost in Ludhiana | Best Gall Bladder Surgeon in Punjab",
+      "twitter:description": "Contact our centre if you're looking for the best gallbladder surgeon in Ludhiana for your gallbladder removal surgery. We have a team of experienced urologists who provide every possible treatment at an affordable cost.",
+      "twitter:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png"
+    },
+    "other_meta": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "google-site-verification": "x1qHkGPcsywQ2Thds_I0-t8Kj9jSD2IvpKD61qPeKMA"
+    },
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
+        "@id": "https://khoslastonekidney.com/#hospital",
+        "name": "Khosla Stone Kidney & Surgical Centre",
+        "alternateName": "Khosla Hospital",
+        "url": "https://khoslastonekidney.com/",
+        "logo": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "description": "Find the best Kidney Hospital in Ludhiana, Punjab where the most trusted and Award winning Khosla Stone Kidney & Surgical Centre provides urology, nephrology, and kidney treatments at an affordable cost.",
+        "telephone": "+91-98158-25257",
+        "emergencyTelephone": "+91-98780-27290",
+        "priceRange": "₹10,000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141002",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59",
+            "description": "24/7 Emergency Service"
+          }
+        ],
+        "medicalSpecialty": [
+          "Urology",
+          "Nephrology",
+          "Surgical",
+          "LaparoscopicSurgery"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+          "https://twitter.com/khosla_stone",
+          "https://www.instagram.com/khoslastonekidney",
+          "https://in.pinterest.com/khoslastone/",
+          "https://www.youtube.com/@khoslastonekidney"
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Product",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "150"
+        },
+        "description": "Find the best urologist in Ludhiana, Punjab, where the most trusted and Award winning Urology Kidney Hospital in Ludhiana, Khosla Stone Kidney & Surgical Centre, provides urology, nephrology, and gallstones stones, kidney stones, and treatments at an affordable cost.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Khosla Stone Kidney & Surgical Centre"
+        },
+        "name": "Urologist Treatments",
+        "sku": "1",
+        "mpn": "1",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2000",
+          "highPrice": "200000",
+          "offerCount": "2"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jaspal Singh"
+            },
+            "datePublished": "2023-06-03",
+            "description": "Best doctor for urology. Dr Rajesh Khosla Urologist in Ludhiana is well qualified and very hard working. He has a very vast knowledge about his profession. This hospital has a very kind and generous staff. I would recommend this hospital for all your urology and general surgeries.",
+            "name": "Jaspal Singh",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "1",
+              "worstRating": "1"
+            }
+          },
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jas Pavan"
+            },
+            "datePublished": "2023-06-01",
+            "description": "Wonderful experience with khosla hospital. Dr.Rajesh khosla Urologist in Ludhiana is a wonderful surgeon, and the staff was always helpful and kind. They ensured I had a smooth prep, surgery, and follow-up. I am so glad I chose khosla hospital and would highly recommend to anyone.",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "4",
+              "worstRating": "1"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org/",
+        "@type": "Physician",
+        "name": "Dr. Rajesh Khosla",
+        "url": "https://khoslastonekidney.com/advanced-urology/",
+        "currenciesAccepted": "INR",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+        "photo": [
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+          },
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour8.jpg"
+          }
+        ],
+        "openingHours": [
+          "open 24 hours"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressRegion": "ludhiana"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "priceRange": 500,
+        "telephone": "+91-98158-25257",
+        "branchOf": {
+          "@type": "MedicalClinic",
+          "name": "Khosla Stone Kidney & Surgical Centre",
+          "url": "https://khoslastonekidney.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+            "addressRegion": "ludhiana"
+          },
+          "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+        },
+        "medicalSpecialty": "Urologist",
+        "availableService": {
+          "@type": "MedicalTherapy",
+          "name": "Urologist"
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": "Laparoscopic Cholecystectomy: Gallbladder Removal Surgery in Ludhiana, Punjab",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Laparoscopic Cholecystectomy: Gallbladder Removal Surgery in Ludhiana, Punjab",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Understanding Gallbladder & Stones",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Expert Care in Punjab",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Gallbladder Stone Removal & Signs",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Gallbladder stone removal through laparoscopic Cholecystectomy",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Need for a Gallbladder removal surgery in Punjab",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Preparation & Surgical Procedure",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Preparation for gallbladder removal surgery (lap cholecystectomy)",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Procedure of Laparoscopic Cholecystectomy",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Benefits & Aftercare Tips",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Benefits of Laparoscopic Cholecystectomy",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Aftercare tips for Laparoscopic Cholecystectomy",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Frequently Asked Questions",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "What if I delay the treatment for gallbladder stone removal?",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "How much time does it take to recover from gallbladder stone removal?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "What are the emergency signs after gallbladder removal surgery?",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Schedule Your Initial Consultation",
+        "id": null
+      }
+    ],
+    "breadcrumbs": [],
+    "word_count": 987,
+    "text": "Advanced Gall Bladder Hospital\nLaparoscopic Cholecystectomy: Gallbladder Removal Surgery in Ludhiana, Punjab\nGet expert care, accurate diagnosis, and advanced minimally invasive gallbladder removal surgeries from leading surgeons in Punjab.\nSchedule Consultation\nCashless Insurance & TPA Network Partners\nUnderstanding Gallbladder & Stones\nThe gallbladder is a small pouch that’s present below the liver on the upper right side of the abdomen. The bag holds the bile juice and green-yellow liquid that helps the food to get digested. Gallbladder stones are formed when the bile juice’s cholesterol level increases. The size of a gallstone can vary from one person to another.\nAt Khosla Kidney Stone & Surgical Centre, a leading Gall Bladder Hospital in Ludhiana, Punjab, the patient’s overall health needs a proper check, and the most acceptable treatment plan improves the patient’s health. Regarding the treatment plan, we have the most reliable means of healthcare to give you effective care.\nExpert Care in Punjab\nComprehensive health checks and reliable treatment plans designed to deliver quality results and restore your well-being.\nGallbladder Stone Removal & Signs\nGallbladder stone removal through laparoscopic Cholecystectomy\nThe treatment removes the gallbladder. During the treatment, a few small incisions on the right side of the belly. The incisions allow for easy entry of the laparoscope with a thin camera attached to another end. After analyzing the location of the gallbladder, the Gallbladder Surgeon removes it through another incision.\nLaparoscopic Cholecystectomy is a minimally invasive approach that helps transform the patient’s health. Our Urology Hospital is equipped with all the latest laparoscopy instruments to perform the treatment with utmost ease and deliver quality results.\nNeed for a Gallbladder removal surgery in Punjab\nThe laparoscopic Cholecystectomy helps the patients with gallstones who have infection and pain. The gallstones can block the bile duct flow in the digestive tract. The problem it causes to the entire body makes it essential to seek treatment on time. Here are some of the common signs that point toward the need to get lap cholecystectomy surgery in Ludhiana to make your condition better:\nBloated feeling\nFever\nJaundice (Skin becomes yellow)\nNausea\nPain on the abdomen’s right side and goes to the shoulder or back\nPreparation & Surgical Procedure\nPreparation for gallbladder removal surgery (lap cholecystectomy)\nWhen you consult our Gall Bladder Surgeon in Ludhiana at Khosla Kidney Stone & Surgical Centre to get the lap cholecystectomy treatment, the Gall Bladder Surgeon will help you understand the preparation. Moreover, a few tests are required to better check the problem:\nBlood work\nUrinalysis (Urine check)\nAbdominal ultrasound\nYou should tell the doctor if you are taking any medications, pain control management tips during & after surgery, and then limit your food & liquid intake before and after surgery. Following all these small yet pivotal things play a crucial part in making the surgery go in the right direction.\nProcedure of Laparoscopic Cholecystectomy\nTo begin with surgery, the doctor administers general anesthesia so that you are asleep throughout the treatment. Then the doctor will place a tube down the throat to help you breathe. Here are the possible steps of laparoscopic Cholecystectomy for gallbladder stone removal:\nThe surgeon will insert hollow tubes through the incision. Later a laparoscope is inserted, and all other necessary tools to perform the surgery.\nThe team might pump CO2 into the abdomen to perform the surgery and help to see better what’s inside. Later the gallbladder is detached from the body, then removed.\nThe surgery takes around 1 hour for stone removal. To ensure no possible complications during surgery, you should follow the surgeon’s advice beforehand.\nBenefits & Aftercare Tips\nBenefits of Laparoscopic Cholecystectomy\nGallbladder removal stops the pain and treats infection due to gallbladder stones. Undergoing the treatment prevents it from returning, so you will have utmost relief. When you keep ignoring the condition, the infection gets treated, and the chances of it coming back are reduced. The treatment of gallbladder stone removal surgery in Punjab is essential. Otherwise, it can lead to something even more severe. Undergoing the gallbladder stone removal through laparoscopic procedure offers several benefits like:\nReduce pain\nReduced complications\nMinimal downtime\nSmall scars and wounds\nThe procedure gives utmost relief from the condition, and your overall quality of life gets improved.\nAftercare tips for Laparoscopic Cholecystectomy\nFollow these essential post-surgery aftercare recommendations to ensure smooth healing and recovery:\nDo not lift anything heavy\nDrink plenty of water\nSlowly increase the pace\nEat food with high fiber content\nDo not take all medications on time\nMake sure to walk every day\nFrequently Asked Questions\nWhat if I delay the treatment for gallbladder stone removal?\nIf you delay the treatment, then it can lead to several complications like:\nAcute cholecystitis\nPancreas inflammation\nGallbladder cancer\nJaundice\nCholangitis\nSepsis\nHow much time does it take to recover from gallbladder stone removal?\nThere is no exact timeline as to how much time one person takes. It also depends on how well they take care of themselves and follow the surgeon’s advice. Some of the factors that can affect the recovery time are:\nType of procedure performed\nPresent medical condition\nFollowing the surgeon’s advice\nGetting daily checkups or not\nWhat are the emergency signs after gallbladder removal surgery?\nIf you notice the signs like:\nChills\nVomiting\nYellow skin\nCramps in the abdomen or severe pain\nHigh fever (over 101 degrees Fahrenheit)\nIncision problems like bleeding, swelling, redness, or a funny smell\nBowel movement does not occur even after three days\nMake sure that you consult the medical expert at the earliest.\nKhosla Kidney Stone & Surgical Centre\nSchedule Your Initial Consultation\nAt Khosla Kidney Stone & Surgical Centre, the surgeon personalizes the treatment plan after thoroughly checking the condition. Depending on your situation, the doctor suggests the right course of action and enlightens you about the procedure. Take the first step towards better health by scheduling your consultation with our knowledgeable Gall Bladder Surgeon in Punjab today.\nContact Us Today",
+    "main_html": "<div id=\"mainContent\"></div>\n<link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css\" rel=\"stylesheet\"/>\n<link href=\"https://fonts.googleapis.com\" rel=\"preconnect\"/>\n<link crossorigin=\"\" href=\"https://fonts.gstatic.com\" rel=\"preconnect\"/>\n<link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap\" rel=\"stylesheet\"/>\n<link href=\"../assets/css/laparoscopic-cholecystectomy.css\" rel=\"stylesheet\"/>\n<main>\n<div class=\"lap-surg-scope\">\n\n<section class=\"lap-surg-hero-section\">\n<div class=\"lap-surg-container\">\n<div class=\"lap-surg-hero-grid\">\n<div class=\"lap-surg-hero-content\">\n<div class=\"lap-surg-hero-badge\"><i class=\"fa-solid fa-hospital\"></i> Advanced Gall Bladder Hospital</div>\n<h1>Laparoscopic Cholecystectomy: Gallbladder Removal Surgery in Ludhiana, Punjab</h1>\n<p>Get expert care, accurate diagnosis, and advanced minimally invasive gallbladder removal surgeries from leading surgeons in Punjab.</p>\n<a class=\"lap-surg-btn-primary\" href=\"/contact-us\">\n<i class=\"fa-solid fa-phone\"></i> Schedule Consultation\n                        </a>\n</div>\n<div class=\"lap-surg-hero-image-wrapper\">\n<img alt=\"Laparoscopic Cholecystectomy Illustration\" src=\"../assets/images/treatments/Lap-Cholecystectomy.avif\"/>\n</div>\n</div>\n</div>\n</section>\n\n<div class=\"container\" style=\"padding-top: 15px; padding-bottom: 10px; text-align: center;\">\n<span style=\"display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:#0f766e; margin-bottom:4px;\">\n<i class=\"fa-solid fa-handshake-angle me-1\"></i> Cashless Insurance &amp; TPA Network Partners\n    </span>\n</div>\n\n<link href=\"/assets/css/logo-marquee.css?v=1791364239\" rel=\"stylesheet\"/>\n<div aria-label=\"Insurance &amp; Corporate Partner Logos\" class=\"ks-marquee-wrapper\">\n<div aria-hidden=\"true\" class=\"ks-marquee-fader-left\"></div>\n<div aria-hidden=\"true\" class=\"ks-marquee-fader-right\"></div>\n<div class=\"ks-marquee-container\">\n<div class=\"ks-marquee-viewport\">\n\n<div class=\"ks-marquee-track\">\n<div class=\"ks-marquee-item\">\n<img alt=\"Good Health TPA Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/12.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"UnitedHealthcare PAREKH TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/22.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Aditya Birla Capital Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/37.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Health Insurance TPA of India Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/39.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"AVIVA Life Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/4.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"MedSave Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/40.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Go Digit General Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/44.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Volo Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/45.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Corporate Insurance Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/46.avif\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"IFFCO-TOKIO General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/Thumbnail_378_IFFCO TOKIO LOGO 250x275.jpg\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Apollo DKV Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/apollo-dkv.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Apollo Munich Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/apollo-munich.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Bajaj Allianz Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/bajaj.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Bharti AXA General Insurance Co Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/bharti-axa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Cigna TTK Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/cigna-ttk.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Dedicated Health Care Services TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/dedicated-healthcare.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"E-Meditek TPA Services\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/e-meditek.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Ericson Insurance TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/ericson-insurance.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Family Health Plan Limited (FHPL) Cashless Surgery\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/family-health-plan.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Focus Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/focus-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Happy Insurance TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/happy-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"HDFC ERGO General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/hdfc-ergo.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Health Insurance TPA Services\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/health-insurance-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"ICICI Lombard Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/icici-lombard.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"ICICI Prudential Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/icici-pridential.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Kotak Mahindra General Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/kotak.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"L&amp;T General Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/l-and-t.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Liberty General Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/liberty-videocon.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Max Bupa (Niva Bupa) Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/max-bupa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Medi Assist TPA Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/medi-assist.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Paramount Health: Cashless Treatment Facility\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/paramount-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Park Mediclaim TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/park-1.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Prestige Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/prestige.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Raksha TPA - Cashless Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/raksha.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Reliance General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/reliance.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Religare Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/religare.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Royal Sundaram Alliance Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/royal-sundaram.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Safeway TPA Services Pvt Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/safeway.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"SBI General Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/sbi.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Spurthi Meditech TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/spurthi.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Star Health Insurance - Cashless Treatments Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/star-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Tata AIG General Insurance Logo\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/tata-aig.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Universal Sompo General Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/universal-sompo.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Vidal Health TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/vidal-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Vipul Medcorp TPA - Cashless Facility\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/vipul.webp\"/>\n</div>\n</div>\n\n<div aria-hidden=\"true\" class=\"ks-marquee-track\">\n<div class=\"ks-marquee-item\">\n<img alt=\"Good Health TPA Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/12.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"UnitedHealthcare PAREKH TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/22.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Aditya Birla Capital Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/37.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Health Insurance TPA of India Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/39.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"AVIVA Life Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/4.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"MedSave Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/40.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Go Digit General Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/44.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Volo Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/45.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Corporate Insurance Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/46.avif\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"IFFCO-TOKIO General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/Thumbnail_378_IFFCO TOKIO LOGO 250x275.jpg\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Apollo DKV Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/apollo-dkv.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Apollo Munich Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/apollo-munich.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Bajaj Allianz Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/bajaj.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Bharti AXA General Insurance Co Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/bharti-axa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Cigna TTK Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/cigna-ttk.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Dedicated Health Care Services TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/dedicated-healthcare.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"E-Meditek TPA Services\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/e-meditek.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Ericson Insurance TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/ericson-insurance.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Family Health Plan Limited (FHPL) Cashless Surgery\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/family-health-plan.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Focus Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/focus-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Happy Insurance TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/happy-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"HDFC ERGO General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/hdfc-ergo.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Health Insurance TPA Services\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/health-insurance-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"ICICI Lombard Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/icici-lombard.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"ICICI Prudential Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/icici-pridential.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Kotak Mahindra General Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/kotak.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"L&amp;T General Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/l-and-t.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Liberty General Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/liberty-videocon.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Max Bupa (Niva Bupa) Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/max-bupa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Medi Assist TPA Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/medi-assist.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Paramount Health: Cashless Treatment Facility\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/paramount-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Park Mediclaim TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/park-1.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Prestige Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/prestige.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Raksha TPA - Cashless Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/raksha.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Reliance General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/reliance.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Religare Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/religare.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Royal Sundaram Alliance Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/royal-sundaram.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Safeway TPA Services Pvt Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/safeway.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"SBI General Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/sbi.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Spurthi Meditech TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/spurthi.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Star Health Insurance - Cashless Treatments Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/star-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Tata AIG General Insurance Logo\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/tata-aig.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Universal Sompo General Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/universal-sompo.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Vidal Health TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/vidal-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Vipul Medcorp TPA - Cashless Facility\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/vipul.webp\"/>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<section class=\"lap-surg-content-section\">\n<div class=\"lap-surg-container\">\n<h2 class=\"lap-surg-section-title\">Understanding Gallbladder &amp; Stones</h2>\n<div class=\"lap-surg-overview-grid\">\n<div>\n<p class=\"lap-surg-section-desc\">The gallbladder is a small pouch that’s present below the liver on the upper right side of the abdomen. The bag holds the bile juice and green-yellow liquid that helps the food to get digested. Gallbladder stones are formed when the bile juice’s cholesterol level increases. The size of a gallstone can vary from one person to another.</p>\n<p class=\"lap-surg-section-desc\">At Khosla Kidney Stone &amp; Surgical Centre, a leading Gall Bladder Hospital in Ludhiana, Punjab, the patient’s overall health needs a proper check, and the most acceptable treatment plan improves the patient’s health. Regarding the treatment plan, we have the most reliable means of healthcare to give you effective care.</p>\n</div>\n<div class=\"lap-surg-center-spotlight\">\n<h3><i class=\"fa-solid fa-user-doctor\"></i> Expert Care in Punjab</h3>\n<p>Comprehensive health checks and reliable treatment plans designed to deliver quality results and restore your well-being.</p>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"lap-surg-content-section\">\n<div class=\"lap-surg-container\">\n<h2 class=\"lap-surg-section-title\">Gallbladder Stone Removal &amp; Signs</h2>\n<div class=\"lap-surg-card-grid-2\">\n<div class=\"lap-surg-info-card\">\n<h3><i class=\"fa-solid fa-scalpel\"></i> Gallbladder stone removal through laparoscopic Cholecystectomy</h3>\n<p class=\"lap-surg-section-desc\">The treatment removes the gallbladder. During the treatment, a few small incisions on the right side of the belly. The incisions allow for easy entry of the laparoscope with a thin camera attached to another end. After analyzing the location of the gallbladder, the Gallbladder Surgeon removes it through another incision.</p>\n<p class=\"lap-surg-section-desc\">Laparoscopic Cholecystectomy is a minimally invasive approach that helps transform the patient’s health. Our Urology Hospital is equipped with all the latest laparoscopy instruments to perform the treatment with utmost ease and deliver quality results.</p>\n</div>\n<div class=\"lap-surg-info-card\">\n<h3><i class=\"fa-solid fa-triangle-exclamation\"></i> Need for a Gallbladder removal surgery in Punjab</h3>\n<p class=\"lap-surg-section-desc\">The laparoscopic Cholecystectomy helps the patients with gallstones who have infection and pain. The gallstones can block the bile duct flow in the digestive tract. The problem it causes to the entire body makes it essential to seek treatment on time. Here are some of the common signs that point toward the need to get lap cholecystectomy surgery in Ludhiana to make your condition better:</p>\n<ul class=\"lap-surg-bullet-list\">\n<li><i class=\"fa-solid fa-check\"></i> Bloated feeling</li>\n<li><i class=\"fa-solid fa-check\"></i> Fever</li>\n<li><i class=\"fa-solid fa-check\"></i> Jaundice (Skin becomes yellow)</li>\n<li><i class=\"fa-solid fa-check\"></i> Nausea</li>\n<li><i class=\"fa-solid fa-check\"></i> Pain on the abdomen’s right side and goes to the shoulder or back</li>\n</ul>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"lap-surg-content-section\">\n<div class=\"lap-surg-container\">\n<h2 class=\"lap-surg-section-title\">Preparation &amp; Surgical Procedure</h2>\n<div class=\"lap-surg-card-grid-2\">\n<div class=\"lap-surg-info-card\">\n<h3><i class=\"fa-solid fa-clipboard-list\"></i> Preparation for gallbladder removal surgery (lap cholecystectomy)</h3>\n<p class=\"lap-surg-section-desc\">When you consult our Gall Bladder Surgeon in Ludhiana at Khosla Kidney Stone &amp; Surgical Centre to get the lap cholecystectomy treatment, the Gall Bladder Surgeon will help you understand the preparation. Moreover, a few tests are required to better check the problem:</p>\n<ul class=\"lap-surg-bullet-list\">\n<li><i class=\"fa-solid fa-check\"></i> Blood work</li>\n<li><i class=\"fa-solid fa-check\"></i> Urinalysis (Urine check)</li>\n<li><i class=\"fa-solid fa-check\"></i> Abdominal ultrasound</li>\n</ul>\n<p class=\"lap-surg-section-desc\" style=\"margin-top: 15px;\">You should tell the doctor if you are taking any medications, pain control management tips during &amp; after surgery, and then limit your food &amp; liquid intake before and after surgery. Following all these small yet pivotal things play a crucial part in making the surgery go in the right direction.</p>\n</div>\n<div class=\"lap-surg-info-card\">\n<h3><i class=\"fa-solid fa-stethoscope\"></i> Procedure of Laparoscopic Cholecystectomy</h3>\n<p class=\"lap-surg-section-desc\">To begin with surgery, the doctor administers general anesthesia so that you are asleep throughout the treatment. Then the doctor will place a tube down the throat to help you breathe. Here are the possible steps of laparoscopic Cholecystectomy for gallbladder stone removal:</p>\n<ul class=\"lap-surg-bullet-list\">\n<li><i class=\"fa-solid fa-check\"></i> The surgeon will insert hollow tubes through the incision. Later a laparoscope is inserted, and all other necessary tools to perform the surgery.</li>\n<li><i class=\"fa-solid fa-check\"></i> The team might pump CO2 into the abdomen to perform the surgery and help to see better what’s inside. Later the gallbladder is detached from the body, then removed.</li>\n<li><i class=\"fa-solid fa-check\"></i> The surgery takes around 1 hour for stone removal. To ensure no possible complications during surgery, you should follow the surgeon’s advice beforehand.</li>\n</ul>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"lap-surg-content-section\">\n<div class=\"lap-surg-container\">\n<h2 class=\"lap-surg-section-title\">Benefits &amp; Aftercare Tips</h2>\n<div class=\"lap-surg-card-grid-2\">\n<div class=\"lap-surg-info-card\">\n<h3><i class=\"fa-solid fa-shield-heart\"></i> Benefits of Laparoscopic Cholecystectomy</h3>\n<p class=\"lap-surg-section-desc\">Gallbladder removal stops the pain and treats infection due to gallbladder stones. Undergoing the treatment prevents it from returning, so you will have utmost relief. When you keep ignoring the condition, the infection gets treated, and the chances of it coming back are reduced. The treatment of gallbladder stone removal surgery in Punjab is essential. Otherwise, it can lead to something even more severe. Undergoing the gallbladder stone removal through laparoscopic procedure offers several benefits like:</p>\n<ul class=\"lap-surg-bullet-list\">\n<li><i class=\"fa-solid fa-check\"></i> Reduce pain</li>\n<li><i class=\"fa-solid fa-check\"></i> Reduced complications</li>\n<li><i class=\"fa-solid fa-check\"></i> Minimal downtime</li>\n<li><i class=\"fa-solid fa-check\"></i> Small scars and wounds</li>\n</ul>\n<p class=\"lap-surg-section-desc\" style=\"margin-top: 15px;\">The procedure gives utmost relief from the condition, and your overall quality of life gets improved.</p>\n</div>\n<div class=\"lap-surg-info-card\">\n<h3><i class=\"fa-solid fa-notes-medical\"></i> Aftercare tips for Laparoscopic Cholecystectomy</h3>\n<p class=\"lap-surg-section-desc\">Follow these essential post-surgery aftercare recommendations to ensure smooth healing and recovery:</p>\n<ul class=\"lap-surg-bullet-list\">\n<li><i class=\"fa-solid fa-check\"></i> Do not lift anything heavy</li>\n<li><i class=\"fa-solid fa-check\"></i> Drink plenty of water</li>\n<li><i class=\"fa-solid fa-check\"></i> Slowly increase the pace</li>\n<li><i class=\"fa-solid fa-check\"></i> Eat food with high fiber content</li>\n<li><i class=\"fa-solid fa-check\"></i> Do not take all medications on time</li>\n<li><i class=\"fa-solid fa-check\"></i> Make sure to walk every day</li>\n</ul>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"lap-surg-content-section\">\n<div class=\"lap-surg-container\">\n<h2 class=\"lap-surg-section-title\">Frequently Asked Questions</h2>\n<div class=\"lap-surg-faq-container\">\n<div class=\"lap-surg-faq-card\">\n<h4><i class=\"fa-solid fa-circle-question\"></i> What if I delay the treatment for gallbladder stone removal?</h4>\n<p>If you delay the treatment, then it can lead to several complications like:</p>\n<div class=\"lap-surg-tag-grid\">\n<span class=\"lap-surg-tag-item\"><i class=\"fa-solid fa-triangle-exclamation\"></i> Acute cholecystitis</span>\n<span class=\"lap-surg-tag-item\"><i class=\"fa-solid fa-triangle-exclamation\"></i> Pancreas inflammation</span>\n<span class=\"lap-surg-tag-item\"><i class=\"fa-solid fa-triangle-exclamation\"></i> Gallbladder cancer</span>\n<span class=\"lap-surg-tag-item\"><i class=\"fa-solid fa-triangle-exclamation\"></i> Jaundice</span>\n<span class=\"lap-surg-tag-item\"><i class=\"fa-solid fa-triangle-exclamation\"></i> Cholangitis</span>\n<span class=\"lap-surg-tag-item\"><i class=\"fa-solid fa-triangle-exclamation\"></i> Sepsis</span>\n</div>\n</div>\n<div class=\"lap-surg-faq-card\">\n<h4><i class=\"fa-solid fa-circle-question\"></i> How much time does it take to recover from gallbladder stone removal?</h4>\n<p>There is no exact timeline as to how much time one person takes. It also depends on how well they take care of themselves and follow the surgeon’s advice. Some of the factors that can affect the recovery time are:</p>\n<ul class=\"lap-surg-bullet-list\" style=\"margin-top: 10px;\">\n<li><i class=\"fa-solid fa-check\"></i> Type of procedure performed</li>\n<li><i class=\"fa-solid fa-check\"></i> Present medical condition</li>\n<li><i class=\"fa-solid fa-check\"></i> Following the surgeon’s advice</li>\n<li><i class=\"fa-solid fa-check\"></i> Getting daily checkups or not</li>\n</ul>\n</div>\n<div class=\"lap-surg-faq-card lap-surg-danger-card\" style=\"margin-top: 10px;\">\n<h3 style=\"margin-bottom: 10px;\"><i class=\"fa-solid fa-triangle-exclamation\"></i> What are the emergency signs after gallbladder removal surgery?</h3>\n<p style=\"color: #881337; margin-bottom: 12px;\">If you notice the signs like:</p>\n<ul class=\"lap-surg-danger-list\">\n<li><i class=\"fa-solid fa-xmark\"></i> Chills</li>\n<li><i class=\"fa-solid fa-xmark\"></i> Vomiting</li>\n<li><i class=\"fa-solid fa-xmark\"></i> Yellow skin</li>\n<li><i class=\"fa-solid fa-xmark\"></i> Cramps in the abdomen or severe pain</li>\n<li><i class=\"fa-solid fa-xmark\"></i> High fever (over 101 degrees Fahrenheit)</li>\n<li><i class=\"fa-solid fa-xmark\"></i> Incision problems like bleeding, swelling, redness, or a funny smell</li>\n<li><i class=\"fa-solid fa-xmark\"></i> Bowel movement does not occur even after three days</li>\n</ul>\n<p style=\"color: #881337; margin-top: 15px; font-weight: 600;\">Make sure that you consult the medical expert at the earliest.</p>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"lap-surg-cta-section\">\n<div class=\"lap-surg-container\">\n<div class=\"lap-surg-cta-box\">\n<div class=\"lap-surg-cta-badge\"><i class=\"fa-solid fa-calendar-check\"></i> Khosla Kidney Stone &amp; Surgical Centre</div>\n<h2>Schedule Your Initial Consultation</h2>\n<p>At Khosla Kidney Stone &amp; Surgical Centre, the surgeon personalizes the treatment plan after thoroughly checking the condition. Depending on your situation, the doctor suggests the right course of action and enlightens you about the procedure. Take the first step towards better health by scheduling your consultation with our knowledgeable Gall Bladder Surgeon in Punjab today.</p>\n<a class=\"lap-surg-btn-primary\" href=\"/contact-us\">\n<i class=\"fa-solid fa-phone\"></i> Contact Us Today\n                    </a>\n</div>\n</div>\n</section>\n</div>\n</main>",
+    "inline_styles": [],
+    "inline_scripts": []
+  },
+  "media": {
+    "images": [
+      {
+        "src": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "resolved_url": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "local_path": "/external-media/www.facebook.com/tr",
+        "alt": "",
+        "title": "",
+        "width": "1",
+        "height": "1",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/logo/logo-khosla.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "local_path": "/assets/images/logo/logo-khosla.webp",
+        "alt": "Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": "280",
+        "height": "86",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/treatments/Lap-Cholecystectomy.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/treatments/Lap-Cholecystectomy.avif",
+        "local_path": "/assets/images/treatments/Lap-Cholecystectomy.avif",
+        "alt": "Laparoscopic Cholecystectomy Illustration",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/12.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/12.webp",
+        "local_path": "/assets/images/images/12.webp",
+        "alt": "Good Health TPA Cashless Network",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/22.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/22.webp",
+        "local_path": "/assets/images/images/22.webp",
+        "alt": "UnitedHealthcare PAREKH TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/37.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/37.webp",
+        "local_path": "/assets/images/images/37.webp",
+        "alt": "Aditya Birla Capital Health Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/39.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/39.webp",
+        "local_path": "/assets/images/images/39.webp",
+        "alt": "Health Insurance TPA of India Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/4.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/4.webp",
+        "local_path": "/assets/images/images/4.webp",
+        "alt": "AVIVA Life Insurance Cashless Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/40.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/40.webp",
+        "local_path": "/assets/images/images/40.webp",
+        "alt": "MedSave Health Insurance TPA",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/44.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/44.webp",
+        "local_path": "/assets/images/images/44.webp",
+        "alt": "Go Digit General Insurance Cashless Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/45.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/45.webp",
+        "local_path": "/assets/images/images/45.webp",
+        "alt": "Volo Health Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/46.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/46.avif",
+        "local_path": "/assets/images/images/46.avif",
+        "alt": "Corporate Insurance Cashless Network",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/Thumbnail_378_IFFCO TOKIO LOGO 250x275.jpg",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/Thumbnail_378_IFFCO TOKIO LOGO 250x275.jpg",
+        "local_path": "/assets/images/images/Thumbnail_378_IFFCO TOKIO LOGO 250x275.jpg",
+        "alt": "IFFCO-TOKIO General Insurance Co. Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/apollo-dkv.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/apollo-dkv.webp",
+        "local_path": "/assets/images/images/apollo-dkv.webp",
+        "alt": "Apollo DKV Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/apollo-munich.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/apollo-munich.webp",
+        "local_path": "/assets/images/images/apollo-munich.webp",
+        "alt": "Apollo Munich Health Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/bajaj.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/bajaj.webp",
+        "local_path": "/assets/images/images/bajaj.webp",
+        "alt": "Bajaj Allianz Health Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/bharti-axa.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/bharti-axa.webp",
+        "local_path": "/assets/images/images/bharti-axa.webp",
+        "alt": "Bharti AXA General Insurance Co Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/cigna-ttk.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/cigna-ttk.webp",
+        "local_path": "/assets/images/images/cigna-ttk.webp",
+        "alt": "Cigna TTK Health Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/dedicated-healthcare.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/dedicated-healthcare.webp",
+        "local_path": "/assets/images/images/dedicated-healthcare.webp",
+        "alt": "Dedicated Health Care Services TPA",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/e-meditek.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/e-meditek.webp",
+        "local_path": "/assets/images/images/e-meditek.webp",
+        "alt": "E-Meditek TPA Services",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/ericson-insurance.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/ericson-insurance.webp",
+        "local_path": "/assets/images/images/ericson-insurance.webp",
+        "alt": "Ericson Insurance TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/family-health-plan.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/family-health-plan.webp",
+        "local_path": "/assets/images/images/family-health-plan.webp",
+        "alt": "Family Health Plan Limited (FHPL) Cashless Surgery",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/focus-tpa.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/focus-tpa.webp",
+        "local_path": "/assets/images/images/focus-tpa.webp",
+        "alt": "Focus Health Insurance TPA",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/happy-tpa.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/happy-tpa.webp",
+        "local_path": "/assets/images/images/happy-tpa.webp",
+        "alt": "Happy Insurance TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/hdfc-ergo.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/hdfc-ergo.webp",
+        "local_path": "/assets/images/images/hdfc-ergo.webp",
+        "alt": "HDFC ERGO General Insurance Co. Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/health-insurance-tpa.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/health-insurance-tpa.webp",
+        "local_path": "/assets/images/images/health-insurance-tpa.webp",
+        "alt": "Health Insurance TPA Services",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/icici-lombard.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/icici-lombard.webp",
+        "local_path": "/assets/images/images/icici-lombard.webp",
+        "alt": "ICICI Lombard Health Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/icici-pridential.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/icici-pridential.webp",
+        "local_path": "/assets/images/images/icici-pridential.webp",
+        "alt": "ICICI Prudential Health Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/kotak.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/kotak.webp",
+        "local_path": "/assets/images/images/kotak.webp",
+        "alt": "Kotak Mahindra General Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/l-and-t.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/l-and-t.webp",
+        "local_path": "/assets/images/images/l-and-t.webp",
+        "alt": "L&T General Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/liberty-videocon.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/liberty-videocon.webp",
+        "local_path": "/assets/images/images/liberty-videocon.webp",
+        "alt": "Liberty General Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/max-bupa.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/max-bupa.webp",
+        "local_path": "/assets/images/images/max-bupa.webp",
+        "alt": "Max Bupa (Niva Bupa) Health Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/medi-assist.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/medi-assist.webp",
+        "local_path": "/assets/images/images/medi-assist.webp",
+        "alt": "Medi Assist TPA Cashless Network",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/paramount-health.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/paramount-health.webp",
+        "local_path": "/assets/images/images/paramount-health.webp",
+        "alt": "Paramount Health: Cashless Treatment Facility",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/park-1.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/park-1.webp",
+        "local_path": "/assets/images/images/park-1.webp",
+        "alt": "Park Mediclaim TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/prestige.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/prestige.webp",
+        "local_path": "/assets/images/images/prestige.webp",
+        "alt": "Prestige Health Insurance TPA",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/raksha.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/raksha.webp",
+        "local_path": "/assets/images/images/raksha.webp",
+        "alt": "Raksha TPA - Cashless Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/reliance.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/reliance.webp",
+        "local_path": "/assets/images/images/reliance.webp",
+        "alt": "Reliance General Insurance Co. Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/religare.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/religare.webp",
+        "local_path": "/assets/images/images/religare.webp",
+        "alt": "Religare Health Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/royal-sundaram.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/royal-sundaram.webp",
+        "local_path": "/assets/images/images/royal-sundaram.webp",
+        "alt": "Royal Sundaram Alliance Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/safeway.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/safeway.webp",
+        "local_path": "/assets/images/images/safeway.webp",
+        "alt": "Safeway TPA Services Pvt Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/sbi.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/sbi.webp",
+        "local_path": "/assets/images/images/sbi.webp",
+        "alt": "SBI General Insurance Cashless Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/spurthi.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/spurthi.webp",
+        "local_path": "/assets/images/images/spurthi.webp",
+        "alt": "Spurthi Meditech TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/star-health.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/star-health.webp",
+        "local_path": "/assets/images/images/star-health.webp",
+        "alt": "Star Health Insurance - Cashless Treatments Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/tata-aig.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/tata-aig.webp",
+        "local_path": "/assets/images/images/tata-aig.webp",
+        "alt": "Tata AIG General Insurance Logo",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/universal-sompo.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/universal-sompo.webp",
+        "local_path": "/assets/images/images/universal-sompo.webp",
+        "alt": "Universal Sompo General Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/vidal-health.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/vidal-health.webp",
+        "local_path": "/assets/images/images/vidal-health.webp",
+        "alt": "Vidal Health TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/vipul.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/vipul.webp",
+        "local_path": "/assets/images/images/vipul.webp",
+        "alt": "Vipul Medcorp TPA - Cashless Facility",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      }
+    ],
+    "background_images": [],
+    "embeds": [],
+    "documents": [],
+    "video_links_in_scripts": [],
+    "stylesheets": [
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/laparoscopic-cholecystectomy.css",
+      "https://khoslastonekidney.com/assets/css/logo-marquee.css?v=1791364239"
+    ]
+  },
+  "links": {
+    "internal": [
+      {
+        "href": "/",
+        "resolved_url": "https://khoslastonekidney.com/",
+        "text": ""
+      },
+      {
+        "href": "/about-us/",
+        "resolved_url": "https://khoslastonekidney.com/about-us/",
+        "text": "About Us"
+      },
+      {
+        "href": "/endourology/",
+        "resolved_url": "https://khoslastonekidney.com/endourology/",
+        "text": "Endourology"
+      },
+      {
+        "href": "/rirs/",
+        "resolved_url": "https://khoslastonekidney.com/rirs/",
+        "text": "RIRS"
+      },
+      {
+        "href": "/mini-pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/mini-pcnl/",
+        "text": "Mini PCNL"
+      },
+      {
+        "href": "/pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/pcnl/",
+        "text": "PCNL"
+      },
+      {
+        "href": "/semirigid-ureteroscopy/",
+        "resolved_url": "https://khoslastonekidney.com/semirigid-ureteroscopy/",
+        "text": "Semirigid Ureteroscopy"
+      },
+      {
+        "href": "/trans-urethral-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/trans-urethral-surgery/",
+        "text": "Trans Urethral Surgery"
+      },
+      {
+        "href": "/holep-for-prostate-enlargement/",
+        "resolved_url": "https://khoslastonekidney.com/holep-for-prostate-enlargement/",
+        "text": "HOLEP for Prostate Enlargement"
+      },
+      {
+        "href": "/laparoscopic-urology/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-urology/",
+        "text": "Laparoscopic Urology"
+      },
+      {
+        "href": "/erectile-dysfunction-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/erectile-dysfunction-treatment/",
+        "text": "Erectile Dysfunction Treatment"
+      },
+      {
+        "href": "/gallbladder-stone-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+        "text": "Gallbladder Stone Treatment"
+      },
+      {
+        "href": "/laparoscopic-and-general-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-and-general-surgery/",
+        "text": "Laparoscopic and General Surgery"
+      },
+      {
+        "href": "/laparoscopic-cholecystectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+        "text": "Laparoscopic Cholecystectomy"
+      },
+      {
+        "href": "/laparoscopic-appendicectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-appendicectomy/",
+        "text": "Laparoscopic Appendicectomy"
+      },
+      {
+        "href": "/laparoscopic-hysterectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hysterectomy/",
+        "text": "Laparoscopic Hysterectomy"
+      },
+      {
+        "href": "/laparoscopic-hernia-repair/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+        "text": "Laparoscopic Hernia Repair"
+      },
+      {
+        "href": "/our-team/",
+        "resolved_url": "https://khoslastonekidney.com/our-team/",
+        "text": "Our Team"
+      },
+      {
+        "href": "/blog/",
+        "resolved_url": "https://khoslastonekidney.com/blog/",
+        "text": "Blog"
+      },
+      {
+        "href": "/empanelments/",
+        "resolved_url": "https://khoslastonekidney.com/empanelments/",
+        "text": "Empanelments"
+      },
+      {
+        "href": "/virtual-tour/",
+        "resolved_url": "https://khoslastonekidney.com/virtual-tour/",
+        "text": "Virtual Tour"
+      },
+      {
+        "href": "/video/",
+        "resolved_url": "https://khoslastonekidney.com/video/",
+        "text": "Video"
+      },
+      {
+        "href": "/contact-us/",
+        "resolved_url": "https://khoslastonekidney.com/contact-us/",
+        "text": "Contact Us"
+      },
+      {
+        "href": "/book-appointment/",
+        "resolved_url": "https://khoslastonekidney.com/book-appointment/",
+        "text": "Book Appointment"
+      },
+      {
+        "href": "/contact-us",
+        "resolved_url": "https://khoslastonekidney.com/contact-us",
+        "text": "Schedule Consultation"
+      },
+      {
+        "href": "/best-urologist-near-moga/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-moga/",
+        "text": "› Best Urologist Near Moga"
+      },
+      {
+        "href": "/urologist-in-srinagar/",
+        "resolved_url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+        "text": "› Best Urologist in Srinagar"
+      },
+      {
+        "href": "/best-urologist-near-bathinda/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-bathinda/",
+        "text": "› Best Urologist Near Bathinda"
+      },
+      {
+        "href": "/best-urologist-near-patiala/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-patiala/",
+        "text": "› Best Urologist Near Patiala"
+      },
+      {
+        "href": "/best-urologist-near-jagraon/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-jagraon/",
+        "text": "› Best Urologist Near Jagraon"
+      }
+    ],
+    "external": [
+      {
+        "href": "https://wa.me/919878027290",
+        "text": ""
+      },
+      {
+        "href": "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/@khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://twitter.com/khosla_stone",
+        "text": ""
+      },
+      {
+        "href": "https://in.pinterest.com/khoslastone/",
+        "text": ""
+      }
+    ]
+  }
+}

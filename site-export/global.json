@@ -1,0 +1,489 @@
+{
+  "site_url": "https://khoslastonekidney.com",
+  "header_html": "<header class=\"site-header\" id=\"siteHeader\">\n<!-- ==============================================\n         1. TOP BAR\n         ============================================== -->\n<div class=\"top-bar\" id=\"topBar\">\n<div class=\"container top-bar-container\">\n<!-- Left: Taglines -->\n<div class=\"top-bar-left\">\n<span class=\"tagline-item\">\n<svg aria-hidden=\"true\" class=\"top-bar-icon\" fill=\"none\" height=\"13\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.2\" viewbox=\"0 0 24 24\" width=\"13\">\n<polyline points=\"22 12 18 12 15 21 9 3 6 12 2 12\"></polyline>\n</svg>\n<span>Better Care</span>\n</span>\n<span aria-hidden=\"true\" class=\"top-bar-divider\">•</span>\n<span class=\"tagline-item\">\n<svg aria-hidden=\"true\" class=\"top-bar-icon\" fill=\"none\" height=\"13\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.2\" viewbox=\"0 0 24 24\" width=\"13\">\n<polyline points=\"22 12 18 12 15 21 9 3 6 12 2 12\"></polyline>\n</svg>\n<span>Advanced Treatment</span>\n</span>\n<span aria-hidden=\"true\" class=\"top-bar-divider\">•</span>\n<span class=\"tagline-item\">\n<svg aria-hidden=\"true\" class=\"top-bar-icon\" fill=\"none\" height=\"13\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.2\" viewbox=\"0 0 24 24\" width=\"13\">\n<polyline points=\"22 12 18 12 15 21 9 3 6 12 2 12\"></polyline>\n</svg>\n<span>Healthier Tomorrow</span>\n</span>\n</div>\n<!-- Right: Contact, Surgical Helpline & Location -->\n<div class=\"top-bar-right\">\n<!-- Surgical Helpline -->\n<div class=\"top-bar-contact top-bar-helpline\">\n<svg aria-hidden=\"true\" class=\"top-bar-icon helpline-icon\" fill=\"none\" height=\"14\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.2\" viewbox=\"0 0 24 24\" width=\"14\">\n<path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path>\n</svg>\n<span class=\"top-bar-label\">Surgical Helpline:</span>\n<a class=\"top-bar-link helpline-num\" href=\"tel:+919878027290\">\n                        +91-98780-27290                    </a>\n</div>\n<!-- Main Phone -->\n<div class=\"top-bar-contact top-bar-phone\">\n<svg aria-hidden=\"true\" class=\"top-bar-icon\" fill=\"none\" height=\"13\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.2\" viewbox=\"0 0 24 24\" width=\"13\">\n<path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path>\n</svg>\n<a class=\"top-bar-link\" href=\"tel:+919815825257\">\n                        +91-98158-25257                    </a>\n</div>\n<!-- Short Address / Location -->\n<div class=\"top-bar-contact top-bar-location\">\n<svg aria-hidden=\"true\" class=\"top-bar-icon\" fill=\"none\" height=\"13\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.2\" viewbox=\"0 0 24 24\" width=\"13\">\n<path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n<circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n</svg>\n<span>Model Town, Ludhiana-141002</span>\n</div>\n</div>\n</div>\n</div>\n<!-- ==============================================\n         2. MAIN NAVIGATION BAR (STICKY HEADER)\n         ============================================== -->\n<div class=\"main-header\" id=\"mainHeader\">\n<div class=\"container main-header-container\">\n<!-- Brand Group: Hospital & NABH Combined Logo -->\n<div class=\"brand-group\">\n<a aria-label=\"Khosla Stone Kidney &amp; Surgical Centre\" class=\"brand-link\" href=\"/\">\n<img alt=\"Khosla Stone Kidney &amp; Surgical Centre\" class=\"brand-logo\" height=\"86\" src=\"/assets/images/logo/logo-khosla.webp\" width=\"280\"/>\n</a>\n</div>\n<!-- Include Navigation Component -->\n<!-- Desktop Navigation Menu -->\n<nav aria-label=\"Main Navigation\" class=\"main-navigation\" id=\"mainNavigation\">\n<ul class=\"nav-menu\">\n<!-- Standard Navigation Link -->\n<li class=\"nav-item\">\n<a class=\"nav-link\" href=\"/about-us/\">\n                        About Us                    </a>\n</li>\n<!-- Services Mega-Menu Dropdown -->\n<li class=\"nav-item dropdown-item\" id=\"servicesDropdownParent\">\n<a aria-expanded=\"false\" aria-haspopup=\"true\" class=\"nav-link dropdown-toggle\" href=\"#\" id=\"servicesDropdownToggle\" role=\"button\">\n<span>Services</span>\n<svg aria-hidden=\"true\" class=\"dropdown-chevron\" fill=\"none\" height=\"8\" viewbox=\"0 0 12 8\" width=\"12\">\n<path d=\"M1.5 1.75L6 6.25L10.5 1.75\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.8\"></path>\n</svg>\n</a>\n<!-- Mega-Menu Container (3 Columns) -->\n<div aria-labelledby=\"servicesDropdownToggle\" class=\"mega-menu\" id=\"servicesMegaMenu\" role=\"region\">\n<div class=\"mega-menu-inner\">\n<div class=\"mega-menu-grid\">\n<div class=\"mega-menu-column\">\n<div class=\"mega-menu-header\">\n<span aria-hidden=\"true\" class=\"mega-col-icon\"></span>\n<p class=\"mega-col-title\">Kidney Stone &amp; Endourology</p>\n</div>\n<ul class=\"mega-col-list\">\n<li>\n<a class=\"mega-link\" href=\"/endourology/\">\n<span aria-hidden=\"true\" class=\"mega-bullet\"></span>\n<span class=\"mega-text\">Endourology</span>\n</a>\n</li>\n<li>\n<a class=\"mega-link\" href=\"/rirs/\">\n<span aria-hidden=\"true\" class=\"mega-bullet\"></span>\n<span class=\"mega-text\">RIRS</span>\n</a>\n</li>\n<li>\n<a class=\"mega-link\" href=\"/mini-pcnl/\">\n<span aria-hidden=\"true\" class=\"mega-bullet\"></span>\n<span class=\"mega-text\">Mini PCNL</span>\n</a>\n</li>\n<li>\n<a class=\"mega-link\" href=\"/pcnl/\">\n<span aria-hidden=\"true\" class=\"mega-bullet\"></span>\n<span class=\"mega-text\">PCNL</span>\n</a>\n</li>\n<li>\n<a class=\"mega-link\" href=\"/semirigid-ureteroscopy/\">\n<span aria-hidden=\"true\" class=\"mega-bullet\"></span>\n<span class=\"mega-text\">Semirigid Ureteroscopy</span>\n</a>\n</li>\n</ul>\n</div>\n<div class=\"mega-menu-column\">\n<div class=\"mega-menu-header\">\n<span aria-hidden=\"true\" class=\"mega-col-icon\"></span>\n<p class=\"mega-col-title\">Prostate &amp; Advanced Urology</p>\n</div>\n<ul class=\"mega-col-list\">\n<li>\n<a class=\"mega-link\" href=\"/trans-urethral-surgery/\">\n<span aria-hidden=\"true\" class=\"mega-bullet\"></span>\n<span class=\"mega-text\">Trans Urethral Surgery</span>\n</a>\n</li>\n<li>\n<a class=\"mega-link\" href=\"/holep-for-prostate-enlargement/\">\n<span aria-hidden=\"true\" class=\"mega-bullet\"></span>\n<span class=\"mega-text\">HOLEP for Prostate Enlargement</span>\n</a>\n</li>\n<li>\n<a class=\"mega-link\" href=\"/laparoscopic-urology/\">\n<span aria-hidden=\"true\" class=\"mega-bullet\"></span>\n<span class=\"mega-text\">Laparoscopic Urology</span>\n</a>\n</li>\n<li>\n<a class=\"mega-link\" href=\"/erectile-dysfunction-treatment/\">\n<span aria-hidden=\"true\" class=\"mega-bullet\"></span>\n<span class=\"mega-text\">Erectile Dysfunction Treatment</span>\n</a>\n</li>\n</ul>\n</div>\n<div class=\"mega-menu-column\">\n<div class=\"mega-menu-header\">\n<span aria-hidden=\"true\" class=\"mega-col-icon\"></span>\n<p class=\"mega-col-title\">Laparoscopic &amp; General Surgery</p>\n</div>\n<ul class=\"mega-col-list\">\n<li>\n<a class=\"mega-link\" href=\"/gallbladder-stone-treatment/\">\n<span aria-hidden=\"true\" class=\"mega-bullet\"></span>\n<span class=\"mega-text\">Gallbladder Stone Treatment</span>\n</a>\n</li>\n<li>\n<a class=\"mega-link\" href=\"/laparoscopic-and-general-surgery/\">\n<span aria-hidden=\"true\" class=\"mega-bullet\"></span>\n<span class=\"mega-text\">Laparoscopic and General Surgery</span>\n</a>\n</li>\n<li>\n<a class=\"mega-link\" href=\"/laparoscopic-cholecystectomy/\">\n<span aria-hidden=\"true\" class=\"mega-bullet\"></span>\n<span class=\"mega-text\">Laparoscopic Cholecystectomy</span>\n</a>\n</li>\n<li>\n<a class=\"mega-link\" href=\"/laparoscopic-appendicectomy/\">\n<span aria-hidden=\"true\" class=\"mega-bullet\"></span>\n<span class=\"mega-text\">Laparoscopic Appendicectomy</span>\n</a>\n</li>\n<li>\n<a class=\"mega-link\" href=\"/laparoscopic-hysterectomy/\">\n<span aria-hidden=\"true\" class=\"mega-bullet\"></span>\n<span class=\"mega-text\">Laparoscopic Hysterectomy</span>\n</a>\n</li>\n<li>\n<a class=\"mega-link\" href=\"/laparoscopic-hernia-repair/\">\n<span aria-hidden=\"true\" class=\"mega-bullet\"></span>\n<span class=\"mega-text\">Laparoscopic Hernia Repair</span>\n</a>\n</li>\n</ul>\n</div>\n</div>\n<!-- Mega-Menu Bottom Bar -->\n<div class=\"mega-menu-footer\">\n<div class=\"mega-footer-left\">\n<span aria-hidden=\"true\" class=\"pulse-dot\"></span>\n<span class=\"mega-footer-text\">24/7 Surgical Support &amp; Emergency Admissions</span>\n</div>\n<div class=\"mega-footer-right\">\n<span class=\"mega-helpline-label\">Surgical Helpline:</span>\n<a class=\"mega-helpline-link\" href=\"tel:+919878027290\">\n                                        +91-98780-27290                                    </a>\n</div>\n</div>\n</div>\n</div>\n</li>\n<!-- Standard Navigation Link -->\n<li class=\"nav-item\">\n<a class=\"nav-link\" href=\"/our-team/\">\n                        Our Team                    </a>\n</li>\n<!-- Standard Navigation Link -->\n<li class=\"nav-item\">\n<a class=\"nav-link\" href=\"/blog/\">\n                        Blog                    </a>\n</li>\n<!-- Standard Navigation Link -->\n<li class=\"nav-item\">\n<a class=\"nav-link\" href=\"/empanelments/\">\n                        Empanelments                    </a>\n</li>\n<!-- Standard Navigation Link -->\n<li class=\"nav-item\">\n<a class=\"nav-link\" href=\"/virtual-tour/\">\n                        Virtual Tour                    </a>\n</li>\n<!-- Standard Navigation Link -->\n<li class=\"nav-item\">\n<a class=\"nav-link\" href=\"/video/\">\n                        Video                    </a>\n</li>\n<!-- Standard Navigation Link -->\n<li class=\"nav-item\">\n<a class=\"nav-link\" href=\"/contact-us/\">\n                        Contact Us                    </a>\n</li>\n</ul>\n</nav>\n<!-- Header Right Action: Book Appointment CTA -->\n<div class=\"header-action-wrap\">\n<a class=\"btn-appointment\" href=\"/book-appointment/\" id=\"headerAppointmentBtn\">\n<svg aria-hidden=\"true\" class=\"btn-icon\" fill=\"none\" height=\"16\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"16\">\n<rect height=\"18\" rx=\"2\" ry=\"2\" width=\"18\" x=\"3\" y=\"4\"></rect>\n<line x1=\"16\" x2=\"16\" y1=\"2\" y2=\"6\"></line>\n<line x1=\"8\" x2=\"8\" y1=\"2\" y2=\"6\"></line>\n<line x1=\"3\" x2=\"21\" y1=\"10\" y2=\"10\"></line>\n</svg>\n<span>Book Appointment</span>\n</a>\n<!-- Mobile Hamburger Toggle Button -->\n<button aria-controls=\"mobileDrawer\" aria-expanded=\"false\" aria-label=\"Toggle navigation menu\" class=\"mobile-nav-toggle\" id=\"mobileNavToggle\" type=\"button\">\n<span class=\"hamburger-box\">\n<span class=\"hamburger-bar\"></span>\n<span class=\"hamburger-bar\"></span>\n<span class=\"hamburger-bar\"></span>\n</span>\n</button>\n</div>\n<!-- Mobile Drawer Backdrop -->\n<div aria-hidden=\"true\" class=\"mobile-drawer-backdrop\" id=\"mobileDrawerBackdrop\"></div>\n<!-- Mobile Navigation Drawer -->\n<div aria-label=\"Mobile Navigation Menu\" aria-modal=\"true\" class=\"mobile-nav-drawer\" id=\"mobileDrawer\" role=\"dialog\">\n<div class=\"mobile-drawer-inner\">\n<!-- Drawer Top Header -->\n<div class=\"drawer-header\">\n<div class=\"drawer-brand\">\n<img alt=\"Khosla Stone Kidney &amp; Surgical Centre\" class=\"drawer-logo\" height=\"86\" loading=\"lazy\" src=\"/assets/images/logo/logo-khosla.webp\" width=\"280\"/>\n</div>\n<button aria-label=\"Close menu\" class=\"drawer-close-btn\" id=\"mobileDrawerClose\" type=\"button\">\n<svg fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"20\">\n<line x1=\"18\" x2=\"6\" y1=\"6\" y2=\"18\"></line>\n<line x1=\"6\" x2=\"18\" y1=\"6\" y2=\"18\"></line>\n</svg>\n</button>\n</div>\n<!-- Drawer Navigation Body -->\n<div class=\"drawer-body\">\n<ul class=\"mobile-menu-list\">\n<li class=\"mobile-menu-item\">\n<a class=\"mobile-nav-link\" href=\"/about-us/\">\n                                About Us                            </a>\n</li>\n<!-- Accordion for Services -->\n<li class=\"mobile-menu-item mobile-dropdown-item\">\n<button aria-controls=\"mobileServicesCollapse\" aria-expanded=\"false\" class=\"mobile-accordion-toggle\" id=\"mobileServicesToggle\" type=\"button\">\n<span>Services</span>\n<svg aria-hidden=\"true\" class=\"accordion-arrow\" fill=\"none\" height=\"10\" viewbox=\"0 0 12 8\" width=\"14\">\n<path d=\"M1.5 1.75L6 6.25L10.5 1.75\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\"></path>\n</svg>\n</button>\n<div class=\"mobile-accordion-content\" id=\"mobileServicesCollapse\">\n<ul class=\"mobile-sub-list\">\n<li class=\"mobile-group-header\">Kidney Stone &amp; Endourology</li>\n<li>\n<a class=\"mobile-sub-link\" href=\"/endourology/\">\n                                                    Endourology                                                </a>\n</li>\n<li>\n<a class=\"mobile-sub-link\" href=\"/rirs/\">\n                                                    RIRS                                                </a>\n</li>\n<li>\n<a class=\"mobile-sub-link\" href=\"/mini-pcnl/\">\n                                                    Mini PCNL                                                </a>\n</li>\n<li>\n<a class=\"mobile-sub-link\" href=\"/pcnl/\">\n                                                    PCNL                                                </a>\n</li>\n<li>\n<a class=\"mobile-sub-link\" href=\"/semirigid-ureteroscopy/\">\n                                                    Semirigid Ureteroscopy                                                </a>\n</li>\n<li class=\"mobile-group-header\">Prostate &amp; Advanced Urology</li>\n<li>\n<a class=\"mobile-sub-link\" href=\"/trans-urethral-surgery/\">\n                                                    Trans Urethral Surgery                                                </a>\n</li>\n<li>\n<a class=\"mobile-sub-link\" href=\"/holep-for-prostate-enlargement/\">\n                                                    HOLEP for Prostate Enlargement                                                </a>\n</li>\n<li>\n<a class=\"mobile-sub-link\" href=\"/laparoscopic-urology/\">\n                                                    Laparoscopic Urology                                                </a>\n</li>\n<li>\n<a class=\"mobile-sub-link\" href=\"/erectile-dysfunction-treatment/\">\n                                                    Erectile Dysfunction Treatment                                                </a>\n</li>\n<li class=\"mobile-group-header\">Laparoscopic &amp; General Surgery</li>\n<li>\n<a class=\"mobile-sub-link\" href=\"/gallbladder-stone-treatment/\">\n                                                    Gallbladder Stone Treatment                                                </a>\n</li>\n<li>\n<a class=\"mobile-sub-link\" href=\"/laparoscopic-and-general-surgery/\">\n                                                    Laparoscopic and General Surgery                                                </a>\n</li>\n<li>\n<a class=\"mobile-sub-link\" href=\"/laparoscopic-cholecystectomy/\">\n                                                    Laparoscopic Cholecystectomy                                                </a>\n</li>\n<li>\n<a class=\"mobile-sub-link\" href=\"/laparoscopic-appendicectomy/\">\n                                                    Laparoscopic Appendicectomy                                                </a>\n</li>\n<li>\n<a class=\"mobile-sub-link\" href=\"/laparoscopic-hysterectomy/\">\n                                                    Laparoscopic Hysterectomy                                                </a>\n</li>\n<li>\n<a class=\"mobile-sub-link\" href=\"/laparoscopic-hernia-repair/\">\n                                                    Laparoscopic Hernia Repair                                                </a>\n</li>\n</ul>\n</div>\n</li>\n<li class=\"mobile-menu-item\">\n<a class=\"mobile-nav-link\" href=\"/our-team/\">\n                                Our Team                            </a>\n</li>\n<li class=\"mobile-menu-item\">\n<a class=\"mobile-nav-link\" href=\"/blog/\">\n                                Blog                            </a>\n</li>\n<li class=\"mobile-menu-item\">\n<a class=\"mobile-nav-link\" href=\"/empanelments/\">\n                                Empanelments                            </a>\n</li>\n<li class=\"mobile-menu-item\">\n<a class=\"mobile-nav-link\" href=\"/virtual-tour/\">\n                                Virtual Tour                            </a>\n</li>\n<li class=\"mobile-menu-item\">\n<a class=\"mobile-nav-link\" href=\"/video/\">\n                                Video                            </a>\n</li>\n<li class=\"mobile-menu-item\">\n<a class=\"mobile-nav-link\" href=\"/contact-us/\">\n                                Contact Us                            </a>\n</li>\n</ul>\n<!-- Mobile Drawer CTA -->\n<div class=\"drawer-cta-wrap\">\n<a class=\"btn-appointment btn-appointment-block\" href=\"/book-appointment/\">\n<svg aria-hidden=\"true\" class=\"btn-icon\" fill=\"none\" height=\"16\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"16\">\n<rect height=\"18\" rx=\"2\" ry=\"2\" width=\"18\" x=\"3\" y=\"4\"></rect>\n<line x1=\"16\" x2=\"16\" y1=\"2\" y2=\"6\"></line>\n<line x1=\"8\" x2=\"8\" y1=\"2\" y2=\"6\"></line>\n<line x1=\"3\" x2=\"21\" y1=\"10\" y2=\"10\"></line>\n</svg>\n<span>Book Appointment</span>\n</a>\n</div>\n<!-- Drawer Quick Contact Card -->\n<div class=\"drawer-contact-card\">\n<p class=\"drawer-contact-title\">Hospital Helpline &amp; Emergency</p>\n<div class=\"drawer-contact-row\">\n<span class=\"drawer-contact-label\">Surgical Helpline:</span>\n<a class=\"drawer-contact-val val-red\" href=\"tel:+919878027290\">\n                        +91-98780-27290                    </a>\n</div>\n<div class=\"drawer-contact-row\">\n<span class=\"drawer-contact-label\">Appointments:</span>\n<a class=\"drawer-contact-val\" href=\"tel:+919815825257\">\n                        +91-98158-25257                    </a>\n</div>\n<div class=\"drawer-contact-row\">\n<span class=\"drawer-contact-label\">Email:</span>\n<a class=\"drawer-contact-val\" href=\"mailto:khosladeepika@rocketmail.com\">\n                        khosladeepika@rocketmail.com                    </a>\n</div>\n<div class=\"drawer-contact-row\">\n<span class=\"drawer-contact-label\">Address:</span>\n<span class=\"drawer-contact-val val-address\">451, Khosla Hospital, Near Char Khamba Chowk, Model Town, Ludhiana-141002</span>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</header>",
+  "footer_html": "<footer class=\"site-footer\" id=\"siteFooter\">\n<div aria-hidden=\"true\" class=\"footer-top-accent\"></div>\n<div class=\"container footer-container\">\n<div class=\"footer-grid\">\n<!-- ==============================================\n                 COLUMN 1: ABOUT US & SOCIAL\n                 ============================================== -->\n<div class=\"footer-col footer-col-about\">\n<div class=\"footer-brand\">\n<a aria-label=\"Khosla Stone Kidney &amp; Surgical Centre\" class=\"footer-logo-link\" href=\"/\">\n<img alt=\"Khosla Stone Kidney &amp; Surgical Centre\" class=\"footer-logo\" height=\"62\" loading=\"lazy\" src=\"/assets/images/logo/logo-khosla.webp\" width=\"210\"/>\n</a>\n</div>\n<p class=\"footer-about-text\">\n                    Our goal is to deliver quality of care in a courteous, respectful, and compassionate manner. We hope you will allow us to care for you and strive to be the first and best choice for your family healthcare.                </p>\n<!-- Social Media Links (All URLs and icon configs from $config['social']) -->\n<div class=\"footer-social-wrap\">\n<span class=\"social-label\">Connect With Us</span>\n<div class=\"social-icons\">\n<a aria-label=\"Facebook\" class=\"social-btn social-facebook\" href=\"https://www.facebook.com/Khosla.Stone.Kidney.Centre\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Facebook\">\n<svg aria-hidden=\"true\" fill=\"currentColor\" height=\"18\" viewbox=\"0 0 24 24\" width=\"18\">\n<path d=\"M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z\"></path>\n</svg>\n</a>\n<a aria-label=\"Instagram\" class=\"social-btn social-instagram\" href=\"https://www.instagram.com/khoslastonekidney\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Instagram\">\n<svg aria-hidden=\"true\" fill=\"none\" height=\"18\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"18\">\n<rect height=\"20\" rx=\"5\" ry=\"5\" width=\"20\" x=\"2\" y=\"2\"></rect>\n<path d=\"M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z\"></path>\n<line x1=\"17.5\" x2=\"17.51\" y1=\"6.5\" y2=\"6.5\"></line>\n</svg>\n</a>\n<a aria-label=\"YouTube\" class=\"social-btn social-youtube\" href=\"https://www.youtube.com/@khoslastonekidney\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"YouTube\">\n<svg aria-hidden=\"true\" fill=\"currentColor\" height=\"18\" viewbox=\"0 0 24 24\" width=\"18\">\n<path d=\"M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z\"></path>\n</svg>\n</a>\n<a aria-label=\"Twitter\" class=\"social-btn social-twitter\" href=\"https://twitter.com/khosla_stone\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Twitter\">\n<svg aria-hidden=\"true\" fill=\"currentColor\" height=\"18\" viewbox=\"0 0 24 24\" width=\"18\">\n<path d=\"M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z\"></path>\n</svg>\n</a>\n<a aria-label=\"Pinterest\" class=\"social-btn social-pinterest\" href=\"https://in.pinterest.com/khoslastone/\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Pinterest\">\n<svg aria-hidden=\"true\" fill=\"currentColor\" height=\"18\" viewbox=\"0 0 24 24\" width=\"18\">\n<path d=\"M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345-.09.375-.291 1.199-.332 1.357-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z\"></path>\n</svg>\n</a>\n</div>\n</div>\n</div>\n<!-- ==============================================\n                 COLUMN 2: SERVICES\n                 ============================================== -->\n<div class=\"footer-col footer-col-services\">\n<h3 class=\"footer-heading\">Services</h3>\n<ul class=\"footer-link-list\">\n<li>\n<a class=\"footer-link\" href=\"/endourology/\">\n<span aria-hidden=\"true\" class=\"footer-bullet\">›</span>\n<span>Endourology</span>\n</a>\n</li>\n<li>\n<a class=\"footer-link\" href=\"/rirs/\">\n<span aria-hidden=\"true\" class=\"footer-bullet\">›</span>\n<span>RIRS</span>\n</a>\n</li>\n<li>\n<a class=\"footer-link\" href=\"/mini-pcnl/\">\n<span aria-hidden=\"true\" class=\"footer-bullet\">›</span>\n<span>Mini PCNL</span>\n</a>\n</li>\n<li>\n<a class=\"footer-link\" href=\"/semirigid-ureteroscopy/\">\n<span aria-hidden=\"true\" class=\"footer-bullet\">›</span>\n<span>Semirigid Ureteroscopy</span>\n</a>\n</li>\n<li>\n<a class=\"footer-link\" href=\"/trans-urethral-surgery/\">\n<span aria-hidden=\"true\" class=\"footer-bullet\">›</span>\n<span>Trans Urethral Surgery</span>\n</a>\n</li>\n<li>\n<a class=\"footer-link\" href=\"/holep-for-prostate-enlargement/\">\n<span aria-hidden=\"true\" class=\"footer-bullet\">›</span>\n<span>HOLEP</span>\n</a>\n</li>\n<li>\n<a class=\"footer-link\" href=\"/laparoscopic-urology/\">\n<span aria-hidden=\"true\" class=\"footer-bullet\">›</span>\n<span>Laparoscopic Urology</span>\n</a>\n</li>\n<li>\n<a class=\"footer-link\" href=\"/erectile-dysfunction-treatment/\">\n<span aria-hidden=\"true\" class=\"footer-bullet\">›</span>\n<span>Erectile Dysfunction Treatment</span>\n</a>\n</li>\n<li>\n<a class=\"footer-link\" href=\"/gallbladder-stone-treatment/\">\n<span aria-hidden=\"true\" class=\"footer-bullet\">›</span>\n<span>Gallbladder Stone Treatment</span>\n</a>\n</li>\n<li>\n<a class=\"footer-link\" href=\"/laparoscopic-and-general-surgery/\">\n<span aria-hidden=\"true\" class=\"footer-bullet\">›</span>\n<span>Laparoscopic and General Surgery</span>\n</a>\n</li>\n</ul>\n</div>\n<!-- ==============================================\n                 COLUMN 3: LOCATIONS\n                 ============================================== -->\n<div class=\"footer-col footer-col-locations\">\n<h3 class=\"footer-heading\">Locations</h3>\n<ul class=\"footer-link-list\">\n<li>\n<a class=\"footer-link\" href=\"/best-urologist-near-moga/\">\n<span aria-hidden=\"true\" class=\"footer-bullet\">›</span>\n<span>Best Urologist Near Moga</span>\n</a>\n</li>\n<li>\n<a class=\"footer-link\" href=\"/urologist-in-srinagar/\">\n<span aria-hidden=\"true\" class=\"footer-bullet\">›</span>\n<span>Best Urologist in Srinagar</span>\n</a>\n</li>\n<li>\n<a class=\"footer-link\" href=\"/best-urologist-near-bathinda/\">\n<span aria-hidden=\"true\" class=\"footer-bullet\">›</span>\n<span>Best Urologist Near Bathinda</span>\n</a>\n</li>\n<li>\n<a class=\"footer-link\" href=\"/best-urologist-near-patiala/\">\n<span aria-hidden=\"true\" class=\"footer-bullet\">›</span>\n<span>Best Urologist Near Patiala</span>\n</a>\n</li>\n<li>\n<a class=\"footer-link\" href=\"/best-urologist-near-jagraon/\">\n<span aria-hidden=\"true\" class=\"footer-bullet\">›</span>\n<span>Best Urologist Near Jagraon</span>\n</a>\n</li>\n</ul>\n<div class=\"footer-regional-note\">\n<span aria-hidden=\"true\" class=\"note-icon\">\n<svg fill=\"none\" height=\"14\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"14\">\n<circle cx=\"12\" cy=\"12\" r=\"10\"></circle>\n<line x1=\"2\" x2=\"22\" y1=\"12\" y2=\"12\"></line>\n<path d=\"M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z\"></path>\n</svg>\n</span>\n<span>Serving patients across Punjab, Jammu &amp; Kashmir and Northern India.</span>\n</div>\n</div>\n<!-- ==============================================\n                 COLUMN 4: OPENING HOURS\n                 ============================================== -->\n<div class=\"footer-col footer-col-hours\">\n<h3 class=\"footer-heading\">Opening Hours</h3>\n<div class=\"hours-card\">\n<div class=\"hours-row\">\n<span class=\"hours-day\">Mon - Sat:</span>\n<span class=\"hours-time\">9:00 AM - 2:00 PM</span>\n</div>\n<div class=\"hours-row\">\n<span class=\"hours-day\">After 2:00 PM:</span>\n<span class=\"hours-time\">After 2:00 PM by Appointment Only</span>\n</div>\n<div class=\"hours-row\">\n<span class=\"hours-day\">Sunday:</span>\n<span class=\"hours-time\">Sunday by Appointment Only till 1 PM</span>\n</div>\n<!-- 24/7 Emergency Callout -->\n<div class=\"emergency-badge\">\n<div class=\"emergency-badge-header\">\n<span aria-hidden=\"true\" class=\"emergency-pulse\"></span>\n<span class=\"emergency-title\">Emergency Availability</span>\n</div>\n<p class=\"emergency-status\">Emergency 24 hours</p>\n<span class=\"emergency-sub\">Round-the-clock emergency surgical care</span>\n</div>\n</div>\n</div>\n<!-- ==============================================\n                 COLUMN 5: CONTACT US\n                 ============================================== -->\n<div class=\"footer-col footer-col-contact\">\n<h3 class=\"footer-heading\">Contact Us</h3>\n<ul class=\"contact-list\">\n<!-- Address -->\n<li class=\"contact-item\">\n<span aria-hidden=\"true\" class=\"contact-icon\">\n<svg fill=\"none\" height=\"18\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"18\">\n<path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n<circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n</svg>\n</span>\n<div class=\"contact-detail\">\n<span class=\"contact-label\">Hospital Address:</span>\n<address class=\"contact-address\">451, Khosla Hospital, Near Char Khamba Chowk, Model Town, Ludhiana-141002</address>\n</div>\n</li>\n<!-- Phone Number -->\n<li class=\"contact-item\">\n<span aria-hidden=\"true\" class=\"contact-icon\">\n<svg fill=\"none\" height=\"18\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"18\">\n<path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path>\n</svg>\n</span>\n<div class=\"contact-detail\">\n<span class=\"contact-label\">Call Us Now:</span>\n<a class=\"contact-link\" href=\"tel:+919815825257\">\n                                +91-98158-25257                            </a>\n</div>\n</li>\n<!-- Surgical Helpline -->\n<li class=\"contact-item helpline-item\">\n<span aria-hidden=\"true\" class=\"contact-icon helpline-icon-wrap\">\n<svg fill=\"none\" height=\"18\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"18\">\n<path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path>\n</svg>\n</span>\n<div class=\"contact-detail\">\n<span class=\"contact-label\">Surgical Helpline:</span>\n<a class=\"contact-link helpline-link\" href=\"tel:+919878027290\">\n                                +91-98780-27290                            </a>\n</div>\n</li>\n<!-- Email -->\n<li class=\"contact-item\">\n<span aria-hidden=\"true\" class=\"contact-icon\">\n<svg fill=\"none\" height=\"18\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"18\">\n<path d=\"M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z\"></path>\n<polyline points=\"22,6 12,13 2,6\"></polyline>\n</svg>\n</span>\n<div class=\"contact-detail\">\n<span class=\"contact-label\">Email:</span>\n<a class=\"contact-link email-link\" href=\"mailto:khosladeepika@rocketmail.com\">\n                                khosladeepika@rocketmail.com                            </a>\n</div>\n</li>\n</ul>\n</div>\n</div>\n</div>\n<!-- ==============================================\n         13. BOTTOM COPYRIGHT BAR\n         ============================================== -->\n<div class=\"footer-bottom\">\n<div class=\"container footer-bottom-container\">\n<p class=\"copyright-text\">\n                © 2026 Khosla Stone Kidney &amp; Surgical Centre. All Rights Reserved.            </p>\n<div class=\"footer-bottom-meta\">\n<span class=\"footer-meta-pill\">NABH Pre-Accredited</span>\n<span class=\"footer-meta-divider\">•</span>\n<span class=\"footer-meta-text\">Model Town, Ludhiana</span>\n</div>\n</div>\n</div>\n</footer>",
+  "header_links": [
+    {
+      "text": "+91-98780-27290",
+      "href": "tel:+919878027290",
+      "classes": [
+        "top-bar-link",
+        "helpline-num"
+      ]
+    },
+    {
+      "text": "+91-98158-25257",
+      "href": "tel:+919815825257",
+      "classes": [
+        "top-bar-link"
+      ]
+    },
+    {
+      "text": "",
+      "href": "/",
+      "classes": [
+        "brand-link"
+      ]
+    },
+    {
+      "text": "About Us",
+      "href": "/about-us/",
+      "classes": [
+        "nav-link"
+      ]
+    },
+    {
+      "text": "Services",
+      "href": "#",
+      "classes": [
+        "nav-link",
+        "dropdown-toggle"
+      ]
+    },
+    {
+      "text": "Endourology",
+      "href": "/endourology/",
+      "classes": [
+        "mega-link"
+      ]
+    },
+    {
+      "text": "RIRS",
+      "href": "/rirs/",
+      "classes": [
+        "mega-link"
+      ]
+    },
+    {
+      "text": "Mini PCNL",
+      "href": "/mini-pcnl/",
+      "classes": [
+        "mega-link"
+      ]
+    },
+    {
+      "text": "PCNL",
+      "href": "/pcnl/",
+      "classes": [
+        "mega-link"
+      ]
+    },
+    {
+      "text": "Semirigid Ureteroscopy",
+      "href": "/semirigid-ureteroscopy/",
+      "classes": [
+        "mega-link"
+      ]
+    },
+    {
+      "text": "Trans Urethral Surgery",
+      "href": "/trans-urethral-surgery/",
+      "classes": [
+        "mega-link"
+      ]
+    },
+    {
+      "text": "HOLEP for Prostate Enlargement",
+      "href": "/holep-for-prostate-enlargement/",
+      "classes": [
+        "mega-link"
+      ]
+    },
+    {
+      "text": "Laparoscopic Urology",
+      "href": "/laparoscopic-urology/",
+      "classes": [
+        "mega-link"
+      ]
+    },
+    {
+      "text": "Erectile Dysfunction Treatment",
+      "href": "/erectile-dysfunction-treatment/",
+      "classes": [
+        "mega-link"
+      ]
+    },
+    {
+      "text": "Gallbladder Stone Treatment",
+      "href": "/gallbladder-stone-treatment/",
+      "classes": [
+        "mega-link"
+      ]
+    },
+    {
+      "text": "Laparoscopic and General Surgery",
+      "href": "/laparoscopic-and-general-surgery/",
+      "classes": [
+        "mega-link"
+      ]
+    },
+    {
+      "text": "Laparoscopic Cholecystectomy",
+      "href": "/laparoscopic-cholecystectomy/",
+      "classes": [
+        "mega-link"
+      ]
+    },
+    {
+      "text": "Laparoscopic Appendicectomy",
+      "href": "/laparoscopic-appendicectomy/",
+      "classes": [
+        "mega-link"
+      ]
+    },
+    {
+      "text": "Laparoscopic Hysterectomy",
+      "href": "/laparoscopic-hysterectomy/",
+      "classes": [
+        "mega-link"
+      ]
+    },
+    {
+      "text": "Laparoscopic Hernia Repair",
+      "href": "/laparoscopic-hernia-repair/",
+      "classes": [
+        "mega-link"
+      ]
+    },
+    {
+      "text": "+91-98780-27290",
+      "href": "tel:+919878027290",
+      "classes": [
+        "mega-helpline-link"
+      ]
+    },
+    {
+      "text": "Our Team",
+      "href": "/our-team/",
+      "classes": [
+        "nav-link"
+      ]
+    },
+    {
+      "text": "Blog",
+      "href": "/blog/",
+      "classes": [
+        "nav-link"
+      ]
+    },
+    {
+      "text": "Empanelments",
+      "href": "/empanelments/",
+      "classes": [
+        "nav-link"
+      ]
+    },
+    {
+      "text": "Virtual Tour",
+      "href": "/virtual-tour/",
+      "classes": [
+        "nav-link"
+      ]
+    },
+    {
+      "text": "Video",
+      "href": "/video/",
+      "classes": [
+        "nav-link"
+      ]
+    },
+    {
+      "text": "Contact Us",
+      "href": "/contact-us/",
+      "classes": [
+        "nav-link"
+      ]
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "classes": [
+        "btn-appointment"
+      ]
+    },
+    {
+      "text": "About Us",
+      "href": "/about-us/",
+      "classes": [
+        "mobile-nav-link"
+      ]
+    },
+    {
+      "text": "Endourology",
+      "href": "/endourology/",
+      "classes": [
+        "mobile-sub-link"
+      ]
+    },
+    {
+      "text": "RIRS",
+      "href": "/rirs/",
+      "classes": [
+        "mobile-sub-link"
+      ]
+    },
+    {
+      "text": "Mini PCNL",
+      "href": "/mini-pcnl/",
+      "classes": [
+        "mobile-sub-link"
+      ]
+    },
+    {
+      "text": "PCNL",
+      "href": "/pcnl/",
+      "classes": [
+        "mobile-sub-link"
+      ]
+    },
+    {
+      "text": "Semirigid Ureteroscopy",
+      "href": "/semirigid-ureteroscopy/",
+      "classes": [
+        "mobile-sub-link"
+      ]
+    },
+    {
+      "text": "Trans Urethral Surgery",
+      "href": "/trans-urethral-surgery/",
+      "classes": [
+        "mobile-sub-link"
+      ]
+    },
+    {
+      "text": "HOLEP for Prostate Enlargement",
+      "href": "/holep-for-prostate-enlargement/",
+      "classes": [
+        "mobile-sub-link"
+      ]
+    },
+    {
+      "text": "Laparoscopic Urology",
+      "href": "/laparoscopic-urology/",
+      "classes": [
+        "mobile-sub-link"
+      ]
+    },
+    {
+      "text": "Erectile Dysfunction Treatment",
+      "href": "/erectile-dysfunction-treatment/",
+      "classes": [
+        "mobile-sub-link"
+      ]
+    },
+    {
+      "text": "Gallbladder Stone Treatment",
+      "href": "/gallbladder-stone-treatment/",
+      "classes": [
+        "mobile-sub-link"
+      ]
+    },
+    {
+      "text": "Laparoscopic and General Surgery",
+      "href": "/laparoscopic-and-general-surgery/",
+      "classes": [
+        "mobile-sub-link"
+      ]
+    },
+    {
+      "text": "Laparoscopic Cholecystectomy",
+      "href": "/laparoscopic-cholecystectomy/",
+      "classes": [
+        "mobile-sub-link"
+      ]
+    },
+    {
+      "text": "Laparoscopic Appendicectomy",
+      "href": "/laparoscopic-appendicectomy/",
+      "classes": [
+        "mobile-sub-link"
+      ]
+    },
+    {
+      "text": "Laparoscopic Hysterectomy",
+      "href": "/laparoscopic-hysterectomy/",
+      "classes": [
+        "mobile-sub-link"
+      ]
+    },
+    {
+      "text": "Laparoscopic Hernia Repair",
+      "href": "/laparoscopic-hernia-repair/",
+      "classes": [
+        "mobile-sub-link"
+      ]
+    },
+    {
+      "text": "Our Team",
+      "href": "/our-team/",
+      "classes": [
+        "mobile-nav-link"
+      ]
+    },
+    {
+      "text": "Blog",
+      "href": "/blog/",
+      "classes": [
+        "mobile-nav-link"
+      ]
+    },
+    {
+      "text": "Empanelments",
+      "href": "/empanelments/",
+      "classes": [
+        "mobile-nav-link"
+      ]
+    },
+    {
+      "text": "Virtual Tour",
+      "href": "/virtual-tour/",
+      "classes": [
+        "mobile-nav-link"
+      ]
+    },
+    {
+      "text": "Video",
+      "href": "/video/",
+      "classes": [
+        "mobile-nav-link"
+      ]
+    },
+    {
+      "text": "Contact Us",
+      "href": "/contact-us/",
+      "classes": [
+        "mobile-nav-link"
+      ]
+    },
+    {
+      "text": "Book Appointment",
+      "href": "/book-appointment/",
+      "classes": [
+        "btn-appointment",
+        "btn-appointment-block"
+      ]
+    },
+    {
+      "text": "+91-98780-27290",
+      "href": "tel:+919878027290",
+      "classes": [
+        "drawer-contact-val",
+        "val-red"
+      ]
+    },
+    {
+      "text": "+91-98158-25257",
+      "href": "tel:+919815825257",
+      "classes": [
+        "drawer-contact-val"
+      ]
+    },
+    {
+      "text": "khosladeepika@rocketmail.com",
+      "href": "mailto:khosladeepika@rocketmail.com",
+      "classes": [
+        "drawer-contact-val"
+      ]
+    }
+  ],
+  "footer_links": [
+    {
+      "text": "",
+      "href": "/"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/Khosla.Stone.Kidney.Centre"
+    },
+    {
+      "text": "",
+      "href": "https://www.instagram.com/khoslastonekidney"
+    },
+    {
+      "text": "",
+      "href": "https://www.youtube.com/@khoslastonekidney"
+    },
+    {
+      "text": "",
+      "href": "https://twitter.com/khosla_stone"
+    },
+    {
+      "text": "",
+      "href": "https://in.pinterest.com/khoslastone/"
+    },
+    {
+      "text": "› Endourology",
+      "href": "/endourology/"
+    },
+    {
+      "text": "› RIRS",
+      "href": "/rirs/"
+    },
+    {
+      "text": "› Mini PCNL",
+      "href": "/mini-pcnl/"
+    },
+    {
+      "text": "› Semirigid Ureteroscopy",
+      "href": "/semirigid-ureteroscopy/"
+    },
+    {
+      "text": "› Trans Urethral Surgery",
+      "href": "/trans-urethral-surgery/"
+    },
+    {
+      "text": "› HOLEP",
+      "href": "/holep-for-prostate-enlargement/"
+    },
+    {
+      "text": "› Laparoscopic Urology",
+      "href": "/laparoscopic-urology/"
+    },
+    {
+      "text": "› Erectile Dysfunction Treatment",
+      "href": "/erectile-dysfunction-treatment/"
+    },
+    {
+      "text": "› Gallbladder Stone Treatment",
+      "href": "/gallbladder-stone-treatment/"
+    },
+    {
+      "text": "› Laparoscopic and General Surgery",
+      "href": "/laparoscopic-and-general-surgery/"
+    },
+    {
+      "text": "› Best Urologist Near Moga",
+      "href": "/best-urologist-near-moga/"
+    },
+    {
+      "text": "› Best Urologist in Srinagar",
+      "href": "/urologist-in-srinagar/"
+    },
+    {
+      "text": "› Best Urologist Near Bathinda",
+      "href": "/best-urologist-near-bathinda/"
+    },
+    {
+      "text": "› Best Urologist Near Patiala",
+      "href": "/best-urologist-near-patiala/"
+    },
+    {
+      "text": "› Best Urologist Near Jagraon",
+      "href": "/best-urologist-near-jagraon/"
+    },
+    {
+      "text": "+91-98158-25257",
+      "href": "tel:+919815825257"
+    },
+    {
+      "text": "+91-98780-27290",
+      "href": "tel:+919878027290"
+    },
+    {
+      "text": "khosladeepika@rocketmail.com",
+      "href": "mailto:khosladeepika@rocketmail.com"
+    }
+  ],
+  "footer_text": "Our goal is to deliver quality of care in a courteous, respectful, and compassionate manner. We hope you will allow us to care for you and strive to be the first and best choice for your family healthcare.\nConnect With Us\nServices\n›\nEndourology\n›\nRIRS\n›\nMini PCNL\n›\nSemirigid Ureteroscopy\n›\nTrans Urethral Surgery\n›\nHOLEP\n›\nLaparoscopic Urology\n›\nErectile Dysfunction Treatment\n›\nGallbladder Stone Treatment\n›\nLaparoscopic and General Surgery\nLocations\n›\nBest Urologist Near Moga\n›\nBest Urologist in Srinagar\n›\nBest Urologist Near Bathinda\n›\nBest Urologist Near Patiala\n›\nBest Urologist Near Jagraon\nServing patients across Punjab, Jammu & Kashmir and Northern India.\nOpening Hours\nMon - Sat:\n9:00 AM - 2:00 PM\nAfter 2:00 PM:\nAfter 2:00 PM by Appointment Only\nSunday:\nSunday by Appointment Only till 1 PM\nEmergency Availability\nEmergency 24 hours\nRound-the-clock emergency surgical care\nContact Us\nHospital Address:\n451, Khosla Hospital, Near Char Khamba Chowk, Model Town, Ludhiana-141002\nCall Us Now:\n+91-98158-25257\nSurgical Helpline:\n+91-98780-27290\nEmail:\nkhosladeepika@rocketmail.com\n© 2026 Khosla Stone Kidney & Surgical Centre. All Rights Reserved.\nNABH Pre-Accredited\n•\nModel Town, Ludhiana",
+  "whatsapp_float_html": "<a aria-label=\"Chat with us on WhatsApp\" class=\"whatsapp-float\" href=\"https://wa.me/919878027290\" rel=\"noopener noreferrer\" target=\"_blank\">\n<svg aria-hidden=\"true\" viewbox=\"0 0 32 32\">\n<path d=\"M16.04 2.67A13.25 13.25 0 0 0 4.67 22.74L2.8 29.33l6.75-1.77a13.3 13.3 0 0 0 6.48 1.68h.01c7.33 0 13.29-5.96 13.3-13.29a13.2 13.2 0 0 0-3.9-9.4 13.2 13.2 0 0 0-9.4-3.88Zm0 24.34a11.1 11.1 0 0 1-5.65-1.54l-.4-.24-4.01 1.05 1.07-3.91-.26-.41a11.03 11.03 0 1 1 9.25 5.05Zm6.06-8.27c-.33-.17-1.95-.96-2.25-1.07-.3-.11-.52-.17-.74.17-.22.33-.85 1.07-1.04 1.29-.19.22-.39.25-.72.08-.33-.17-1.4-.52-2.67-1.65-.99-.88-1.66-1.96-1.85-2.29-.19-.33-.02-.51.14-.67.15-.15.33-.39.5-.58.16-.2.22-.33.33-.55.11-.22.06-.42-.03-.58-.08-.17-.74-1.79-1.02-2.45-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.58.08-.88.41-.3.33-1.15 1.13-1.15 2.75s1.18 3.19 1.35 3.41c.16.22 2.32 3.54 5.62 4.96.79.34 1.4.54 1.87.69.79.25 1.5.22 2.07.13.63-.09 1.95-.8 2.23-1.57.27-.77.27-1.43.19-1.57-.08-.14-.3-.22-.63-.38Z\" fill=\"currentColor\"></path>\n</svg>\n</a>"
+}

@@ -1,0 +1,657 @@
+{
+  "url": "https://khoslastonekidney.com/does-drinking-more-water-really-remove-kidney-stones/",
+  "final_url": "https://khoslastonekidney.com/does-drinking-more-water-really-remove-kidney-stones/",
+  "slug": "does-drinking-more-water-really-remove-kidney-stones",
+  "category": "blog",
+  "status_code": 200,
+  "sitemap": {
+    "url": "https://khoslastonekidney.com/does-drinking-more-water-really-remove-kidney-stones/",
+    "slug": "does-drinking-more-water-really-remove-kidney-stones",
+    "category": "blog",
+    "lastmod": "2026-12-08",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  "seo": {
+    "title": "क्या सिर्फ पानी पीने से ठीक हो सकती है किडनी की पथरी? | Khosla Stone Kidney & Surgical Centre",
+    "description": "किडनी स्टोन से राहत पाने के लिए क्या सिर्फ पानी काफी है? जानिए कितना पानी पीना चाहिए, कौन-सी सावधानियाँ ज़रूरी हैं, और कब डॉक्टर से संपर्क करना चाहिए।",
+    "keywords": "",
+    "canonical": "https://khoslastonekidney.com/does-drinking-more-water-really-remove-kidney-stones/",
+    "robots": "",
+    "og": {
+      "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+      "og:type": "website",
+      "og:title": "क्या सिर्फ पानी पीने से ठीक हो सकती है किडनी की पथरी? | Khosla Stone Kidney & Surgical Centre",
+      "og:description": "किडनी स्टोन से राहत पाने के लिए क्या सिर्फ पानी काफी है? जानिए कितना पानी पीना चाहिए, कौन-सी सावधानियाँ ज़रूरी हैं, और कब डॉक्टर से संपर्क करना चाहिए।",
+      "og:url": "https://khoslastonekidney.com/does-drinking-more-water-really-remove-kidney-stones/",
+      "og:image": "https://khoslastonekidney.com/assets/images/blog/किडनी-की-पथरी-के-लिए-पानी-कितना-असरदार-है-पूरी-जानकारी-पाएं.jpg",
+      "og:image:secure_url": "https://khoslastonekidney.com/assets/images/blog/किडनी-की-पथरी-के-लिए-पानी-कितना-असरदार-है-पूरी-जानकारी-पाएं.jpg",
+      "og:image:type": "image/png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "क्या सिर्फ पानी पीने से ठीक हो सकती है किडनी की पथरी? | Khosla Stone Kidney & Surgical Centre"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "क्या सिर्फ पानी पीने से ठीक हो सकती है किडनी की पथरी? | Khosla Stone Kidney & Surgical Centre",
+      "twitter:description": "किडनी स्टोन से राहत पाने के लिए क्या सिर्फ पानी काफी है? जानिए कितना पानी पीना चाहिए, कौन-सी सावधानियाँ ज़रूरी हैं, और कब डॉक्टर से संपर्क करना चाहिए।",
+      "twitter:image": "https://khoslastonekidney.com/assets/images/blog/किडनी-की-पथरी-के-लिए-पानी-कितना-असरदार-है-पूरी-जानकारी-पाएं.jpg"
+    },
+    "other_meta": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "google-site-verification": "x1qHkGPcsywQ2Thds_I0-t8Kj9jSD2IvpKD61qPeKMA"
+    },
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
+        "@id": "https://khoslastonekidney.com/#hospital",
+        "name": "Khosla Stone Kidney & Surgical Centre",
+        "alternateName": "Khosla Hospital",
+        "url": "https://khoslastonekidney.com/",
+        "logo": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "description": "Find the best Kidney Hospital in Ludhiana, Punjab where the most trusted and Award winning Khosla Stone Kidney & Surgical Centre provides urology, nephrology, and kidney treatments at an affordable cost.",
+        "telephone": "+91-98158-25257",
+        "emergencyTelephone": "+91-98780-27290",
+        "priceRange": "₹10,000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141002",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59",
+            "description": "24/7 Emergency Service"
+          }
+        ],
+        "medicalSpecialty": [
+          "Urology",
+          "Nephrology",
+          "Surgical",
+          "LaparoscopicSurgery"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+          "https://twitter.com/khosla_stone",
+          "https://www.instagram.com/khoslastonekidney",
+          "https://in.pinterest.com/khoslastone/",
+          "https://www.youtube.com/@khoslastonekidney"
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Product",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "150"
+        },
+        "description": "Find the best urologist in Ludhiana, Punjab, where the most trusted and Award winning Urology Kidney Hospital in Ludhiana, Khosla Stone Kidney & Surgical Centre, provides urology, nephrology, and gallstones stones, kidney stones, and treatments at an affordable cost.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Khosla Stone Kidney & Surgical Centre"
+        },
+        "name": "Urologist Treatments",
+        "sku": "1",
+        "mpn": "1",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2000",
+          "highPrice": "200000",
+          "offerCount": "2"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jaspal Singh"
+            },
+            "datePublished": "2023-06-03",
+            "description": "Best doctor for urology. Dr Rajesh Khosla Urologist in Ludhiana is well qualified and very hard working. He has a very vast knowledge about his profession. This hospital has a very kind and generous staff. I would recommend this hospital for all your urology and general surgeries.",
+            "name": "Jaspal Singh",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "1",
+              "worstRating": "1"
+            }
+          },
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jas Pavan"
+            },
+            "datePublished": "2023-06-01",
+            "description": "Wonderful experience with khosla hospital. Dr.Rajesh khosla Urologist in Ludhiana is a wonderful surgeon, and the staff was always helpful and kind. They ensured I had a smooth prep, surgery, and follow-up. I am so glad I chose khosla hospital and would highly recommend to anyone.",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "4",
+              "worstRating": "1"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org/",
+        "@type": "Physician",
+        "name": "Dr. Rajesh Khosla",
+        "url": "https://khoslastonekidney.com/advanced-urology/",
+        "currenciesAccepted": "INR",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+        "photo": [
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+          },
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour8.jpg"
+          }
+        ],
+        "openingHours": [
+          "open 24 hours"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressRegion": "ludhiana"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "priceRange": 500,
+        "telephone": "+91-98158-25257",
+        "branchOf": {
+          "@type": "MedicalClinic",
+          "name": "Khosla Stone Kidney & Surgical Centre",
+          "url": "https://khoslastonekidney.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+            "addressRegion": "ludhiana"
+          },
+          "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+        },
+        "medicalSpecialty": "Urologist",
+        "availableService": {
+          "@type": "MedicalTherapy",
+          "name": "Urologist"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "name": "क्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है",
+        "description": "किडनी स्टोन से राहत पाने के लिए क्या सिर्फ पानी काफी है? जानिए कितना पानी पीना चाहिए, कौन-सी सावधानियाँ ज़रूरी हैं, और कब डॉक्टर से संपर्क करना चाहिए।",
+        "url": "https://khoslastonekidney.com/does-drinking-more-water-really-remove-kidney-stones/",
+        "author": {
+          "@type": "Physician",
+          "name": "Dr. Rajesh Khosla",
+          "medicalSpecialty": "Urology",
+          "worksFor": {
+            "@type": "Hospital",
+            "name": "Khosla Stone Kidney & Surgical Centre",
+            "telephone": "+91-98780-27290",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+              "addressLocality": "Ludhiana",
+              "addressRegion": "Punjab",
+              "postalCode": "141002",
+              "addressCountry": "IN"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": "क्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "क्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "गुर्दे की पथरी ?",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "गुर्दे की पथरी क्या होती है?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "गुर्दे की पथरी का कैसे पता लगता है ?",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "गुर्दे की पथरी के ये आम लक्षण हमको दिखाई दे सकते हैं",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "गुर्दे की पथरी के क्या क्या कारन हो सकते हैं ?",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "गुर्दे की पथरी के जोखिम कारक क्या होते हैं ?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "गुर्दे की पथरी के लिए घरेलू उपचार",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "क्या पानी की कमी से गुर्दे में पथरी हो सकती है?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "गुर्दे की पथरी की रोकथाम में पानी की क्या भूमिका है?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "गुर्दे की पथरी के लिए कितना पानी पीना चाहिए?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "पानी पीने से क्या किडनी की पथरी निकल जाती है ?",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "निष्कर्ष",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "Medically Reviewed by Dr. Rajesh Khosla",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Need Surgical Advice?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Clinical Super-Specialties",
+        "id": null
+      }
+    ],
+    "breadcrumbs": [
+      "Home",
+      "Clinical Blogs",
+      "क्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है"
+    ],
+    "word_count": 1746,
+    "text": "Home\n»\nClinical Blogs\n»\nक्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है\nUrology Insights\nMedically Verified Publication\nक्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है\nBy\nDr. Rajesh Khosla\n(Senior Urologist)\nApril 26, 2025\n5 min read\n4 views\nगुर्दे की पथरी ?\nगुर्दे की पथरी\nक्रिस्टल के  समूह होते हैं जो आपके मूत्र पथ में खनिजों और अन्य पदार्थों से बनते हैं।\nगुर्दे की पथरी\nको अपने आप बाहर निकलने में तीन सप्ताह तक का समय लग सकता है।ज़्यादातर पथरी आपके पेशाब के ज़रिए आपके शरीर से बाहर निकल जाती है, लेकिन जब वह  बाहर निकलती हैं तो बहुत दर्दनाक होती है अगर पथरी अपने आप बाहर नहीं निकल पाती या रुकावट पैदा करती है तो आपको पथरी को तोड़ने या निकालने के लिए प्रक्रिया की ज़रूरत हो सकती है।  गुर्दे की पथरी छोटी भी हो सकती है और बड़ी भी हो सकती है वैसे तो पथरी छोटी पथरी कोई भी दर्द पैदा नहीं करती है और न ही कोई लक्षण दिखती है बड़ी पथरी बोहत ही दर्दनाक होती है इससे रोजाना पेट में  दर्द और जलन रहती है  बड़ी पथरी अपना प्रभाव जायदा दिखती है ,और मरीज को बोहत सी परेशानियों का सामना करना पड़ता है।\nगुर्दे की पथरी क्या होती है?\nगुर्दे की पथरी ठोस आयतन या क्रिस्टल\nहोते हैं जो हमारे गुर्दे में पदार्थों (जैसे खनिज, एसिड और रेह) से बनते हैं। वे रेत के दाने जितने छोटे हो सकते हैं या - कभी-कभी - गोल्फ की गेंद से भी बड़े हो सकते हैं। गुर्दे की पथरी को गुरदे का\nपथर  कहा जाता है। जब ये किसी व्यक्ति के गुर्दे मैं होता है तो उसको उसी जगह के ऊपरी हिस्से पर तेजी से दर्द होना शुरू हो जाता है  गुर्दे की पथरी जो की छोटे पत्थर आपके मूत्र मार्ग से बिना किसी लक्षण के आपके\nपेशाब के ज़रिए निकल सकते हैं\n। बड़े गुर्दे की पथरी आपके मूत्रवाहिनी (वह नली जो आपके गुर्दे से मूत्र को आपके मूत्राशय तक ले जाती है) में फंस सकती है। इससे\nपेशाब\nवापस आ सकता है और आपके गुर्दे की आपके शरीर से कचरे को छानने की क्षमता सीमित हो सकती है। इससे खून भी बाहर आ सकता है आपको पथरी जैसे पथर को तोड़ने के लिए किसी विशेषज्ञ की स्लाह लेनी पड़ती है।\nगुर्दे की पथरी का कैसे पता लगता है ?\nगुर्दे की पथरी का सबसे आम लक्षण आपकी पीठ के निचले हिस्से, पेट या बगल में दर्द हो सकता है ऐसा महसूस हो सकता है कि यह आपकी कमर से आपकी बगल तक फैल गया है। यह हल्का दर्द या तेज और गंभीर  भी हो सकता है। इसे कभी-कभी पेट का दर्द कहा जाता है ,\nगुर्दे की पथरी के ये आम लक्षण हमको दिखाई दे सकते हैं\n. खूनी में पेशाब .\n. कभी भी पेशाब करते समय दर्द होना .\n.  कभी भी पेशाब करने में असमर्थता.\n. बहुत ज्यादा  पेशाब करने की इच्छा होना।\n. बुखार होना और ठंड लगना।\n. बादल जैसा या बदबूदार पेशाब होना\nहालाँकि छोटे आकार की पथरी से दर्द या और कोई गंभीर लक्षण पैदा नहीं हो सकते हैं और न ही कोई परेशानी पैदा हो सकती है।\nगुर्दे की पथरी के क्या क्या कारन हो सकते हैं ?\nगुर्दे बकी पथरी के आम तोर पर आपके पेशाब मैं अम्ल ,खनिज और अन्य पदार्थ मौजूद ह होते हैं। जैसे की कैल्शियम, सोडियम, ऑक्सालेट और यूरिक एसिड। जब आपके पेशाब में इन पथार्थों की मात्रा बाद जाती है तो और तरल पदार्थ बहुत ही कम होता है, तो वह आपस में चिपकना शुरू कर देते हैं  जिससे क्रिस्टल या पत्थर बन सकते हैं। गुर्दे की पथरी आम तोर पर कई महीनों या सालों में भी बन सकती है। इसका ध्यान रखना बेहद जरूरी होता है।\nगुर्दे की पथरी के जोखिम कारक क्या होते हैं ?\n. विटामिन सी की खुराक लें.\n. गुर्दे की पथरी का पारिवारिक इतिहास रहा हो।\n. आपके मूत्र मार्ग में रुकावट हो सकती है\n. गैस्ट्रिक बाईपास सर्जरी साथ ही पेट या आंत की सर्जरी हुई हो ।\n. काफी मात्रा में तरल पदार्थ न पियें।\n. मांस और अन्य प्रोटीन युक्त खाद्य पदार्थ खाएं।\n. सोडियम या शर्करा से भरपूर खाद्य पदार्थ खाएं।\n. ये सभी बातें हमको ज्यादतर जब हम पथरी के  रोगी होते हैं तब हमको इन चीजों। का पूरी तरिके से ध्यान रखना चाहिए और हमको डॉक्टर्स की या किसी विशेषज्ञ  की सलाह को जरूर मन्ना चाहिए , इसके लिए हम घर के कुछ नुस्को को भी अपना सकते हैं\nगुर्दे की पथरी के लिए घरेलू उपचार\nहाइड्रेटेड रहना\nमहत्व:\nगुर्दे की पथरी को रोकने और उन्हें बाहर निकालने में मदद\nकरने के लिए भरपूर पानी पीना बहुत ज़रूरी है। हाइड्रेशन मूत्र में मौजूद उन पदार्थों को पतला कर देता है जो पथरी का कारण बनते हैं।\nसुझाव: प्रतिदिन कम से कम 8-10 गिलास पानी पीना पियें\nनींबू का रस\nलाभ: नींबू में साइट्रिक एसिड होता है, जो कैल्शियम आधारित गुर्दे की पथरी को तोड़ने और नई पथरी बनने से रोकने में मदद करता है।\nउपयोग: पानी में ताजा निचोड़ा हुआ नींबू का रस मिलाएं और पूरे दिन पिएं।\nसेब का सिरका\nलाभ: सेब साइडर सिरका में एसिटिक एसिड होता है, जो गुर्दे की पथरी को घोलने में मदद करता है।\nउपयोग: 1-2 चम्मच सेब साइडर सिरका को पानी में मिलाकर दिन में एक या दो बार पिएं। यह दर्द से राहत दिलाने और पथरी बनने से रोकने में भी मदद करता है।\nतुलसी का रस\nलाभ: तुलसी में एसिटिक एसिड होता है, जो किडनी की पथरी को तोड़ने और दर्द को कम करने में मदद करता है। यह किडनी के स्वास्थ्य का भी समर्थन करता है।\nउपयोग: तुलसी की चाय पिएं या तुलसी के ताजे पत्तों से बना जूस पिएं।\nअनार का रस\nलाभ: अनार में कसैले गुण और एंटीऑक्सीडेंट होते हैं जो गुर्दे के स्वास्थ्य में सुधार करते हैं और गुर्दे की पथरी को बाहर निकालने में मदद करते हैं।\nउपयोग: प्रतिदिन ताजा अनार का जूस पिएं। इसके बीज खाने से भी लाभ होता है।\nअजवाइन का रस\nलाभ: अजवाइन का रस विषाक्त पदार्थों को साफ करने के लिए जाना जाता है जो\nगुर्दे की पथरी के निर्माण\nमें योगदान करते हैं। इसका उपयोग पारंपरिक चिकित्सा में गुर्दे की पथरी के इलाज के लिए किया जाता है।\nउपयोग: ताजा अजवाइन को पीसकर उसका रस छान लें। गुर्दे की पथरी को रोकने और उसका इलाज करने के लिए इस रस को रोजाना एक बार पिएं।\nक्या पानी की कमी से गुर्दे में पथरी हो सकती है?\nवास्तव में, पानी का कम सेवन गुर्दे की पथरी के गठन का कारण बनता है। इसका सीधा सीधा जवाब है हाँ पानी की कमी  गुर्दे की पथरी के गठन का एक प्राथमिक कारण बना हुआ है। जब आपके शरीर को पर्याप्त पानी नहीं मिलता है, तो स्वचालित रूप से आपका मूत्र कैल्शियम, ऑक्सालेट और यूरिक एसिड जैसे खनिजों और लवणों से केंद्रित हो जाएगा। ऐसी स्थितियों में, ये पदार्थ क्रिस्टलीकृत हो जाएंगे और संयोजित हो जाएंगे, जिसके परिणामस्वरूप गुर्दे में पथरी का निर्माण होता है।\nगुर्दे की पथरी की रोकथाम में पानी की क्या भूमिका है?\nजलयोजन\nपानी गुर्दे में बनी पथरी को कम करता है क्योंकि यह हमारे मूत्र को पतला करने में मदद करता है। जब मूत्र गाढ़ा होता है, तो उसमें कैल्शियम, यूरिक एसिड और ऑक्सालेट जैसे पत्थर बनाने वाले पदार्थ अधिक होते बी हैं इस लिए पानी का सेवन करना बोहत जरूरी होता होता हैं\nखनिजों को बाहर निकालना\nज्यादा  मात्रा में पानी पीने से मूत्र उत्पादन बढ़ जाता है, जो खनिजों और लवणों को पत्थरों में बदलने से पहले बाहर निकालने में मदद करता है। जो लोग\nबार-बार गुर्दे की पथरी से पीड़ित हैं\n, उन्हें इस विधि से बहुत लाभ होता है।\nपीएच संतुलन बनाए रखना\nज्यादा मात्रा में पानी पीने से मूत्र का pH स्तर भी अच्छा बना रहता है। कई  प्रकार के गुर्दे के पत्थर, जैसे कि यूरिक एसिड के पत्थर, अम्लीय मूत्र में बनने की अधिक संभावना होती है। यह अम्लता केवल अधिक पानी पीने से ही बेअसर हो सकती है।\nगुर्दे की पथरी के लिए कितना पानी पीना चाहिए?\nआम तोर पर, एक व्यक्ति को प्रतिदिन 8 से 10 गिलास पानी पीना चाहिए, गुर्दे की पथरी के जोखिम वाले लोगों को अधिक पानी पीने पर विचार करना चाहिए। अपने मूत्र के रंग को देखना हाइड्रेशन के स्तर को मापने का सबसे आसान तरीका है, आमतौर पर हल्का पीला या साफ मूत्र पर्याप्त हाइड्रेशन को दर्शाता है\nपानी पीने से क्या किडनी की पथरी निकल जाती है ?\nहमारे ब्लड में कैल्शियम, सोडियम,ऑक्सलेट जैसे कई मिनरल्स होते हैं। इसमें यूरिक एसिड भी होता है। जब किडनी इन्हें छानकर पेशाब के रूप में बाहर निकालती है तो इसके लिए फ्लूइड या पानी की जरूरत होती है। पानी की कमी होने पर ये पदार्थ आपस में ही चिपकने लगते हैं। यही स्टोन बन जाते हैं। इसलिए ज्यादा से ज्यादा पानी पीना जरूरी होता है।\nनिष्कर्ष\nइस पर हम कह सकते हैं कि इसका सही उत्तर, क्या अधिक पानी पीने से गुर्दे की पथरी को रोका जा सकता है, तो इस पर हम बिलकुल कह सकते हैं की हाँ  ज्यादा पानी सबसे प्रभावी रणनीतियों में से एक है जो गुर्दे की पथरी के गठन के जोखिम को कम करने में सहायता करता है। ये हमारे पेशाब को पतला करके, खनिजों को बाहर निकालकर और एक स्वस्थ पीएच संतुलन बनाए रखता है  पानी आपके गुर्दे के स्वास्थ्य को ठीक रखने में एक शक्तिशाली सहयोगी के रूप में कार्य करता है।जो व्यक्तिगत जोखिम कारकों के अनुरूप हो , उसको साथ में  ये भी याद रखना चाहिए  कि हाइड्रेशन के साथ-साथ जीवनशैली और आहार में भी बदलाव किया जाना चाहिए, गुर्दे की पथरी से पीड़ित लोगों के लिए नियमित जांच और अपने विशेषज्ञो सेसे सलाह मशवरा जरूर करना चाहिए। इसलिए,\nज़्यादातर पानी\nकी बोतलें अपने पास रखें और हाइड्रेशन को अपनी दिनचर्या का हिस्सा बनाएँ। जो व्यक्तिगत जोखिम कारकों के अनुरूप हो।  जयादा पानी हमारे शरीर से खनिजों को बाहर निकलता है और रोजाना हमरे शरीर के ph की मात्रा को संतुलित वबतना है।\nMedically Reviewed by Dr. Rajesh Khosla\nSenior Urologist & Laser Surgeon with over 20+ years of clinical excellence in RIRS, HoLEP, Mini-PCNL, and Laparoscopic Surgeries at Khosla Stone Kidney & Surgical Centre, Ludhiana.\nNeed Surgical Advice?\nConsult Senior Urologist Dr. Rajesh Khosla for precision laser kidney stone & prostate treatments.\nBook Direct Consultation →\nClinical Super-Specialties\nRIRS Laser Stone Surgery\nMini-PCNL Keyhole Surgery\nHoLEP Laser Prostate Surgery\nLaparoscopic Cholecystectomy\nHernia & Laparoscopic Surgery\nCashless Insurance Empanelments\nSurgical Helpline 24/7\n+91-98780-27290\n24/7 direct access for acute renal colic, painful urinary retention, and emergency laser admissions.",
+    "main_html": "<div id=\"mainContent\"></div>\n<style>\n/* ==========================================================================\n   BLOG DETAIL PAGE — PREMIUM HERO TITLE SECTION & EXPANDED CONTENT\n   ========================================================================== */\n\n/* 1. HERO TITLE BANNER */\n.blog-hero-banner {\n    width: 100%;\n    background: #081d28 linear-gradient(135deg, #081d28 0%, #0d3b4f 50%, #082836 100%);\n    color: #ffffff;\n    padding: 50px 0 65px;\n    position: relative;\n    overflow: hidden;\n    border-bottom: 1px solid rgba(255, 255, 255, 0.08);\n}\n\n.blog-hero-overlay-glow {\n    position: absolute;\n    top: -40%;\n    right: -10%;\n    width: 600px;\n    height: 600px;\n    background: radial-gradient(circle, rgba(20, 184, 166, 0.15) 0%, rgba(15, 118, 110, 0) 70%);\n    pointer-events: none;\n    z-index: 1;\n}\n\n.blog-hero-container {\n    max-width: 1420px;\n    margin: 0 auto;\n    padding: 0 24px;\n    position: relative;\n    z-index: 2;\n}\n\n/* Breadcrumb Navigation */\n.blog-breadcrumb-nav {\n    margin-bottom: 22px;\n}\n\n.blog-breadcrumb-list {\n    display: flex;\n    align-items: center;\n    gap: 8px;\n    list-style: none;\n    padding: 0;\n    margin: 0;\n    font-size: 13.5px;\n    color: #94a3b8;\n    flex-wrap: wrap;\n}\n\n.blog-breadcrumb-list a {\n    color: #2dd4bf;\n    text-decoration: none;\n    transition: color 0.2s ease;\n}\n\n.blog-breadcrumb-list a:hover {\n    color: #ffffff;\n    text-decoration: underline;\n}\n\n.blog-breadcrumb-separator {\n    color: #64748b;\n    font-size: 12px;\n}\n\n.blog-breadcrumb-current {\n    color: #e2e8f0;\n    font-weight: 500;\n    max-width: 500px;\n    white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis;\n}\n\n/* Badge Row */\n.blog-hero-badge-row {\n    display: flex;\n    align-items: center;\n    gap: 12px;\n    margin-bottom: 18px;\n    flex-wrap: wrap;\n}\n\n.blog-hero-cat-tag {\n    display: inline-flex;\n    align-items: center;\n    gap: 6px;\n    background: rgba(20, 184, 166, 0.2);\n    border: 1px solid rgba(45, 212, 191, 0.4);\n    color: #2dd4bf;\n    font-size: 12.5px;\n    font-weight: 700;\n    text-transform: uppercase;\n    letter-spacing: 0.06em;\n    padding: 5px 14px;\n    border-radius: 30px;\n}\n\n.blog-hero-verified-tag {\n    display: inline-flex;\n    align-items: center;\n    gap: 6px;\n    background: rgba(255, 255, 255, 0.08);\n    border: 1px solid rgba(255, 255, 255, 0.18);\n    color: #e2e8f0;\n    font-size: 12.5px;\n    font-weight: 600;\n    padding: 5px 14px;\n    border-radius: 30px;\n}\n\n/* Hero H1 Title */\n.blog-hero-main-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 38px;\n    font-weight: 700;\n    color: #ffffff;\n    line-height: 1.35;\n    margin: 0 0 24px;\n    max-width: 1100px;\n    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);\n}\n\n/* Author & Meta Bar in Hero */\n.blog-hero-meta-bar {\n    display: flex;\n    align-items: center;\n    gap: 24px;\n    font-size: 14.5px;\n    color: #cbd5e1;\n    flex-wrap: wrap;\n    padding-top: 8px;\n}\n\n.blog-hero-author-group {\n    display: flex;\n    align-items: center;\n    gap: 10px;\n}\n\n.blog-hero-author-avatar {\n    width: 38px;\n    height: 38px;\n    border-radius: 50%;\n    object-fit: cover;\n    border: 2px solid #2dd4bf;\n    flex-shrink: 0;\n}\n\n.blog-hero-meta-item {\n    display: inline-flex;\n    align-items: center;\n    gap: 7px;\n}\n\n/* ==========================================================================\n   2. MAIN CONTENT AREA (EXPANDED WIDE LAYOUT — MINIMAL EMPTY MARGINS)\n   ========================================================================== */\n.post-main-container {\n    background-color: #f8fafc;\n    padding: 45px 0 90px;\n    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n    color: #334155;\n    line-height: 1.85;\n}\n\n.post-wrap {\n    max-width: 1420px;\n    margin: 0 auto;\n    padding: 0 24px;\n    width: 100%;\n}\n\n.post-layout-grid {\n    display: grid;\n    grid-template-columns: 1fr 380px;\n    gap: 42px;\n    align-items: start;\n}\n\n/* Article Card */\n.post-article-card {\n    background: #ffffff;\n    border-radius: 18px;\n    border: 1px solid #e2e8f0;\n    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);\n    padding: 48px 55px;\n}\n\n.post-featured-media {\n    margin-bottom: 35px;\n    border-radius: 14px;\n    overflow: hidden;\n    background: #f1f5f9;\n    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);\n}\n\n.post-featured-img {\n    width: 100%;\n    height: auto;\n    max-height: 520px;\n    object-fit: cover;\n    display: block;\n}\n\n/* Content Typography */\n.post-content-body {\n    font-size: 17px;\n    color: #334155;\n}\n\n.post-content-body p {\n    margin-bottom: 22px;\n}\n\n.post-content-body .lead-text {\n    font-size: 18.5px;\n    color: #1e293b;\n    line-height: 1.8;\n    font-weight: 450;\n}\n\n.post-content-body h2 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 27px;\n    color: #0a2540;\n    margin: 40px 0 18px;\n    padding-bottom: 10px;\n    border-bottom: 2px solid #e0f2fe;\n}\n\n.post-content-body h3 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 21px;\n    color: #0f766e;\n    margin: 28px 0 14px;\n}\n\n.post-content-body ul, .post-content-body ol {\n    margin-bottom: 26px;\n    padding-left: 28px;\n}\n\n.post-content-body li {\n    margin-bottom: 10px;\n}\n\n.post-content-body img {\n    max-width: 100%;\n    height: auto;\n    border-radius: 12px;\n    margin: 25px 0;\n    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);\n}\n\n.clinical-highlight-box {\n    background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);\n    border-left: 4px solid #14b8a6;\n    border-radius: 10px;\n    padding: 26px 30px;\n    margin: 32px 0;\n}\n\n.clinical-highlight-box h3 {\n    margin-top: 0;\n    color: #0f766e;\n}\n\n/* ==========================================================================\n   2.1 FREQUENTLY ASKED QUESTIONS (FAQS) ACCORDION\n   ========================================================================== */\n.post-faqs-wrapper {\n    margin-top: 48px;\n    padding-top: 36px;\n    border-top: 2px dashed #e2e8f0;\n}\n\n.post-faqs-header {\n    display: flex;\n    align-items: center;\n    gap: 14px;\n    margin-bottom: 22px;\n}\n\n.faq-header-icon {\n    width: 44px;\n    height: 44px;\n    border-radius: 50%;\n    background: #e0f2fe;\n    color: #0284c7;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    font-size: 20px;\n    flex-shrink: 0;\n}\n\n.faq-header-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 24px;\n    color: #0a2540;\n    margin: 0;\n}\n\n.faq-header-subtitle {\n    font-size: 13.5px;\n    color: #64748b;\n    margin: 2px 0 0;\n}\n\n.faq-accordion-group {\n    display: flex;\n    flex-direction: column;\n    gap: 14px;\n}\n\n.faq-accordion-item {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 12px;\n    overflow: hidden;\n    transition: all 0.25s ease;\n    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);\n}\n\n.faq-accordion-item:hover {\n    border-color: #cbd5e1;\n}\n\n.faq-accordion-item[open] {\n    border-color: #14b8a6;\n    box-shadow: 0 4px 16px rgba(20, 184, 166, 0.08);\n}\n\n.faq-accordion-summary {\n    list-style: none;\n    padding: 16px 20px;\n    cursor: pointer;\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    gap: 14px;\n    font-weight: 700;\n    color: #0a2540;\n    font-size: 16.5px;\n    user-select: none;\n}\n\n.faq-accordion-summary::-webkit-details-marker {\n    display: none;\n}\n\n.faq-accordion-summary i {\n    color: #0f766e;\n    font-size: 14px;\n    transition: transform 0.25s ease;\n}\n\n.faq-accordion-item[open] .faq-accordion-summary i {\n    transform: rotate(180deg);\n}\n\n.faq-accordion-body {\n    padding: 0 20px 18px;\n    font-size: 15.5px;\n    color: #475569;\n    line-height: 1.75;\n}\n\n.faq-accordion-body p {\n    margin: 0;\n}\n\n/* Author Bio Card */\n.post-author-box {\n    display: flex;\n    align-items: center;\n    gap: 22px;\n    background: #f8fafc;\n    border: 1px solid #e2e8f0;\n    border-radius: 14px;\n    padding: 26px;\n    margin-top: 50px;\n}\n\n.author-avatar {\n    width: 80px;\n    height: 80px;\n    border-radius: 50%;\n    object-fit: cover;\n    border: 2.5px solid #14b8a6;\n    flex-shrink: 0;\n}\n\n.author-info h4 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 19px;\n    color: #0a2540;\n    margin: 0 0 5px;\n}\n\n.author-info p {\n    font-size: 14px;\n    color: #64748b;\n    margin: 0;\n    line-height: 1.6;\n}\n\n/* ==========================================================================\n   3. SIDEBAR WIDGETS\n   ========================================================================== */\n.post-sidebar {\n    display: flex;\n    flex-direction: column;\n    gap: 28px;\n    position: sticky;\n    top: 100px;\n}\n\n.sidebar-widget {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 16px;\n    padding: 28px;\n    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.03);\n}\n\n.widget-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 20px;\n    color: #0a2540;\n    margin: 0 0 18px;\n    padding-bottom: 12px;\n    border-bottom: 2px solid #0f766e;\n}\n\n/* CTA Card */\n.cta-widget-box {\n    background: linear-gradient(135deg, #0a2540 0%, #0f766e 100%);\n    color: #ffffff;\n    text-align: center;\n    padding: 34px 26px;\n    border-radius: 16px;\n    box-shadow: 0 8px 24px rgba(10, 37, 64, 0.2);\n}\n\n.cta-widget-box h3 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 22px;\n    color: #ffffff;\n    margin: 0 0 12px;\n}\n\n.cta-widget-box p {\n    font-size: 14px;\n    color: #cbd5e1;\n    margin-bottom: 22px;\n    line-height: 1.6;\n}\n\n.cta-widget-btn {\n    display: inline-block;\n    background: #ffffff;\n    color: #0f766e !important;\n    font-weight: 700;\n    font-size: 14.5px;\n    padding: 13px 26px;\n    border-radius: 30px;\n    text-decoration: none;\n    transition: all 0.3s ease;\n    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);\n}\n\n.cta-widget-btn:hover {\n    background: #2dd4bf;\n    color: #082836 !important;\n    transform: translateY(-2px);\n    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);\n}\n\n.sidebar-links-list {\n    list-style: none;\n    padding: 0;\n    margin: 0;\n    display: flex;\n    flex-direction: column;\n    gap: 12px;\n}\n\n.sidebar-links-list a {\n    color: #334155;\n    text-decoration: none;\n    font-size: 14.5px;\n    display: flex;\n    align-items: center;\n    gap: 10px;\n    padding: 8px 10px;\n    border-radius: 8px;\n    transition: all 0.2s ease;\n}\n\n.sidebar-links-list a:hover {\n    background: #f0fdf4;\n    color: #0f766e;\n    font-weight: 600;\n    transform: translateX(4px);\n}\n\n@media (max-width: 1200px) {\n    .post-layout-grid {\n        grid-template-columns: 1fr 340px;\n        gap: 30px;\n    }\n    .post-article-card {\n        padding: 36px 32px;\n    }\n}\n\n@media (max-width: 991px) {\n    .blog-hero-main-title {\n        font-size: 28px;\n    }\n    .post-layout-grid {\n        grid-template-columns: 1fr;\n    }\n    .post-article-card {\n        padding: 28px 20px;\n    }\n    .post-sidebar {\n        position: static;\n    }\n}\n</style>\n\n\n\n\n<section class=\"blog-hero-banner\" id=\"blogHeroBanner\">\n<div aria-hidden=\"true\" class=\"blog-hero-overlay-glow\"></div>\n<div class=\"blog-hero-container\">\n\n<nav aria-label=\"Breadcrumb\" class=\"blog-breadcrumb-nav\">\n<ol class=\"blog-breadcrumb-list\">\n<li><a href=\"/\">Home</a></li>\n<li aria-hidden=\"true\" class=\"blog-breadcrumb-separator\">»</li>\n<li><a href=\"/blog/\">Clinical Blogs</a></li>\n<li aria-hidden=\"true\" class=\"blog-breadcrumb-separator\">»</li>\n<li aria-current=\"page\" class=\"blog-breadcrumb-current\">क्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है</li>\n</ol>\n</nav>\n\n<div class=\"blog-hero-badge-row\">\n<span class=\"blog-hero-cat-tag\">\n<i class=\"fa-solid fa-notes-medical\"></i> Urology Insights            </span>\n<span class=\"blog-hero-verified-tag\">\n<i class=\"fa-solid fa-circle-check\" style=\"color:#2dd4bf;\"></i> Medically Verified Publication\n            </span>\n</div>\n\n<h1 class=\"blog-hero-main-title\">क्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है</h1>\n\n<div class=\"blog-hero-meta-bar\">\n<div class=\"blog-hero-author-group\">\n<img alt=\"Dr. Rajesh Khosla\" class=\"blog-hero-author-avatar\" src=\"/assets/images/doctor.jpeg\"/>\n<span>By <strong>Dr. Rajesh Khosla</strong> (Senior Urologist)</span>\n</div>\n<div class=\"blog-hero-meta-item\">\n<i class=\"fa-regular fa-calendar\" style=\"color:#2dd4bf;\"></i>\n<span>April 26, 2025</span>\n</div>\n<div class=\"blog-hero-meta-item\">\n<i class=\"fa-regular fa-clock\" style=\"color:#2dd4bf;\"></i>\n<span>5 min read</span>\n</div>\n<div class=\"blog-hero-meta-item\">\n<i class=\"fa-regular fa-eye\" style=\"color:#2dd4bf;\"></i>\n<span>4 views</span>\n</div>\n</div>\n</div>\n</section>\n\n<main class=\"post-main-container\" id=\"mainContent\">\n<div class=\"post-wrap\">\n<div class=\"post-layout-grid\">\n\n<article class=\"post-article-card\">\n<div class=\"post-featured-media\">\n<img alt=\"क्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है\" class=\"post-featured-img\" loading=\"lazy\" src=\"/assets/images/blog/किडनी-की-पथरी-के-लिए-पानी-कितना-असरदार-है-पूरी-जानकारी-पाएं.jpg\"/>\n</div>\n<div class=\"post-content-body\">\n<h2><b>गुर्दे की पथरी ?</b></h2><a href=\"https://khoslastonekidney.com/\"><span style=\"font-weight: 400;\">गुर्दे की पथरी</span></a><span style=\"font-weight: 400;\"> क्रिस्टल के  समूह होते हैं जो आपके मूत्र पथ में खनिजों और अन्य पदार्थों से बनते हैं। </span><a href=\"https://khoslastonekidney.com/complete-cost-for-kidney-stone-removal-surgery/\"><span style=\"font-weight: 400;\">गुर्दे की पथरी</span></a><span style=\"font-weight: 400;\"> को अपने आप बाहर निकलने में तीन सप्ताह तक का समय लग सकता है।ज़्यादातर पथरी आपके पेशाब के ज़रिए आपके शरीर से बाहर निकल जाती है, लेकिन जब वह  बाहर निकलती हैं तो बहुत दर्दनाक होती है अगर पथरी अपने आप बाहर नहीं निकल पाती या रुकावट पैदा करती है तो आपको पथरी को तोड़ने या निकालने के लिए प्रक्रिया की ज़रूरत हो सकती है।  गुर्दे की पथरी छोटी भी हो सकती है और बड़ी भी हो सकती है वैसे तो पथरी छोटी पथरी कोई भी दर्द पैदा नहीं करती है और न ही कोई लक्षण दिखती है बड़ी पथरी बोहत ही दर्दनाक होती है इससे रोजाना पेट में  दर्द और जलन रहती है  बड़ी पथरी अपना प्रभाव जायदा दिखती है ,और मरीज को बोहत सी परेशानियों का सामना करना पड़ता है।</span><h2><b>गुर्दे की पथरी क्या होती है?</b></h2><a href=\"https://khoslastonekidney.com/what-are-the-causes-of-kidney-stones-2/\"><span style=\"font-weight: 400;\">गुर्दे की पथरी ठोस आयतन या क्रिस्टल</span></a><span style=\"font-weight: 400;\"> होते हैं जो हमारे गुर्दे में पदार्थों (जैसे खनिज, एसिड और रेह) से बनते हैं। वे रेत के दाने जितने छोटे हो सकते हैं या - कभी-कभी - गोल्फ की गेंद से भी बड़े हो सकते हैं। गुर्दे की पथरी को गुरदे का</span><span style=\"font-weight: 400;\">पथर  कहा जाता है। जब ये किसी व्यक्ति के गुर्दे मैं होता है तो उसको उसी जगह के ऊपरी हिस्से पर तेजी से दर्द होना शुरू हो जाता है  गुर्दे की पथरी जो की छोटे पत्थर आपके मूत्र मार्ग से बिना किसी लक्षण के आपके </span><a href=\"https://khoslastonekidney.com/before-kidney-failure-these-5-symptoms-start-appearing-in-urine-know-how-to-identify/\"><span style=\"font-weight: 400;\">पेशाब के ज़रिए निकल सकते हैं</span></a><span style=\"font-weight: 400;\">। बड़े गुर्दे की पथरी आपके मूत्रवाहिनी (वह नली जो आपके गुर्दे से मूत्र को आपके मूत्राशय तक ले जाती है) में फंस सकती है। इससे </span><a href=\"https://khoslastonekidney.com/what-are-the-main-symptoms-and-causes-of-urinary-tract-infection/\"><span style=\"font-weight: 400;\">पेशाब</span></a><span style=\"font-weight: 400;\"> वापस आ सकता है और आपके गुर्दे की आपके शरीर से कचरे को छानने की क्षमता सीमित हो सकती है। इससे खून भी बाहर आ सकता है आपको पथरी जैसे पथर को तोड़ने के लिए किसी विशेषज्ञ की स्लाह लेनी पड़ती है।</span><h3><b>गुर्दे की पथरी का कैसे पता लगता है ?</b></h3><span style=\"font-weight: 400;\">गुर्दे की पथरी का सबसे आम लक्षण आपकी पीठ के निचले हिस्से, पेट या बगल में दर्द हो सकता है ऐसा महसूस हो सकता है कि यह आपकी कमर से आपकी बगल तक फैल गया है। यह हल्का दर्द या तेज और गंभीर  भी हो सकता है। इसे कभी-कभी पेट का दर्द कहा जाता है ,</span><h4><b>गुर्दे की पथरी के ये आम लक्षण हमको दिखाई दे सकते हैं</b></h4><span style=\"font-weight: 400;\">. खूनी में पेशाब .</span><span style=\"font-weight: 400;\">. कभी भी पेशाब करते समय दर्द होना .</span><span style=\"font-weight: 400;\">.  कभी भी पेशाब करने में असमर्थता.</span><span style=\"font-weight: 400;\">. बहुत ज्यादा  पेशाब करने की इच्छा होना।</span><span style=\"font-weight: 400;\">. बुखार होना और ठंड लगना।</span><span style=\"font-weight: 400;\">. बादल जैसा या बदबूदार पेशाब होना</span><span style=\"font-weight: 400;\">हालाँकि छोटे आकार की पथरी से दर्द या और कोई गंभीर लक्षण पैदा नहीं हो सकते हैं और न ही कोई परेशानी पैदा हो सकती है।</span><h3><b>गुर्दे की पथरी के क्या क्या कारन हो सकते हैं ?</b></h3><span style=\"font-weight: 400;\">गुर्दे बकी पथरी के आम तोर पर आपके पेशाब मैं अम्ल ,खनिज और अन्य पदार्थ मौजूद ह होते हैं। जैसे की कैल्शियम, सोडियम, ऑक्सालेट और यूरिक एसिड। जब आपके पेशाब में इन पथार्थों की मात्रा बाद जाती है तो और तरल पदार्थ बहुत ही कम होता है, तो वह आपस में चिपकना शुरू कर देते हैं  जिससे क्रिस्टल या पत्थर बन सकते हैं। गुर्दे की पथरी आम तोर पर कई महीनों या सालों में भी बन सकती है। इसका ध्यान रखना बेहद जरूरी होता है।</span><h4><b>गुर्दे की पथरी के जोखिम कारक क्या होते हैं ?</b></h4><span style=\"font-weight: 400;\">. विटामिन सी की खुराक लें.</span><span style=\"font-weight: 400;\">. गुर्दे की पथरी का पारिवारिक इतिहास रहा हो।</span><span style=\"font-weight: 400;\">. आपके मूत्र मार्ग में रुकावट हो सकती है</span><span style=\"font-weight: 400;\">. गैस्ट्रिक बाईपास सर्जरी साथ ही पेट या आंत की सर्जरी हुई हो ।</span><span style=\"font-weight: 400;\">. काफी मात्रा में तरल पदार्थ न पियें।</span><span style=\"font-weight: 400;\">. मांस और अन्य प्रोटीन युक्त खाद्य पदार्थ खाएं।</span><span style=\"font-weight: 400;\">. सोडियम या शर्करा से भरपूर खाद्य पदार्थ खाएं।</span><span style=\"font-weight: 400;\">. ये सभी बातें हमको ज्यादतर जब हम पथरी के  रोगी होते हैं तब हमको इन चीजों। का पूरी तरिके से ध्यान रखना चाहिए और हमको डॉक्टर्स की या किसी विशेषज्ञ  की सलाह को जरूर मन्ना चाहिए , इसके लिए हम घर के कुछ नुस्को को भी अपना सकते हैं</span><h3><b>गुर्दे की पथरी के लिए घरेलू उपचार</b></h3>   <a href=\"/assets/images/blog/गुर्दे-की-पथरी-के-लिए-घरेलू-उपचार.jpg\"><img alt=\"क्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है | Khosla Stone Kidney &amp; Surgical Centre\" class=\"alignnone size-full wp-image-1779\" height=\"720\" src=\"/assets/images/blog/गुर्दे-की-पथरी-के-लिए-घरेलू-उपचार.jpg\" width=\"1280\"/></a><ul><li><span style=\"font-weight: 400;\"> </span><b>हाइड्रेटेड रहना</b></li></ul><span style=\"font-weight: 400;\">महत्व: </span><a href=\"https://khoslastonekidney.com/diet-kidney-stones-foods-to-eat-avoid/\"><span style=\"font-weight: 400;\">गुर्दे की पथरी को रोकने और उन्हें बाहर निकालने में मदद</span></a><span style=\"font-weight: 400;\"> करने के लिए भरपूर पानी पीना बहुत ज़रूरी है। हाइड्रेशन मूत्र में मौजूद उन पदार्थों को पतला कर देता है जो पथरी का कारण बनते हैं।</span><span style=\"font-weight: 400;\">सुझाव: प्रतिदिन कम से कम 8-10 गिलास पानी पीना पियें</span><ul><li><b>नींबू का रस</b></li></ul><span style=\"font-weight: 400;\">लाभ: नींबू में साइट्रिक एसिड होता है, जो कैल्शियम आधारित गुर्दे की पथरी को तोड़ने और नई पथरी बनने से रोकने में मदद करता है।</span><span style=\"font-weight: 400;\">उपयोग: पानी में ताजा निचोड़ा हुआ नींबू का रस मिलाएं और पूरे दिन पिएं।</span><ul><li><b>सेब का सिरका</b></li></ul><span style=\"font-weight: 400;\">लाभ: सेब साइडर सिरका में एसिटिक एसिड होता है, जो गुर्दे की पथरी को घोलने में मदद करता है।</span><span style=\"font-weight: 400;\">उपयोग: 1-2 चम्मच सेब साइडर सिरका को पानी में मिलाकर दिन में एक या दो बार पिएं। यह दर्द से राहत दिलाने और पथरी बनने से रोकने में भी मदद करता है।</span><ul><li><b>तुलसी का रस</b></li></ul><span style=\"font-weight: 400;\">लाभ: तुलसी में एसिटिक एसिड होता है, जो किडनी की पथरी को तोड़ने और दर्द को कम करने में मदद करता है। यह किडनी के स्वास्थ्य का भी समर्थन करता है।</span><span style=\"font-weight: 400;\">उपयोग: तुलसी की चाय पिएं या तुलसी के ताजे पत्तों से बना जूस पिएं।</span><ul><li><b>अनार का रस</b></li></ul><span style=\"font-weight: 400;\">लाभ: अनार में कसैले गुण और एंटीऑक्सीडेंट होते हैं जो गुर्दे के स्वास्थ्य में सुधार करते हैं और गुर्दे की पथरी को बाहर निकालने में मदद करते हैं।</span><span style=\"font-weight: 400;\">उपयोग: प्रतिदिन ताजा अनार का जूस पिएं। इसके बीज खाने से भी लाभ होता है।</span><ul><li><b>अजवाइन का रस</b></li></ul><span style=\"font-weight: 400;\">लाभ: अजवाइन का रस विषाक्त पदार्थों को साफ करने के लिए जाना जाता है जो </span><a href=\"https://khoslastonekidney.com/why-and-what-causes-stones-and-how-to-avoid-them/\"><span style=\"font-weight: 400;\">गुर्दे की पथरी के निर्माण</span></a><span style=\"font-weight: 400;\"> में योगदान करते हैं। इसका उपयोग पारंपरिक चिकित्सा में गुर्दे की पथरी के इलाज के लिए किया जाता है।</span><span style=\"font-weight: 400;\">उपयोग: ताजा अजवाइन को पीसकर उसका रस छान लें। गुर्दे की पथरी को रोकने और उसका इलाज करने के लिए इस रस को रोजाना एक बार पिएं।</span><h3><b>क्या पानी की कमी से गुर्दे में पथरी हो सकती है? </b></h3><span style=\"font-weight: 400;\">वास्तव में, पानी का कम सेवन गुर्दे की पथरी के गठन का कारण बनता है। इसका सीधा सीधा जवाब है हाँ पानी की कमी  गुर्दे की पथरी के गठन का एक प्राथमिक कारण बना हुआ है। जब आपके शरीर को पर्याप्त पानी नहीं मिलता है, तो स्वचालित रूप से आपका मूत्र कैल्शियम, ऑक्सालेट और यूरिक एसिड जैसे खनिजों और लवणों से केंद्रित हो जाएगा। ऐसी स्थितियों में, ये पदार्थ क्रिस्टलीकृत हो जाएंगे और संयोजित हो जाएंगे, जिसके परिणामस्वरूप गुर्दे में पथरी का निर्माण होता है।</span><h3><b>गुर्दे की पथरी की रोकथाम में पानी की क्या भूमिका है?</b></h3><ul><li><b>जलयोजन</b></li></ul><span style=\"font-weight: 400;\">पानी गुर्दे में बनी पथरी को कम करता है क्योंकि यह हमारे मूत्र को पतला करने में मदद करता है। जब मूत्र गाढ़ा होता है, तो उसमें कैल्शियम, यूरिक एसिड और ऑक्सालेट जैसे पत्थर बनाने वाले पदार्थ अधिक होते बी हैं इस लिए पानी का सेवन करना बोहत जरूरी होता होता हैं</span><ul><li><b>खनिजों को बाहर निकालना</b></li></ul><span style=\"font-weight: 400;\">ज्यादा  मात्रा में पानी पीने से मूत्र उत्पादन बढ़ जाता है, जो खनिजों और लवणों को पत्थरों में बदलने से पहले बाहर निकालने में मदद करता है। जो लोग </span><a href=\"https://khoslastonekidney.com/complete-cost-for-kidney-stone-removal-surgery/\"><span style=\"font-weight: 400;\">बार-बार गुर्दे की पथरी से पीड़ित हैं</span></a><span style=\"font-weight: 400;\">, उन्हें इस विधि से बहुत लाभ होता है।</span><ul><li><b>पीएच संतुलन बनाए रखना</b></li></ul><span style=\"font-weight: 400;\">ज्यादा मात्रा में पानी पीने से मूत्र का pH स्तर भी अच्छा बना रहता है। कई  प्रकार के गुर्दे के पत्थर, जैसे कि यूरिक एसिड के पत्थर, अम्लीय मूत्र में बनने की अधिक संभावना होती है। यह अम्लता केवल अधिक पानी पीने से ही बेअसर हो सकती है।</span><h3><b>गुर्दे की पथरी के लिए कितना पानी पीना चाहिए?</b></h3><span style=\"font-weight: 400;\">आम तोर पर, एक व्यक्ति को प्रतिदिन 8 से 10 गिलास पानी पीना चाहिए, गुर्दे की पथरी के जोखिम वाले लोगों को अधिक पानी पीने पर विचार करना चाहिए। अपने मूत्र के रंग को देखना हाइड्रेशन के स्तर को मापने का सबसे आसान तरीका है, आमतौर पर हल्का पीला या साफ मूत्र पर्याप्त हाइड्रेशन को दर्शाता है</span><h3><b>पानी पीने से क्या किडनी की पथरी निकल जाती है ?</b></h3><span style=\"font-weight: 400;\">हमारे ब्लड में कैल्शियम, सोडियम,ऑक्सलेट जैसे कई मिनरल्स होते हैं। इसमें यूरिक एसिड भी होता है। जब किडनी इन्हें छानकर पेशाब के रूप में बाहर निकालती है तो इसके लिए फ्लूइड या पानी की जरूरत होती है। पानी की कमी होने पर ये पदार्थ आपस में ही चिपकने लगते हैं। यही स्टोन बन जाते हैं। इसलिए ज्यादा से ज्यादा पानी पीना जरूरी होता है। </span><h4><b>निष्कर्ष</b></h4><span style=\"font-weight: 400;\">इस पर हम कह सकते हैं कि इसका सही उत्तर, क्या अधिक पानी पीने से गुर्दे की पथरी को रोका जा सकता है, तो इस पर हम बिलकुल कह सकते हैं की हाँ  ज्यादा पानी सबसे प्रभावी रणनीतियों में से एक है जो गुर्दे की पथरी के गठन के जोखिम को कम करने में सहायता करता है। ये हमारे पेशाब को पतला करके, खनिजों को बाहर निकालकर और एक स्वस्थ पीएच संतुलन बनाए रखता है  पानी आपके गुर्दे के स्वास्थ्य को ठीक रखने में एक शक्तिशाली सहयोगी के रूप में कार्य करता है।जो व्यक्तिगत जोखिम कारकों के अनुरूप हो , उसको साथ में  ये भी याद रखना चाहिए  कि हाइड्रेशन के साथ-साथ जीवनशैली और आहार में भी बदलाव किया जाना चाहिए, गुर्दे की पथरी से पीड़ित लोगों के लिए नियमित जांच और अपने विशेषज्ञो सेसे सलाह मशवरा जरूर करना चाहिए। इसलिए, </span><a href=\"https://khoslastonekidney.com/what-kind-food-items-increases-risk-kidney-stones/\"><span style=\"font-weight: 400;\">ज़्यादातर पानी</span></a><span style=\"font-weight: 400;\"> की बोतलें अपने पास रखें और हाइड्रेशन को अपनी दिनचर्या का हिस्सा बनाएँ। जो व्यक्तिगत जोखिम कारकों के अनुरूप हो।  जयादा पानी हमारे शरीर से खनिजों को बाहर निकलता है और रोजाना हमरे शरीर के ph की मात्रा को संतुलित वबतना है। </span> </div>\n\n\n<div class=\"post-author-box\">\n<img alt=\"Dr. Rajesh Khosla\" class=\"author-avatar\" src=\"/assets/images/doctor.jpeg\"/>\n<div class=\"author-info\">\n<h4>Medically Reviewed by Dr. Rajesh Khosla</h4>\n<p>Senior Urologist &amp; Laser Surgeon with over 20+ years of clinical excellence in RIRS, HoLEP, Mini-PCNL, and Laparoscopic Surgeries at Khosla Stone Kidney &amp; Surgical Centre, Ludhiana.</p>\n</div>\n</div>\n</article>\n\n<aside class=\"post-sidebar\">\n\n<div class=\"cta-widget-box\">\n<i class=\"fa-solid fa-calendar-check\" style=\"font-size:34px; color:#2dd4bf; margin-bottom:14px;\"></i>\n<h3>Need Surgical Advice?</h3>\n<p>Consult Senior Urologist Dr. Rajesh Khosla for precision laser kidney stone &amp; prostate treatments.</p>\n<a class=\"cta-widget-btn\" href=\"/book-appointment/\">Book Direct Consultation →</a>\n</div>\n\n<div class=\"sidebar-widget\">\n<h3 class=\"widget-title\">Clinical Super-Specialties</h3>\n<ul class=\"sidebar-links-list\">\n<li><a href=\"/rirs/\"><i class=\"fa-solid fa-chevron-right\" style=\"color:#0f766e; font-size:11px;\"></i> RIRS Laser Stone Surgery</a></li>\n<li><a href=\"/mini-pcnl/\"><i class=\"fa-solid fa-chevron-right\" style=\"color:#0f766e; font-size:11px;\"></i> Mini-PCNL Keyhole Surgery</a></li>\n<li><a href=\"/holep-for-prostate-enlargement/\"><i class=\"fa-solid fa-chevron-right\" style=\"color:#0f766e; font-size:11px;\"></i> HoLEP Laser Prostate Surgery</a></li>\n<li><a href=\"/gallbladder-stone-treatment/\"><i class=\"fa-solid fa-chevron-right\" style=\"color:#0f766e; font-size:11px;\"></i> Laparoscopic Cholecystectomy</a></li>\n<li><a href=\"/laparoscopic-and-general-surgery/\"><i class=\"fa-solid fa-chevron-right\" style=\"color:#0f766e; font-size:11px;\"></i> Hernia &amp; Laparoscopic Surgery</a></li>\n<li><a href=\"/empanelments/\"><i class=\"fa-solid fa-chevron-right\" style=\"color:#0f766e; font-size:11px;\"></i> Cashless Insurance Empanelments</a></li>\n</ul>\n</div>\n\n<div class=\"sidebar-widget\" style=\"background:#f0fdf4; border-color:#bbf7d0;\">\n<div style=\"display:flex; align-items:center; gap:14px; margin-bottom:12px;\">\n<i class=\"fa-solid fa-phone-volume\" style=\"font-size:26px; color:#0f766e;\"></i>\n<div>\n<strong style=\"color:#0a2540; font-size:15px; display:block;\">Surgical Helpline 24/7</strong>\n<a href=\"tel:+919878027290\" style=\"color:#0f766e; font-weight:700; font-size:17px; text-decoration:none;\">+91-98780-27290</a>\n</div>\n</div>\n<p style=\"font-size:13px; color:#64748b; margin:0; line-height:1.5;\">24/7 direct access for acute renal colic, painful urinary retention, and emergency laser admissions.</p>\n</div>\n</aside>\n</div>\n</div>\n</main>",
+    "inline_styles": [
+      "/* ==========================================================================\n   BLOG DETAIL PAGE — PREMIUM HERO TITLE SECTION & EXPANDED CONTENT\n   ========================================================================== */\n\n/* 1. HERO TITLE BANNER */\n.blog-hero-banner {\n    width: 100%;\n    background: #081d28 linear-gradient(135deg, #081d28 0%, #0d3b4f 50%, #082836 100%);\n    color: #ffffff;\n    padding: 50px 0 65px;\n    position: relative;\n    overflow: hidden;\n    border-bottom: 1px solid rgba(255, 255, 255, 0.08);\n}\n\n.blog-hero-overlay-glow {\n    position: absolute;\n    top: -40%;\n    right: -10%;\n    width: 600px;\n    height: 600px;\n    background: radial-gradient(circle, rgba(20, 184, 166, 0.15) 0%, rgba(15, 118, 110, 0) 70%);\n    pointer-events: none;\n    z-index: 1;\n}\n\n.blog-hero-container {\n    max-width: 1420px;\n    margin: 0 auto;\n    padding: 0 24px;\n    position: relative;\n    z-index: 2;\n}\n\n/* Breadcrumb Navigation */\n.blog-breadcrumb-nav {\n    margin-bottom: 22px;\n}\n\n.blog-breadcrumb-list {\n    display: flex;\n    align-items: center;\n    gap: 8px;\n    list-style: none;\n    padding: 0;\n    margin: 0;\n    font-size: 13.5px;\n    color: #94a3b8;\n    flex-wrap: wrap;\n}\n\n.blog-breadcrumb-list a {\n    color: #2dd4bf;\n    text-decoration: none;\n    transition: color 0.2s ease;\n}\n\n.blog-breadcrumb-list a:hover {\n    color: #ffffff;\n    text-decoration: underline;\n}\n\n.blog-breadcrumb-separator {\n    color: #64748b;\n    font-size: 12px;\n}\n\n.blog-breadcrumb-current {\n    color: #e2e8f0;\n    font-weight: 500;\n    max-width: 500px;\n    white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis;\n}\n\n/* Badge Row */\n.blog-hero-badge-row {\n    display: flex;\n    align-items: center;\n    gap: 12px;\n    margin-bottom: 18px;\n    flex-wrap: wrap;\n}\n\n.blog-hero-cat-tag {\n    display: inline-flex;\n    align-items: center;\n    gap: 6px;\n    background: rgba(20, 184, 166, 0.2);\n    border: 1px solid rgba(45, 212, 191, 0.4);\n    color: #2dd4bf;\n    font-size: 12.5px;\n    font-weight: 700;\n    text-transform: uppercase;\n    letter-spacing: 0.06em;\n    padding: 5px 14px;\n    border-radius: 30px;\n}\n\n.blog-hero-verified-tag {\n    display: inline-flex;\n    align-items: center;\n    gap: 6px;\n    background: rgba(255, 255, 255, 0.08);\n    border: 1px solid rgba(255, 255, 255, 0.18);\n    color: #e2e8f0;\n    font-size: 12.5px;\n    font-weight: 600;\n    padding: 5px 14px;\n    border-radius: 30px;\n}\n\n/* Hero H1 Title */\n.blog-hero-main-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 38px;\n    font-weight: 700;\n    color: #ffffff;\n    line-height: 1.35;\n    margin: 0 0 24px;\n    max-width: 1100px;\n    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);\n}\n\n/* Author & Meta Bar in Hero */\n.blog-hero-meta-bar {\n    display: flex;\n    align-items: center;\n    gap: 24px;\n    font-size: 14.5px;\n    color: #cbd5e1;\n    flex-wrap: wrap;\n    padding-top: 8px;\n}\n\n.blog-hero-author-group {\n    display: flex;\n    align-items: center;\n    gap: 10px;\n}\n\n.blog-hero-author-avatar {\n    width: 38px;\n    height: 38px;\n    border-radius: 50%;\n    object-fit: cover;\n    border: 2px solid #2dd4bf;\n    flex-shrink: 0;\n}\n\n.blog-hero-meta-item {\n    display: inline-flex;\n    align-items: center;\n    gap: 7px;\n}\n\n/* ==========================================================================\n   2. MAIN CONTENT AREA (EXPANDED WIDE LAYOUT — MINIMAL EMPTY MARGINS)\n   ========================================================================== */\n.post-main-container {\n    background-color: #f8fafc;\n    padding: 45px 0 90px;\n    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n    color: #334155;\n    line-height: 1.85;\n}\n\n.post-wrap {\n    max-width: 1420px;\n    margin: 0 auto;\n    padding: 0 24px;\n    width: 100%;\n}\n\n.post-layout-grid {\n    display: grid;\n    grid-template-columns: 1fr 380px;\n    gap: 42px;\n    align-items: start;\n}\n\n/* Article Card */\n.post-article-card {\n    background: #ffffff;\n    border-radius: 18px;\n    border: 1px solid #e2e8f0;\n    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);\n    padding: 48px 55px;\n}\n\n.post-featured-media {\n    margin-bottom: 35px;\n    border-radius: 14px;\n    overflow: hidden;\n    background: #f1f5f9;\n    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);\n}\n\n.post-featured-img {\n    width: 100%;\n    height: auto;\n    max-height: 520px;\n    object-fit: cover;\n    display: block;\n}\n\n/* Content Typography */\n.post-content-body {\n    font-size: 17px;\n    color: #334155;\n}\n\n.post-content-body p {\n    margin-bottom: 22px;\n}\n\n.post-content-body .lead-text {\n    font-size: 18.5px;\n    color: #1e293b;\n    line-height: 1.8;\n    font-weight: 450;\n}\n\n.post-content-body h2 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 27px;\n    color: #0a2540;\n    margin: 40px 0 18px;\n    padding-bottom: 10px;\n    border-bottom: 2px solid #e0f2fe;\n}\n\n.post-content-body h3 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 21px;\n    color: #0f766e;\n    margin: 28px 0 14px;\n}\n\n.post-content-body ul, .post-content-body ol {\n    margin-bottom: 26px;\n    padding-left: 28px;\n}\n\n.post-content-body li {\n    margin-bottom: 10px;\n}\n\n.post-content-body img {\n    max-width: 100%;\n    height: auto;\n    border-radius: 12px;\n    margin: 25px 0;\n    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);\n}\n\n.clinical-highlight-box {\n    background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);\n    border-left: 4px solid #14b8a6;\n    border-radius: 10px;\n    padding: 26px 30px;\n    margin: 32px 0;\n}\n\n.clinical-highlight-box h3 {\n    margin-top: 0;\n    color: #0f766e;\n}\n\n/* ==========================================================================\n   2.1 FREQUENTLY ASKED QUESTIONS (FAQS) ACCORDION\n   ========================================================================== */\n.post-faqs-wrapper {\n    margin-top: 48px;\n    padding-top: 36px;\n    border-top: 2px dashed #e2e8f0;\n}\n\n.post-faqs-header {\n    display: flex;\n    align-items: center;\n    gap: 14px;\n    margin-bottom: 22px;\n}\n\n.faq-header-icon {\n    width: 44px;\n    height: 44px;\n    border-radius: 50%;\n    background: #e0f2fe;\n    color: #0284c7;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    font-size: 20px;\n    flex-shrink: 0;\n}\n\n.faq-header-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 24px;\n    color: #0a2540;\n    margin: 0;\n}\n\n.faq-header-subtitle {\n    font-size: 13.5px;\n    color: #64748b;\n    margin: 2px 0 0;\n}\n\n.faq-accordion-group {\n    display: flex;\n    flex-direction: column;\n    gap: 14px;\n}\n\n.faq-accordion-item {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 12px;\n    overflow: hidden;\n    transition: all 0.25s ease;\n    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);\n}\n\n.faq-accordion-item:hover {\n    border-color: #cbd5e1;\n}\n\n.faq-accordion-item[open] {\n    border-color: #14b8a6;\n    box-shadow: 0 4px 16px rgba(20, 184, 166, 0.08);\n}\n\n.faq-accordion-summary {\n    list-style: none;\n    padding: 16px 20px;\n    cursor: pointer;\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    gap: 14px;\n    font-weight: 700;\n    color: #0a2540;\n    font-size: 16.5px;\n    user-select: none;\n}\n\n.faq-accordion-summary::-webkit-details-marker {\n    display: none;\n}\n\n.faq-accordion-summary i {\n    color: #0f766e;\n    font-size: 14px;\n    transition: transform 0.25s ease;\n}\n\n.faq-accordion-item[open] .faq-accordion-summary i {\n    transform: rotate(180deg);\n}\n\n.faq-accordion-body {\n    padding: 0 20px 18px;\n    font-size: 15.5px;\n    color: #475569;\n    line-height: 1.75;\n}\n\n.faq-accordion-body p {\n    margin: 0;\n}\n\n/* Author Bio Card */\n.post-author-box {\n    display: flex;\n    align-items: center;\n    gap: 22px;\n    background: #f8fafc;\n    border: 1px solid #e2e8f0;\n    border-radius: 14px;\n    padding: 26px;\n    margin-top: 50px;\n}\n\n.author-avatar {\n    width: 80px;\n    height: 80px;\n    border-radius: 50%;\n    object-fit: cover;\n    border: 2.5px solid #14b8a6;\n    flex-shrink: 0;\n}\n\n.author-info h4 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 19px;\n    color: #0a2540;\n    margin: 0 0 5px;\n}\n\n.author-info p {\n    font-size: 14px;\n    color: #64748b;\n    margin: 0;\n    line-height: 1.6;\n}\n\n/* ==========================================================================\n   3. SIDEBAR WIDGETS\n   ========================================================================== */\n.post-sidebar {\n    display: flex;\n    flex-direction: column;\n    gap: 28px;\n    position: sticky;\n    top: 100px;\n}\n\n.sidebar-widget {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 16px;\n    padding: 28px;\n    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.03);\n}\n\n.widget-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 20px;\n    color: #0a2540;\n    margin: 0 0 18px;\n    padding-bottom: 12px;\n    border-bottom: 2px solid #0f766e;\n}\n\n/* CTA Card */\n.cta-widget-box {\n    background: linear-gradient(135deg, #0a2540 0%, #0f766e 100%);\n    color: #ffffff;\n    text-align: center;\n    padding: 34px 26px;\n    border-radius: 16px;\n    box-shadow: 0 8px 24px rgba(10, 37, 64, 0.2);\n}\n\n.cta-widget-box h3 {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 22px;\n    color: #ffffff;\n    margin: 0 0 12px;\n}\n\n.cta-widget-box p {\n    font-size: 14px;\n    color: #cbd5e1;\n    margin-bottom: 22px;\n    line-height: 1.6;\n}\n\n.cta-widget-btn {\n    display: inline-block;\n    background: #ffffff;\n    color: #0f766e !important;\n    font-weight: 700;\n    font-size: 14.5px;\n    padding: 13px 26px;\n    border-radius: 30px;\n    text-decoration: none;\n    transition: all 0.3s ease;\n    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);\n}\n\n.cta-widget-btn:hover {\n    background: #2dd4bf;\n    color: #082836 !important;\n    transform: translateY(-2px);\n    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);\n}\n\n.sidebar-links-list {\n    list-style: none;\n    padding: 0;\n    margin: 0;\n    display: flex;\n    flex-direction: column;\n    gap: 12px;\n}\n\n.sidebar-links-list a {\n    color: #334155;\n    text-decoration: none;\n    font-size: 14.5px;\n    display: flex;\n    align-items: center;\n    gap: 10px;\n    padding: 8px 10px;\n    border-radius: 8px;\n    transition: all 0.2s ease;\n}\n\n.sidebar-links-list a:hover {\n    background: #f0fdf4;\n    color: #0f766e;\n    font-weight: 600;\n    transform: translateX(4px);\n}\n\n@media (max-width: 1200px) {\n    .post-layout-grid {\n        grid-template-columns: 1fr 340px;\n        gap: 30px;\n    }\n    .post-article-card {\n        padding: 36px 32px;\n    }\n}\n\n@media (max-width: 991px) {\n    .blog-hero-main-title {\n        font-size: 28px;\n    }\n    .post-layout-grid {\n        grid-template-columns: 1fr;\n    }\n    .post-article-card {\n        padding: 28px 20px;\n    }\n    .post-sidebar {\n        position: static;\n    }\n}"
+    ],
+    "inline_scripts": [],
+    "article_meta": {
+      "title": "क्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है",
+      "author": "Dr. Rajesh Khosla",
+      "published_date": "April 26, 2025",
+      "modified_date": null,
+      "reading_time": "5 min read",
+      "category_badge": null,
+      "featured_image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+      "featured_image_local": "/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+      "hero_meta_text": "Home | » | Clinical Blogs | » | क्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है | Urology Insights | Medically Verified Publication | क्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है | By | Dr. Rajesh Khosla | (Senior Urologist) | April 26, 2025 | 5 min read | 4 views"
+    },
+    "article_html": "<article class=\"post-article-card\">\n<div class=\"post-featured-media\">\n<img alt=\"क्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है\" class=\"post-featured-img\" loading=\"lazy\" src=\"/assets/images/blog/किडनी-की-पथरी-के-लिए-पानी-कितना-असरदार-है-पूरी-जानकारी-पाएं.jpg\"/>\n</div>\n<div class=\"post-content-body\">\n<h2><b>गुर्दे की पथरी ?</b></h2><a href=\"https://khoslastonekidney.com/\"><span style=\"font-weight: 400;\">गुर्दे की पथरी</span></a><span style=\"font-weight: 400;\"> क्रिस्टल के  समूह होते हैं जो आपके मूत्र पथ में खनिजों और अन्य पदार्थों से बनते हैं। </span><a href=\"https://khoslastonekidney.com/complete-cost-for-kidney-stone-removal-surgery/\"><span style=\"font-weight: 400;\">गुर्दे की पथरी</span></a><span style=\"font-weight: 400;\"> को अपने आप बाहर निकलने में तीन सप्ताह तक का समय लग सकता है।ज़्यादातर पथरी आपके पेशाब के ज़रिए आपके शरीर से बाहर निकल जाती है, लेकिन जब वह  बाहर निकलती हैं तो बहुत दर्दनाक होती है अगर पथरी अपने आप बाहर नहीं निकल पाती या रुकावट पैदा करती है तो आपको पथरी को तोड़ने या निकालने के लिए प्रक्रिया की ज़रूरत हो सकती है।  गुर्दे की पथरी छोटी भी हो सकती है और बड़ी भी हो सकती है वैसे तो पथरी छोटी पथरी कोई भी दर्द पैदा नहीं करती है और न ही कोई लक्षण दिखती है बड़ी पथरी बोहत ही दर्दनाक होती है इससे रोजाना पेट में  दर्द और जलन रहती है  बड़ी पथरी अपना प्रभाव जायदा दिखती है ,और मरीज को बोहत सी परेशानियों का सामना करना पड़ता है।</span><h2><b>गुर्दे की पथरी क्या होती है?</b></h2><a href=\"https://khoslastonekidney.com/what-are-the-causes-of-kidney-stones-2/\"><span style=\"font-weight: 400;\">गुर्दे की पथरी ठोस आयतन या क्रिस्टल</span></a><span style=\"font-weight: 400;\"> होते हैं जो हमारे गुर्दे में पदार्थों (जैसे खनिज, एसिड और रेह) से बनते हैं। वे रेत के दाने जितने छोटे हो सकते हैं या - कभी-कभी - गोल्फ की गेंद से भी बड़े हो सकते हैं। गुर्दे की पथरी को गुरदे का</span><span style=\"font-weight: 400;\">पथर  कहा जाता है। जब ये किसी व्यक्ति के गुर्दे मैं होता है तो उसको उसी जगह के ऊपरी हिस्से पर तेजी से दर्द होना शुरू हो जाता है  गुर्दे की पथरी जो की छोटे पत्थर आपके मूत्र मार्ग से बिना किसी लक्षण के आपके </span><a href=\"https://khoslastonekidney.com/before-kidney-failure-these-5-symptoms-start-appearing-in-urine-know-how-to-identify/\"><span style=\"font-weight: 400;\">पेशाब के ज़रिए निकल सकते हैं</span></a><span style=\"font-weight: 400;\">। बड़े गुर्दे की पथरी आपके मूत्रवाहिनी (वह नली जो आपके गुर्दे से मूत्र को आपके मूत्राशय तक ले जाती है) में फंस सकती है। इससे </span><a href=\"https://khoslastonekidney.com/what-are-the-main-symptoms-and-causes-of-urinary-tract-infection/\"><span style=\"font-weight: 400;\">पेशाब</span></a><span style=\"font-weight: 400;\"> वापस आ सकता है और आपके गुर्दे की आपके शरीर से कचरे को छानने की क्षमता सीमित हो सकती है। इससे खून भी बाहर आ सकता है आपको पथरी जैसे पथर को तोड़ने के लिए किसी विशेषज्ञ की स्लाह लेनी पड़ती है।</span><h3><b>गुर्दे की पथरी का कैसे पता लगता है ?</b></h3><span style=\"font-weight: 400;\">गुर्दे की पथरी का सबसे आम लक्षण आपकी पीठ के निचले हिस्से, पेट या बगल में दर्द हो सकता है ऐसा महसूस हो सकता है कि यह आपकी कमर से आपकी बगल तक फैल गया है। यह हल्का दर्द या तेज और गंभीर  भी हो सकता है। इसे कभी-कभी पेट का दर्द कहा जाता है ,</span><h4><b>गुर्दे की पथरी के ये आम लक्षण हमको दिखाई दे सकते हैं</b></h4><span style=\"font-weight: 400;\">. खूनी में पेशाब .</span><span style=\"font-weight: 400;\">. कभी भी पेशाब करते समय दर्द होना .</span><span style=\"font-weight: 400;\">.  कभी भी पेशाब करने में असमर्थता.</span><span style=\"font-weight: 400;\">. बहुत ज्यादा  पेशाब करने की इच्छा होना।</span><span style=\"font-weight: 400;\">. बुखार होना और ठंड लगना।</span><span style=\"font-weight: 400;\">. बादल जैसा या बदबूदार पेशाब होना</span><span style=\"font-weight: 400;\">हालाँकि छोटे आकार की पथरी से दर्द या और कोई गंभीर लक्षण पैदा नहीं हो सकते हैं और न ही कोई परेशानी पैदा हो सकती है।</span><h3><b>गुर्दे की पथरी के क्या क्या कारन हो सकते हैं ?</b></h3><span style=\"font-weight: 400;\">गुर्दे बकी पथरी के आम तोर पर आपके पेशाब मैं अम्ल ,खनिज और अन्य पदार्थ मौजूद ह होते हैं। जैसे की कैल्शियम, सोडियम, ऑक्सालेट और यूरिक एसिड। जब आपके पेशाब में इन पथार्थों की मात्रा बाद जाती है तो और तरल पदार्थ बहुत ही कम होता है, तो वह आपस में चिपकना शुरू कर देते हैं  जिससे क्रिस्टल या पत्थर बन सकते हैं। गुर्दे की पथरी आम तोर पर कई महीनों या सालों में भी बन सकती है। इसका ध्यान रखना बेहद जरूरी होता है।</span><h4><b>गुर्दे की पथरी के जोखिम कारक क्या होते हैं ?</b></h4><span style=\"font-weight: 400;\">. विटामिन सी की खुराक लें.</span><span style=\"font-weight: 400;\">. गुर्दे की पथरी का पारिवारिक इतिहास रहा हो।</span><span style=\"font-weight: 400;\">. आपके मूत्र मार्ग में रुकावट हो सकती है</span><span style=\"font-weight: 400;\">. गैस्ट्रिक बाईपास सर्जरी साथ ही पेट या आंत की सर्जरी हुई हो ।</span><span style=\"font-weight: 400;\">. काफी मात्रा में तरल पदार्थ न पियें।</span><span style=\"font-weight: 400;\">. मांस और अन्य प्रोटीन युक्त खाद्य पदार्थ खाएं।</span><span style=\"font-weight: 400;\">. सोडियम या शर्करा से भरपूर खाद्य पदार्थ खाएं।</span><span style=\"font-weight: 400;\">. ये सभी बातें हमको ज्यादतर जब हम पथरी के  रोगी होते हैं तब हमको इन चीजों। का पूरी तरिके से ध्यान रखना चाहिए और हमको डॉक्टर्स की या किसी विशेषज्ञ  की सलाह को जरूर मन्ना चाहिए , इसके लिए हम घर के कुछ नुस्को को भी अपना सकते हैं</span><h3><b>गुर्दे की पथरी के लिए घरेलू उपचार</b></h3>   <a href=\"/assets/images/blog/गुर्दे-की-पथरी-के-लिए-घरेलू-उपचार.jpg\"><img alt=\"क्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है | Khosla Stone Kidney &amp; Surgical Centre\" class=\"alignnone size-full wp-image-1779\" height=\"720\" src=\"/assets/images/blog/गुर्दे-की-पथरी-के-लिए-घरेलू-उपचार.jpg\" width=\"1280\"/></a><ul><li><span style=\"font-weight: 400;\"> </span><b>हाइड्रेटेड रहना</b></li></ul><span style=\"font-weight: 400;\">महत्व: </span><a href=\"https://khoslastonekidney.com/diet-kidney-stones-foods-to-eat-avoid/\"><span style=\"font-weight: 400;\">गुर्दे की पथरी को रोकने और उन्हें बाहर निकालने में मदद</span></a><span style=\"font-weight: 400;\"> करने के लिए भरपूर पानी पीना बहुत ज़रूरी है। हाइड्रेशन मूत्र में मौजूद उन पदार्थों को पतला कर देता है जो पथरी का कारण बनते हैं।</span><span style=\"font-weight: 400;\">सुझाव: प्रतिदिन कम से कम 8-10 गिलास पानी पीना पियें</span><ul><li><b>नींबू का रस</b></li></ul><span style=\"font-weight: 400;\">लाभ: नींबू में साइट्रिक एसिड होता है, जो कैल्शियम आधारित गुर्दे की पथरी को तोड़ने और नई पथरी बनने से रोकने में मदद करता है।</span><span style=\"font-weight: 400;\">उपयोग: पानी में ताजा निचोड़ा हुआ नींबू का रस मिलाएं और पूरे दिन पिएं।</span><ul><li><b>सेब का सिरका</b></li></ul><span style=\"font-weight: 400;\">लाभ: सेब साइडर सिरका में एसिटिक एसिड होता है, जो गुर्दे की पथरी को घोलने में मदद करता है।</span><span style=\"font-weight: 400;\">उपयोग: 1-2 चम्मच सेब साइडर सिरका को पानी में मिलाकर दिन में एक या दो बार पिएं। यह दर्द से राहत दिलाने और पथरी बनने से रोकने में भी मदद करता है।</span><ul><li><b>तुलसी का रस</b></li></ul><span style=\"font-weight: 400;\">लाभ: तुलसी में एसिटिक एसिड होता है, जो किडनी की पथरी को तोड़ने और दर्द को कम करने में मदद करता है। यह किडनी के स्वास्थ्य का भी समर्थन करता है।</span><span style=\"font-weight: 400;\">उपयोग: तुलसी की चाय पिएं या तुलसी के ताजे पत्तों से बना जूस पिएं।</span><ul><li><b>अनार का रस</b></li></ul><span style=\"font-weight: 400;\">लाभ: अनार में कसैले गुण और एंटीऑक्सीडेंट होते हैं जो गुर्दे के स्वास्थ्य में सुधार करते हैं और गुर्दे की पथरी को बाहर निकालने में मदद करते हैं।</span><span style=\"font-weight: 400;\">उपयोग: प्रतिदिन ताजा अनार का जूस पिएं। इसके बीज खाने से भी लाभ होता है।</span><ul><li><b>अजवाइन का रस</b></li></ul><span style=\"font-weight: 400;\">लाभ: अजवाइन का रस विषाक्त पदार्थों को साफ करने के लिए जाना जाता है जो </span><a href=\"https://khoslastonekidney.com/why-and-what-causes-stones-and-how-to-avoid-them/\"><span style=\"font-weight: 400;\">गुर्दे की पथरी के निर्माण</span></a><span style=\"font-weight: 400;\"> में योगदान करते हैं। इसका उपयोग पारंपरिक चिकित्सा में गुर्दे की पथरी के इलाज के लिए किया जाता है।</span><span style=\"font-weight: 400;\">उपयोग: ताजा अजवाइन को पीसकर उसका रस छान लें। गुर्दे की पथरी को रोकने और उसका इलाज करने के लिए इस रस को रोजाना एक बार पिएं।</span><h3><b>क्या पानी की कमी से गुर्दे में पथरी हो सकती है? </b></h3><span style=\"font-weight: 400;\">वास्तव में, पानी का कम सेवन गुर्दे की पथरी के गठन का कारण बनता है। इसका सीधा सीधा जवाब है हाँ पानी की कमी  गुर्दे की पथरी के गठन का एक प्राथमिक कारण बना हुआ है। जब आपके शरीर को पर्याप्त पानी नहीं मिलता है, तो स्वचालित रूप से आपका मूत्र कैल्शियम, ऑक्सालेट और यूरिक एसिड जैसे खनिजों और लवणों से केंद्रित हो जाएगा। ऐसी स्थितियों में, ये पदार्थ क्रिस्टलीकृत हो जाएंगे और संयोजित हो जाएंगे, जिसके परिणामस्वरूप गुर्दे में पथरी का निर्माण होता है।</span><h3><b>गुर्दे की पथरी की रोकथाम में पानी की क्या भूमिका है?</b></h3><ul><li><b>जलयोजन</b></li></ul><span style=\"font-weight: 400;\">पानी गुर्दे में बनी पथरी को कम करता है क्योंकि यह हमारे मूत्र को पतला करने में मदद करता है। जब मूत्र गाढ़ा होता है, तो उसमें कैल्शियम, यूरिक एसिड और ऑक्सालेट जैसे पत्थर बनाने वाले पदार्थ अधिक होते बी हैं इस लिए पानी का सेवन करना बोहत जरूरी होता होता हैं</span><ul><li><b>खनिजों को बाहर निकालना</b></li></ul><span style=\"font-weight: 400;\">ज्यादा  मात्रा में पानी पीने से मूत्र उत्पादन बढ़ जाता है, जो खनिजों और लवणों को पत्थरों में बदलने से पहले बाहर निकालने में मदद करता है। जो लोग </span><a href=\"https://khoslastonekidney.com/complete-cost-for-kidney-stone-removal-surgery/\"><span style=\"font-weight: 400;\">बार-बार गुर्दे की पथरी से पीड़ित हैं</span></a><span style=\"font-weight: 400;\">, उन्हें इस विधि से बहुत लाभ होता है।</span><ul><li><b>पीएच संतुलन बनाए रखना</b></li></ul><span style=\"font-weight: 400;\">ज्यादा मात्रा में पानी पीने से मूत्र का pH स्तर भी अच्छा बना रहता है। कई  प्रकार के गुर्दे के पत्थर, जैसे कि यूरिक एसिड के पत्थर, अम्लीय मूत्र में बनने की अधिक संभावना होती है। यह अम्लता केवल अधिक पानी पीने से ही बेअसर हो सकती है।</span><h3><b>गुर्दे की पथरी के लिए कितना पानी पीना चाहिए?</b></h3><span style=\"font-weight: 400;\">आम तोर पर, एक व्यक्ति को प्रतिदिन 8 से 10 गिलास पानी पीना चाहिए, गुर्दे की पथरी के जोखिम वाले लोगों को अधिक पानी पीने पर विचार करना चाहिए। अपने मूत्र के रंग को देखना हाइड्रेशन के स्तर को मापने का सबसे आसान तरीका है, आमतौर पर हल्का पीला या साफ मूत्र पर्याप्त हाइड्रेशन को दर्शाता है</span><h3><b>पानी पीने से क्या किडनी की पथरी निकल जाती है ?</b></h3><span style=\"font-weight: 400;\">हमारे ब्लड में कैल्शियम, सोडियम,ऑक्सलेट जैसे कई मिनरल्स होते हैं। इसमें यूरिक एसिड भी होता है। जब किडनी इन्हें छानकर पेशाब के रूप में बाहर निकालती है तो इसके लिए फ्लूइड या पानी की जरूरत होती है। पानी की कमी होने पर ये पदार्थ आपस में ही चिपकने लगते हैं। यही स्टोन बन जाते हैं। इसलिए ज्यादा से ज्यादा पानी पीना जरूरी होता है। </span><h4><b>निष्कर्ष</b></h4><span style=\"font-weight: 400;\">इस पर हम कह सकते हैं कि इसका सही उत्तर, क्या अधिक पानी पीने से गुर्दे की पथरी को रोका जा सकता है, तो इस पर हम बिलकुल कह सकते हैं की हाँ  ज्यादा पानी सबसे प्रभावी रणनीतियों में से एक है जो गुर्दे की पथरी के गठन के जोखिम को कम करने में सहायता करता है। ये हमारे पेशाब को पतला करके, खनिजों को बाहर निकालकर और एक स्वस्थ पीएच संतुलन बनाए रखता है  पानी आपके गुर्दे के स्वास्थ्य को ठीक रखने में एक शक्तिशाली सहयोगी के रूप में कार्य करता है।जो व्यक्तिगत जोखिम कारकों के अनुरूप हो , उसको साथ में  ये भी याद रखना चाहिए  कि हाइड्रेशन के साथ-साथ जीवनशैली और आहार में भी बदलाव किया जाना चाहिए, गुर्दे की पथरी से पीड़ित लोगों के लिए नियमित जांच और अपने विशेषज्ञो सेसे सलाह मशवरा जरूर करना चाहिए। इसलिए, </span><a href=\"https://khoslastonekidney.com/what-kind-food-items-increases-risk-kidney-stones/\"><span style=\"font-weight: 400;\">ज़्यादातर पानी</span></a><span style=\"font-weight: 400;\"> की बोतलें अपने पास रखें और हाइड्रेशन को अपनी दिनचर्या का हिस्सा बनाएँ। जो व्यक्तिगत जोखिम कारकों के अनुरूप हो।  जयादा पानी हमारे शरीर से खनिजों को बाहर निकलता है और रोजाना हमरे शरीर के ph की मात्रा को संतुलित वबतना है। </span> </div>\n\n\n<div class=\"post-author-box\">\n<img alt=\"Dr. Rajesh Khosla\" class=\"author-avatar\" src=\"/assets/images/doctor.jpeg\"/>\n<div class=\"author-info\">\n<h4>Medically Reviewed by Dr. Rajesh Khosla</h4>\n<p>Senior Urologist &amp; Laser Surgeon with over 20+ years of clinical excellence in RIRS, HoLEP, Mini-PCNL, and Laparoscopic Surgeries at Khosla Stone Kidney &amp; Surgical Centre, Ludhiana.</p>\n</div>\n</div>\n</article>"
+  },
+  "media": {
+    "images": [
+      {
+        "src": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "resolved_url": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "local_path": "/external-media/www.facebook.com/tr",
+        "alt": "",
+        "title": "",
+        "width": "1",
+        "height": "1",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/logo/logo-khosla.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "local_path": "/assets/images/logo/logo-khosla.webp",
+        "alt": "Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": "280",
+        "height": "86",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/doctor.jpeg",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/doctor.jpeg",
+        "local_path": "/assets/images/doctor.jpeg",
+        "alt": "Dr. Rajesh Khosla",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/blog/किडनी-की-पथरी-के-लिए-पानी-कितना-असरदार-है-पूरी-जानकारी-पाएं.jpg",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/blog/किडनी-की-पथरी-के-लिए-पानी-कितना-असरदार-है-पूरी-जानकारी-पाएं.jpg",
+        "local_path": "/assets/images/blog/किडनी-की-पथरी-के-लिए-पानी-कितना-असरदार-है-पूरी-जानकारी-पाएं.jpg",
+        "alt": "क्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/blog/गुर्दे-की-पथरी-के-लिए-घरेलू-उपचार.jpg",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/blog/गुर्दे-की-पथरी-के-लिए-घरेलू-उपचार.jpg",
+        "local_path": "/assets/images/blog/गुर्दे-की-पथरी-के-लिए-घरेलू-उपचार.jpg",
+        "alt": "क्या वाकई ज्यादा पानी पीने से किडनी की पथरी निकल जाती है | Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": "1280",
+        "height": "720",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      }
+    ],
+    "background_images": [],
+    "embeds": [],
+    "documents": [
+      {
+        "href": "/assets/images/blog/गुर्दे-की-पथरी-के-लिए-घरेलू-उपचार.jpg",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/blog/गुर्दे-की-पथरी-के-लिए-घरेलू-उपचार.jpg",
+        "local_path": "/assets/images/blog/गुर्दे-की-पथरी-के-लिए-घरेलू-उपचार.jpg",
+        "text": ""
+      }
+    ],
+    "video_links_in_scripts": [],
+    "stylesheets": [
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621"
+    ]
+  },
+  "links": {
+    "internal": [
+      {
+        "href": "/",
+        "resolved_url": "https://khoslastonekidney.com/",
+        "text": ""
+      },
+      {
+        "href": "/about-us/",
+        "resolved_url": "https://khoslastonekidney.com/about-us/",
+        "text": "About Us"
+      },
+      {
+        "href": "/endourology/",
+        "resolved_url": "https://khoslastonekidney.com/endourology/",
+        "text": "Endourology"
+      },
+      {
+        "href": "/rirs/",
+        "resolved_url": "https://khoslastonekidney.com/rirs/",
+        "text": "RIRS"
+      },
+      {
+        "href": "/mini-pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/mini-pcnl/",
+        "text": "Mini PCNL"
+      },
+      {
+        "href": "/pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/pcnl/",
+        "text": "PCNL"
+      },
+      {
+        "href": "/semirigid-ureteroscopy/",
+        "resolved_url": "https://khoslastonekidney.com/semirigid-ureteroscopy/",
+        "text": "Semirigid Ureteroscopy"
+      },
+      {
+        "href": "/trans-urethral-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/trans-urethral-surgery/",
+        "text": "Trans Urethral Surgery"
+      },
+      {
+        "href": "/holep-for-prostate-enlargement/",
+        "resolved_url": "https://khoslastonekidney.com/holep-for-prostate-enlargement/",
+        "text": "HOLEP for Prostate Enlargement"
+      },
+      {
+        "href": "/laparoscopic-urology/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-urology/",
+        "text": "Laparoscopic Urology"
+      },
+      {
+        "href": "/erectile-dysfunction-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/erectile-dysfunction-treatment/",
+        "text": "Erectile Dysfunction Treatment"
+      },
+      {
+        "href": "/gallbladder-stone-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+        "text": "Gallbladder Stone Treatment"
+      },
+      {
+        "href": "/laparoscopic-and-general-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-and-general-surgery/",
+        "text": "Laparoscopic and General Surgery"
+      },
+      {
+        "href": "/laparoscopic-cholecystectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+        "text": "Laparoscopic Cholecystectomy"
+      },
+      {
+        "href": "/laparoscopic-appendicectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-appendicectomy/",
+        "text": "Laparoscopic Appendicectomy"
+      },
+      {
+        "href": "/laparoscopic-hysterectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hysterectomy/",
+        "text": "Laparoscopic Hysterectomy"
+      },
+      {
+        "href": "/laparoscopic-hernia-repair/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+        "text": "Laparoscopic Hernia Repair"
+      },
+      {
+        "href": "/our-team/",
+        "resolved_url": "https://khoslastonekidney.com/our-team/",
+        "text": "Our Team"
+      },
+      {
+        "href": "/blog/",
+        "resolved_url": "https://khoslastonekidney.com/blog/",
+        "text": "Blog"
+      },
+      {
+        "href": "/empanelments/",
+        "resolved_url": "https://khoslastonekidney.com/empanelments/",
+        "text": "Empanelments"
+      },
+      {
+        "href": "/virtual-tour/",
+        "resolved_url": "https://khoslastonekidney.com/virtual-tour/",
+        "text": "Virtual Tour"
+      },
+      {
+        "href": "/video/",
+        "resolved_url": "https://khoslastonekidney.com/video/",
+        "text": "Video"
+      },
+      {
+        "href": "/contact-us/",
+        "resolved_url": "https://khoslastonekidney.com/contact-us/",
+        "text": "Contact Us"
+      },
+      {
+        "href": "/book-appointment/",
+        "resolved_url": "https://khoslastonekidney.com/book-appointment/",
+        "text": "Book Appointment"
+      },
+      {
+        "href": "https://khoslastonekidney.com/complete-cost-for-kidney-stone-removal-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/complete-cost-for-kidney-stone-removal-surgery/",
+        "text": "गुर्दे की पथरी"
+      },
+      {
+        "href": "https://khoslastonekidney.com/what-are-the-causes-of-kidney-stones-2/",
+        "resolved_url": "https://khoslastonekidney.com/what-are-the-causes-of-kidney-stones-2/",
+        "text": "गुर्दे की पथरी ठोस आयतन या क्रिस्टल"
+      },
+      {
+        "href": "https://khoslastonekidney.com/before-kidney-failure-these-5-symptoms-start-appearing-in-urine-know-how-to-identify/",
+        "resolved_url": "https://khoslastonekidney.com/before-kidney-failure-these-5-symptoms-start-appearing-in-urine-know-how-to-identify/",
+        "text": "पेशाब के ज़रिए निकल सकते हैं"
+      },
+      {
+        "href": "https://khoslastonekidney.com/what-are-the-main-symptoms-and-causes-of-urinary-tract-infection/",
+        "resolved_url": "https://khoslastonekidney.com/what-are-the-main-symptoms-and-causes-of-urinary-tract-infection/",
+        "text": "पेशाब"
+      },
+      {
+        "href": "https://khoslastonekidney.com/diet-kidney-stones-foods-to-eat-avoid/",
+        "resolved_url": "https://khoslastonekidney.com/diet-kidney-stones-foods-to-eat-avoid/",
+        "text": "गुर्दे की पथरी को रोकने और उन्हें बाहर निकालने में मदद"
+      },
+      {
+        "href": "https://khoslastonekidney.com/why-and-what-causes-stones-and-how-to-avoid-them/",
+        "resolved_url": "https://khoslastonekidney.com/why-and-what-causes-stones-and-how-to-avoid-them/",
+        "text": "गुर्दे की पथरी के निर्माण"
+      },
+      {
+        "href": "https://khoslastonekidney.com/what-kind-food-items-increases-risk-kidney-stones/",
+        "resolved_url": "https://khoslastonekidney.com/what-kind-food-items-increases-risk-kidney-stones/",
+        "text": "ज़्यादातर पानी"
+      },
+      {
+        "href": "/best-urologist-near-moga/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-moga/",
+        "text": "› Best Urologist Near Moga"
+      },
+      {
+        "href": "/urologist-in-srinagar/",
+        "resolved_url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+        "text": "› Best Urologist in Srinagar"
+      },
+      {
+        "href": "/best-urologist-near-bathinda/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-bathinda/",
+        "text": "› Best Urologist Near Bathinda"
+      },
+      {
+        "href": "/best-urologist-near-patiala/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-patiala/",
+        "text": "› Best Urologist Near Patiala"
+      },
+      {
+        "href": "/best-urologist-near-jagraon/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-jagraon/",
+        "text": "› Best Urologist Near Jagraon"
+      }
+    ],
+    "external": [
+      {
+        "href": "https://wa.me/919878027290",
+        "text": ""
+      },
+      {
+        "href": "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/@khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://twitter.com/khosla_stone",
+        "text": ""
+      },
+      {
+        "href": "https://in.pinterest.com/khoslastone/",
+        "text": ""
+      }
+    ]
+  }
+}

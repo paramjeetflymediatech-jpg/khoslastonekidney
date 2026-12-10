@@ -1,0 +1,906 @@
+{
+  "url": "https://khoslastonekidney.com/video/",
+  "final_url": "https://khoslastonekidney.com/video/",
+  "slug": "video",
+  "category": "core",
+  "status_code": 200,
+  "sitemap": {
+    "url": "https://khoslastonekidney.com/video/",
+    "slug": "video",
+    "category": "core",
+    "lastmod": "2026-10-10",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  "seo": {
+    "title": "Surgical Videos & Patient Testimonials| Khosla Stone Hospital",
+    "description": "Watch live surgical videos, 100W Holmium laser RIRS, HoLEP prostate procedures, and patient recovery stories at Khosla Stone Kidney Surgical Centre, Ludhiana.",
+    "keywords": "",
+    "canonical": "https://khoslastonekidney.com/video/",
+    "robots": "",
+    "og": {
+      "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+      "og:type": "website",
+      "og:title": "Video Gallery: Khosla Stone Kidney & Surgical Centre",
+      "og:description": "Watch patient recovery stories, surgery walkthroughs and clinical videos by Dr. Rajesh Khosla.",
+      "og:url": "https://khoslastonekidney.com/video/",
+      "og:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:secure_url": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:type": "image/png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Surgical Videos & Patient Testimonials| Khosla Stone Hospital"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Video Gallery: Khosla Stone Kidney & Surgical Centre",
+      "twitter:description": "Watch patient recovery stories, surgery walkthroughs and clinical videos by Dr. Rajesh Khosla.",
+      "twitter:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png"
+    },
+    "other_meta": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "google-site-verification": "x1qHkGPcsywQ2Thds_I0-t8Kj9jSD2IvpKD61qPeKMA"
+    },
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
+        "@id": "https://khoslastonekidney.com/#hospital",
+        "name": "Khosla Stone Kidney & Surgical Centre",
+        "alternateName": "Khosla Hospital",
+        "url": "https://khoslastonekidney.com/",
+        "logo": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "description": "Find the best Kidney Hospital in Ludhiana, Punjab where the most trusted and Award winning Khosla Stone Kidney & Surgical Centre provides urology, nephrology, and kidney treatments at an affordable cost.",
+        "telephone": "+91-98158-25257",
+        "emergencyTelephone": "+91-98780-27290",
+        "priceRange": "₹10,000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141002",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59",
+            "description": "24/7 Emergency Service"
+          }
+        ],
+        "medicalSpecialty": [
+          "Urology",
+          "Nephrology",
+          "Surgical",
+          "LaparoscopicSurgery"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+          "https://twitter.com/khosla_stone",
+          "https://www.instagram.com/khoslastonekidney",
+          "https://in.pinterest.com/khoslastone/",
+          "https://www.youtube.com/@khoslastonekidney"
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Product",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "150"
+        },
+        "description": "Find the best urologist in Ludhiana, Punjab, where the most trusted and Award winning Urology Kidney Hospital in Ludhiana, Khosla Stone Kidney & Surgical Centre, provides urology, nephrology, and gallstones stones, kidney stones, and treatments at an affordable cost.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Khosla Stone Kidney & Surgical Centre"
+        },
+        "name": "Urologist Treatments",
+        "sku": "1",
+        "mpn": "1",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2000",
+          "highPrice": "200000",
+          "offerCount": "2"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jaspal Singh"
+            },
+            "datePublished": "2023-06-03",
+            "description": "Best doctor for urology. Dr Rajesh Khosla Urologist in Ludhiana is well qualified and very hard working. He has a very vast knowledge about his profession. This hospital has a very kind and generous staff. I would recommend this hospital for all your urology and general surgeries.",
+            "name": "Jaspal Singh",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "1",
+              "worstRating": "1"
+            }
+          },
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jas Pavan"
+            },
+            "datePublished": "2023-06-01",
+            "description": "Wonderful experience with khosla hospital. Dr.Rajesh khosla Urologist in Ludhiana is a wonderful surgeon, and the staff was always helpful and kind. They ensured I had a smooth prep, surgery, and follow-up. I am so glad I chose khosla hospital and would highly recommend to anyone.",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "4",
+              "worstRating": "1"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org/",
+        "@type": "Physician",
+        "name": "Dr. Rajesh Khosla",
+        "url": "https://khoslastonekidney.com/advanced-urology/",
+        "currenciesAccepted": "INR",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+        "photo": [
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+          },
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour8.jpg"
+          }
+        ],
+        "openingHours": [
+          "open 24 hours"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressRegion": "ludhiana"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "priceRange": 500,
+        "telephone": "+91-98158-25257",
+        "branchOf": {
+          "@type": "MedicalClinic",
+          "name": "Khosla Stone Kidney & Surgical Centre",
+          "url": "https://khoslastonekidney.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+            "addressRegion": "ludhiana"
+          },
+          "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+        },
+        "medicalSpecialty": "Urologist",
+        "availableService": {
+          "@type": "MedicalTherapy",
+          "name": "Urologist"
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": "Surgical Demonstrations & Patient Education",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Surgical Demonstrations & Patient Education",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Kidney Stone Pain & Early Signs | Ludhiana | Khosla Stone Kidney & Surgical Centre",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Kidney Stone Pain & Early Signs | Ludhiana | Khosla Stone Kidney & Surgical Centre",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Joyful & Healthy Baisakhi Wishes 🌾 | Khosla Stone Kidney & Surgical Centre",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Are You Drinking Enough Water? | Kidney Stone Prevention Ludhiana | This Habit Could Save You Pain",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Kidney Stones Don’t Form Overnight ⚠️ | Kidney Stone Causes Ludhiana | What’s Really Behind It?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Sudden Kidney Stone Pain? | Kidney Stone Treatment Ludhiana | What Happens Inside Will Shock You",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Sharp Side Pain? It Could Be a Kidney Stone | Advanced Kidney Stone Treatment in Ludhiana Revealed!",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "ਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ 💯",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "ਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | ਜਾਣੋ ਕਿਉਂ ਲੋਕ ਕਰਦੇ ਨੇ Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Ignoring Kidney Stone Pain? ⚠️ | Kidney Stone Treatment Ludhiana | Signs You Shouldn’t Ignore",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "This Father’s Day, Give Your Dad the Gift of Better Health ❤️| Khosla Stone Kidney & Surgical Centre",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "⚠️Pain After Eating? | Laparoscopic Surgery Cost in Ludhiana | What Your Symptoms Could Mean",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Large Kidney Stone? | Micro PCNL Surgery | Discover the Faster Recovery Option",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Kidney Stones Don't Form Overnight | Best Urology Hospital in Ludhiana | Know the Real Cause",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Mini PCNL Surgery Cost in Ludhiana | Modern Kidney Stone Removal Without Open Surgery",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "🇮🇳 Freedom Inspires a Healthier India | Independence Day 2026 | Courage, Unity & Hope",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "A Prayer for Good Health | Janmashtami Wishes | Khosla Stone Kidney & Surgical Centre",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Pain Gone, Stone Gone? | Kidney Stone Treatment Ludhiana | What You Should Know",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Large Kidney Stone, Big Cut? | Mini PCNL Ludhiana | How Is Treatment Planned?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "PCNL or Mini PCNL? | Kidney Stone Treatment Ludhiana | What's the Difference?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Large Kidney Stone? | Mini PCNL Ludhiana | When May It Be Considered?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Is Stone Size Enough? | Mini-PCNL Ludhiana | What Else Matters in Treatment?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "15mm Kidney Stone Treated With Laser | Patient Story | Khosla Stone Kidney Ludhiana",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Multiple Kidney Stones & Urinary Trouble | Patient Story | Khosla Stone Kidney Ludhiana",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Both-Sided Kidney Stones & No Urine? | Patient Story | Khosla Stone Kidney Ludhiana",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Kidney Stones Come Back? | Kidney Specialist Ludhiana | Why Do They Recur?",
+        "id": null
+      }
+    ],
+    "breadcrumbs": [],
+    "word_count": 1169,
+    "text": "Khosla Hospital Official Video Channel\nSurgical Demonstrations & Patient Education\nWatch real clinical procedures, 100W Holmium laser RIRS stone dusting, HoLEP prostate treatments, and inspiring patient recovery journeys guided by Senior Urologist Dr. Rajesh Khosla.\nSubscribe on YouTube →\nBook Doctor Consultation\nFeatured Clinical Video\nKidney Stone Pain & Early Signs | Ludhiana | Khosla Stone Kidney & Surgical Centre\nKidney stone pain can feel as intense as labor… don't wait to experience it. Stones often start forming silently due to dehydration, ...\nYouTube Channel\n4:00\nWatch Now\nAll\nYouTube Channel\nShowing 25 clinical videos\nYouTube Channel\n4:00\nKidney Stone Pain & Early Signs | Ludhiana | Khosla Stone Kidney & Surgical Centre\nKidney stone pain can feel as intense as labor… don't wait to experience it. Stones often start forming silently due to dehydration, ...\nWatch Full Video →\nYouTube Channel\n4:00\nJoyful & Healthy Baisakhi Wishes 🌾 | Khosla Stone Kidney & Surgical Centre\nWishing you a joyful and healthy Baisakhi. May this festival bring happiness, strength, and renewed hope to your life.\nWatch Full Video →\nYouTube Channel\n4:00\nAre You Drinking Enough Water? | Kidney Stone Prevention Ludhiana | This Habit Could Save You Pain\nYou might not realise it—but your daily water intake could be deciding your risk of kidney stones. Most people don't drink enough ...\nWatch Full Video →\nYouTube Channel\n4:00\nKidney Stones Don’t Form Overnight ⚠️ | Kidney Stone Causes Ludhiana | What’s Really Behind It?\nKidney stones don't form overnight… So how do they actually happen? When urine has excess calcium or uric acid, tiny crystals ...\nWatch Full Video →\nYouTube Channel\n4:00\nSudden Kidney Stone Pain? | Kidney Stone Treatment Ludhiana | What Happens Inside Will Shock You\nIt often starts quietly… and then suddenly, the pain takes over. A small kidney stone can grow over time, scraping the inner lining ...\nWatch Full Video →\nYouTube Channel\n4:00\nSharp Side Pain? It Could Be a Kidney Stone | Advanced Kidney Stone Treatment in Ludhiana Revealed!\nThat sharp pain in your side isn't something to ignore. What feels like gas or sudden discomfort could actually be a kidney stone ...\nWatch Full Video →\nYouTube Channel\n4:00\nਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ 💯\nਸਿਰਫ ਕੁਝ ਮਿਲੀਮੀਟਰ ਦੀ ਪੱਥਰੀ… ਪਰ ਦਰਦ ਇੰਨਾ ਕਿ ਹਰ ਕਦਮ ਔਖਾ ਲੱਗੇ। ਜਦੋਂ ਦਰਦ ...\nWatch Full Video →\nYouTube Channel\n4:00\nਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | ਜਾਣੋ ਕਿਉਂ ਲੋਕ ਕਰਦੇ ਨੇ Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ\nਸਿਰਫ ਕੁਝ ਮਿਲੀਮੀਟਰ ਦੀ ਪੱਥਰੀ… ਪਰ ਦਰਦ ਇੰਨਾ ਕਿ ਹਰ ਕਦਮ ਔਖਾ ਲੱਗੇ। ਜਦੋਂ ਦਰਦ ...\nWatch Full Video →\nYouTube Channel\n4:00\nIgnoring Kidney Stone Pain? ⚠️ | Kidney Stone Treatment Ludhiana | Signs You Shouldn’t Ignore\nYour body whispers before kidney stone pain starts screaming.” ⚠️ A sharp pain in the side, burning while urinating, sudden ...\nWatch Full Video →\nYouTube Channel\n4:00\nThis Father’s Day, Give Your Dad the Gift of Better Health ❤️| Khosla Stone Kidney & Surgical Centre\nYour father has spent a lifetime protecting you. ❤️ This Father's Day, show your love by helping protect his health. Regular ...\nWatch Full Video →\nYouTube Channel\n4:00\n⚠️Pain After Eating? | Laparoscopic Surgery Cost in Ludhiana | What Your Symptoms Could Mean\nPain after eating, bloating, nausea, or abdominal discomfort could be signs of gallbladder stones. Learn how advanced ...\nWatch Full Video →\nYouTube Channel\n4:00\nLarge Kidney Stone? | Micro PCNL Surgery | Discover the Faster Recovery Option\nLarge kidney stones? Looking for an advanced treatment option? Micro PCNL Surgery is a modern, minimally invasive procedure ...\nWatch Full Video →\nYouTube Channel\n4:00\nKidney Stones Don't Form Overnight | Best Urology Hospital in Ludhiana | Know the Real Cause\nDid you know that kidney stones don't form overnight? They develop gradually over months due to everyday habits like drinking ...\nWatch Full Video →\nYouTube Channel\n4:00\nMini PCNL Surgery Cost in Ludhiana | Modern Kidney Stone Removal Without Open Surgery\nKidney Stone Pain Can Be Severe. The Treatment Doesn't Have To Be. A kidney stone may be small, but the pain can be ...\nWatch Full Video →\nYouTube Channel\n4:00\n🇮🇳 Freedom Inspires a Healthier India | Independence Day 2026 | Courage, Unity & Hope\nLet freedom inspire us to move forward with courage, unity, and hope for a healthier India. Khosla Stone Kidney and Surgical ...\nWatch Full Video →\nYouTube Channel\n4:00\nA Prayer for Good Health | Janmashtami Wishes | Khosla Stone Kidney & Surgical Centre\nMay Lord Krishna bless you with good health, inner peace and happiness this sacred Janmashtami. Khosla Stone, Kidney ...\nWatch Full Video →\nYouTube Channel\n4:00\nPain Gone, Stone Gone? | Kidney Stone Treatment Ludhiana | What You Should Know\nPain stopped. Does that mean the kidney stone is gone? Not necessarily. One of the easiest mistakes to make is assuming that ...\nWatch Full Video →\nYouTube Channel\n4:00\nLarge Kidney Stone, Big Cut? | Mini PCNL Ludhiana | How Is Treatment Planned?\nA large kidney stone doesn't automatically mean a large surgical cut. For selected patients with larger kidney stones, Mini PCNL ...\nWatch Full Video →\nYouTube Channel\n4:00\nPCNL or Mini PCNL? | Kidney Stone Treatment Ludhiana | What's the Difference?\nPCNL or Mini PCNL? The names sound almost the same—but the approach can be different. When it comes to kidney stone ...\nWatch Full Video →\nYouTube Channel\n4:00\nLarge Kidney Stone? | Mini PCNL Ludhiana | When May It Be Considered?\nThink your kidney stone might simply pass on its own? It depends. Not every kidney stone follows the same journey. When a ...\nWatch Full Video →\nYouTube Channel\n4:00\nIs Stone Size Enough? | Mini-PCNL Ludhiana | What Else Matters in Treatment?\nKhosla Stone Kidney & Surgical Centre, located in Ludhiana, Punjab, is a renowned urology hospital established by Dr. Rajesh ...\nWatch Full Video →\nYouTube Channel\n4:00\n15mm Kidney Stone Treated With Laser | Patient Story | Khosla Stone Kidney Ludhiana\nA 15 mm kidney stone after a brain stroke — and a family looking for the right urological care. In this patient testimonial, Pawan ...\nWatch Full Video →\nYouTube Channel\n4:00\nMultiple Kidney Stones & Urinary Trouble | Patient Story | Khosla Stone Kidney Ludhiana\nAfter visiting several hospitals, this family says they finally found the treatment path they were looking for. In this patient ...\nWatch Full Video →\nYouTube Channel\n4:00\nBoth-Sided Kidney Stones & No Urine? | Patient Story | Khosla Stone Kidney Ludhiana\nਦੋਵੇਂ ਪਾਸੇ ਪੱਥਰੀ… ਪਿਸ਼ਾਬ ਵੀ ਨਹੀਂ ਆ ਰਿਹਾ ਸੀ.” For Ravi Singh from Ludhiana, this was more ...\nWatch Full Video →\nYouTube Channel\n4:00\nKidney Stones Come Back? | Kidney Specialist Ludhiana | Why Do They Recur?\nHad a kidney stone once? That doesn't always mean you're done with stones. For some people, kidney stones can recur.\nWatch Full Video →",
+    "main_html": "<div id=\"mainContent\"></div>\n<style>\n/* ==========================================================================\n   VIDEO GALLERY PAGE STYLING\n   ========================================================================== */\n.vg-hero-section {\n    background: #081d28 linear-gradient(135deg, #081d28 0%, #0d3b4f 50%, #082836 100%);\n    color: #ffffff;\n    padding: 60px 0 75px;\n    position: relative;\n    overflow: hidden;\n    border-bottom: 1px solid rgba(255, 255, 255, 0.08);\n}\n\n.vg-hero-glow {\n    position: absolute;\n    top: -30%;\n    right: -10%;\n    width: 500px;\n    height: 500px;\n    background: radial-gradient(circle, rgba(20, 184, 166, 0.18) 0%, rgba(15, 118, 110, 0) 70%);\n    pointer-events: none;\n    z-index: 1;\n}\n\n.vg-hero-container {\n    max-width: 1400px;\n    margin: 0 auto;\n    padding: 0 24px;\n    position: relative;\n    z-index: 2;\n}\n\n.vg-hero-badge {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    background: rgba(239, 68, 68, 0.18);\n    border: 1px solid rgba(239, 68, 68, 0.35);\n    color: #f87171;\n    font-size: 13px;\n    font-weight: 700;\n    text-transform: uppercase;\n    letter-spacing: 0.06em;\n    padding: 6px 16px;\n    border-radius: 30px;\n    margin-bottom: 18px;\n}\n\n.vg-hero-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 38px;\n    font-weight: 600;\n    margin: 0 0 16px;\n    line-height: 1.25;\n}\n\n.vg-hero-subtitle {\n    font-size: 16.5px;\n    color: #cbd5e1;\n    max-width: 780px;\n    line-height: 1.65;\n    margin: 0 0 28px;\n}\n\n.vg-hero-actions {\n    display: flex;\n    align-items: center;\n    gap: 16px;\n    flex-wrap: wrap;\n}\n\n.vg-yt-btn {\n    display: inline-flex;\n    align-items: center;\n    gap: 10px;\n    background: #ef4444;\n    color: #ffffff;\n    font-weight: 700;\n    font-size: 14.5px;\n    padding: 12px 26px;\n    border-radius: 30px;\n    text-decoration: none;\n    transition: all 0.3s ease;\n    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);\n}\n\n.vg-yt-btn:hover {\n    background: #dc2626;\n    color: #ffffff;\n    transform: translateY(-2px);\n    box-shadow: 0 8px 25px rgba(239, 68, 68, 0.4);\n}\n\n.vg-consult-btn {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    background: rgba(255, 255, 255, 0.1);\n    color: #ffffff;\n    border: 1px solid rgba(255, 255, 255, 0.25);\n    font-weight: 600;\n    font-size: 14.5px;\n    padding: 12px 24px;\n    border-radius: 30px;\n    text-decoration: none;\n    transition: all 0.3s ease;\n}\n\n.vg-consult-btn:hover {\n    background: rgba(255, 255, 255, 0.2);\n    color: #ffffff;\n}\n\n/* ==========================================================================\n   FEATURED SPOTLIGHT VIDEO BANNER\n   ========================================================================== */\n.vg-featured-section {\n    padding: 50px 0 30px;\n    background: #ffffff;\n}\n\n.vg-featured-card {\n    background: #081d28;\n    border-radius: 20px;\n    overflow: hidden;\n    color: #ffffff;\n    display: grid;\n    grid-template-columns: 1.2fr 0.8fr;\n    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);\n    border: 1px solid rgba(15, 118, 110, 0.2);\n}\n\n.vg-featured-player {\n    position: relative;\n    width: 100%;\n    min-height: 380px;\n    background: #000;\n    cursor: pointer;\n    overflow: hidden;\n}\n\n.vg-featured-thumb {\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    display: block;\n    transition: transform 0.5s ease;\n}\n\n.vg-featured-player:hover .vg-featured-thumb {\n    transform: scale(1.04);\n}\n\n.vg-featured-play-overlay {\n    position: absolute;\n    top: 50%;\n    left: 50%;\n    transform: translate(-50%, -50%);\n    width: 80px;\n    height: 80px;\n    background: #ef4444;\n    border-radius: 50%;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    color: #ffffff;\n    font-size: 28px;\n    box-shadow: 0 0 0 12px rgba(239, 68, 68, 0.35);\n    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);\n}\n\n.vg-featured-player:hover .vg-featured-play-overlay {\n    transform: translate(-50%, -50%) scale(1.15);\n    box-shadow: 0 0 0 20px rgba(239, 68, 68, 0.45);\n}\n\n.vg-featured-info {\n    padding: 40px 36px;\n    display: flex;\n    flex-direction: column;\n    justify-content: center;\n}\n\n.vg-spotlight-tag {\n    display: inline-flex;\n    align-items: center;\n    gap: 6px;\n    background: rgba(45, 212, 191, 0.15);\n    color: #2dd4bf;\n    border: 1px solid rgba(45, 212, 191, 0.3);\n    padding: 4px 12px;\n    border-radius: 20px;\n    font-size: 12px;\n    font-weight: 700;\n    text-transform: uppercase;\n    margin-bottom: 14px;\n    align-self: flex-start;\n}\n\n.vg-featured-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 24px;\n    font-weight: 600;\n    line-height: 1.35;\n    margin: 0 0 14px;\n    color: #ffffff;\n}\n\n.vg-featured-desc {\n    font-size: 14.5px;\n    color: #94a3b8;\n    line-height: 1.6;\n    margin: 0 0 24px;\n}\n\n.vg-featured-meta {\n    display: flex;\n    align-items: center;\n    gap: 20px;\n    font-size: 13px;\n    color: #cbd5e1;\n}\n\n/* ==========================================================================\n   MAIN VIDEO GALLERY GRID & FILTERS\n   ========================================================================== */\n.vg-grid-section {\n    padding: 40px 0 70px;\n    background: #ffffff;\n}\n\n.vg-filter-bar {\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    gap: 16px;\n    margin-bottom: 35px;\n    flex-wrap: wrap;\n}\n\n.vg-cat-pills {\n    display: flex;\n    align-items: center;\n    gap: 10px;\n    flex-wrap: wrap;\n}\n\n.vg-cat-btn {\n    background: #f1f5f9;\n    color: #475569;\n    border: 1px solid #e2e8f0;\n    padding: 8px 18px;\n    border-radius: 30px;\n    font-size: 13.5px;\n    font-weight: 600;\n    cursor: pointer;\n    transition: all 0.25s ease;\n}\n\n.vg-cat-btn:hover {\n    background: #e2e8f0;\n    color: #0a2540;\n}\n\n.vg-cat-btn.active {\n    background: #0f766e;\n    color: #ffffff;\n    border-color: #0f766e;\n    box-shadow: 0 4px 12px rgba(15, 118, 110, 0.2);\n}\n\n.vg-counter-text {\n    font-size: 14px;\n    color: #64748b;\n    font-weight: 500;\n}\n\n/* Cards Grid */\n.vg-cards-grid {\n    display: grid;\n    grid-template-columns: repeat(3, 1fr);\n    gap: 28px;\n}\n\n.vg-video-card {\n    background: #ffffff;\n    border-radius: 16px;\n    overflow: hidden;\n    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);\n    border: 1px solid #e2e8f0;\n    transition: all 0.3s ease;\n    display: flex;\n    flex-direction: column;\n}\n\n.vg-video-card:hover {\n    transform: translateY(-6px);\n    box-shadow: 0 16px 35px rgba(15, 118, 110, 0.12);\n    border-color: rgba(15, 118, 110, 0.3);\n}\n\n.vg-card-thumb-wrap {\n    position: relative;\n    width: 100%;\n    height: 220px;\n    background: #000000;\n    cursor: pointer;\n    overflow: hidden;\n}\n\n.vg-card-thumb {\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    display: block;\n    transition: transform 0.5s ease;\n}\n\n.vg-video-card:hover .vg-card-thumb {\n    transform: scale(1.06);\n}\n\n.vg-play-icon {\n    position: absolute;\n    top: 50%;\n    left: 50%;\n    transform: translate(-50%, -50%);\n    width: 54px;\n    height: 54px;\n    background: rgba(239, 68, 68, 0.9);\n    border-radius: 50%;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    color: #ffffff;\n    font-size: 20px;\n    transition: all 0.3s ease;\n    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);\n}\n\n.vg-video-card:hover .vg-play-icon {\n    transform: translate(-50%, -50%) scale(1.15);\n    background: #ef4444;\n}\n\n.vg-duration-tag {\n    position: absolute;\n    bottom: 10px;\n    right: 10px;\n    background: rgba(0, 0, 0, 0.8);\n    color: #ffffff;\n    font-size: 11.5px;\n    font-weight: 700;\n    padding: 3px 8px;\n    border-radius: 4px;\n}\n\n.vg-card-cat-tag {\n    position: absolute;\n    top: 10px;\n    left: 10px;\n    background: rgba(15, 118, 110, 0.9);\n    color: #ffffff;\n    font-size: 11px;\n    font-weight: 700;\n    padding: 3px 10px;\n    border-radius: 4px;\n    text-transform: uppercase;\n    letter-spacing: 0.04em;\n}\n\n.vg-card-body {\n    padding: 22px;\n    flex: 1;\n    display: flex;\n    flex-direction: column;\n    justify-content: space-between;\n}\n\n.vg-card-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 17.5px;\n    font-weight: 600;\n    color: #0a2540;\n    margin: 0 0 10px;\n    line-height: 1.4;\n    cursor: pointer;\n}\n\n.vg-video-card:hover .vg-card-title {\n    color: #0f766e;\n}\n\n.vg-card-desc {\n    font-size: 13.5px;\n    color: #64748b;\n    line-height: 1.55;\n    margin: 0 0 18px;\n    display: -webkit-box;\n    -webkit-line-clamp: 2;\n    -webkit-box-orient: vertical;\n    overflow: hidden;\n}\n\n.vg-watch-btn {\n    display: inline-flex;\n    align-items: center;\n    gap: 6px;\n    color: #0f766e;\n    font-weight: 700;\n    font-size: 13.5px;\n    text-decoration: none;\n    background: none;\n    border: none;\n    padding: 0;\n    cursor: pointer;\n    transition: color 0.2s ease;\n}\n\n.vg-watch-btn:hover {\n    color: #0d9488;\n}\n\n/* ==========================================================================\n   VIDEO POPUP MODAL\n   ========================================================================== */\n.vg-modal {\n    position: fixed;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    background: rgba(0, 0, 0, 0.92);\n    backdrop-filter: blur(10px);\n    -webkit-backdrop-filter: blur(10px);\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    z-index: 999999;\n    opacity: 0;\n    pointer-events: none;\n    transition: opacity 0.3s ease;\n    padding: 20px;\n}\n\n.vg-modal.active {\n    opacity: 1;\n    pointer-events: auto;\n}\n\n.vg-modal-dialog {\n    max-width: 900px;\n    width: 100%;\n    background: #081d28;\n    border-radius: 16px;\n    overflow: hidden;\n    position: relative;\n    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);\n    border: 1px solid rgba(255, 255, 255, 0.12);\n}\n\n.vg-modal-close {\n    position: absolute;\n    top: 14px;\n    right: 14px;\n    width: 38px;\n    height: 38px;\n    border-radius: 50%;\n    background: rgba(0, 0, 0, 0.6);\n    color: #ffffff;\n    border: 1px solid rgba(255, 255, 255, 0.2);\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    font-size: 16px;\n    cursor: pointer;\n    z-index: 10;\n    transition: all 0.2s ease;\n}\n\n.vg-modal-close:hover {\n    background: #ef4444;\n    color: #ffffff;\n    transform: rotate(90deg);\n}\n\n.vg-iframe-container {\n    position: relative;\n    width: 100%;\n    padding-top: 56.25%; /* 16:9 Aspect Ratio */\n    background: #000;\n}\n\n.vg-iframe-container iframe {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    border: none;\n}\n\n.vg-modal-footer {\n    padding: 18px 24px;\n    background: #0a2540;\n    color: #ffffff;\n}\n\n.vg-modal-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 18px;\n    font-weight: 600;\n    color: #2dd4bf;\n    margin: 0;\n}\n\n/* ==========================================================================\n   RESPONSIVE BREAKPOINTS\n   ========================================================================== */\n@media (max-width: 1024px) {\n    .vg-cards-grid {\n        grid-template-columns: repeat(2, 1fr);\n        gap: 20px;\n    }\n    .vg-featured-card {\n        grid-template-columns: 1fr;\n    }\n    .vg-hero-title {\n        font-size: 32px;\n    }\n}\n\n@media (max-width: 640px) {\n    .vg-cards-grid {\n        grid-template-columns: 1fr;\n    }\n    .vg-hero-section {\n        padding: 40px 0 50px;\n    }\n    .vg-hero-title {\n        font-size: 26px;\n    }\n    .vg-featured-info {\n        padding: 24px 20px;\n    }\n    .vg-filter-bar {\n        flex-direction: column;\n        align-items: flex-start;\n    }\n}\n</style>\n\n<section class=\"vg-hero-section\">\n<div aria-hidden=\"true\" class=\"vg-hero-glow\"></div>\n<div class=\"vg-hero-container\">\n<span class=\"vg-hero-badge\">\n<i class=\"fa-brands fa-youtube\"></i> Khosla Hospital Official Video Channel\n        </span>\n<h1 class=\"vg-hero-title\">Surgical Demonstrations &amp; Patient Education</h1>\n<p class=\"vg-hero-subtitle\">\n            Watch real clinical procedures, 100W Holmium laser RIRS stone dusting, HoLEP prostate treatments, and inspiring patient recovery journeys guided by Senior Urologist Dr. Rajesh Khosla.\n        </p>\n<div class=\"vg-hero-actions\">\n<a class=\"vg-yt-btn\" href=\"https://www.youtube.com/@khoslastonekidney\" rel=\"noopener\" target=\"_blank\">\n<i class=\"fa-brands fa-youtube fa-lg\"></i> Subscribe on YouTube →\n            </a>\n<a class=\"vg-consult-btn\" href=\"/book-appointment/\">\n<i class=\"fa-solid fa-calendar-check\"></i> Book Doctor Consultation\n            </a>\n</div>\n</div>\n</section>\n\n<section class=\"vg-featured-section\">\n<div class=\"container\">\n<div class=\"vg-featured-card\">\n<div class=\"vg-featured-player play-video-trigger\" data-title=\"Kidney Stone Pain &amp; Early Signs | Ludhiana | Khosla Stone Kidney &amp; Surgical Centre\" data-yt=\"IRJbIvquW0I\">\n<img alt=\"Kidney Stone Pain &amp; Early Signs | Ludhiana | Khosla Stone Kidney &amp; Surgical Centre\" class=\"vg-featured-thumb\" src=\"https://i.ytimg.com/vi/IRJbIvquW0I/hqdefault.jpg\"/>\n<div class=\"vg-featured-play-overlay\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-featured-info\">\n<span class=\"vg-spotlight-tag\">\n<i class=\"fa-solid fa-star\"></i> Featured Clinical Video\n                </span>\n<h2 class=\"vg-featured-title\">\n                    Kidney Stone Pain &amp; Early Signs | Ludhiana | Khosla Stone Kidney &amp; Surgical Centre                </h2>\n<p class=\"vg-featured-desc\">\n                    Kidney stone pain can feel as intense as labor… don't wait to experience it. Stones often start forming silently due to dehydration, ...                </p>\n<div class=\"vg-featured-meta\">\n<span>\n<i class=\"fa-solid fa-tag text-teal me-1\"></i>\n                        YouTube Channel                    </span>\n<span>\n<i class=\"fa-regular fa-clock text-teal me-1\"></i>\n                        4:00                    </span>\n<button class=\"btn btn-sm btn-outline-light rounded-pill px-3 play-video-trigger\" data-title=\"Kidney Stone Pain &amp; Early Signs | Ludhiana | Khosla Stone Kidney &amp; Surgical Centre\" data-yt=\"IRJbIvquW0I\" type=\"button\">\n<i class=\"fa-solid fa-play me-1\"></i> Watch Now\n                    </button>\n</div>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"vg-grid-section\">\n<div class=\"container\">\n<div class=\"vg-filter-bar\">\n<div class=\"vg-cat-pills\" id=\"vgFilterPills\">\n<button class=\"vg-cat-btn active\" data-filter=\"All\" type=\"button\">\n                        All                    </button>\n<button class=\"vg-cat-btn\" data-filter=\"YouTube Channel\" type=\"button\">\n                        YouTube Channel                    </button>\n</div>\n<div class=\"vg-counter-text\" id=\"vgCounterText\">\n                Showing 25 clinical videos\n            </div>\n</div>\n<div class=\"vg-cards-grid\" id=\"vgCardsGrid\">\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Kidney Stone Pain &amp; Early Signs | Ludhiana | Khosla Stone Kidney &amp; Surgical Centre\" data-yt=\"IRJbIvquW0I\">\n<img alt=\"Kidney Stone Pain &amp; Early Signs | Ludhiana | Khosla Stone Kidney &amp; Surgical Centre\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/IRJbIvquW0I/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Kidney Stone Pain &amp; Early Signs | Ludhiana | Khosla Stone Kidney &amp; Surgical Centre\" data-yt=\"IRJbIvquW0I\">\n                            Kidney Stone Pain &amp; Early Signs | Ludhiana | Khosla Stone Kidney &amp; Surgical Centre                        </h3>\n<p class=\"vg-card-desc\">\n                            Kidney stone pain can feel as intense as labor… don't wait to experience it. Stones often start forming silently due to dehydration, ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Kidney Stone Pain &amp; Early Signs | Ludhiana | Khosla Stone Kidney &amp; Surgical Centre\" data-yt=\"IRJbIvquW0I\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Joyful &amp; Healthy Baisakhi Wishes 🌾 | Khosla Stone Kidney &amp; Surgical Centre\" data-yt=\"ZlYbMg_X00E\">\n<img alt=\"Joyful &amp; Healthy Baisakhi Wishes 🌾 | Khosla Stone Kidney &amp; Surgical Centre\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/ZlYbMg_X00E/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Joyful &amp; Healthy Baisakhi Wishes 🌾 | Khosla Stone Kidney &amp; Surgical Centre\" data-yt=\"ZlYbMg_X00E\">\n                            Joyful &amp; Healthy Baisakhi Wishes 🌾 | Khosla Stone Kidney &amp; Surgical Centre                        </h3>\n<p class=\"vg-card-desc\">\n                            Wishing you a joyful and healthy Baisakhi. May this festival bring happiness, strength, and renewed hope to your life.                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Joyful &amp; Healthy Baisakhi Wishes 🌾 | Khosla Stone Kidney &amp; Surgical Centre\" data-yt=\"ZlYbMg_X00E\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Are You Drinking Enough Water? | Kidney Stone Prevention Ludhiana | This Habit Could Save You Pain\" data-yt=\"MVD2NFmByPo\">\n<img alt=\"Are You Drinking Enough Water? | Kidney Stone Prevention Ludhiana | This Habit Could Save You Pain\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/MVD2NFmByPo/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Are You Drinking Enough Water? | Kidney Stone Prevention Ludhiana | This Habit Could Save You Pain\" data-yt=\"MVD2NFmByPo\">\n                            Are You Drinking Enough Water? | Kidney Stone Prevention Ludhiana | This Habit Could Save You Pain                        </h3>\n<p class=\"vg-card-desc\">\n                            You might not realise it—but your daily water intake could be deciding your risk of kidney stones. Most people don't drink enough ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Are You Drinking Enough Water? | Kidney Stone Prevention Ludhiana | This Habit Could Save You Pain\" data-yt=\"MVD2NFmByPo\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Kidney Stones Don’t Form Overnight ⚠️ | Kidney Stone Causes Ludhiana | What’s Really Behind It?\" data-yt=\"0sfLtXc6if4\">\n<img alt=\"Kidney Stones Don’t Form Overnight ⚠️ | Kidney Stone Causes Ludhiana | What’s Really Behind It?\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/0sfLtXc6if4/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Kidney Stones Don’t Form Overnight ⚠️ | Kidney Stone Causes Ludhiana | What’s Really Behind It?\" data-yt=\"0sfLtXc6if4\">\n                            Kidney Stones Don’t Form Overnight ⚠️ | Kidney Stone Causes Ludhiana | What’s Really Behind It?                        </h3>\n<p class=\"vg-card-desc\">\n                            Kidney stones don't form overnight… So how do they actually happen? When urine has excess calcium or uric acid, tiny crystals ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Kidney Stones Don’t Form Overnight ⚠️ | Kidney Stone Causes Ludhiana | What’s Really Behind It?\" data-yt=\"0sfLtXc6if4\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Sudden Kidney Stone Pain? | Kidney Stone Treatment Ludhiana | What Happens Inside Will Shock You\" data-yt=\"k7_xtphODKY\">\n<img alt=\"Sudden Kidney Stone Pain? | Kidney Stone Treatment Ludhiana | What Happens Inside Will Shock You\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/k7_xtphODKY/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Sudden Kidney Stone Pain? | Kidney Stone Treatment Ludhiana | What Happens Inside Will Shock You\" data-yt=\"k7_xtphODKY\">\n                            Sudden Kidney Stone Pain? | Kidney Stone Treatment Ludhiana | What Happens Inside Will Shock You                        </h3>\n<p class=\"vg-card-desc\">\n                            It often starts quietly… and then suddenly, the pain takes over. A small kidney stone can grow over time, scraping the inner lining ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Sudden Kidney Stone Pain? | Kidney Stone Treatment Ludhiana | What Happens Inside Will Shock You\" data-yt=\"k7_xtphODKY\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Sharp Side Pain? It Could Be a Kidney Stone | Advanced Kidney Stone Treatment in Ludhiana Revealed!\" data-yt=\"R5EFwQmx9to\">\n<img alt=\"Sharp Side Pain? It Could Be a Kidney Stone | Advanced Kidney Stone Treatment in Ludhiana Revealed!\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/R5EFwQmx9to/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Sharp Side Pain? It Could Be a Kidney Stone | Advanced Kidney Stone Treatment in Ludhiana Revealed!\" data-yt=\"R5EFwQmx9to\">\n                            Sharp Side Pain? It Could Be a Kidney Stone | Advanced Kidney Stone Treatment in Ludhiana Revealed!                        </h3>\n<p class=\"vg-card-desc\">\n                            That sharp pain in your side isn't something to ignore. What feels like gas or sudden discomfort could actually be a kidney stone ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Sharp Side Pain? It Could Be a Kidney Stone | Advanced Kidney Stone Treatment in Ludhiana Revealed!\" data-yt=\"R5EFwQmx9to\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"ਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ 💯\" data-yt=\"RWK5MN7V-LY\">\n<img alt=\"ਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ 💯\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/RWK5MN7V-LY/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"ਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ 💯\" data-yt=\"RWK5MN7V-LY\">\n                            ਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ 💯                        </h3>\n<p class=\"vg-card-desc\">\n                            ਸਿਰਫ ਕੁਝ ਮਿਲੀਮੀਟਰ ਦੀ ਪੱਥਰੀ… ਪਰ ਦਰਦ ਇੰਨਾ ਕਿ ਹਰ ਕਦਮ ਔਖਾ ਲੱਗੇ। ਜਦੋਂ ਦਰਦ ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"ਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ 💯\" data-yt=\"RWK5MN7V-LY\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"ਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | ਜਾਣੋ ਕਿਉਂ ਲੋਕ ਕਰਦੇ ਨੇ Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ\" data-yt=\"0F4SUPsvxYM\">\n<img alt=\"ਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | ਜਾਣੋ ਕਿਉਂ ਲੋਕ ਕਰਦੇ ਨੇ Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/0F4SUPsvxYM/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"ਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | ਜਾਣੋ ਕਿਉਂ ਲੋਕ ਕਰਦੇ ਨੇ Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ\" data-yt=\"0F4SUPsvxYM\">\n                            ਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | ਜਾਣੋ ਕਿਉਂ ਲੋਕ ਕਰਦੇ ਨੇ Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ                        </h3>\n<p class=\"vg-card-desc\">\n                            ਸਿਰਫ ਕੁਝ ਮਿਲੀਮੀਟਰ ਦੀ ਪੱਥਰੀ… ਪਰ ਦਰਦ ਇੰਨਾ ਕਿ ਹਰ ਕਦਮ ਔਖਾ ਲੱਗੇ। ਜਦੋਂ ਦਰਦ ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"ਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | ਜਾਣੋ ਕਿਉਂ ਲੋਕ ਕਰਦੇ ਨੇ Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ\" data-yt=\"0F4SUPsvxYM\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Ignoring Kidney Stone Pain? ⚠️ | Kidney Stone Treatment Ludhiana | Signs You Shouldn’t Ignore\" data-yt=\"gNbJQOeRYCQ\">\n<img alt=\"Ignoring Kidney Stone Pain? ⚠️ | Kidney Stone Treatment Ludhiana | Signs You Shouldn’t Ignore\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/gNbJQOeRYCQ/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Ignoring Kidney Stone Pain? ⚠️ | Kidney Stone Treatment Ludhiana | Signs You Shouldn’t Ignore\" data-yt=\"gNbJQOeRYCQ\">\n                            Ignoring Kidney Stone Pain? ⚠️ | Kidney Stone Treatment Ludhiana | Signs You Shouldn’t Ignore                        </h3>\n<p class=\"vg-card-desc\">\n                            Your body whispers before kidney stone pain starts screaming.” ⚠️ A sharp pain in the side, burning while urinating, sudden ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Ignoring Kidney Stone Pain? ⚠️ | Kidney Stone Treatment Ludhiana | Signs You Shouldn’t Ignore\" data-yt=\"gNbJQOeRYCQ\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"This Father’s Day, Give Your Dad the Gift of Better Health ❤️| Khosla Stone Kidney &amp; Surgical Centre\" data-yt=\"ozpU0XHGQL4\">\n<img alt=\"This Father’s Day, Give Your Dad the Gift of Better Health ❤️| Khosla Stone Kidney &amp; Surgical Centre\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/ozpU0XHGQL4/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"This Father’s Day, Give Your Dad the Gift of Better Health ❤️| Khosla Stone Kidney &amp; Surgical Centre\" data-yt=\"ozpU0XHGQL4\">\n                            This Father’s Day, Give Your Dad the Gift of Better Health ❤️| Khosla Stone Kidney &amp; Surgical Centre                        </h3>\n<p class=\"vg-card-desc\">\n                            Your father has spent a lifetime protecting you. ❤️ This Father's Day, show your love by helping protect his health. Regular ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"This Father’s Day, Give Your Dad the Gift of Better Health ❤️| Khosla Stone Kidney &amp; Surgical Centre\" data-yt=\"ozpU0XHGQL4\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"⚠️Pain After Eating? | Laparoscopic Surgery Cost in Ludhiana | What Your Symptoms Could Mean\" data-yt=\"Y7bsxtNnggw\">\n<img alt=\"⚠️Pain After Eating? | Laparoscopic Surgery Cost in Ludhiana | What Your Symptoms Could Mean\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/Y7bsxtNnggw/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"⚠️Pain After Eating? | Laparoscopic Surgery Cost in Ludhiana | What Your Symptoms Could Mean\" data-yt=\"Y7bsxtNnggw\">\n                            ⚠️Pain After Eating? | Laparoscopic Surgery Cost in Ludhiana | What Your Symptoms Could Mean                        </h3>\n<p class=\"vg-card-desc\">\n                            Pain after eating, bloating, nausea, or abdominal discomfort could be signs of gallbladder stones. Learn how advanced ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"⚠️Pain After Eating? | Laparoscopic Surgery Cost in Ludhiana | What Your Symptoms Could Mean\" data-yt=\"Y7bsxtNnggw\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Large Kidney Stone? | Micro PCNL Surgery | Discover the Faster Recovery Option\" data-yt=\"DkTZyebB46Q\">\n<img alt=\"Large Kidney Stone? | Micro PCNL Surgery | Discover the Faster Recovery Option\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/DkTZyebB46Q/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Large Kidney Stone? | Micro PCNL Surgery | Discover the Faster Recovery Option\" data-yt=\"DkTZyebB46Q\">\n                            Large Kidney Stone? | Micro PCNL Surgery | Discover the Faster Recovery Option                        </h3>\n<p class=\"vg-card-desc\">\n                            Large kidney stones? Looking for an advanced treatment option? Micro PCNL Surgery is a modern, minimally invasive procedure ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Large Kidney Stone? | Micro PCNL Surgery | Discover the Faster Recovery Option\" data-yt=\"DkTZyebB46Q\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Kidney Stones Don't Form Overnight | Best Urology Hospital in Ludhiana | Know the Real Cause\" data-yt=\"AsGIr6i1MO8\">\n<img alt=\"Kidney Stones Don't Form Overnight | Best Urology Hospital in Ludhiana | Know the Real Cause\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/AsGIr6i1MO8/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Kidney Stones Don't Form Overnight | Best Urology Hospital in Ludhiana | Know the Real Cause\" data-yt=\"AsGIr6i1MO8\">\n                            Kidney Stones Don't Form Overnight | Best Urology Hospital in Ludhiana | Know the Real Cause                        </h3>\n<p class=\"vg-card-desc\">\n                            Did you know that kidney stones don't form overnight? They develop gradually over months due to everyday habits like drinking ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Kidney Stones Don't Form Overnight | Best Urology Hospital in Ludhiana | Know the Real Cause\" data-yt=\"AsGIr6i1MO8\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Mini PCNL Surgery Cost in Ludhiana | Modern Kidney Stone Removal Without Open Surgery\" data-yt=\"NGHI88u6K0U\">\n<img alt=\"Mini PCNL Surgery Cost in Ludhiana | Modern Kidney Stone Removal Without Open Surgery\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/NGHI88u6K0U/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Mini PCNL Surgery Cost in Ludhiana | Modern Kidney Stone Removal Without Open Surgery\" data-yt=\"NGHI88u6K0U\">\n                            Mini PCNL Surgery Cost in Ludhiana | Modern Kidney Stone Removal Without Open Surgery                        </h3>\n<p class=\"vg-card-desc\">\n                            Kidney Stone Pain Can Be Severe. The Treatment Doesn't Have To Be. A kidney stone may be small, but the pain can be ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Mini PCNL Surgery Cost in Ludhiana | Modern Kidney Stone Removal Without Open Surgery\" data-yt=\"NGHI88u6K0U\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"🇮🇳 Freedom Inspires a Healthier India | Independence Day 2026 | Courage, Unity &amp; Hope\" data-yt=\"4z5oY26Fkvk\">\n<img alt=\"🇮🇳 Freedom Inspires a Healthier India | Independence Day 2026 | Courage, Unity &amp; Hope\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/4z5oY26Fkvk/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"🇮🇳 Freedom Inspires a Healthier India | Independence Day 2026 | Courage, Unity &amp; Hope\" data-yt=\"4z5oY26Fkvk\">\n                            🇮🇳 Freedom Inspires a Healthier India | Independence Day 2026 | Courage, Unity &amp; Hope                        </h3>\n<p class=\"vg-card-desc\">\n                            Let freedom inspire us to move forward with courage, unity, and hope for a healthier India. Khosla Stone Kidney and Surgical ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"🇮🇳 Freedom Inspires a Healthier India | Independence Day 2026 | Courage, Unity &amp; Hope\" data-yt=\"4z5oY26Fkvk\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"A Prayer for Good Health | Janmashtami Wishes | Khosla Stone Kidney &amp; Surgical Centre\" data-yt=\"5cxTYeZQSYI\">\n<img alt=\"A Prayer for Good Health | Janmashtami Wishes | Khosla Stone Kidney &amp; Surgical Centre\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/5cxTYeZQSYI/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"A Prayer for Good Health | Janmashtami Wishes | Khosla Stone Kidney &amp; Surgical Centre\" data-yt=\"5cxTYeZQSYI\">\n                            A Prayer for Good Health | Janmashtami Wishes | Khosla Stone Kidney &amp; Surgical Centre                        </h3>\n<p class=\"vg-card-desc\">\n                            May Lord Krishna bless you with good health, inner peace and happiness this sacred Janmashtami. Khosla Stone, Kidney ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"A Prayer for Good Health | Janmashtami Wishes | Khosla Stone Kidney &amp; Surgical Centre\" data-yt=\"5cxTYeZQSYI\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Pain Gone, Stone Gone? | Kidney Stone Treatment Ludhiana | What You Should Know\" data-yt=\"uw6KciDQ8Yc\">\n<img alt=\"Pain Gone, Stone Gone? | Kidney Stone Treatment Ludhiana | What You Should Know\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/uw6KciDQ8Yc/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Pain Gone, Stone Gone? | Kidney Stone Treatment Ludhiana | What You Should Know\" data-yt=\"uw6KciDQ8Yc\">\n                            Pain Gone, Stone Gone? | Kidney Stone Treatment Ludhiana | What You Should Know                        </h3>\n<p class=\"vg-card-desc\">\n                            Pain stopped. Does that mean the kidney stone is gone? Not necessarily. One of the easiest mistakes to make is assuming that ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Pain Gone, Stone Gone? | Kidney Stone Treatment Ludhiana | What You Should Know\" data-yt=\"uw6KciDQ8Yc\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Large Kidney Stone, Big Cut? | Mini PCNL Ludhiana | How Is Treatment Planned?\" data-yt=\"M9YTBqwoE7w\">\n<img alt=\"Large Kidney Stone, Big Cut? | Mini PCNL Ludhiana | How Is Treatment Planned?\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/M9YTBqwoE7w/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Large Kidney Stone, Big Cut? | Mini PCNL Ludhiana | How Is Treatment Planned?\" data-yt=\"M9YTBqwoE7w\">\n                            Large Kidney Stone, Big Cut? | Mini PCNL Ludhiana | How Is Treatment Planned?                        </h3>\n<p class=\"vg-card-desc\">\n                            A large kidney stone doesn't automatically mean a large surgical cut. For selected patients with larger kidney stones, Mini PCNL ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Large Kidney Stone, Big Cut? | Mini PCNL Ludhiana | How Is Treatment Planned?\" data-yt=\"M9YTBqwoE7w\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"PCNL or Mini PCNL? | Kidney Stone Treatment Ludhiana | What's the Difference?\" data-yt=\"IOJOWOU07LQ\">\n<img alt=\"PCNL or Mini PCNL? | Kidney Stone Treatment Ludhiana | What's the Difference?\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/IOJOWOU07LQ/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"PCNL or Mini PCNL? | Kidney Stone Treatment Ludhiana | What's the Difference?\" data-yt=\"IOJOWOU07LQ\">\n                            PCNL or Mini PCNL? | Kidney Stone Treatment Ludhiana | What's the Difference?                        </h3>\n<p class=\"vg-card-desc\">\n                            PCNL or Mini PCNL? The names sound almost the same—but the approach can be different. When it comes to kidney stone ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"PCNL or Mini PCNL? | Kidney Stone Treatment Ludhiana | What's the Difference?\" data-yt=\"IOJOWOU07LQ\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Large Kidney Stone? | Mini PCNL Ludhiana | When May It Be Considered?\" data-yt=\"bqp7V13cBMw\">\n<img alt=\"Large Kidney Stone? | Mini PCNL Ludhiana | When May It Be Considered?\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/bqp7V13cBMw/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Large Kidney Stone? | Mini PCNL Ludhiana | When May It Be Considered?\" data-yt=\"bqp7V13cBMw\">\n                            Large Kidney Stone? | Mini PCNL Ludhiana | When May It Be Considered?                        </h3>\n<p class=\"vg-card-desc\">\n                            Think your kidney stone might simply pass on its own? It depends. Not every kidney stone follows the same journey. When a ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Large Kidney Stone? | Mini PCNL Ludhiana | When May It Be Considered?\" data-yt=\"bqp7V13cBMw\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Is Stone Size Enough? | Mini-PCNL Ludhiana | What Else Matters in Treatment?\" data-yt=\"bndZgAnNUyc\">\n<img alt=\"Is Stone Size Enough? | Mini-PCNL Ludhiana | What Else Matters in Treatment?\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/bndZgAnNUyc/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Is Stone Size Enough? | Mini-PCNL Ludhiana | What Else Matters in Treatment?\" data-yt=\"bndZgAnNUyc\">\n                            Is Stone Size Enough? | Mini-PCNL Ludhiana | What Else Matters in Treatment?                        </h3>\n<p class=\"vg-card-desc\">\n                            Khosla Stone Kidney &amp; Surgical Centre, located in Ludhiana, Punjab, is a renowned urology hospital established by Dr. Rajesh ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Is Stone Size Enough? | Mini-PCNL Ludhiana | What Else Matters in Treatment?\" data-yt=\"bndZgAnNUyc\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"15mm Kidney Stone Treated With Laser | Patient Story | Khosla Stone Kidney Ludhiana\" data-yt=\"A9HxW6S_M_U\">\n<img alt=\"15mm Kidney Stone Treated With Laser | Patient Story | Khosla Stone Kidney Ludhiana\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/A9HxW6S_M_U/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"15mm Kidney Stone Treated With Laser | Patient Story | Khosla Stone Kidney Ludhiana\" data-yt=\"A9HxW6S_M_U\">\n                            15mm Kidney Stone Treated With Laser | Patient Story | Khosla Stone Kidney Ludhiana                        </h3>\n<p class=\"vg-card-desc\">\n                            A 15 mm kidney stone after a brain stroke — and a family looking for the right urological care. In this patient testimonial, Pawan ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"15mm Kidney Stone Treated With Laser | Patient Story | Khosla Stone Kidney Ludhiana\" data-yt=\"A9HxW6S_M_U\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Multiple Kidney Stones &amp; Urinary Trouble | Patient Story | Khosla Stone Kidney Ludhiana\" data-yt=\"Jg_wqi_4AX4\">\n<img alt=\"Multiple Kidney Stones &amp; Urinary Trouble | Patient Story | Khosla Stone Kidney Ludhiana\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/Jg_wqi_4AX4/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Multiple Kidney Stones &amp; Urinary Trouble | Patient Story | Khosla Stone Kidney Ludhiana\" data-yt=\"Jg_wqi_4AX4\">\n                            Multiple Kidney Stones &amp; Urinary Trouble | Patient Story | Khosla Stone Kidney Ludhiana                        </h3>\n<p class=\"vg-card-desc\">\n                            After visiting several hospitals, this family says they finally found the treatment path they were looking for. In this patient ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Multiple Kidney Stones &amp; Urinary Trouble | Patient Story | Khosla Stone Kidney Ludhiana\" data-yt=\"Jg_wqi_4AX4\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Both-Sided Kidney Stones &amp; No Urine? | Patient Story | Khosla Stone Kidney Ludhiana\" data-yt=\"-8JFsV0F47I\">\n<img alt=\"Both-Sided Kidney Stones &amp; No Urine? | Patient Story | Khosla Stone Kidney Ludhiana\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/-8JFsV0F47I/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Both-Sided Kidney Stones &amp; No Urine? | Patient Story | Khosla Stone Kidney Ludhiana\" data-yt=\"-8JFsV0F47I\">\n                            Both-Sided Kidney Stones &amp; No Urine? | Patient Story | Khosla Stone Kidney Ludhiana                        </h3>\n<p class=\"vg-card-desc\">\n                            ਦੋਵੇਂ ਪਾਸੇ ਪੱਥਰੀ… ਪਿਸ਼ਾਬ ਵੀ ਨਹੀਂ ਆ ਰਿਹਾ ਸੀ.” For Ravi Singh from Ludhiana, this was more ...                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Both-Sided Kidney Stones &amp; No Urine? | Patient Story | Khosla Stone Kidney Ludhiana\" data-yt=\"-8JFsV0F47I\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n<div class=\"vg-video-card\" data-category=\"YouTube Channel\">\n<div class=\"vg-card-thumb-wrap play-video-trigger\" data-title=\"Kidney Stones Come Back? | Kidney Specialist Ludhiana | Why Do They Recur?\" data-yt=\"hz7UyC-wFwo\">\n<img alt=\"Kidney Stones Come Back? | Kidney Specialist Ludhiana | Why Do They Recur?\" class=\"vg-card-thumb\" loading=\"lazy\" src=\"https://i.ytimg.com/vi/hz7UyC-wFwo/hqdefault.jpg\"/>\n<span class=\"vg-card-cat-tag\">\n                            YouTube Channel                        </span>\n<span class=\"vg-duration-tag\">\n                            4:00                        </span>\n<div class=\"vg-play-icon\">\n<i class=\"fa-solid fa-play\"></i>\n</div>\n</div>\n<div class=\"vg-card-body\">\n<h3 class=\"vg-card-title play-video-trigger\" data-title=\"Kidney Stones Come Back? | Kidney Specialist Ludhiana | Why Do They Recur?\" data-yt=\"hz7UyC-wFwo\">\n                            Kidney Stones Come Back? | Kidney Specialist Ludhiana | Why Do They Recur?                        </h3>\n<p class=\"vg-card-desc\">\n                            Had a kidney stone once? That doesn't always mean you're done with stones. For some people, kidney stones can recur.                        </p>\n<div>\n<button class=\"vg-watch-btn play-video-trigger\" data-title=\"Kidney Stones Come Back? | Kidney Specialist Ludhiana | Why Do They Recur?\" data-yt=\"hz7UyC-wFwo\" type=\"button\">\n<i class=\"fa-solid fa-circle-play\"></i> Watch Full Video →\n                            </button>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n\n<div aria-hidden=\"true\" aria-modal=\"true\" class=\"vg-modal\" id=\"vgModal\" role=\"dialog\">\n<div class=\"vg-modal-dialog\">\n<button aria-label=\"Close Video Player\" class=\"vg-modal-close\" id=\"vgModalClose\" type=\"button\">\n<i class=\"fa-solid fa-xmark\"></i>\n</button>\n<div class=\"vg-iframe-container\">\n<iframe allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\" id=\"vgIframe\" src=\"\" title=\"Hospital Video Player\">\n</iframe>\n</div>\n<div class=\"vg-modal-footer\">\n<h4 class=\"vg-modal-title\" id=\"vgModalTitle\"></h4>\n</div>\n</div>\n</div>\n<script>\ndocument.addEventListener('DOMContentLoaded', function() {\n    // 1. Video Modal Logic\n    const modal = document.getElementById('vgModal');\n    const modalClose = document.getElementById('vgModalClose');\n    const iframe = document.getElementById('vgIframe');\n    const modalTitle = document.getElementById('vgModalTitle');\n    const triggers = document.querySelectorAll('.play-video-trigger');\n\n    triggers.forEach(trigger => {\n        trigger.addEventListener('click', function(e) {\n            e.preventDefault();\n            const ytId = this.getAttribute('data-yt');\n            const title = this.getAttribute('data-title') || 'Hospital Surgical Video';\n\n            if (ytId) {\n                iframe.src = `https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0`;\n                modalTitle.textContent = title;\n                modal.classList.add('active');\n                modal.setAttribute('aria-hidden', 'false');\n            }\n        });\n    });\n\n    function closeModal() {\n        modal.classList.remove('active');\n        modal.setAttribute('aria-hidden', 'true');\n        iframe.src = ''; // Stop video playback\n    }\n\n    if (modalClose) modalClose.addEventListener('click', closeModal);\n    modal.addEventListener('click', function(e) {\n        if (e.target === modal) closeModal();\n    });\n\n    document.addEventListener('keydown', function(e) {\n        if (e.key === 'Escape' && modal.classList.contains('active')) {\n            closeModal();\n        }\n    });\n\n    // 2. Category Filtering Logic\n    const filterButtons = document.querySelectorAll('.vg-cat-btn');\n    const videoCards = document.querySelectorAll('.vg-video-card');\n    const counterText = document.getElementById('vgCounterText');\n\n    filterButtons.forEach(btn => {\n        btn.addEventListener('click', function() {\n            filterButtons.forEach(b => b.classList.remove('active'));\n            this.classList.add('active');\n\n            const filterValue = this.getAttribute('data-filter');\n            let visibleCount = 0;\n\n            videoCards.forEach(card => {\n                const cardCat = card.getAttribute('data-category');\n                if (filterValue === 'All' || cardCat === filterValue) {\n                    card.style.display = 'flex';\n                    visibleCount++;\n                } else {\n                    card.style.display = 'none';\n                }\n            });\n\n            if (counterText) {\n                counterText.textContent = `Showing ${visibleCount} clinical videos`;\n            }\n        });\n    });\n});\n</script>",
+    "inline_styles": [
+      "/* ==========================================================================\n   VIDEO GALLERY PAGE STYLING\n   ========================================================================== */\n.vg-hero-section {\n    background: #081d28 linear-gradient(135deg, #081d28 0%, #0d3b4f 50%, #082836 100%);\n    color: #ffffff;\n    padding: 60px 0 75px;\n    position: relative;\n    overflow: hidden;\n    border-bottom: 1px solid rgba(255, 255, 255, 0.08);\n}\n\n.vg-hero-glow {\n    position: absolute;\n    top: -30%;\n    right: -10%;\n    width: 500px;\n    height: 500px;\n    background: radial-gradient(circle, rgba(20, 184, 166, 0.18) 0%, rgba(15, 118, 110, 0) 70%);\n    pointer-events: none;\n    z-index: 1;\n}\n\n.vg-hero-container {\n    max-width: 1400px;\n    margin: 0 auto;\n    padding: 0 24px;\n    position: relative;\n    z-index: 2;\n}\n\n.vg-hero-badge {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    background: rgba(239, 68, 68, 0.18);\n    border: 1px solid rgba(239, 68, 68, 0.35);\n    color: #f87171;\n    font-size: 13px;\n    font-weight: 700;\n    text-transform: uppercase;\n    letter-spacing: 0.06em;\n    padding: 6px 16px;\n    border-radius: 30px;\n    margin-bottom: 18px;\n}\n\n.vg-hero-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 38px;\n    font-weight: 600;\n    margin: 0 0 16px;\n    line-height: 1.25;\n}\n\n.vg-hero-subtitle {\n    font-size: 16.5px;\n    color: #cbd5e1;\n    max-width: 780px;\n    line-height: 1.65;\n    margin: 0 0 28px;\n}\n\n.vg-hero-actions {\n    display: flex;\n    align-items: center;\n    gap: 16px;\n    flex-wrap: wrap;\n}\n\n.vg-yt-btn {\n    display: inline-flex;\n    align-items: center;\n    gap: 10px;\n    background: #ef4444;\n    color: #ffffff;\n    font-weight: 700;\n    font-size: 14.5px;\n    padding: 12px 26px;\n    border-radius: 30px;\n    text-decoration: none;\n    transition: all 0.3s ease;\n    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);\n}\n\n.vg-yt-btn:hover {\n    background: #dc2626;\n    color: #ffffff;\n    transform: translateY(-2px);\n    box-shadow: 0 8px 25px rgba(239, 68, 68, 0.4);\n}\n\n.vg-consult-btn {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    background: rgba(255, 255, 255, 0.1);\n    color: #ffffff;\n    border: 1px solid rgba(255, 255, 255, 0.25);\n    font-weight: 600;\n    font-size: 14.5px;\n    padding: 12px 24px;\n    border-radius: 30px;\n    text-decoration: none;\n    transition: all 0.3s ease;\n}\n\n.vg-consult-btn:hover {\n    background: rgba(255, 255, 255, 0.2);\n    color: #ffffff;\n}\n\n/* ==========================================================================\n   FEATURED SPOTLIGHT VIDEO BANNER\n   ========================================================================== */\n.vg-featured-section {\n    padding: 50px 0 30px;\n    background: #ffffff;\n}\n\n.vg-featured-card {\n    background: #081d28;\n    border-radius: 20px;\n    overflow: hidden;\n    color: #ffffff;\n    display: grid;\n    grid-template-columns: 1.2fr 0.8fr;\n    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);\n    border: 1px solid rgba(15, 118, 110, 0.2);\n}\n\n.vg-featured-player {\n    position: relative;\n    width: 100%;\n    min-height: 380px;\n    background: #000;\n    cursor: pointer;\n    overflow: hidden;\n}\n\n.vg-featured-thumb {\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    display: block;\n    transition: transform 0.5s ease;\n}\n\n.vg-featured-player:hover .vg-featured-thumb {\n    transform: scale(1.04);\n}\n\n.vg-featured-play-overlay {\n    position: absolute;\n    top: 50%;\n    left: 50%;\n    transform: translate(-50%, -50%);\n    width: 80px;\n    height: 80px;\n    background: #ef4444;\n    border-radius: 50%;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    color: #ffffff;\n    font-size: 28px;\n    box-shadow: 0 0 0 12px rgba(239, 68, 68, 0.35);\n    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);\n}\n\n.vg-featured-player:hover .vg-featured-play-overlay {\n    transform: translate(-50%, -50%) scale(1.15);\n    box-shadow: 0 0 0 20px rgba(239, 68, 68, 0.45);\n}\n\n.vg-featured-info {\n    padding: 40px 36px;\n    display: flex;\n    flex-direction: column;\n    justify-content: center;\n}\n\n.vg-spotlight-tag {\n    display: inline-flex;\n    align-items: center;\n    gap: 6px;\n    background: rgba(45, 212, 191, 0.15);\n    color: #2dd4bf;\n    border: 1px solid rgba(45, 212, 191, 0.3);\n    padding: 4px 12px;\n    border-radius: 20px;\n    font-size: 12px;\n    font-weight: 700;\n    text-transform: uppercase;\n    margin-bottom: 14px;\n    align-self: flex-start;\n}\n\n.vg-featured-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 24px;\n    font-weight: 600;\n    line-height: 1.35;\n    margin: 0 0 14px;\n    color: #ffffff;\n}\n\n.vg-featured-desc {\n    font-size: 14.5px;\n    color: #94a3b8;\n    line-height: 1.6;\n    margin: 0 0 24px;\n}\n\n.vg-featured-meta {\n    display: flex;\n    align-items: center;\n    gap: 20px;\n    font-size: 13px;\n    color: #cbd5e1;\n}\n\n/* ==========================================================================\n   MAIN VIDEO GALLERY GRID & FILTERS\n   ========================================================================== */\n.vg-grid-section {\n    padding: 40px 0 70px;\n    background: #ffffff;\n}\n\n.vg-filter-bar {\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    gap: 16px;\n    margin-bottom: 35px;\n    flex-wrap: wrap;\n}\n\n.vg-cat-pills {\n    display: flex;\n    align-items: center;\n    gap: 10px;\n    flex-wrap: wrap;\n}\n\n.vg-cat-btn {\n    background: #f1f5f9;\n    color: #475569;\n    border: 1px solid #e2e8f0;\n    padding: 8px 18px;\n    border-radius: 30px;\n    font-size: 13.5px;\n    font-weight: 600;\n    cursor: pointer;\n    transition: all 0.25s ease;\n}\n\n.vg-cat-btn:hover {\n    background: #e2e8f0;\n    color: #0a2540;\n}\n\n.vg-cat-btn.active {\n    background: #0f766e;\n    color: #ffffff;\n    border-color: #0f766e;\n    box-shadow: 0 4px 12px rgba(15, 118, 110, 0.2);\n}\n\n.vg-counter-text {\n    font-size: 14px;\n    color: #64748b;\n    font-weight: 500;\n}\n\n/* Cards Grid */\n.vg-cards-grid {\n    display: grid;\n    grid-template-columns: repeat(3, 1fr);\n    gap: 28px;\n}\n\n.vg-video-card {\n    background: #ffffff;\n    border-radius: 16px;\n    overflow: hidden;\n    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);\n    border: 1px solid #e2e8f0;\n    transition: all 0.3s ease;\n    display: flex;\n    flex-direction: column;\n}\n\n.vg-video-card:hover {\n    transform: translateY(-6px);\n    box-shadow: 0 16px 35px rgba(15, 118, 110, 0.12);\n    border-color: rgba(15, 118, 110, 0.3);\n}\n\n.vg-card-thumb-wrap {\n    position: relative;\n    width: 100%;\n    height: 220px;\n    background: #000000;\n    cursor: pointer;\n    overflow: hidden;\n}\n\n.vg-card-thumb {\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    display: block;\n    transition: transform 0.5s ease;\n}\n\n.vg-video-card:hover .vg-card-thumb {\n    transform: scale(1.06);\n}\n\n.vg-play-icon {\n    position: absolute;\n    top: 50%;\n    left: 50%;\n    transform: translate(-50%, -50%);\n    width: 54px;\n    height: 54px;\n    background: rgba(239, 68, 68, 0.9);\n    border-radius: 50%;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    color: #ffffff;\n    font-size: 20px;\n    transition: all 0.3s ease;\n    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);\n}\n\n.vg-video-card:hover .vg-play-icon {\n    transform: translate(-50%, -50%) scale(1.15);\n    background: #ef4444;\n}\n\n.vg-duration-tag {\n    position: absolute;\n    bottom: 10px;\n    right: 10px;\n    background: rgba(0, 0, 0, 0.8);\n    color: #ffffff;\n    font-size: 11.5px;\n    font-weight: 700;\n    padding: 3px 8px;\n    border-radius: 4px;\n}\n\n.vg-card-cat-tag {\n    position: absolute;\n    top: 10px;\n    left: 10px;\n    background: rgba(15, 118, 110, 0.9);\n    color: #ffffff;\n    font-size: 11px;\n    font-weight: 700;\n    padding: 3px 10px;\n    border-radius: 4px;\n    text-transform: uppercase;\n    letter-spacing: 0.04em;\n}\n\n.vg-card-body {\n    padding: 22px;\n    flex: 1;\n    display: flex;\n    flex-direction: column;\n    justify-content: space-between;\n}\n\n.vg-card-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 17.5px;\n    font-weight: 600;\n    color: #0a2540;\n    margin: 0 0 10px;\n    line-height: 1.4;\n    cursor: pointer;\n}\n\n.vg-video-card:hover .vg-card-title {\n    color: #0f766e;\n}\n\n.vg-card-desc {\n    font-size: 13.5px;\n    color: #64748b;\n    line-height: 1.55;\n    margin: 0 0 18px;\n    display: -webkit-box;\n    -webkit-line-clamp: 2;\n    -webkit-box-orient: vertical;\n    overflow: hidden;\n}\n\n.vg-watch-btn {\n    display: inline-flex;\n    align-items: center;\n    gap: 6px;\n    color: #0f766e;\n    font-weight: 700;\n    font-size: 13.5px;\n    text-decoration: none;\n    background: none;\n    border: none;\n    padding: 0;\n    cursor: pointer;\n    transition: color 0.2s ease;\n}\n\n.vg-watch-btn:hover {\n    color: #0d9488;\n}\n\n/* ==========================================================================\n   VIDEO POPUP MODAL\n   ========================================================================== */\n.vg-modal {\n    position: fixed;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    background: rgba(0, 0, 0, 0.92);\n    backdrop-filter: blur(10px);\n    -webkit-backdrop-filter: blur(10px);\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    z-index: 999999;\n    opacity: 0;\n    pointer-events: none;\n    transition: opacity 0.3s ease;\n    padding: 20px;\n}\n\n.vg-modal.active {\n    opacity: 1;\n    pointer-events: auto;\n}\n\n.vg-modal-dialog {\n    max-width: 900px;\n    width: 100%;\n    background: #081d28;\n    border-radius: 16px;\n    overflow: hidden;\n    position: relative;\n    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);\n    border: 1px solid rgba(255, 255, 255, 0.12);\n}\n\n.vg-modal-close {\n    position: absolute;\n    top: 14px;\n    right: 14px;\n    width: 38px;\n    height: 38px;\n    border-radius: 50%;\n    background: rgba(0, 0, 0, 0.6);\n    color: #ffffff;\n    border: 1px solid rgba(255, 255, 255, 0.2);\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    font-size: 16px;\n    cursor: pointer;\n    z-index: 10;\n    transition: all 0.2s ease;\n}\n\n.vg-modal-close:hover {\n    background: #ef4444;\n    color: #ffffff;\n    transform: rotate(90deg);\n}\n\n.vg-iframe-container {\n    position: relative;\n    width: 100%;\n    padding-top: 56.25%; /* 16:9 Aspect Ratio */\n    background: #000;\n}\n\n.vg-iframe-container iframe {\n    position: absolute;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    border: none;\n}\n\n.vg-modal-footer {\n    padding: 18px 24px;\n    background: #0a2540;\n    color: #ffffff;\n}\n\n.vg-modal-title {\n    font-family: 'Lora', Georgia, serif;\n    font-size: 18px;\n    font-weight: 600;\n    color: #2dd4bf;\n    margin: 0;\n}\n\n/* ==========================================================================\n   RESPONSIVE BREAKPOINTS\n   ========================================================================== */\n@media (max-width: 1024px) {\n    .vg-cards-grid {\n        grid-template-columns: repeat(2, 1fr);\n        gap: 20px;\n    }\n    .vg-featured-card {\n        grid-template-columns: 1fr;\n    }\n    .vg-hero-title {\n        font-size: 32px;\n    }\n}\n\n@media (max-width: 640px) {\n    .vg-cards-grid {\n        grid-template-columns: 1fr;\n    }\n    .vg-hero-section {\n        padding: 40px 0 50px;\n    }\n    .vg-hero-title {\n        font-size: 26px;\n    }\n    .vg-featured-info {\n        padding: 24px 20px;\n    }\n    .vg-filter-bar {\n        flex-direction: column;\n        align-items: flex-start;\n    }\n}"
+    ],
+    "inline_scripts": [
+      {
+        "src": null,
+        "content": "document.addEventListener('DOMContentLoaded', function() {\n    // 1. Video Modal Logic\n    const modal = document.getElementById('vgModal');\n    const modalClose = document.getElementById('vgModalClose');\n    const iframe = document.getElementById('vgIframe');\n    const modalTitle = document.getElementById('vgModalTitle');\n    const triggers = document.querySelectorAll('.play-video-trigger');\n\n    triggers.forEach(trigger => {\n        trigger.addEventListener('click', function(e) {\n            e.preventDefault();\n            const ytId = this.getAttribute('data-yt');\n            const title = this.getAttribute('data-title') || 'Hospital Surgical Video';\n\n            if (ytId) {\n                iframe.src = `https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0`;\n                modalTitle.textContent = title;\n                modal.classList.add('active');\n                modal.setAttribute('aria-hidden', 'false');\n            }\n        });\n    });\n\n    function closeModal() {\n        modal.classList.remove('active');\n        modal.setAttribute('aria-hidden', 'true');\n        iframe.src = ''; // Stop video playback\n    }\n\n    if (modalClose) modalClose.addEventListener('click', closeModal);\n    modal.addEventListener('click', function(e) {\n        if (e.target === modal) closeModal();\n    });\n\n    document.addEventListener('keydown', function(e) {\n        if (e.key === 'Escape' && modal.classList.contains('active')) {\n            closeModal();\n        }\n    });\n\n    // 2. Category Filtering Logic\n    const filterButtons = document.querySelectorAll('.vg-cat-btn');\n    const videoCards = document.querySelectorAll('.vg-video-card');\n    const counterText = document.getElementById('vgCounterText');\n\n    filterButtons.forEach(btn => {\n        btn.addEventListener('click', function() {\n            filterButtons.forEach(b => b.classList.remove('active'));\n            this.classList.add('active');\n\n            const filterValue = this.getAttribute('data-filter');\n            let visibleCount = 0;\n\n            videoCards.forEach(card => {\n                const cardCat = card.getAttribute('data-category');\n                if (filterValue === 'All' || cardCat === filterValue) {\n                    card.style.display = 'flex';\n                    visibleCount++;\n                } else {\n                    card.style.display = 'none';\n                }\n            });\n\n            if (counterText) {\n                counterText.textContent = `Showing ${visibleCount} clinical videos`;\n            }\n        });\n    });\n});"
+      }
+    ]
+  },
+  "media": {
+    "images": [
+      {
+        "src": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "resolved_url": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "local_path": "/external-media/www.facebook.com/tr",
+        "alt": "",
+        "title": "",
+        "width": "1",
+        "height": "1",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/logo/logo-khosla.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "local_path": "/assets/images/logo/logo-khosla.webp",
+        "alt": "Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": "280",
+        "height": "86",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/IRJbIvquW0I/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/IRJbIvquW0I/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/IRJbIvquW0I/hqdefault.jpg",
+        "alt": "Kidney Stone Pain & Early Signs | Ludhiana | Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/ZlYbMg_X00E/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/ZlYbMg_X00E/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/ZlYbMg_X00E/hqdefault.jpg",
+        "alt": "Joyful & Healthy Baisakhi Wishes 🌾 | Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/MVD2NFmByPo/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/MVD2NFmByPo/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/MVD2NFmByPo/hqdefault.jpg",
+        "alt": "Are You Drinking Enough Water? | Kidney Stone Prevention Ludhiana | This Habit Could Save You Pain",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/0sfLtXc6if4/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/0sfLtXc6if4/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/0sfLtXc6if4/hqdefault.jpg",
+        "alt": "Kidney Stones Don’t Form Overnight ⚠️ | Kidney Stone Causes Ludhiana | What’s Really Behind It?",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/k7_xtphODKY/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/k7_xtphODKY/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/k7_xtphODKY/hqdefault.jpg",
+        "alt": "Sudden Kidney Stone Pain? | Kidney Stone Treatment Ludhiana | What Happens Inside Will Shock You",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/R5EFwQmx9to/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/R5EFwQmx9to/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/R5EFwQmx9to/hqdefault.jpg",
+        "alt": "Sharp Side Pain? It Could Be a Kidney Stone | Advanced Kidney Stone Treatment in Ludhiana Revealed!",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/RWK5MN7V-LY/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/RWK5MN7V-LY/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/RWK5MN7V-LY/hqdefault.jpg",
+        "alt": "ਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ 💯",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/0F4SUPsvxYM/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/0F4SUPsvxYM/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/0F4SUPsvxYM/hqdefault.jpg",
+        "alt": "ਕਿਡਨੀ ਸਟੋਨ ਦਾ ਦਰਦ? | ਲੇਜ਼ਰ ਸਟੋਨ ਸਰਜਰੀ ਲੁਧਿਆਣਾ | ਜਾਣੋ ਕਿਉਂ ਲੋਕ ਕਰਦੇ ਨੇ Dr. ਰਾਜੇਸ਼ ਖੋਸਲਾ ‘ਤੇ ਭਰੋਸਾ",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/gNbJQOeRYCQ/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/gNbJQOeRYCQ/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/gNbJQOeRYCQ/hqdefault.jpg",
+        "alt": "Ignoring Kidney Stone Pain? ⚠️ | Kidney Stone Treatment Ludhiana | Signs You Shouldn’t Ignore",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/ozpU0XHGQL4/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/ozpU0XHGQL4/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/ozpU0XHGQL4/hqdefault.jpg",
+        "alt": "This Father’s Day, Give Your Dad the Gift of Better Health ❤️| Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/Y7bsxtNnggw/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/Y7bsxtNnggw/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/Y7bsxtNnggw/hqdefault.jpg",
+        "alt": "⚠️Pain After Eating? | Laparoscopic Surgery Cost in Ludhiana | What Your Symptoms Could Mean",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/DkTZyebB46Q/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/DkTZyebB46Q/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/DkTZyebB46Q/hqdefault.jpg",
+        "alt": "Large Kidney Stone? | Micro PCNL Surgery | Discover the Faster Recovery Option",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/AsGIr6i1MO8/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/AsGIr6i1MO8/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/AsGIr6i1MO8/hqdefault.jpg",
+        "alt": "Kidney Stones Don't Form Overnight | Best Urology Hospital in Ludhiana | Know the Real Cause",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/NGHI88u6K0U/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/NGHI88u6K0U/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/NGHI88u6K0U/hqdefault.jpg",
+        "alt": "Mini PCNL Surgery Cost in Ludhiana | Modern Kidney Stone Removal Without Open Surgery",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/4z5oY26Fkvk/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/4z5oY26Fkvk/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/4z5oY26Fkvk/hqdefault.jpg",
+        "alt": "🇮🇳 Freedom Inspires a Healthier India | Independence Day 2026 | Courage, Unity & Hope",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/5cxTYeZQSYI/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/5cxTYeZQSYI/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/5cxTYeZQSYI/hqdefault.jpg",
+        "alt": "A Prayer for Good Health | Janmashtami Wishes | Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/uw6KciDQ8Yc/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/uw6KciDQ8Yc/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/uw6KciDQ8Yc/hqdefault.jpg",
+        "alt": "Pain Gone, Stone Gone? | Kidney Stone Treatment Ludhiana | What You Should Know",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/M9YTBqwoE7w/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/M9YTBqwoE7w/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/M9YTBqwoE7w/hqdefault.jpg",
+        "alt": "Large Kidney Stone, Big Cut? | Mini PCNL Ludhiana | How Is Treatment Planned?",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/IOJOWOU07LQ/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/IOJOWOU07LQ/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/IOJOWOU07LQ/hqdefault.jpg",
+        "alt": "PCNL or Mini PCNL? | Kidney Stone Treatment Ludhiana | What's the Difference?",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/bqp7V13cBMw/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/bqp7V13cBMw/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/bqp7V13cBMw/hqdefault.jpg",
+        "alt": "Large Kidney Stone? | Mini PCNL Ludhiana | When May It Be Considered?",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/bndZgAnNUyc/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/bndZgAnNUyc/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/bndZgAnNUyc/hqdefault.jpg",
+        "alt": "Is Stone Size Enough? | Mini-PCNL Ludhiana | What Else Matters in Treatment?",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/A9HxW6S_M_U/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/A9HxW6S_M_U/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/A9HxW6S_M_U/hqdefault.jpg",
+        "alt": "15mm Kidney Stone Treated With Laser | Patient Story | Khosla Stone Kidney Ludhiana",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/Jg_wqi_4AX4/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/Jg_wqi_4AX4/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/Jg_wqi_4AX4/hqdefault.jpg",
+        "alt": "Multiple Kidney Stones & Urinary Trouble | Patient Story | Khosla Stone Kidney Ludhiana",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/-8JFsV0F47I/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/-8JFsV0F47I/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/-8JFsV0F47I/hqdefault.jpg",
+        "alt": "Both-Sided Kidney Stones & No Urine? | Patient Story | Khosla Stone Kidney Ludhiana",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://i.ytimg.com/vi/hz7UyC-wFwo/hqdefault.jpg",
+        "resolved_url": "https://i.ytimg.com/vi/hz7UyC-wFwo/hqdefault.jpg",
+        "local_path": "/external-media/i.ytimg.com/vi/hz7UyC-wFwo/hqdefault.jpg",
+        "alt": "Kidney Stones Come Back? | Kidney Specialist Ludhiana | Why Do They Recur?",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      }
+    ],
+    "background_images": [],
+    "embeds": [
+      {
+        "tag": "iframe",
+        "src": "",
+        "resolved_url": null,
+        "title": "Hospital Video Player",
+        "id": "vgIframe"
+      }
+    ],
+    "documents": [],
+    "video_links_in_scripts": [],
+    "stylesheets": [
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621"
+    ]
+  },
+  "links": {
+    "internal": [
+      {
+        "href": "/",
+        "resolved_url": "https://khoslastonekidney.com/",
+        "text": ""
+      },
+      {
+        "href": "/about-us/",
+        "resolved_url": "https://khoslastonekidney.com/about-us/",
+        "text": "About Us"
+      },
+      {
+        "href": "/endourology/",
+        "resolved_url": "https://khoslastonekidney.com/endourology/",
+        "text": "Endourology"
+      },
+      {
+        "href": "/rirs/",
+        "resolved_url": "https://khoslastonekidney.com/rirs/",
+        "text": "RIRS"
+      },
+      {
+        "href": "/mini-pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/mini-pcnl/",
+        "text": "Mini PCNL"
+      },
+      {
+        "href": "/pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/pcnl/",
+        "text": "PCNL"
+      },
+      {
+        "href": "/semirigid-ureteroscopy/",
+        "resolved_url": "https://khoslastonekidney.com/semirigid-ureteroscopy/",
+        "text": "Semirigid Ureteroscopy"
+      },
+      {
+        "href": "/trans-urethral-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/trans-urethral-surgery/",
+        "text": "Trans Urethral Surgery"
+      },
+      {
+        "href": "/holep-for-prostate-enlargement/",
+        "resolved_url": "https://khoslastonekidney.com/holep-for-prostate-enlargement/",
+        "text": "HOLEP for Prostate Enlargement"
+      },
+      {
+        "href": "/laparoscopic-urology/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-urology/",
+        "text": "Laparoscopic Urology"
+      },
+      {
+        "href": "/erectile-dysfunction-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/erectile-dysfunction-treatment/",
+        "text": "Erectile Dysfunction Treatment"
+      },
+      {
+        "href": "/gallbladder-stone-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+        "text": "Gallbladder Stone Treatment"
+      },
+      {
+        "href": "/laparoscopic-and-general-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-and-general-surgery/",
+        "text": "Laparoscopic and General Surgery"
+      },
+      {
+        "href": "/laparoscopic-cholecystectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+        "text": "Laparoscopic Cholecystectomy"
+      },
+      {
+        "href": "/laparoscopic-appendicectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-appendicectomy/",
+        "text": "Laparoscopic Appendicectomy"
+      },
+      {
+        "href": "/laparoscopic-hysterectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hysterectomy/",
+        "text": "Laparoscopic Hysterectomy"
+      },
+      {
+        "href": "/laparoscopic-hernia-repair/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+        "text": "Laparoscopic Hernia Repair"
+      },
+      {
+        "href": "/our-team/",
+        "resolved_url": "https://khoslastonekidney.com/our-team/",
+        "text": "Our Team"
+      },
+      {
+        "href": "/blog/",
+        "resolved_url": "https://khoslastonekidney.com/blog/",
+        "text": "Blog"
+      },
+      {
+        "href": "/empanelments/",
+        "resolved_url": "https://khoslastonekidney.com/empanelments/",
+        "text": "Empanelments"
+      },
+      {
+        "href": "/virtual-tour/",
+        "resolved_url": "https://khoslastonekidney.com/virtual-tour/",
+        "text": "Virtual Tour"
+      },
+      {
+        "href": "/video/",
+        "resolved_url": "https://khoslastonekidney.com/video/",
+        "text": "Video"
+      },
+      {
+        "href": "/contact-us/",
+        "resolved_url": "https://khoslastonekidney.com/contact-us/",
+        "text": "Contact Us"
+      },
+      {
+        "href": "/book-appointment/",
+        "resolved_url": "https://khoslastonekidney.com/book-appointment/",
+        "text": "Book Appointment"
+      },
+      {
+        "href": "/best-urologist-near-moga/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-moga/",
+        "text": "› Best Urologist Near Moga"
+      },
+      {
+        "href": "/urologist-in-srinagar/",
+        "resolved_url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+        "text": "› Best Urologist in Srinagar"
+      },
+      {
+        "href": "/best-urologist-near-bathinda/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-bathinda/",
+        "text": "› Best Urologist Near Bathinda"
+      },
+      {
+        "href": "/best-urologist-near-patiala/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-patiala/",
+        "text": "› Best Urologist Near Patiala"
+      },
+      {
+        "href": "/best-urologist-near-jagraon/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-jagraon/",
+        "text": "› Best Urologist Near Jagraon"
+      }
+    ],
+    "external": [
+      {
+        "href": "https://www.youtube.com/@khoslastonekidney",
+        "text": "Subscribe on YouTube →"
+      },
+      {
+        "href": "https://wa.me/919878027290",
+        "text": ""
+      },
+      {
+        "href": "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://twitter.com/khosla_stone",
+        "text": ""
+      },
+      {
+        "href": "https://in.pinterest.com/khoslastone/",
+        "text": ""
+      }
+    ]
+  }
+}

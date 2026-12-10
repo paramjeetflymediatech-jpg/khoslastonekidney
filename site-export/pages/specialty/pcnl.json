@@ -1,0 +1,1112 @@
+{
+  "url": "https://khoslastonekidney.com/pcnl/",
+  "final_url": "https://khoslastonekidney.com/pcnl/",
+  "slug": "pcnl",
+  "category": "specialty",
+  "status_code": 200,
+  "sitemap": {
+    "url": "https://khoslastonekidney.com/pcnl/",
+    "slug": "pcnl",
+    "category": "specialty",
+    "lastmod": "2026-11-20",
+    "changefreq": "weekly",
+    "priority": "0.90"
+  },
+  "seo": {
+    "title": "Best Kidney Stone Treatment in Ludhiana | PCNL Cost in Punjab",
+    "description": "Get the best PCNL Surgery in Ludhiana, Punjab, to remove kidney stones at Khosla Stone Kidney & Surgical Centre by experienced PCNL specialists at best price.",
+    "keywords": "Kidney Stone Surgery in Ludhiana",
+    "canonical": "https://khoslastonekidney.com/pcnl/",
+    "robots": "",
+    "og": {
+      "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+      "og:type": "website",
+      "og:title": "Kidney Stone Treatment in Ludhiana | PCNL Surgery Cost in Punjab",
+      "og:description": "Get the best PCNL Surgery in Ludhiana, Punjab, which is use to remove kidney stones or upper ureters, and that is done at Khosla Stone Kidney & Surgical Centre by a PCNL specialist team at an affordable cost.",
+      "og:url": "https://khoslastonekidney.com/pcnl/",
+      "og:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:secure_url": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:type": "image/png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Best Kidney Stone Treatment in Ludhiana | PCNL Cost in Punjab"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Kidney Stone Treatment in Ludhiana | PCNL Surgery Cost in Punjab",
+      "twitter:description": "Get the best PCNL Surgery in Ludhiana, Punjab, which is use to remove kidney stones or upper ureters, and that is done at Khosla Stone Kidney & Surgical Centre by a PCNL specialist team at an affordable cost.",
+      "twitter:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png"
+    },
+    "other_meta": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "google-site-verification": "x1qHkGPcsywQ2Thds_I0-t8Kj9jSD2IvpKD61qPeKMA"
+    },
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
+        "@id": "https://khoslastonekidney.com/#hospital",
+        "name": "Khosla Stone Kidney & Surgical Centre",
+        "alternateName": "Khosla Hospital",
+        "url": "https://khoslastonekidney.com/",
+        "logo": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "description": "Find the best Kidney Hospital in Ludhiana, Punjab where the most trusted and Award winning Khosla Stone Kidney & Surgical Centre provides urology, nephrology, and kidney treatments at an affordable cost.",
+        "telephone": "+91-98158-25257",
+        "emergencyTelephone": "+91-98780-27290",
+        "priceRange": "₹10,000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141002",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59",
+            "description": "24/7 Emergency Service"
+          }
+        ],
+        "medicalSpecialty": [
+          "Urology",
+          "Nephrology",
+          "Surgical",
+          "LaparoscopicSurgery"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+          "https://twitter.com/khosla_stone",
+          "https://www.instagram.com/khoslastonekidney",
+          "https://in.pinterest.com/khoslastone/",
+          "https://www.youtube.com/@khoslastonekidney"
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Product",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "150"
+        },
+        "description": "Find the best urologist in Ludhiana, Punjab, where the most trusted and Award winning Urology Kidney Hospital in Ludhiana, Khosla Stone Kidney & Surgical Centre, provides urology, nephrology, and gallstones stones, kidney stones, and treatments at an affordable cost.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Khosla Stone Kidney & Surgical Centre"
+        },
+        "name": "Urologist Treatments",
+        "sku": "1",
+        "mpn": "1",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2000",
+          "highPrice": "200000",
+          "offerCount": "2"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jaspal Singh"
+            },
+            "datePublished": "2023-06-03",
+            "description": "Best doctor for urology. Dr Rajesh Khosla Urologist in Ludhiana is well qualified and very hard working. He has a very vast knowledge about his profession. This hospital has a very kind and generous staff. I would recommend this hospital for all your urology and general surgeries.",
+            "name": "Jaspal Singh",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "1",
+              "worstRating": "1"
+            }
+          },
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jas Pavan"
+            },
+            "datePublished": "2023-06-01",
+            "description": "Wonderful experience with khosla hospital. Dr.Rajesh khosla Urologist in Ludhiana is a wonderful surgeon, and the staff was always helpful and kind. They ensured I had a smooth prep, surgery, and follow-up. I am so glad I chose khosla hospital and would highly recommend to anyone.",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "4",
+              "worstRating": "1"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org/",
+        "@type": "Physician",
+        "name": "Dr. Rajesh Khosla",
+        "url": "https://khoslastonekidney.com/advanced-urology/",
+        "currenciesAccepted": "INR",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+        "photo": [
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+          },
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour8.jpg"
+          }
+        ],
+        "openingHours": [
+          "open 24 hours"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressRegion": "ludhiana"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "priceRange": 500,
+        "telephone": "+91-98158-25257",
+        "branchOf": {
+          "@type": "MedicalClinic",
+          "name": "Khosla Stone Kidney & Surgical Centre",
+          "url": "https://khoslastonekidney.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+            "addressRegion": "ludhiana"
+          },
+          "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+        },
+        "medicalSpecialty": "Urologist",
+        "availableService": {
+          "@type": "MedicalTherapy",
+          "name": "Urologist"
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": "PCNL Procedure For Kidney Stone Treatment in Ludhiana, Punjab",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "PCNL Procedure For Kidney Stone Treatment in Ludhiana, Punjab",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Overview & What is PCNL?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Khosla Kidney Stone & Surgical Centre",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Kidney Stone Surgery in Ludhiana",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "When is PCNL required?",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Large and complex kidney stones",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Failed previous treatments",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Anatomical problems",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Procedure Details & Postoperative Care",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "How PCNL Procedure is Performed",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Postoperative Care & Stent Tips",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Benefits & Potential Risks",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Major Benefits of PCNL",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Risks and Complications",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Confused between PCNL or MINI PCNL?",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "FAQ's",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Schedule Your Initial Consultation",
+        "id": null
+      }
+    ],
+    "breadcrumbs": [],
+    "word_count": 1148,
+    "text": "Advanced Kidney Stone Center\nPCNL Procedure For Kidney Stone Treatment in Ludhiana, Punjab\nPCNL (Percutaneous Nephrolithotomy) Surgery in Ludhiana, Punjab is an advanced technique to remove large, complex, or multiple kidney stones safely through a tiny incision.\nSchedule Consultation\nCashless Insurance & TPA Network Partners\nOverview & What is PCNL?\nKidney stones get formed in the urinary tract when chemical compounds crystallize in urine. PCNL (Percutaneous Nephrolithotomy) is a specialized technique used to safely extract kidney stones from the upper ureter or kidney when they are too large for standard ureteroscopy or shock wave lithotripsy.\nThe percutaneous nephrolithotomy procedure is ideal for patients with larger kidney stones. Through a small skin incision of around 1 cm, PCNL allows the surgeon to extract stones of 15mm or larger. For smaller target areas, a refined approach called MINI PCNL may be recommended.\nKhosla Kidney Stone & Surgical Centre\nUnder the expertise of Dr. Rajesh Khosla, patients receive individual consultation and safe, effective PCNL procedures customized for minimal discomfort and fast recovery.\nKidney Stone Surgery in Ludhiana\nPCNL (Percutaneous Nephrolithotomy) is a small-incision kidney stone surgery whereby urologists remove the stones through a small keyhole tract created at the back.\nYou should know that when you have to undergo kidney stone surgery in Ludhiana, these are the benefits of using percutaneous nephrolithotomy.\nIt gives the urologists direct access to the kidney, so even large and difficult stones can be treated effectively.\nThis surgery saves the doctors from using traditional open surgery; they make a small incision about 1cm in the back of the patient, which creates a direct tract into the kidney.\nThe urologists will use a specialized tool and laser to break up and vacuum the stone fragments in a single procedure.\nWhen is PCNL required?\nLarge and complex kidney stones\nIf a patient has kidney stones that are above 2cm in diameter because they cannot pass on their own.\nIf they are left inside for a long time, they will block the urinary tract, which leads to serious complications.\nFailed previous treatments\nThis surgery is needed when a patient has gone through laser surgery and shock wave lithotripsy has failed to clear the stones.\nPCNL is needed because it gives the urologist direct access to fragments and stones that are too hard, strong, or trapped to be cleared by less invasive methods.\nAnatomical problems\nPatients with conditions such as a blocked ureter and abnormal kidney structure that prevents tools from reaching the stones.\nThis surgery creates a pathway from the skin on the back to the kidney.\nThe surgeons use instruments that pass through tiny tubes in your back to locate and remove stones from the kidney.\nProcedure Details & Postoperative Care\nHow PCNL Procedure is Performed\nThe surgery requires general anesthesia. To begin, the surgeon performs a cystoscopy using a thin, lighted telescope to inspect the ureter and bladder. A fine catheter is placed on the stone side to navigate up to the kidney.\nDepending on patient positioning (prone or supine), a small incision (8-10 mm tract size) is made over the back near the kidney area under real-time X-ray guidance. An endoscope is passed into the tract to visualize and fragment the stones. A JJ stent is typically placed to aid healing.\nPostoperative Care & Stent Tips\nBe mindful of these common post-op signs and contact your doctor if needed:\nOccasional vomiting or nausea can occur shortly after surgery.\nMild pain or urinary frequency in the first 24–48 hours is manageable with medication.\nLight pink to reddish urine is normal; contact emergency care if severe bleeding occurs.\nUreteral stents are small tubes kept for ~14 days for swelling control and are removed at follow-up.\nBenefits & Potential Risks\nMajor Benefits of PCNL\nMinimal Postoperative Pain\nPreserves Kidney Function & Reduces Tissue Damage\nKeyhole Minimally-Invasive Approach\nSignificantly Lower Risk of Urinary Tract Infections (UTI)\nHigh Clearance Rate for Large / Complex Stones\nRisks and Complications\nWhile PCNL is safe and routine, all surgical approaches carry potential risks to discuss with your surgeon:\nBleeding:\nSignificant blood loss can occur, comparable to open surgery safety profiles.\nInfection:\nLow risk when proper post-op antibiotics are taken consistently.\nOrgan/Tissue Injury:\nSlight possibility of adjacent organ contact (spleen, liver, lung, bowel, or gallbladder).\nConfused between PCNL or MINI PCNL?\nConsult Dr. Rajesh Khosla to evaluate your stone size, location, and health parameters to pick the precise procedure for your condition.\nTalk to Doctor\nFAQ's\n1. Is the removal of kidney stones considered as major surgery?\nNo, because urologists use a less invasive method that gives them direct access to remove the stones with their specialized tools.\n2. How do I know if I need surgery for my kidney stones?\nIf your stones are below 5 mm, wait; they will disappear on their own. But when the stones are large, you may need percutaneous nephrolithotomy, which removes them and ensures they will not come back.\n3. Do patients feel any pain during the removal of kidney stones?\nNo, because they will be under anesthesia, meaning they will be asleep during the procedure. They may experience pain when urinating and back pain, especially when surgeons use Percutaneous Nephrolithotomy to remove them.\n4. What happens when the kidney stones stay in for a long time?\nIf the stones are big, they will block the urinary tract and cause chronic infections. This will affect the flow of urine, which forces it to go back to the kidneys, leading to swelling and pressure known as hydronephrosis.\n5. Is it possible for kidney stones to come back after a percutaneous nephrolithotomy procedure?\nYes, you can have them again, but to be on the safe side, it is important to drink a lot of water, follow the dietary guidelines as per your surgeon's instructions and have regular follow-ups.\n6. How do I know if the kidney stones disappeared on their own?\nGenerally, stones pass out of your body on their own when you pee, but you experience a sharp pain as they move through.\n7. Do people with kidney stones live a normal life?\nYet they do live a normal life because kidney stones don't stop you from doing your daily activities or reduce your quality of life. They can move out of your body on their own if they are small, through urine.\n8. Are kidney stones deadly?\nNo, the majority of them pass safely without causing any harm; it is rare to hear of death caused by them. But if stones are big, they cause pain and block the urinary tract, which damages the kidneys; you have to get treatment as soon as possible.\nKhosla Kidney Stone & Surgical Centre\nSchedule Your Initial Consultation\nAre you looking for an experienced surgeon for kidney stone management? Book your initial appointment with Dr. Rajesh Khosla to make an informed decision and restore your overall quality of life.\nContact Us Today",
+    "main_html": "<div id=\"mainContent\"></div>\n<link href=\"https://fonts.googleapis.com\" rel=\"preconnect\"/>\n<link crossorigin=\"\" href=\"https://fonts.gstatic.com\" rel=\"preconnect\"/>\n<link href=\"https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;family=Lora:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap\" rel=\"stylesheet\"/>\n\n<link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css\" rel=\"stylesheet\"/>\n<link href=\"../assets/css/pcnl.css\" rel=\"stylesheet\"/>\n<style>\n        .pcnl-card-grid-3 {\n            display: grid;\n            grid-template-columns: repeat(3, 1fr);\n            gap: 25px;\n            margin-top: 30px;\n        }\n        @media (max-width: 900px) {\n            .pcnl-card-grid-3 {\n                grid-template-columns: 1fr;\n            }\n        }\n        .pcnl-faq-section {\n            padding: 80px 0;\n            background: #f8fafc;\n            border-bottom: 1px solid var(--pcnl-border);\n        }\n        .pcnl-faq-header {\n            text-align: center;\n            margin-bottom: 35px;\n        }\n        .pcnl-faq-header .pcnl-section-title::after {\n            left: 50%;\n            transform: translateX(-50%);\n        }\n        .pcnl-faq-list {\n            max-width: 900px;\n            margin: 0 auto;\n            display: flex;\n            flex-direction: column;\n            gap: 14px;\n        }\n        .pcnl-faq-card {\n            background: var(--pcnl-white);\n            border: 1px solid #cbd5e1;\n            border-radius: 12px;\n            overflow: hidden;\n            box-shadow: 0 2px 4px rgba(0,0,0,0.02);\n            transition: var(--pcnl-transition);\n        }\n        .pcnl-faq-card.active {\n            border-color: var(--pcnl-primary);\n            box-shadow: 0 10px 25px rgba(2, 132, 199, 0.08);\n        }\n        .pcnl-faq-question-btn {\n            width: 100%;\n            background: none;\n            border: none;\n            padding: 20px 24px;\n            text-align: left;\n            font-family: var(--pcnl-font-heading);\n            font-size: 1.08rem;\n            font-weight: 700;\n            color: var(--pcnl-navy);\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            cursor: pointer;\n            gap: 15px;\n        }\n        .pcnl-faq-question-btn i {\n            width: 32px;\n            height: 32px;\n            background: #e0f2fe;\n            color: var(--pcnl-primary);\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            border-radius: 50%;\n            font-size: 0.85rem;\n            transition: var(--pcnl-transition);\n            flex-shrink: 0;\n        }\n        .pcnl-faq-card.active .pcnl-faq-question-btn i {\n            transform: rotate(180deg);\n            background: var(--pcnl-primary);\n            color: var(--pcnl-white);\n        }\n        .pcnl-faq-answer-content {\n            max-height: 0;\n            overflow: hidden;\n            transition: max-height 0.4s ease, padding 0.4s ease;\n            padding: 0 24px;\n            color: var(--pcnl-slate);\n            font-size: 1.02rem;\n            line-height: 1.7;\n        }\n        .pcnl-faq-card.active .pcnl-faq-answer-content {\n            max-height: 500px;\n            padding-bottom: 24px;\n        }\n    </style>\n<main>\n\n<section class=\"pcnl-hero-section\">\n<div class=\"pcnl-container\">\n<div class=\"pcnl-hero-grid\">\n<div class=\"pcnl-hero-content\">\n<div class=\"pcnl-hero-badge\"><i class=\"fa-solid fa-hospital\"></i> Advanced Kidney Stone Center</div>\n<h1>PCNL Procedure For Kidney Stone Treatment in Ludhiana, Punjab</h1>\n<p>PCNL (Percutaneous Nephrolithotomy) Surgery in Ludhiana, Punjab is an advanced technique to remove large, complex, or multiple kidney stones safely through a tiny incision.</p>\n<a class=\"pcnl-btn-primary\" href=\"/contact-us\">\n<i class=\"fa-solid fa-phone\"></i> Schedule Consultation\n                    </a>\n</div>\n<div class=\"pcnl-hero-image-wrapper\">\n<img alt=\"PCNL Procedure Illustration\" src=\"../assets/images/treatments/PCNL.avif\"/>\n</div>\n</div>\n</div>\n</section>\n\n<div class=\"container\" style=\"padding-top: 15px; padding-bottom: 10px; text-align: center;\">\n<span style=\"display:inline-block; font-size:12.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:#0f766e; margin-bottom:4px;\">\n<i class=\"fa-solid fa-handshake-angle me-1\"></i> Cashless Insurance &amp; TPA Network Partners\n    </span>\n</div>\n\n<link href=\"/assets/css/logo-marquee.css?v=1791364239\" rel=\"stylesheet\"/>\n<div aria-label=\"Insurance &amp; Corporate Partner Logos\" class=\"ks-marquee-wrapper\">\n<div aria-hidden=\"true\" class=\"ks-marquee-fader-left\"></div>\n<div aria-hidden=\"true\" class=\"ks-marquee-fader-right\"></div>\n<div class=\"ks-marquee-container\">\n<div class=\"ks-marquee-viewport\">\n\n<div class=\"ks-marquee-track\">\n<div class=\"ks-marquee-item\">\n<img alt=\"Good Health TPA Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/12.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"UnitedHealthcare PAREKH TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/22.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Aditya Birla Capital Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/37.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Health Insurance TPA of India Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/39.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"AVIVA Life Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/4.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"MedSave Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/40.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Go Digit General Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/44.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Volo Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/45.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Corporate Insurance Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/46.avif\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"IFFCO-TOKIO General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/Thumbnail_378_IFFCO TOKIO LOGO 250x275.jpg\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Apollo DKV Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/apollo-dkv.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Apollo Munich Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/apollo-munich.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Bajaj Allianz Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/bajaj.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Bharti AXA General Insurance Co Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/bharti-axa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Cigna TTK Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/cigna-ttk.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Dedicated Health Care Services TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/dedicated-healthcare.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"E-Meditek TPA Services\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/e-meditek.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Ericson Insurance TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/ericson-insurance.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Family Health Plan Limited (FHPL) Cashless Surgery\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/family-health-plan.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Focus Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/focus-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Happy Insurance TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/happy-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"HDFC ERGO General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/hdfc-ergo.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Health Insurance TPA Services\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/health-insurance-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"ICICI Lombard Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/icici-lombard.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"ICICI Prudential Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/icici-pridential.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Kotak Mahindra General Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/kotak.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"L&amp;T General Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/l-and-t.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Liberty General Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/liberty-videocon.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Max Bupa (Niva Bupa) Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/max-bupa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Medi Assist TPA Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/medi-assist.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Paramount Health: Cashless Treatment Facility\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/paramount-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Park Mediclaim TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/park-1.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Prestige Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/prestige.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Raksha TPA - Cashless Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/raksha.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Reliance General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/reliance.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Religare Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/religare.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Royal Sundaram Alliance Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/royal-sundaram.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Safeway TPA Services Pvt Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/safeway.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"SBI General Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/sbi.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Spurthi Meditech TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/spurthi.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Star Health Insurance - Cashless Treatments Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/star-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Tata AIG General Insurance Logo\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/tata-aig.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Universal Sompo General Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/universal-sompo.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Vidal Health TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/vidal-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Vipul Medcorp TPA - Cashless Facility\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/vipul.webp\"/>\n</div>\n</div>\n\n<div aria-hidden=\"true\" class=\"ks-marquee-track\">\n<div class=\"ks-marquee-item\">\n<img alt=\"Good Health TPA Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/12.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"UnitedHealthcare PAREKH TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/22.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Aditya Birla Capital Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/37.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Health Insurance TPA of India Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/39.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"AVIVA Life Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/4.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"MedSave Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/40.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Go Digit General Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/44.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Volo Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/45.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Corporate Insurance Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/46.avif\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"IFFCO-TOKIO General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/Thumbnail_378_IFFCO TOKIO LOGO 250x275.jpg\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Apollo DKV Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/apollo-dkv.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Apollo Munich Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/apollo-munich.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Bajaj Allianz Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/bajaj.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Bharti AXA General Insurance Co Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/bharti-axa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Cigna TTK Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/cigna-ttk.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Dedicated Health Care Services TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/dedicated-healthcare.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"E-Meditek TPA Services\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/e-meditek.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Ericson Insurance TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/ericson-insurance.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Family Health Plan Limited (FHPL) Cashless Surgery\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/family-health-plan.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Focus Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/focus-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Happy Insurance TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/happy-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"HDFC ERGO General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/hdfc-ergo.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Health Insurance TPA Services\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/health-insurance-tpa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"ICICI Lombard Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/icici-lombard.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"ICICI Prudential Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/icici-pridential.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Kotak Mahindra General Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/kotak.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"L&amp;T General Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/l-and-t.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Liberty General Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/liberty-videocon.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Max Bupa (Niva Bupa) Health Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/max-bupa.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Medi Assist TPA Cashless Network\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/medi-assist.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Paramount Health: Cashless Treatment Facility\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/paramount-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Park Mediclaim TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/park-1.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Prestige Health Insurance TPA\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/prestige.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Raksha TPA - Cashless Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/raksha.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Reliance General Insurance Co. Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/reliance.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Religare Health Insurance Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/religare.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Royal Sundaram Alliance Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/royal-sundaram.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Safeway TPA Services Pvt Ltd\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/safeway.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"SBI General Insurance Cashless Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/sbi.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Spurthi Meditech TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/spurthi.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Star Health Insurance - Cashless Treatments Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/star-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Tata AIG General Insurance Logo\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/tata-aig.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Universal Sompo General Insurance\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/universal-sompo.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Vidal Health TPA Partner\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/vidal-health.webp\"/>\n</div>\n<div class=\"ks-marquee-item\">\n<img alt=\"Vipul Medcorp TPA - Cashless Facility\" class=\"ks-marquee-img\" loading=\"lazy\" src=\"/assets/images/images/vipul.webp\"/>\n</div>\n</div>\n</div>\n</div>\n</div>\n\n<section class=\"pcnl-content-section\">\n<div class=\"pcnl-container\">\n<h2 class=\"pcnl-section-title\">Overview &amp; What is PCNL?</h2>\n<div class=\"pcnl-overview-grid\">\n<div>\n<p class=\"pcnl-section-desc\">Kidney stones get formed in the urinary tract when chemical compounds crystallize in urine. PCNL (Percutaneous Nephrolithotomy) is a specialized technique used to safely extract kidney stones from the upper ureter or kidney when they are too large for standard ureteroscopy or shock wave lithotripsy.</p>\n<p class=\"pcnl-section-desc\">The percutaneous nephrolithotomy procedure is ideal for patients with larger kidney stones. Through a small skin incision of around 1 cm, PCNL allows the surgeon to extract stones of 15mm or larger. For smaller target areas, a refined approach called MINI PCNL may be recommended.</p>\n</div>\n<div class=\"pcnl-center-spotlight\">\n<h3><i class=\"fa-solid fa-user-doctor\"></i> Khosla Kidney Stone &amp; Surgical Centre</h3>\n<p>Under the expertise of Dr. Rajesh Khosla, patients receive individual consultation and safe, effective PCNL procedures customized for minimal discomfort and fast recovery.</p>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"pcnl-content-section\">\n<div class=\"pcnl-container\">\n<h2 class=\"pcnl-section-title\">Kidney Stone Surgery in Ludhiana</h2>\n<p class=\"pcnl-section-desc\">PCNL (Percutaneous Nephrolithotomy) is a small-incision kidney stone surgery whereby urologists remove the stones through a small keyhole tract created at the back.</p>\n<p class=\"pcnl-section-desc\">You should know that when you have to undergo kidney stone surgery in Ludhiana, these are the benefits of using percutaneous nephrolithotomy.</p>\n<ul class=\"pcnl-bullet-list\">\n<li><i class=\"fa-solid fa-check\"></i> It gives the urologists direct access to the kidney, so even large and difficult stones can be treated effectively.</li>\n<li><i class=\"fa-solid fa-check\"></i> This surgery saves the doctors from using traditional open surgery; they make a small incision about 1cm in the back of the patient, which creates a direct tract into the kidney.</li>\n<li><i class=\"fa-solid fa-check\"></i> The urologists will use a specialized tool and laser to break up and vacuum the stone fragments in a single procedure.</li>\n</ul>\n</div>\n</section>\n\n<section class=\"pcnl-content-section\">\n<div class=\"pcnl-container\">\n<h2 class=\"pcnl-section-title\">When is PCNL required?</h2>\n<div class=\"pcnl-card-grid-3\">\n<div class=\"pcnl-info-card\">\n<h3><i class=\"fa-solid fa-circle-dot\"></i> Large and complex kidney stones</h3>\n<p class=\"pcnl-section-desc\">If a patient has kidney stones that are above 2cm in diameter because they cannot pass on their own.</p>\n<p class=\"pcnl-section-desc\">If they are left inside for a long time, they will block the urinary tract, which leads to serious complications.</p>\n</div>\n<div class=\"pcnl-info-card\">\n<h3><i class=\"fa-solid fa-arrows-rotate\"></i> Failed previous treatments</h3>\n<p class=\"pcnl-section-desc\">This surgery is needed when a patient has gone through laser surgery and shock wave lithotripsy has failed to clear the stones.</p>\n<p class=\"pcnl-section-desc\">PCNL is needed because it gives the urologist direct access to fragments and stones that are too hard, strong, or trapped to be cleared by less invasive methods.</p>\n</div>\n<div class=\"pcnl-info-card\">\n<h3><i class=\"fa-solid fa-circle-nodes\"></i> Anatomical problems</h3>\n<p class=\"pcnl-section-desc\">Patients with conditions such as a blocked ureter and abnormal kidney structure that prevents tools from reaching the stones.</p>\n<p class=\"pcnl-section-desc\">This surgery creates a pathway from the skin on the back to the kidney.</p>\n<p class=\"pcnl-section-desc\">The surgeons use instruments that pass through tiny tubes in your back to locate and remove stones from the kidney.</p>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"pcnl-content-section\">\n<div class=\"pcnl-container\">\n<h2 class=\"pcnl-section-title\">Procedure Details &amp; Postoperative Care</h2>\n<div class=\"pcnl-card-grid-2\">\n<div class=\"pcnl-info-card\">\n<h3><i class=\"fa-solid fa-microscope\"></i> How PCNL Procedure is Performed</h3>\n<p class=\"pcnl-section-desc\">The surgery requires general anesthesia. To begin, the surgeon performs a cystoscopy using a thin, lighted telescope to inspect the ureter and bladder. A fine catheter is placed on the stone side to navigate up to the kidney.</p>\n<p class=\"pcnl-section-desc\">Depending on patient positioning (prone or supine), a small incision (8-10 mm tract size) is made over the back near the kidney area under real-time X-ray guidance. An endoscope is passed into the tract to visualize and fragment the stones. A JJ stent is typically placed to aid healing.</p>\n</div>\n<div class=\"pcnl-info-card\">\n<h3><i class=\"fa-solid fa-notes-medical\"></i> Postoperative Care &amp; Stent Tips</h3>\n<p class=\"pcnl-section-desc\">Be mindful of these common post-op signs and contact your doctor if needed:</p>\n<ul class=\"pcnl-bullet-list\">\n<li><i class=\"fa-solid fa-check\"></i> Occasional vomiting or nausea can occur shortly after surgery.</li>\n<li><i class=\"fa-solid fa-check\"></i> Mild pain or urinary frequency in the first 24–48 hours is manageable with medication.</li>\n<li><i class=\"fa-solid fa-check\"></i> Light pink to reddish urine is normal; contact emergency care if severe bleeding occurs.</li>\n<li><i class=\"fa-solid fa-check\"></i> Ureteral stents are small tubes kept for ~14 days for swelling control and are removed at follow-up.</li>\n</ul>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"pcnl-content-section\">\n<div class=\"pcnl-container\">\n<h2 class=\"pcnl-section-title\">Benefits &amp; Potential Risks</h2>\n<div class=\"pcnl-card-grid-2\">\n<div class=\"pcnl-info-card\">\n<h3><i class=\"fa-solid fa-shield-heart\"></i> Major Benefits of PCNL</h3>\n<ul class=\"pcnl-bullet-list\">\n<li><i class=\"fa-solid fa-check\"></i> Minimal Postoperative Pain</li>\n<li><i class=\"fa-solid fa-check\"></i> Preserves Kidney Function &amp; Reduces Tissue Damage</li>\n<li><i class=\"fa-solid fa-check\"></i> Keyhole Minimally-Invasive Approach</li>\n<li><i class=\"fa-solid fa-check\"></i> Significantly Lower Risk of Urinary Tract Infections (UTI)</li>\n<li><i class=\"fa-solid fa-check\"></i> High Clearance Rate for Large / Complex Stones</li>\n</ul>\n</div>\n<div class=\"pcnl-danger-card\">\n<h3><i class=\"fa-solid fa-triangle-exclamation\"></i> Risks and Complications</h3>\n<p style=\"color: #881337; margin-bottom: 12px;\">While PCNL is safe and routine, all surgical approaches carry potential risks to discuss with your surgeon:</p>\n<ul class=\"pcnl-danger-list\">\n<li><i class=\"fa-solid fa-xmark\"></i> <strong>Bleeding:</strong> Significant blood loss can occur, comparable to open surgery safety profiles.</li>\n<li><i class=\"fa-solid fa-xmark\"></i> <strong>Infection:</strong> Low risk when proper post-op antibiotics are taken consistently.</li>\n<li><i class=\"fa-solid fa-xmark\"></i> <strong>Organ/Tissue Injury:</strong> Slight possibility of adjacent organ contact (spleen, liver, lung, bowel, or gallbladder).</li>\n</ul>\n</div>\n</div>\n\n<div class=\"pcnl-decision-box\">\n<div class=\"pcnl-decision-content\">\n<h3>Confused between PCNL or MINI PCNL?</h3>\n<p>Consult Dr. Rajesh Khosla to evaluate your stone size, location, and health parameters to pick the precise procedure for your condition.</p>\n<br/>\n<a class=\"pcnl-btn-primary\" href=\"/contact\">\n<i class=\"fa-solid fa-user-doctor\"></i> Talk to Doctor\n                </a>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"pcnl-faq-section\" id=\"faq\">\n<div class=\"pcnl-container\">\n<div class=\"pcnl-faq-header\">\n<h2 class=\"pcnl-section-title\">FAQ's</h2>\n</div>\n<div class=\"pcnl-faq-list\">\n<div class=\"pcnl-faq-card\">\n<button class=\"pcnl-faq-question-btn\" type=\"button\">1. Is the removal of kidney stones considered as major surgery? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"pcnl-faq-answer-content\">No, because urologists use a less invasive method that gives them direct access to remove the stones with their specialized tools.</div>\n</div>\n<div class=\"pcnl-faq-card\">\n<button class=\"pcnl-faq-question-btn\" type=\"button\">2. How do I know if I need surgery for my kidney stones? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"pcnl-faq-answer-content\">If your stones are below 5 mm, wait; they will disappear on their own. But when the stones are large, you may need percutaneous nephrolithotomy, which removes them and ensures they will not come back.</div>\n</div>\n<div class=\"pcnl-faq-card\">\n<button class=\"pcnl-faq-question-btn\" type=\"button\">3. Do patients feel any pain during the removal of kidney stones? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"pcnl-faq-answer-content\">No, because they will be under anesthesia, meaning they will be asleep during the procedure. They may experience pain when urinating and back pain, especially when surgeons use Percutaneous Nephrolithotomy to remove them.</div>\n</div>\n<div class=\"pcnl-faq-card\">\n<button class=\"pcnl-faq-question-btn\" type=\"button\">4. What happens when the kidney stones stay in for a long time? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"pcnl-faq-answer-content\">If the stones are big, they will block the urinary tract and cause chronic infections. This will affect the flow of urine, which forces it to go back to the kidneys, leading to swelling and pressure known as hydronephrosis.</div>\n</div>\n<div class=\"pcnl-faq-card\">\n<button class=\"pcnl-faq-question-btn\" type=\"button\">5. Is it possible for kidney stones to come back after a percutaneous nephrolithotomy procedure? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"pcnl-faq-answer-content\">Yes, you can have them again, but to be on the safe side, it is important to drink a lot of water, follow the dietary guidelines as per your surgeon's instructions and have regular follow-ups.</div>\n</div>\n<div class=\"pcnl-faq-card\">\n<button class=\"pcnl-faq-question-btn\" type=\"button\">6. How do I know if the kidney stones disappeared on their own? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"pcnl-faq-answer-content\">Generally, stones pass out of your body on their own when you pee, but you experience a sharp pain as they move through.</div>\n</div>\n<div class=\"pcnl-faq-card\">\n<button class=\"pcnl-faq-question-btn\" type=\"button\">7. Do people with kidney stones live a normal life? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"pcnl-faq-answer-content\">Yet they do live a normal life because kidney stones don't stop you from doing your daily activities or reduce your quality of life. They can move out of your body on their own if they are small, through urine.</div>\n</div>\n<div class=\"pcnl-faq-card\">\n<button class=\"pcnl-faq-question-btn\" type=\"button\">8. Are kidney stones deadly? <i class=\"fa-solid fa-chevron-down\"></i></button>\n<div class=\"pcnl-faq-answer-content\">No, the majority of them pass safely without causing any harm; it is rare to hear of death caused by them. But if stones are big, they cause pain and block the urinary tract, which damages the kidneys; you have to get treatment as soon as possible.</div>\n</div>\n</div>\n</div>\n</section>\n\n<script>\n        document.querySelectorAll('.pcnl-faq-question-btn').forEach(button => {\n            button.addEventListener('click', () => {\n                const card = button.parentElement;\n                const isActive = card.classList.contains('active');\n                \n                // Close all cards\n                document.querySelectorAll('.pcnl-faq-card').forEach(c => c.classList.remove('active'));\n                \n                // Open clicked card if it wasn't already active\n                if (!isActive) {\n                    card.classList.add('active');\n                }\n            });\n        });\n    </script>\n\n<section class=\"pcnl-cta-section\">\n<div class=\"pcnl-container\">\n<div class=\"pcnl-cta-box\">\n<div class=\"pcnl-cta-badge\"><i class=\"fa-solid fa-calendar-check\"></i> Khosla Kidney Stone &amp; Surgical Centre</div>\n<h2>Schedule Your Initial Consultation</h2>\n<p>Are you looking for an experienced surgeon for kidney stone management? Book your initial appointment with Dr. Rajesh Khosla to make an informed decision and restore your overall quality of life.</p>\n<a class=\"pcnl-btn-primary\" href=\"/contact-us\">\n<i class=\"fa-solid fa-phone\"></i> Contact Us Today\n                </a>\n</div>\n</div>\n</section>\n</main>",
+    "inline_styles": [
+      ".pcnl-card-grid-3 {\n            display: grid;\n            grid-template-columns: repeat(3, 1fr);\n            gap: 25px;\n            margin-top: 30px;\n        }\n        @media (max-width: 900px) {\n            .pcnl-card-grid-3 {\n                grid-template-columns: 1fr;\n            }\n        }\n        .pcnl-faq-section {\n            padding: 80px 0;\n            background: #f8fafc;\n            border-bottom: 1px solid var(--pcnl-border);\n        }\n        .pcnl-faq-header {\n            text-align: center;\n            margin-bottom: 35px;\n        }\n        .pcnl-faq-header .pcnl-section-title::after {\n            left: 50%;\n            transform: translateX(-50%);\n        }\n        .pcnl-faq-list {\n            max-width: 900px;\n            margin: 0 auto;\n            display: flex;\n            flex-direction: column;\n            gap: 14px;\n        }\n        .pcnl-faq-card {\n            background: var(--pcnl-white);\n            border: 1px solid #cbd5e1;\n            border-radius: 12px;\n            overflow: hidden;\n            box-shadow: 0 2px 4px rgba(0,0,0,0.02);\n            transition: var(--pcnl-transition);\n        }\n        .pcnl-faq-card.active {\n            border-color: var(--pcnl-primary);\n            box-shadow: 0 10px 25px rgba(2, 132, 199, 0.08);\n        }\n        .pcnl-faq-question-btn {\n            width: 100%;\n            background: none;\n            border: none;\n            padding: 20px 24px;\n            text-align: left;\n            font-family: var(--pcnl-font-heading);\n            font-size: 1.08rem;\n            font-weight: 700;\n            color: var(--pcnl-navy);\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            cursor: pointer;\n            gap: 15px;\n        }\n        .pcnl-faq-question-btn i {\n            width: 32px;\n            height: 32px;\n            background: #e0f2fe;\n            color: var(--pcnl-primary);\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            border-radius: 50%;\n            font-size: 0.85rem;\n            transition: var(--pcnl-transition);\n            flex-shrink: 0;\n        }\n        .pcnl-faq-card.active .pcnl-faq-question-btn i {\n            transform: rotate(180deg);\n            background: var(--pcnl-primary);\n            color: var(--pcnl-white);\n        }\n        .pcnl-faq-answer-content {\n            max-height: 0;\n            overflow: hidden;\n            transition: max-height 0.4s ease, padding 0.4s ease;\n            padding: 0 24px;\n            color: var(--pcnl-slate);\n            font-size: 1.02rem;\n            line-height: 1.7;\n        }\n        .pcnl-faq-card.active .pcnl-faq-answer-content {\n            max-height: 500px;\n            padding-bottom: 24px;\n        }"
+    ],
+    "inline_scripts": [
+      {
+        "src": null,
+        "content": "document.querySelectorAll('.pcnl-faq-question-btn').forEach(button => {\n            button.addEventListener('click', () => {\n                const card = button.parentElement;\n                const isActive = card.classList.contains('active');\n                \n                // Close all cards\n                document.querySelectorAll('.pcnl-faq-card').forEach(c => c.classList.remove('active'));\n                \n                // Open clicked card if it wasn't already active\n                if (!isActive) {\n                    card.classList.add('active');\n                }\n            });\n        });"
+      }
+    ]
+  },
+  "media": {
+    "images": [
+      {
+        "src": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "resolved_url": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "local_path": "/external-media/www.facebook.com/tr",
+        "alt": "",
+        "title": "",
+        "width": "1",
+        "height": "1",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/logo/logo-khosla.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "local_path": "/assets/images/logo/logo-khosla.webp",
+        "alt": "Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": "280",
+        "height": "86",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/treatments/PCNL.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/treatments/PCNL.avif",
+        "local_path": "/assets/images/treatments/PCNL.avif",
+        "alt": "PCNL Procedure Illustration",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/12.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/12.webp",
+        "local_path": "/assets/images/images/12.webp",
+        "alt": "Good Health TPA Cashless Network",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/22.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/22.webp",
+        "local_path": "/assets/images/images/22.webp",
+        "alt": "UnitedHealthcare PAREKH TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/37.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/37.webp",
+        "local_path": "/assets/images/images/37.webp",
+        "alt": "Aditya Birla Capital Health Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/39.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/39.webp",
+        "local_path": "/assets/images/images/39.webp",
+        "alt": "Health Insurance TPA of India Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/4.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/4.webp",
+        "local_path": "/assets/images/images/4.webp",
+        "alt": "AVIVA Life Insurance Cashless Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/40.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/40.webp",
+        "local_path": "/assets/images/images/40.webp",
+        "alt": "MedSave Health Insurance TPA",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/44.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/44.webp",
+        "local_path": "/assets/images/images/44.webp",
+        "alt": "Go Digit General Insurance Cashless Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/45.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/45.webp",
+        "local_path": "/assets/images/images/45.webp",
+        "alt": "Volo Health Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/46.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/46.avif",
+        "local_path": "/assets/images/images/46.avif",
+        "alt": "Corporate Insurance Cashless Network",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/Thumbnail_378_IFFCO TOKIO LOGO 250x275.jpg",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/Thumbnail_378_IFFCO TOKIO LOGO 250x275.jpg",
+        "local_path": "/assets/images/images/Thumbnail_378_IFFCO TOKIO LOGO 250x275.jpg",
+        "alt": "IFFCO-TOKIO General Insurance Co. Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/apollo-dkv.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/apollo-dkv.webp",
+        "local_path": "/assets/images/images/apollo-dkv.webp",
+        "alt": "Apollo DKV Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/apollo-munich.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/apollo-munich.webp",
+        "local_path": "/assets/images/images/apollo-munich.webp",
+        "alt": "Apollo Munich Health Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/bajaj.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/bajaj.webp",
+        "local_path": "/assets/images/images/bajaj.webp",
+        "alt": "Bajaj Allianz Health Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/bharti-axa.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/bharti-axa.webp",
+        "local_path": "/assets/images/images/bharti-axa.webp",
+        "alt": "Bharti AXA General Insurance Co Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/cigna-ttk.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/cigna-ttk.webp",
+        "local_path": "/assets/images/images/cigna-ttk.webp",
+        "alt": "Cigna TTK Health Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/dedicated-healthcare.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/dedicated-healthcare.webp",
+        "local_path": "/assets/images/images/dedicated-healthcare.webp",
+        "alt": "Dedicated Health Care Services TPA",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/e-meditek.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/e-meditek.webp",
+        "local_path": "/assets/images/images/e-meditek.webp",
+        "alt": "E-Meditek TPA Services",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/ericson-insurance.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/ericson-insurance.webp",
+        "local_path": "/assets/images/images/ericson-insurance.webp",
+        "alt": "Ericson Insurance TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/family-health-plan.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/family-health-plan.webp",
+        "local_path": "/assets/images/images/family-health-plan.webp",
+        "alt": "Family Health Plan Limited (FHPL) Cashless Surgery",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/focus-tpa.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/focus-tpa.webp",
+        "local_path": "/assets/images/images/focus-tpa.webp",
+        "alt": "Focus Health Insurance TPA",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/happy-tpa.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/happy-tpa.webp",
+        "local_path": "/assets/images/images/happy-tpa.webp",
+        "alt": "Happy Insurance TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/hdfc-ergo.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/hdfc-ergo.webp",
+        "local_path": "/assets/images/images/hdfc-ergo.webp",
+        "alt": "HDFC ERGO General Insurance Co. Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/health-insurance-tpa.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/health-insurance-tpa.webp",
+        "local_path": "/assets/images/images/health-insurance-tpa.webp",
+        "alt": "Health Insurance TPA Services",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/icici-lombard.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/icici-lombard.webp",
+        "local_path": "/assets/images/images/icici-lombard.webp",
+        "alt": "ICICI Lombard Health Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/icici-pridential.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/icici-pridential.webp",
+        "local_path": "/assets/images/images/icici-pridential.webp",
+        "alt": "ICICI Prudential Health Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/kotak.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/kotak.webp",
+        "local_path": "/assets/images/images/kotak.webp",
+        "alt": "Kotak Mahindra General Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/l-and-t.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/l-and-t.webp",
+        "local_path": "/assets/images/images/l-and-t.webp",
+        "alt": "L&T General Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/liberty-videocon.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/liberty-videocon.webp",
+        "local_path": "/assets/images/images/liberty-videocon.webp",
+        "alt": "Liberty General Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/max-bupa.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/max-bupa.webp",
+        "local_path": "/assets/images/images/max-bupa.webp",
+        "alt": "Max Bupa (Niva Bupa) Health Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/medi-assist.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/medi-assist.webp",
+        "local_path": "/assets/images/images/medi-assist.webp",
+        "alt": "Medi Assist TPA Cashless Network",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/paramount-health.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/paramount-health.webp",
+        "local_path": "/assets/images/images/paramount-health.webp",
+        "alt": "Paramount Health: Cashless Treatment Facility",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/park-1.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/park-1.webp",
+        "local_path": "/assets/images/images/park-1.webp",
+        "alt": "Park Mediclaim TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/prestige.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/prestige.webp",
+        "local_path": "/assets/images/images/prestige.webp",
+        "alt": "Prestige Health Insurance TPA",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/raksha.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/raksha.webp",
+        "local_path": "/assets/images/images/raksha.webp",
+        "alt": "Raksha TPA - Cashless Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/reliance.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/reliance.webp",
+        "local_path": "/assets/images/images/reliance.webp",
+        "alt": "Reliance General Insurance Co. Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/religare.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/religare.webp",
+        "local_path": "/assets/images/images/religare.webp",
+        "alt": "Religare Health Insurance Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/royal-sundaram.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/royal-sundaram.webp",
+        "local_path": "/assets/images/images/royal-sundaram.webp",
+        "alt": "Royal Sundaram Alliance Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/safeway.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/safeway.webp",
+        "local_path": "/assets/images/images/safeway.webp",
+        "alt": "Safeway TPA Services Pvt Ltd",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/sbi.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/sbi.webp",
+        "local_path": "/assets/images/images/sbi.webp",
+        "alt": "SBI General Insurance Cashless Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/spurthi.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/spurthi.webp",
+        "local_path": "/assets/images/images/spurthi.webp",
+        "alt": "Spurthi Meditech TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/star-health.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/star-health.webp",
+        "local_path": "/assets/images/images/star-health.webp",
+        "alt": "Star Health Insurance - Cashless Treatments Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/tata-aig.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/tata-aig.webp",
+        "local_path": "/assets/images/images/tata-aig.webp",
+        "alt": "Tata AIG General Insurance Logo",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/universal-sompo.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/universal-sompo.webp",
+        "local_path": "/assets/images/images/universal-sompo.webp",
+        "alt": "Universal Sompo General Insurance",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/vidal-health.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/vidal-health.webp",
+        "local_path": "/assets/images/images/vidal-health.webp",
+        "alt": "Vidal Health TPA Partner",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/images/vipul.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/images/vipul.webp",
+        "local_path": "/assets/images/images/vipul.webp",
+        "alt": "Vipul Medcorp TPA - Cashless Facility",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      }
+    ],
+    "background_images": [],
+    "embeds": [],
+    "documents": [],
+    "video_links_in_scripts": [],
+    "stylesheets": [
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/pcnl.css",
+      "https://khoslastonekidney.com/assets/css/logo-marquee.css?v=1791364239"
+    ]
+  },
+  "links": {
+    "internal": [
+      {
+        "href": "/",
+        "resolved_url": "https://khoslastonekidney.com/",
+        "text": ""
+      },
+      {
+        "href": "/about-us/",
+        "resolved_url": "https://khoslastonekidney.com/about-us/",
+        "text": "About Us"
+      },
+      {
+        "href": "/endourology/",
+        "resolved_url": "https://khoslastonekidney.com/endourology/",
+        "text": "Endourology"
+      },
+      {
+        "href": "/rirs/",
+        "resolved_url": "https://khoslastonekidney.com/rirs/",
+        "text": "RIRS"
+      },
+      {
+        "href": "/mini-pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/mini-pcnl/",
+        "text": "Mini PCNL"
+      },
+      {
+        "href": "/pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/pcnl/",
+        "text": "PCNL"
+      },
+      {
+        "href": "/semirigid-ureteroscopy/",
+        "resolved_url": "https://khoslastonekidney.com/semirigid-ureteroscopy/",
+        "text": "Semirigid Ureteroscopy"
+      },
+      {
+        "href": "/trans-urethral-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/trans-urethral-surgery/",
+        "text": "Trans Urethral Surgery"
+      },
+      {
+        "href": "/holep-for-prostate-enlargement/",
+        "resolved_url": "https://khoslastonekidney.com/holep-for-prostate-enlargement/",
+        "text": "HOLEP for Prostate Enlargement"
+      },
+      {
+        "href": "/laparoscopic-urology/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-urology/",
+        "text": "Laparoscopic Urology"
+      },
+      {
+        "href": "/erectile-dysfunction-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/erectile-dysfunction-treatment/",
+        "text": "Erectile Dysfunction Treatment"
+      },
+      {
+        "href": "/gallbladder-stone-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+        "text": "Gallbladder Stone Treatment"
+      },
+      {
+        "href": "/laparoscopic-and-general-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-and-general-surgery/",
+        "text": "Laparoscopic and General Surgery"
+      },
+      {
+        "href": "/laparoscopic-cholecystectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+        "text": "Laparoscopic Cholecystectomy"
+      },
+      {
+        "href": "/laparoscopic-appendicectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-appendicectomy/",
+        "text": "Laparoscopic Appendicectomy"
+      },
+      {
+        "href": "/laparoscopic-hysterectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hysterectomy/",
+        "text": "Laparoscopic Hysterectomy"
+      },
+      {
+        "href": "/laparoscopic-hernia-repair/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+        "text": "Laparoscopic Hernia Repair"
+      },
+      {
+        "href": "/our-team/",
+        "resolved_url": "https://khoslastonekidney.com/our-team/",
+        "text": "Our Team"
+      },
+      {
+        "href": "/blog/",
+        "resolved_url": "https://khoslastonekidney.com/blog/",
+        "text": "Blog"
+      },
+      {
+        "href": "/empanelments/",
+        "resolved_url": "https://khoslastonekidney.com/empanelments/",
+        "text": "Empanelments"
+      },
+      {
+        "href": "/virtual-tour/",
+        "resolved_url": "https://khoslastonekidney.com/virtual-tour/",
+        "text": "Virtual Tour"
+      },
+      {
+        "href": "/video/",
+        "resolved_url": "https://khoslastonekidney.com/video/",
+        "text": "Video"
+      },
+      {
+        "href": "/contact-us/",
+        "resolved_url": "https://khoslastonekidney.com/contact-us/",
+        "text": "Contact Us"
+      },
+      {
+        "href": "/book-appointment/",
+        "resolved_url": "https://khoslastonekidney.com/book-appointment/",
+        "text": "Book Appointment"
+      },
+      {
+        "href": "/contact-us",
+        "resolved_url": "https://khoslastonekidney.com/contact-us",
+        "text": "Schedule Consultation"
+      },
+      {
+        "href": "/contact",
+        "resolved_url": "https://khoslastonekidney.com/contact",
+        "text": "Talk to Doctor"
+      },
+      {
+        "href": "/best-urologist-near-moga/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-moga/",
+        "text": "› Best Urologist Near Moga"
+      },
+      {
+        "href": "/urologist-in-srinagar/",
+        "resolved_url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+        "text": "› Best Urologist in Srinagar"
+      },
+      {
+        "href": "/best-urologist-near-bathinda/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-bathinda/",
+        "text": "› Best Urologist Near Bathinda"
+      },
+      {
+        "href": "/best-urologist-near-patiala/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-patiala/",
+        "text": "› Best Urologist Near Patiala"
+      },
+      {
+        "href": "/best-urologist-near-jagraon/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-jagraon/",
+        "text": "› Best Urologist Near Jagraon"
+      }
+    ],
+    "external": [
+      {
+        "href": "https://wa.me/919878027290",
+        "text": ""
+      },
+      {
+        "href": "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/@khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://twitter.com/khosla_stone",
+        "text": ""
+      },
+      {
+        "href": "https://in.pinterest.com/khoslastone/",
+        "text": ""
+      }
+    ]
+  }
+}

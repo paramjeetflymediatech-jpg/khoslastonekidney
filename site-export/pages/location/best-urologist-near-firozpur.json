@@ -1,0 +1,544 @@
+{
+  "url": "https://khoslastonekidney.com/best-urologist-near-firozpur/",
+  "final_url": "https://khoslastonekidney.com/best-urologist-near-firozpur/",
+  "slug": "best-urologist-near-firozpur",
+  "category": "location",
+  "status_code": 200,
+  "sitemap": {
+    "url": "https://khoslastonekidney.com/best-urologist-near-firozpur/",
+    "slug": "best-urologist-near-firozpur",
+    "category": "location",
+    "lastmod": "2026-12-05",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  "seo": {
+    "title": "Best Urologist Near Firozpur | Kidney Stone Treatment Cost Near Firozpur",
+    "description": "Top urologist near Firozpur for 100W Holmium laser kidney stone dusting, RIRS, and laparoscopic surgeries at Khosla Stone Kidney Centre.",
+    "keywords": "urologist near firozpur, kidney stone surgery firozpur, laser kidney hospital punjab",
+    "canonical": "https://khoslastonekidney.com/best-urologist-near-firozpur/",
+    "robots": "",
+    "og": {
+      "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+      "og:type": "website",
+      "og:title": "Best Urologist Near Firozpur | Kidney Stone Treatment Cost Near Firozpur",
+      "og:description": "Top urologist near Firozpur for 100W Holmium laser kidney stone dusting, RIRS, and laparoscopic surgeries at Khosla Stone Kidney Centre.",
+      "og:url": "https://khoslastonekidney.com/best-urologist-near-firozpur/",
+      "og:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:secure_url": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:type": "image/png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Best Urologist Near Firozpur | Kidney Stone Treatment Cost Near Firozpur"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Best Urologist Near Firozpur | Kidney Stone Treatment Cost Near Firozpur",
+      "twitter:description": "Top urologist near Firozpur for 100W Holmium laser kidney stone dusting, RIRS, and laparoscopic surgeries at Khosla Stone Kidney Centre.",
+      "twitter:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png"
+    },
+    "other_meta": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "google-site-verification": "x1qHkGPcsywQ2Thds_I0-t8Kj9jSD2IvpKD61qPeKMA"
+    },
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
+        "@id": "https://khoslastonekidney.com/#hospital",
+        "name": "Khosla Stone Kidney & Surgical Centre",
+        "alternateName": "Khosla Hospital",
+        "url": "https://khoslastonekidney.com/",
+        "logo": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "description": "Find the best Kidney Hospital in Ludhiana, Punjab where the most trusted and Award winning Khosla Stone Kidney & Surgical Centre provides urology, nephrology, and kidney treatments at an affordable cost.",
+        "telephone": "+91-98158-25257",
+        "emergencyTelephone": "+91-98780-27290",
+        "priceRange": "₹10,000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141002",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59",
+            "description": "24/7 Emergency Service"
+          }
+        ],
+        "medicalSpecialty": [
+          "Urology",
+          "Nephrology",
+          "Surgical",
+          "LaparoscopicSurgery"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+          "https://twitter.com/khosla_stone",
+          "https://www.instagram.com/khoslastonekidney",
+          "https://in.pinterest.com/khoslastone/",
+          "https://www.youtube.com/@khoslastonekidney"
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Product",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "150"
+        },
+        "description": "Find the best urologist in Ludhiana, Punjab, where the most trusted and Award winning Urology Kidney Hospital in Ludhiana, Khosla Stone Kidney & Surgical Centre, provides urology, nephrology, and gallstones stones, kidney stones, and treatments at an affordable cost.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Khosla Stone Kidney & Surgical Centre"
+        },
+        "name": "Urologist Treatments",
+        "sku": "1",
+        "mpn": "1",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2000",
+          "highPrice": "200000",
+          "offerCount": "2"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jaspal Singh"
+            },
+            "datePublished": "2023-06-03",
+            "description": "Best doctor for urology. Dr Rajesh Khosla Urologist in Ludhiana is well qualified and very hard working. He has a very vast knowledge about his profession. This hospital has a very kind and generous staff. I would recommend this hospital for all your urology and general surgeries.",
+            "name": "Jaspal Singh",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "1",
+              "worstRating": "1"
+            }
+          },
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jas Pavan"
+            },
+            "datePublished": "2023-06-01",
+            "description": "Wonderful experience with khosla hospital. Dr.Rajesh khosla Urologist in Ludhiana is a wonderful surgeon, and the staff was always helpful and kind. They ensured I had a smooth prep, surgery, and follow-up. I am so glad I chose khosla hospital and would highly recommend to anyone.",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "4",
+              "worstRating": "1"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org/",
+        "@type": "Physician",
+        "name": "Dr. Rajesh Khosla",
+        "url": "https://khoslastonekidney.com/advanced-urology/",
+        "currenciesAccepted": "INR",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+        "photo": [
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+          },
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour8.jpg"
+          }
+        ],
+        "openingHours": [
+          "open 24 hours"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressRegion": "ludhiana"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "priceRange": 500,
+        "telephone": "+91-98158-25257",
+        "branchOf": {
+          "@type": "MedicalClinic",
+          "name": "Khosla Stone Kidney & Surgical Centre",
+          "url": "https://khoslastonekidney.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+            "addressRegion": "ludhiana"
+          },
+          "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+        },
+        "medicalSpecialty": "Urologist",
+        "availableService": {
+          "@type": "MedicalTherapy",
+          "name": "Urologist"
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": "Best Urologist Near Firozpur",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Best Urologist Near Firozpur",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Book Priority Consultation",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "100W Holmium Laser",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "20+ Years Experience",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "NABH Pre-Accredited",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Fast 24-Hr Discharge",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Specialized Outstation Assistance for Firozpur Patients",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Signs You Need to See a Urologist",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Treatments are Available Through the Khosla Stone Kidney and Surgical Centre",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Ways You Can Contact Us!",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Advanced Treatments Available",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "RIRS Laser Stone Surgery",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Mini-PCNL Keyhole Surgery",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "HoLEP Laser Prostate Enucleation",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Laparoscopic Gallbladder Surgery",
+        "id": null
+      }
+    ],
+    "breadcrumbs": [
+      "Home",
+      "Locations",
+      "Firozpur"
+    ],
+    "word_count": 952,
+    "text": "Home\n»\nLocations\n»\nFirozpur\nNABH PRE-ACCREDITED CENTRE\nPATIENTS FROM FIROZPUR\nBest Urologist Near Firozpur\nContact our hospital for kidney stone treatment near Firozpur. Dr. Rajesh Khosla, the best urologist, will provide you with first-class treatment.\nTravel Transit: Approx 1 hr 45 mins (110 km) via NH5 National Highway directly to Ludhiana.\nDirect NH5 Highway Accessibility\nPainless Laser Lithotripsy & Quick Recovery\nPre-Approved Cashless Hospitalization\nExperienced Senior Surgical Team (20+ Years)\n24/7 Helpline: 98780-27290\nCashless Mediclaim & TPA\nBook Priority Consultation\nDirect OPD appointment & scan report review with Senior Urologist Dr. Rajesh Khosla.\nLeave this empty\nFull Name *\nPhone Number *\nTreatment Needed\nRIRS Laser Kidney Stone\nPCNL / Mini-PCNL Stone\nHoLEP Laser Prostate (BPH)\nGallbladder Stone Laparoscopy\nGeneral Urology Consultation\nSymptoms or Scan Details\nConfirm Consultation Request\n100W Holmium Laser\nHigh-power dusting pulverizes kidney & ureter stones to fine sand with zero skin cuts.\n20+ Years Experience\nLed by Senior Urologist Dr. Rajesh Khosla with over 10,000+ successful surgical procedures.\nNABH Pre-Accredited\nStringent infection control, modular laminar-flow OTs, and evidence-based patient safety.\nFast 24-Hr Discharge\nMinimally invasive keyhole techniques ensure same-day or 24-hour return to Firozpur.\nSpecialized Outstation Assistance for Firozpur Patients\nPatients traveling from\nFirozpur\nreceive prioritized OPD consultations, same-day digital ultrasound/CT review, and fast-tracked admission scheduling so your entire treatment journey is comfortable, efficient, and seamless.\nSuffering through any urological trouble can prove to be a difficult task. One needs to make certain that you are able to thoroughly seek the best possible diagnosis and treatment. With the help of Khosla Stone Kidney and Surgical Centre, you can easily make certain that you are able to thoroughly enhance the possibility of recovering as quickly as possible. Consult the experts of Khosla Stone Kidney and Surgical Centres today!\nSigns You Need to See a Urologist\nRealising that one might need to consult a urologist can prove to be a thoroughly troubling experience. This is particularly true when one has never had the need to see a specialist before. If you or someone you know has been exhibiting the following signs, you can effectively make certain that you are able to book an appointment with the best urologist near Firozpur.\nFollowing are some signs you need to keep an eye out for:\nIf the act of urination has become painful\nIf your urine is cloudy in appearance\nIf you have observed blood in your urine\nIf you are experiencing difficulty in the act of urination\nIf you are suffering from the trouble of frequent urination in a thorough and effective manner\nIf you are suffering from urine incontinence\nIf there is a burning sensation during urination\nIf you suffer through pain as you urinate\nIf you are suffering from pelvic pain\nIf you have been diagnosed with kidney stones\nIf you are suffering from erectile dysfunction\nIf there is pain in your testicles\nIf you have felt lumps in your testicles\nIf you have been suffering from an enlarged prostate\nIf you have been diagnosed with male infertility\nIf you have been suffering from multiple instances of UTIs\nIf you have been suffering from any of the aforementioned situations, you need to make certain that you are able to thoroughly enhance the possibility of booking an appointment at Khosla Stone Kidney and Surgical Centre.\nTreatments are Available Through the Khosla Stone Kidney and Surgical Centre\nIn order to thoroughly make certain that you are able to find the right treatment facility, you need to make certain that you can thoroughly and effectively find one that offers various urological treatments. With the help of the best urologist near Firozpur, you can easily assess the likelihood of getting the right diagnosis. With the help of Khosla Stone Kidney and Surgical Centre, you can access any of the following treatment facilities in a thorough and reliable manner.\nFollowing are some of the treatment procedures offered at Khosla Kidney Stone and Surgical Centre:\nRIRS\nPCNL\nMini PCNL\nSemirigid Ureteroscopy\nTransurethral surgery\nHOLEP\nGall Bladder Stone Treatment\nLaparoscopic Cholecystectomy\nLaparoscopic Appendicectomy\nLaparoscopic Hysterectomy\nLaparoscopic Hernia Repair\nWhen one suffers from any urological trouble, it can thoroughly prove to be a disconcerting reality. One needs to ensure that you are able to undergo the diagnosis and treatment from the best urologist near Firozpur. At Khosla Stone, Kidney and Surgical Centre, you are thoroughly assured that you can access all these treatments in a meticulous manner. Undergo the best possible care by seeking help from Khosla Stone Kidney and Surgical Centre.\nSuffering from any urological problem can prove to be thoroughly alarming. One needs to make certain that you can compare and contrast kidney stone surgery costs near Firozpur. If you cannot seem to figure out an appointment schedule that works for you in Firozpur, you can easily travel to Ludhiana to make certain that you are able to thoroughly access your treatment from Khosla Stone Kidney and Surgical Centre. Thoroughly address your urological troubles with the help of experts today!\nWays You Can Contact Us!\nTalk to us +91-98158-25257\nWrite to us khosladeepika@rocketmail.com\nVisit our hospital: 451, Khosla Hospital, Near Char Khamba Chowk, Model Town, Ludhiana-141002\nFor more information or to book an appointment with our experts, explore our website thoroughly!\nCLINICAL SUPER-SPECIALTIES\nAdvanced Treatments Available\nExplore our minimally invasive surgical departments trusted by patients across Punjab & North India.\nRIRS Laser Stone Surgery\nUltra-flexible digital endoscopy via natural urinary pathway with zero cuts.\nExplore RIRS →\nMini-PCNL Keyhole Surgery\nDirect visual keyhole extraction for large and complex staghorn stones.\nExplore Mini-PCNL →\nHoLEP Laser Prostate Enucleation\nPermanent tissue clearance for enlarged prostate (BPH) of any gland size.\nExplore HoLEP →\nLaparoscopic Gallbladder Surgery\nHD laparoscopic cholecystectomy for gallstones with next-day normalcy.\nExplore Gallbladder →",
+    "main_html": "<div id=\"mainContent\"></div>\n<main class=\"page-main location-landing-page\" id=\"mainContent\">\n\n<section class=\"location-hero-banner\" id=\"locationHero\">\n<div aria-hidden=\"true\" class=\"banner-overlay-glow\"></div>\n<div class=\"location-container\">\n<nav aria-label=\"Breadcrumb\" class=\"breadcrumb-nav\">\n<ol class=\"breadcrumb-list\">\n<li><a href=\"/\">Home</a></li>\n<li aria-hidden=\"true\" class=\"breadcrumb-separator\">»</li>\n<li><a href=\"/#\">Locations</a></li>\n<li aria-hidden=\"true\" class=\"breadcrumb-separator\">»</li>\n<li aria-current=\"page\" class=\"breadcrumb-item is-active\">Firozpur</li>\n</ol>\n</nav>\n<div class=\"loc-hero-split\">\n\n<div class=\"loc-hero-content\">\n<div class=\"banner-badge-row\">\n<span class=\"banner-badge\">\n<svg fill=\"none\" height=\"13\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"13\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path></svg>\n                            NABH PRE-ACCREDITED CENTRE\n                        </span>\n<span class=\"banner-badge-secondary\">PATIENTS FROM FIROZPUR</span>\n</div>\n<h1 class=\"banner-page-title\">Best Urologist Near Firozpur</h1>\n<p class=\"banner-page-subtitle\">Contact our hospital for kidney stone treatment near Firozpur. Dr. Rajesh Khosla, the best urologist, will provide you with first-class treatment.</p>\n<div style=\"margin-bottom: 25px;\">\n<div style=\"display:flex; align-items:center; gap:10px; color:#2dd4bf; font-weight:600; font-size:15px; margin-bottom:12px;\">\n<i class=\"fa-solid fa-route\"></i> Travel Transit: Approx 1 hr 45 mins (110 km) via NH5 National Highway directly to Ludhiana.\n                        </div>\n<div style=\"display:flex; flex-direction:column; gap:8px;\">\n<div style=\"display:flex; align-items:center; gap:10px; color:#e2e8f0; font-size:14.5px;\">\n<i class=\"fa-solid fa-circle-check\" style=\"color:#2dd4bf;\"></i>\n<span>Direct NH5 Highway Accessibility</span>\n</div>\n<div style=\"display:flex; align-items:center; gap:10px; color:#e2e8f0; font-size:14.5px;\">\n<i class=\"fa-solid fa-circle-check\" style=\"color:#2dd4bf;\"></i>\n<span>Painless Laser Lithotripsy &amp; Quick Recovery</span>\n</div>\n<div style=\"display:flex; align-items:center; gap:10px; color:#e2e8f0; font-size:14.5px;\">\n<i class=\"fa-solid fa-circle-check\" style=\"color:#2dd4bf;\"></i>\n<span>Pre-Approved Cashless Hospitalization</span>\n</div>\n<div style=\"display:flex; align-items:center; gap:10px; color:#e2e8f0; font-size:14.5px;\">\n<i class=\"fa-solid fa-circle-check\" style=\"color:#2dd4bf;\"></i>\n<span>Experienced Senior Surgical Team (20+ Years)</span>\n</div>\n</div>\n</div>\n<div class=\"hero-stats-strip\">\n<a class=\"hero-stat-pill pill-emergency\" href=\"tel:+919878027290\">\n<i class=\"fa-solid fa-phone-volume\"></i> 24/7 Helpline: 98780-27290\n                        </a>\n<a class=\"hero-stat-pill\" href=\"/empanelments/\">\n<i class=\"fa-solid fa-credit-card\"></i> Cashless Mediclaim &amp; TPA\n                        </a>\n</div>\n</div>\n\n<div class=\"loc-hero-form-card\">\n<h3 class=\"loc-hero-form-title\">Book Priority Consultation</h3>\n<p class=\"loc-hero-form-sub\">Direct OPD appointment &amp; scan report review with Senior Urologist Dr. Rajesh Khosla.</p>\n<form action=\"/api/submit-inquiry.php\" class=\"main-inquiry-form\" id=\"locInquiryForm\" method=\"POST\">\n<input name=\"form_type\" type=\"hidden\" value=\"Location Landing: Firozpur\"/>\n<input name=\"page_url\" type=\"hidden\" value=\"/best-urologist-near-firozpur/\"/>\n<input name=\"city\" type=\"hidden\" value=\"Firozpur\"/>\n\n<div aria-hidden=\"true\" style=\"display:none !important; position:absolute !important; left:-9999px !important;\">\n<label for=\"loc_website_url\">Leave this empty</label>\n<input autocomplete=\"off\" id=\"loc_website_url\" name=\"website_url\" tabindex=\"-1\" type=\"text\"/>\n<input autocomplete=\"off\" id=\"loc_hospital_dept_hp\" name=\"hospital_dept_hp\" tabindex=\"-1\" type=\"text\"/>\n</div>\n<div class=\"form-group-item\">\n<label class=\"form-item-label\" style=\"color:#e2e8f0;\">Full Name *</label>\n<input class=\"form-item-input\" name=\"name\" placeholder=\"e.g. Gurpreet Singh\" required=\"\" style=\"background:rgba(255,255,255,0.95);\" type=\"text\"/>\n</div>\n<div class=\"form-row-2col\">\n<div class=\"form-group-item\">\n<label class=\"form-item-label\" style=\"color:#e2e8f0;\">Phone Number *</label>\n<input class=\"form-item-input\" name=\"phone\" placeholder=\"e.g. 9815825257\" required=\"\" style=\"background:rgba(255,255,255,0.95);\" type=\"tel\"/>\n</div>\n<div class=\"form-group-item\">\n<label class=\"form-item-label\" style=\"color:#e2e8f0;\">Treatment Needed</label>\n<select class=\"form-item-select\" name=\"service\" style=\"background:rgba(255,255,255,0.95);\">\n<option value=\"RIRS Laser Kidney Stone\">RIRS Laser Kidney Stone</option>\n<option value=\"PCNL / Mini-PCNL Stone\">PCNL / Mini-PCNL Stone</option>\n<option value=\"HoLEP Laser Prostate\">HoLEP Laser Prostate (BPH)</option>\n<option value=\"Gallbladder Stone Laparoscopy\">Gallbladder Stone Laparoscopy</option>\n<option value=\"General Urology Consult\">General Urology Consultation</option>\n</select>\n</div>\n</div>\n<div class=\"form-group-item\">\n<label class=\"form-item-label\" style=\"color:#e2e8f0;\">Symptoms or Scan Details</label>\n<textarea class=\"form-item-textarea\" name=\"message\" placeholder=\"Describe stone size, scan findings or pain symptoms...\" rows=\"2\" style=\"background:rgba(255,255,255,0.95);\"></textarea>\n</div>\n<div class=\"cf-turnstile-wrap\" style=\"margin: 12px 0 4px;\">\n<div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"dark\"></div>\n</div>\n<button class=\"btn-main-submit\" id=\"locSubmitBtn\" style=\"margin-top:10px;\" type=\"submit\">\n<span>Confirm Consultation Request</span>\n<i class=\"fa-solid fa-arrow-right\"></i>\n</button>\n<div class=\"form-status-msg\" id=\"locFormStatus\" style=\"display:none; margin-top:12px;\"></div>\n</form>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"page-main-wrap\" style=\"padding-top: 50px;\">\n<div class=\"container\">\n<div class=\"loc-features-strip\">\n<div class=\"loc-feature-box\">\n<div class=\"loc-feature-icon\"><i class=\"fa-solid fa-bolt\"></i></div>\n<h3 class=\"loc-feature-title\">100W Holmium Laser</h3>\n<p class=\"loc-feature-desc\">High-power dusting pulverizes kidney &amp; ureter stones to fine sand with zero skin cuts.</p>\n</div>\n<div class=\"loc-feature-box\">\n<div class=\"loc-feature-icon\"><i class=\"fa-solid fa-user-doctor\"></i></div>\n<h3 class=\"loc-feature-title\">20+ Years Experience</h3>\n<p class=\"loc-feature-desc\">Led by Senior Urologist Dr. Rajesh Khosla with over 10,000+ successful surgical procedures.</p>\n</div>\n<div class=\"loc-feature-box\">\n<div class=\"loc-feature-icon\"><i class=\"fa-solid fa-shield-heart\"></i></div>\n<h3 class=\"loc-feature-title\">NABH Pre-Accredited</h3>\n<p class=\"loc-feature-desc\">Stringent infection control, modular laminar-flow OTs, and evidence-based patient safety.</p>\n</div>\n<div class=\"loc-feature-box\">\n<div class=\"loc-feature-icon\"><i class=\"fa-solid fa-clock-rotate-left\"></i></div>\n<h3 class=\"loc-feature-title\">Fast 24-Hr Discharge</h3>\n<p class=\"loc-feature-desc\">Minimally invasive keyhole techniques ensure same-day or 24-hour return to Firozpur.</p>\n</div>\n</div>\n\n<div class=\"loc-travel-guide-card\">\n<i class=\"fa-solid fa-location-dot\" style=\"font-size:38px; color:#0f766e; flex-shrink:0;\"></i>\n<div>\n<h3 style=\"font-family:'Lora',serif; font-size:22px; color:#0a2540; margin:0 0 6px;\">\n                        Specialized Outstation Assistance for Firozpur Patients\n                    </h3>\n<p style=\"font-size:14.5px; color:#334155; margin:0; line-height:1.6;\">\n                        Patients traveling from <strong>Firozpur</strong> receive prioritized OPD consultations, same-day digital ultrasound/CT review, and fast-tracked admission scheduling so your entire treatment journey is comfortable, efficient, and seamless.\n                    </p>\n</div>\n</div>\n\n<div class=\"loc-original-article-card\" style=\"background:#ffffff; border:1px solid #e2e8f0; border-radius:18px; padding:45px 50px; margin: 45px 0; box-shadow:0 4px 24px rgba(0,0,0,0.03);\">\n<div class=\"loc-article-body\" style=\"font-size:16px; line-height:1.85; color:#334155;\">\n<p class=\"loc-content-p\" style=\"text-align: justify;\"><span style=\"font-weight: 400;\">Suffering through any urological trouble can prove to be a difficult task. One needs to make certain that you are able to thoroughly seek the best possible diagnosis and treatment. With the help of Khosla Stone Kidney and Surgical Centre, you can easily make certain that you are able to thoroughly enhance the possibility of recovering as quickly as possible. Consult the experts of Khosla Stone Kidney and Surgical Centres today! </span></p>\n<h2 class=\"loc-content-h2\" style=\"text-align: justify;\"><span style=\"font-weight: 400;\"><strong>Signs You Need to See a Urologist</strong> </span></h2>\n<span style=\"font-weight: 400;\">Realising that one might need to consult a urologist can prove to be a thoroughly troubling experience. This is particularly true when one has never had the need to see a specialist before. If you or someone you know has been exhibiting the following signs, you can effectively make certain that you are able to book an appointment with the best urologist near Firozpur. </span>\n<span style=\"font-weight: 400;\">Following are some signs you need to keep an eye out for: </span>\n<ul>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If the act of urination has become painful </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If your urine is cloudy in appearance </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If you have observed blood in your urine </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If you are experiencing difficulty in the act of urination </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If you are suffering from the trouble of frequent urination in a thorough and effective manner </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If you are suffering from urine incontinence</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If there is a burning sensation during urination </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If you suffer through pain as you urinate </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If you are suffering from pelvic pain </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If you have been diagnosed with kidney stones </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If you are suffering from erectile dysfunction </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If there is pain in your testicles </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If you have felt lumps in your testicles </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If you have been suffering from an enlarged prostate </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If you have been diagnosed with male infertility </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">If you have been suffering from multiple instances of UTIs</span></li>\n</ul>\n<span style=\"font-weight: 400;\">If you have been suffering from any of the aforementioned situations, you need to make certain that you are able to thoroughly enhance the possibility of booking an appointment at Khosla Stone Kidney and Surgical Centre. </span>\n<h2 class=\"loc-content-h2\"><span style=\"font-weight: 400;\"><strong>Treatments are Available Through the Khosla Stone Kidney and Surgical Centre</strong> </span></h2>\n<span style=\"font-weight: 400;\">In order to thoroughly make certain that you are able to find the right treatment facility, you need to make certain that you can thoroughly and effectively find one that offers various urological treatments. With the help of the best urologist near Firozpur, you can easily assess the likelihood of getting the right diagnosis. With the help of Khosla Stone Kidney and Surgical Centre, you can access any of the following treatment facilities in a thorough and reliable manner. </span>\n\n \n\n<span style=\"font-weight: 400;\">Following are some of the treatment procedures offered at Khosla Kidney Stone and Surgical Centre: </span>\n<ul>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">RIRS</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">PCNL</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Mini PCNL</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Semirigid Ureteroscopy</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Transurethral surgery</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">HOLEP</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Gall Bladder Stone Treatment </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Laparoscopic Cholecystectomy</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Laparoscopic Appendicectomy</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Laparoscopic Hysterectomy</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Laparoscopic Hernia Repair</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"></li>\n</ul>\n<span style=\"font-weight: 400;\">When one suffers from any urological trouble, it can thoroughly prove to be a disconcerting reality. One needs to ensure that you are able to undergo the diagnosis and treatment from the best urologist near Firozpur. At Khosla Stone, Kidney and Surgical Centre, you are thoroughly assured that you can access all these treatments in a meticulous manner. Undergo the best possible care by seeking help from Khosla Stone Kidney and Surgical Centre. </span>\n<span style=\"font-weight: 400;\">Suffering from any urological problem can prove to be thoroughly alarming. One needs to make certain that you can compare and contrast kidney stone surgery costs near Firozpur. If you cannot seem to figure out an appointment schedule that works for you in Firozpur, you can easily travel to Ludhiana to make certain that you are able to thoroughly access your treatment from Khosla Stone Kidney and Surgical Centre. Thoroughly address your urological troubles with the help of experts today!  </span>\n<h2 class=\"loc-content-h2\"><strong>Ways You Can Contact Us!</strong></h2>\n<ul>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Talk to us +91-98158-25257</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Write to us khosladeepika@rocketmail.com</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">Visit our hospital: 451, Khosla Hospital, Near Char Khamba Chowk, Model Town, Ludhiana-141002</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><span style=\"font-weight: 400;\">For more information or to book an appointment with our experts, explore our website thoroughly!</span></li>\n</ul>\n</div>\n</div>\n\n<div style=\"margin: 50px 0 20px;\">\n<div style=\"text-align:center; max-width:700px; margin:0 auto 40px;\">\n<span class=\"banner-badge\" style=\"background:#ccfbf1; color:#0f766e; border:none; margin-bottom:10px;\">CLINICAL SUPER-SPECIALTIES</span>\n<h2 style=\"font-family:'Lora',serif; font-size:32px; color:#0a2540; margin:0 0 10px;\">Advanced Treatments Available</h2>\n<p style=\"color:#64748b; font-size:15px;\">Explore our minimally invasive surgical departments trusted by patients across Punjab &amp; North India.</p>\n</div>\n<div class=\"contact-cards-grid\">\n<div class=\"contact-info-card\">\n<h3 class=\"contact-card-title\">RIRS Laser Stone Surgery</h3>\n<p class=\"contact-card-text\">Ultra-flexible digital endoscopy via natural urinary pathway with zero cuts.</p>\n<a class=\"contact-card-link\" href=\"/rirs/\">Explore RIRS →</a>\n</div>\n<div class=\"contact-info-card\">\n<h3 class=\"contact-card-title\">Mini-PCNL Keyhole Surgery</h3>\n<p class=\"contact-card-text\">Direct visual keyhole extraction for large and complex staghorn stones.</p>\n<a class=\"contact-card-link\" href=\"/mini-pcnl/\">Explore Mini-PCNL →</a>\n</div>\n<div class=\"contact-info-card\">\n<h3 class=\"contact-card-title\">HoLEP Laser Prostate Enucleation</h3>\n<p class=\"contact-card-text\">Permanent tissue clearance for enlarged prostate (BPH) of any gland size.</p>\n<a class=\"contact-card-link\" href=\"/holep-for-prostate-enlargement/\">Explore HoLEP →</a>\n</div>\n<div class=\"contact-info-card\">\n<h3 class=\"contact-card-title\">Laparoscopic Gallbladder Surgery</h3>\n<p class=\"contact-card-text\">HD laparoscopic cholecystectomy for gallstones with next-day normalcy.</p>\n<a class=\"contact-card-link\" href=\"/gallbladder-stone-treatment/\">Explore Gallbladder →</a>\n</div>\n</div>\n</div>\n</div>\n</section>\n</main>\n<script>\ndocument.addEventListener('DOMContentLoaded', function() {\n    const locForm = document.getElementById('locInquiryForm');\n    const statusDiv = document.getElementById('locFormStatus');\n    const submitBtn = document.getElementById('locSubmitBtn');\n\n    if (locForm) {\n        locForm.addEventListener('submit', function(e) {\n            e.preventDefault();\n            const formData = new FormData(locForm);\n            const turnstileWidget = locForm.querySelector('.cf-turnstile');\n            if (turnstileWidget && !formData.get('cf-turnstile-response')) {\n                statusDiv.style.display = 'block';\n                statusDiv.className = 'form-status-msg is-error';\n                statusDiv.style.color = '#f87171';\n                statusDiv.innerHTML = 'Please complete the security verification (CAPTCHA) before submitting.';\n                return;\n            }\n            submitBtn.disabled = true;\n            submitBtn.innerHTML = '<span>Processing Consultation Request...</span>';\n            statusDiv.style.display = 'none';\n            fetch(locForm.action, {\n                method: 'POST',\n                body: formData\n            })\n            .then(res => res.json())\n            .then(data => {\n                statusDiv.style.display = 'block';\n                if (data.success || data.status === 'success') {\n                    statusDiv.className = 'form-status-msg is-success';\n                    statusDiv.style.color = '#2dd4bf';\n                    statusDiv.innerHTML = data.message || 'Thank you! Your appointment request has been received. Our coordinator will call you shortly.';\n                    locForm.reset();\n                } else {\n                    statusDiv.className = 'form-status-msg is-error';\n                    statusDiv.style.color = '#f87171';\n                    statusDiv.innerHTML = data.message || 'Submission failed. Please call our surgical helpline at 98780-27290.';\n                }\n            })\n            .catch(err => {\n                statusDiv.style.display = 'block';\n                statusDiv.style.color = '#f87171';\n                statusDiv.innerHTML = 'Network error. Please call +91-98780-27290 directly.';\n            })\n            .finally(() => {\n                submitBtn.disabled = false;\n                submitBtn.innerHTML = '<span>Confirm Consultation Request</span> <i class=\"fa-solid fa-arrow-right\"></i>';\n                if (window.turnstile) { try { window.turnstile.reset(); } catch(err) {} }\n            });\n        });\n    }\n});\n</script>\n<script async=\"\" defer=\"\" src=\"https://challenges.cloudflare.com/turnstile/v0/api.js\"></script>",
+    "inline_styles": [],
+    "inline_scripts": [
+      {
+        "src": null,
+        "content": "document.addEventListener('DOMContentLoaded', function() {\n    const locForm = document.getElementById('locInquiryForm');\n    const statusDiv = document.getElementById('locFormStatus');\n    const submitBtn = document.getElementById('locSubmitBtn');\n\n    if (locForm) {\n        locForm.addEventListener('submit', function(e) {\n            e.preventDefault();\n            const formData = new FormData(locForm);\n            const turnstileWidget = locForm.querySelector('.cf-turnstile');\n            if (turnstileWidget && !formData.get('cf-turnstile-response')) {\n                statusDiv.style.display = 'block';\n                statusDiv.className = 'form-status-msg is-error';\n                statusDiv.style.color = '#f87171';\n                statusDiv.innerHTML = 'Please complete the security verification (CAPTCHA) before submitting.';\n                return;\n            }\n            submitBtn.disabled = true;\n            submitBtn.innerHTML = '<span>Processing Consultation Request...</span>';\n            statusDiv.style.display = 'none';\n            fetch(locForm.action, {\n                method: 'POST',\n                body: formData\n            })\n            .then(res => res.json())\n            .then(data => {\n                statusDiv.style.display = 'block';\n                if (data.success || data.status === 'success') {\n                    statusDiv.className = 'form-status-msg is-success';\n                    statusDiv.style.color = '#2dd4bf';\n                    statusDiv.innerHTML = data.message || 'Thank you! Your appointment request has been received. Our coordinator will call you shortly.';\n                    locForm.reset();\n                } else {\n                    statusDiv.className = 'form-status-msg is-error';\n                    statusDiv.style.color = '#f87171';\n                    statusDiv.innerHTML = data.message || 'Submission failed. Please call our surgical helpline at 98780-27290.';\n                }\n            })\n            .catch(err => {\n                statusDiv.style.display = 'block';\n                statusDiv.style.color = '#f87171';\n                statusDiv.innerHTML = 'Network error. Please call +91-98780-27290 directly.';\n            })\n            .finally(() => {\n                submitBtn.disabled = false;\n                submitBtn.innerHTML = '<span>Confirm Consultation Request</span> <i class=\"fa-solid fa-arrow-right\"></i>';\n                if (window.turnstile) { try { window.turnstile.reset(); } catch(err) {} }\n            });\n        });\n    }\n});"
+      },
+      {
+        "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+        "content": ""
+      }
+    ]
+  },
+  "media": {
+    "images": [
+      {
+        "src": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "resolved_url": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "local_path": "/external-media/www.facebook.com/tr",
+        "alt": "",
+        "title": "",
+        "width": "1",
+        "height": "1",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/logo/logo-khosla.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "local_path": "/assets/images/logo/logo-khosla.webp",
+        "alt": "Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": "280",
+        "height": "86",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      }
+    ],
+    "background_images": [],
+    "embeds": [],
+    "documents": [],
+    "video_links_in_scripts": [],
+    "stylesheets": [
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621"
+    ]
+  },
+  "links": {
+    "internal": [
+      {
+        "href": "/",
+        "resolved_url": "https://khoslastonekidney.com/",
+        "text": ""
+      },
+      {
+        "href": "/about-us/",
+        "resolved_url": "https://khoslastonekidney.com/about-us/",
+        "text": "About Us"
+      },
+      {
+        "href": "/endourology/",
+        "resolved_url": "https://khoslastonekidney.com/endourology/",
+        "text": "Endourology"
+      },
+      {
+        "href": "/rirs/",
+        "resolved_url": "https://khoslastonekidney.com/rirs/",
+        "text": "RIRS"
+      },
+      {
+        "href": "/mini-pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/mini-pcnl/",
+        "text": "Mini PCNL"
+      },
+      {
+        "href": "/pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/pcnl/",
+        "text": "PCNL"
+      },
+      {
+        "href": "/semirigid-ureteroscopy/",
+        "resolved_url": "https://khoslastonekidney.com/semirigid-ureteroscopy/",
+        "text": "Semirigid Ureteroscopy"
+      },
+      {
+        "href": "/trans-urethral-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/trans-urethral-surgery/",
+        "text": "Trans Urethral Surgery"
+      },
+      {
+        "href": "/holep-for-prostate-enlargement/",
+        "resolved_url": "https://khoslastonekidney.com/holep-for-prostate-enlargement/",
+        "text": "HOLEP for Prostate Enlargement"
+      },
+      {
+        "href": "/laparoscopic-urology/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-urology/",
+        "text": "Laparoscopic Urology"
+      },
+      {
+        "href": "/erectile-dysfunction-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/erectile-dysfunction-treatment/",
+        "text": "Erectile Dysfunction Treatment"
+      },
+      {
+        "href": "/gallbladder-stone-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+        "text": "Gallbladder Stone Treatment"
+      },
+      {
+        "href": "/laparoscopic-and-general-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-and-general-surgery/",
+        "text": "Laparoscopic and General Surgery"
+      },
+      {
+        "href": "/laparoscopic-cholecystectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+        "text": "Laparoscopic Cholecystectomy"
+      },
+      {
+        "href": "/laparoscopic-appendicectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-appendicectomy/",
+        "text": "Laparoscopic Appendicectomy"
+      },
+      {
+        "href": "/laparoscopic-hysterectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hysterectomy/",
+        "text": "Laparoscopic Hysterectomy"
+      },
+      {
+        "href": "/laparoscopic-hernia-repair/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+        "text": "Laparoscopic Hernia Repair"
+      },
+      {
+        "href": "/our-team/",
+        "resolved_url": "https://khoslastonekidney.com/our-team/",
+        "text": "Our Team"
+      },
+      {
+        "href": "/blog/",
+        "resolved_url": "https://khoslastonekidney.com/blog/",
+        "text": "Blog"
+      },
+      {
+        "href": "/empanelments/",
+        "resolved_url": "https://khoslastonekidney.com/empanelments/",
+        "text": "Empanelments"
+      },
+      {
+        "href": "/virtual-tour/",
+        "resolved_url": "https://khoslastonekidney.com/virtual-tour/",
+        "text": "Virtual Tour"
+      },
+      {
+        "href": "/video/",
+        "resolved_url": "https://khoslastonekidney.com/video/",
+        "text": "Video"
+      },
+      {
+        "href": "/contact-us/",
+        "resolved_url": "https://khoslastonekidney.com/contact-us/",
+        "text": "Contact Us"
+      },
+      {
+        "href": "/book-appointment/",
+        "resolved_url": "https://khoslastonekidney.com/book-appointment/",
+        "text": "Book Appointment"
+      },
+      {
+        "href": "/best-urologist-near-moga/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-moga/",
+        "text": "› Best Urologist Near Moga"
+      },
+      {
+        "href": "/urologist-in-srinagar/",
+        "resolved_url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+        "text": "› Best Urologist in Srinagar"
+      },
+      {
+        "href": "/best-urologist-near-bathinda/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-bathinda/",
+        "text": "› Best Urologist Near Bathinda"
+      },
+      {
+        "href": "/best-urologist-near-patiala/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-patiala/",
+        "text": "› Best Urologist Near Patiala"
+      },
+      {
+        "href": "/best-urologist-near-jagraon/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-jagraon/",
+        "text": "› Best Urologist Near Jagraon"
+      }
+    ],
+    "external": [
+      {
+        "href": "https://wa.me/919878027290",
+        "text": ""
+      },
+      {
+        "href": "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/@khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://twitter.com/khosla_stone",
+        "text": ""
+      },
+      {
+        "href": "https://in.pinterest.com/khoslastone/",
+        "text": ""
+      }
+    ]
+  }
+}

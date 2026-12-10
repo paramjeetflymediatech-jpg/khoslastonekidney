@@ -1,0 +1,492 @@
+{
+  "url": "https://khoslastonekidney.com/book-appointment/",
+  "final_url": "https://khoslastonekidney.com/book-appointment/",
+  "slug": "book-appointment",
+  "category": "core",
+  "status_code": 200,
+  "sitemap": {
+    "url": "https://khoslastonekidney.com/book-appointment/",
+    "slug": "book-appointment",
+    "category": "core",
+    "lastmod": "2026-12-05",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  "seo": {
+    "title": "Book An Appointment: Khosla Stone Kidney & Surgical Centre",
+    "description": "Here you can easily book an appointment with our doctors by submitting this easy form and you can also book An Appointment by making us a call.",
+    "keywords": "",
+    "canonical": "https://khoslastonekidney.com/book-appointment/",
+    "robots": "",
+    "og": {
+      "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+      "og:type": "website",
+      "og:title": "Book An Appointment: Khosla Stone Kidney & Surgical Centre",
+      "og:description": "Here you can easily book an appointment with our doctors by submitting this easy form and you can also book An Appointment by making us a call.",
+      "og:url": "https://khoslastonekidney.com/book-appointment/",
+      "og:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:secure_url": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:type": "image/png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Book An Appointment: Khosla Stone Kidney & Surgical Centre"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Book An Appointment: Khosla Stone Kidney & Surgical Centre",
+      "twitter:description": "Here you can easily book an appointment with our doctors by submitting this easy form and you can also book An Appointment by making us a call.",
+      "twitter:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png"
+    },
+    "other_meta": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "google-site-verification": "x1qHkGPcsywQ2Thds_I0-t8Kj9jSD2IvpKD61qPeKMA"
+    },
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
+        "@id": "https://khoslastonekidney.com/#hospital",
+        "name": "Khosla Stone Kidney & Surgical Centre",
+        "alternateName": "Khosla Hospital",
+        "url": "https://khoslastonekidney.com/",
+        "logo": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "description": "Find the best Kidney Hospital in Ludhiana, Punjab where the most trusted and Award winning Khosla Stone Kidney & Surgical Centre provides urology, nephrology, and kidney treatments at an affordable cost.",
+        "telephone": "+91-98158-25257",
+        "emergencyTelephone": "+91-98780-27290",
+        "priceRange": "₹10,000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141002",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59",
+            "description": "24/7 Emergency Service"
+          }
+        ],
+        "medicalSpecialty": [
+          "Urology",
+          "Nephrology",
+          "Surgical",
+          "LaparoscopicSurgery"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+          "https://twitter.com/khosla_stone",
+          "https://www.instagram.com/khoslastonekidney",
+          "https://in.pinterest.com/khoslastone/",
+          "https://www.youtube.com/@khoslastonekidney"
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Product",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "150"
+        },
+        "description": "Find the best urologist in Ludhiana, Punjab, where the most trusted and Award winning Urology Kidney Hospital in Ludhiana, Khosla Stone Kidney & Surgical Centre, provides urology, nephrology, and gallstones stones, kidney stones, and treatments at an affordable cost.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Khosla Stone Kidney & Surgical Centre"
+        },
+        "name": "Urologist Treatments",
+        "sku": "1",
+        "mpn": "1",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2000",
+          "highPrice": "200000",
+          "offerCount": "2"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jaspal Singh"
+            },
+            "datePublished": "2023-06-03",
+            "description": "Best doctor for urology. Dr Rajesh Khosla Urologist in Ludhiana is well qualified and very hard working. He has a very vast knowledge about his profession. This hospital has a very kind and generous staff. I would recommend this hospital for all your urology and general surgeries.",
+            "name": "Jaspal Singh",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "1",
+              "worstRating": "1"
+            }
+          },
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jas Pavan"
+            },
+            "datePublished": "2023-06-01",
+            "description": "Wonderful experience with khosla hospital. Dr.Rajesh khosla Urologist in Ludhiana is a wonderful surgeon, and the staff was always helpful and kind. They ensured I had a smooth prep, surgery, and follow-up. I am so glad I chose khosla hospital and would highly recommend to anyone.",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "4",
+              "worstRating": "1"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org/",
+        "@type": "Physician",
+        "name": "Dr. Rajesh Khosla",
+        "url": "https://khoslastonekidney.com/advanced-urology/",
+        "currenciesAccepted": "INR",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+        "photo": [
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+          },
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour8.jpg"
+          }
+        ],
+        "openingHours": [
+          "open 24 hours"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressRegion": "ludhiana"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "priceRange": 500,
+        "telephone": "+91-98158-25257",
+        "branchOf": {
+          "@type": "MedicalClinic",
+          "name": "Khosla Stone Kidney & Surgical Centre",
+          "url": "https://khoslastonekidney.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+            "addressRegion": "ludhiana"
+          },
+          "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+        },
+        "medicalSpecialty": "Urologist",
+        "availableService": {
+          "@type": "MedicalTherapy",
+          "name": "Urologist"
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": "Book Doctor Consultation Online",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Book Doctor Consultation Online",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Appointment Request Form",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Direct Hospital Helplines",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "OPD Consultation Hours",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "Hospital Distinction",
+        "id": null
+      }
+    ],
+    "breadcrumbs": [],
+    "word_count": 277,
+    "text": "Home\n»\nBook Appointment\nPriority Consultation Desk\nBook Doctor Consultation Online\nSchedule your in-person or surgical consultation with Dr. Rajesh Khosla & our senior urology team at Khosla Stone Kidney & Surgical Centre, Model Town, Ludhiana.\nAppointment Request Form\nPlease fill out the form below. Our hospital coordinator will confirm your time slot within 30 minutes.\nLeave this empty\n1\nSelect Doctor & Specialty\nSelect Doctor\n*\nDr. Rajesh Khosla (Chief Urologist & Laparoscopic Surgeon)\nDr. Puneet Khosla (Senior Urologist & Andrology)\nAny Available Senior Specialist\nDepartment / Treatment\n*\nKidney Stone (RIRS / PCNL / Laser)\nGallbladder Stone Treatment\nProstate Enlargement (HoLEP / TURP)\nLaparoscopic & General Surgery\nErectile Dysfunction / Men's Health\nGeneral Urology / Second Opinion\n2\nPreferred Date & Time Slot\nPreferred Appointment Date\n*\nPreferred Time Slot\n*\nMorning\n10 AM - 1 PM\nAfternoon\n1 PM - 4 PM\nEvening\n5 PM - 8 PM\n3\nPatient Contact Details\nPatient Full Name\n*\nContact Phone Number\n*\nCity / District\n*\nEmail Address (Optional)\nDescribe Symptoms / Medical Query (Optional)\nConfirm & Request Appointment\nYour medical details are 100% confidential and secure.\nDirect Hospital Helplines\nNeed urgent surgical consultation or emergency assistance? Call our dedicated hospital desk directly:\n+91 98158-25257\nMain Hospital & OPD Desk\n+91 98780-27290\n24/7 Surgical Helpline\nOPD Consultation Hours\nMonday - Saturday:\n09:00 AM - 02:00 PM\nAfter 02:00 PM:\nBy Appointment Only\nSunday:\nBy Appointment till 1 PM\nEmergency:\n24 Hours Open\nHospital Distinction\nNABH Pre-Accredited\nsuper-specialty urology centre.\n25+ Years\nof clinical excellence led by Dr. Rajesh Khosla.\n100% Cashless\ntreatment with 30+ TPAs & Insurance.\nPrime location in\nModel Town, Ludhiana\nwith convenient parking.",
+    "main_html": "<div id=\"mainContent\"></div>\n<link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css\" rel=\"stylesheet\"/>\n<style>\n/* BOOK APPOINTMENT CUSTOM STYLES */\n.bk-page-wrap {\n    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n    color: #1e293b;\n    background-color: #f8fafc;\n    line-height: 1.6;\n}\n\n.bk-page-wrap * {\n    box-sizing: border-box;\n}\n\n.bk-container {\n    max-width: 1200px;\n    margin: 0 auto;\n    padding: 0 20px;\n}\n\n/* TYPOGRAPHY */\n.bk-page-wrap h1, \n.bk-page-wrap h2, \n.bk-page-wrap h3, \n.bk-page-wrap h4 {\n    font-family: 'Lora', Georgia, 'Times New Roman', serif !important;\n    font-weight: 700 !important;\n    color: #092532;\n    letter-spacing: -0.01em;\n}\n\n/* HERO SECTION */\n.bk-hero-section {\n    background: linear-gradient(135deg, #061c28 0%, #0d3b4f 55%, #082836 100%);\n    color: #ffffff;\n    padding: 50px 0 65px;\n    position: relative;\n    overflow: hidden;\n}\n\n.bk-hero-section::after {\n    content: '';\n    position: absolute;\n    bottom: -30%;\n    right: -10%;\n    width: 450px;\n    height: 450px;\n    background: radial-gradient(circle, rgba(20, 184, 166, 0.15) 0%, transparent 70%);\n    border-radius: 50%;\n    pointer-events: none;\n}\n\n.bk-breadcrumb {\n    list-style: none;\n    padding: 0;\n    margin: 0 0 18px 0;\n    display: flex;\n    flex-wrap: wrap;\n    gap: 8px;\n    font-size: 13.5px;\n    color: #94a3b8;\n}\n\n.bk-breadcrumb a {\n    color: #94a3b8;\n    text-decoration: none;\n    transition: color 0.2s ease;\n}\n\n.bk-breadcrumb a:hover {\n    color: #2dd4bf;\n}\n\n.bk-hero-badge {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    background: rgba(20, 184, 166, 0.18);\n    color: #2dd4bf;\n    border: 1px solid rgba(45, 212, 191, 0.35);\n    padding: 6px 14px;\n    border-radius: 30px;\n    font-size: 12.5px;\n    font-weight: 700;\n    letter-spacing: 0.05em;\n    text-transform: uppercase;\n    margin-bottom: 16px;\n}\n\n.bk-hero-content h1 {\n    color: #ffffff !important;\n    font-size: 38px !important;\n    line-height: 1.25 !important;\n    margin-bottom: 14px;\n}\n\n.bk-hero-content p {\n    font-size: 16.5px;\n    color: #cbd5e1;\n    max-width: 780px;\n    margin: 0;\n    line-height: 1.65;\n}\n\n/* MAIN LAYOUT GRID */\n.bk-main-section {\n    padding: 60px 0 80px;\n}\n\n.bk-layout-grid {\n    display: grid;\n    grid-template-columns: 1.35fr 0.85fr;\n    gap: 40px;\n    align-items: flex-start;\n}\n\n/* APPOINTMENT FORM CARD */\n.bk-form-card {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 20px;\n    padding: 40px;\n    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);\n}\n\n.bk-form-header {\n    margin-bottom: 30px;\n    padding-bottom: 20px;\n    border-bottom: 1px solid #f1f5f9;\n}\n\n.bk-form-header h2 {\n    font-size: 24px !important;\n    margin-bottom: 8px !important;\n}\n\n.bk-form-header p {\n    font-size: 14.5px;\n    color: #64748b;\n    margin: 0;\n}\n\n.bk-step-group {\n    margin-bottom: 32px;\n}\n\n.bk-step-title {\n    font-size: 16px !important;\n    font-family: 'DM Sans', sans-serif !important;\n    font-weight: 700 !important;\n    color: #0f766e !important;\n    display: flex;\n    align-items: center;\n    gap: 10px;\n    margin-bottom: 18px !important;\n    text-transform: uppercase;\n    letter-spacing: 0.04em;\n}\n\n.bk-step-badge {\n    width: 26px;\n    height: 26px;\n    border-radius: 50%;\n    background: #f0fdfa;\n    color: #0f766e;\n    border: 1px solid #99f6e4;\n    font-size: 12px;\n    font-weight: 800;\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n}\n\n/* FORM FIELDS */\n.bk-input-row {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 18px;\n    margin-bottom: 18px;\n}\n\n.bk-input-group {\n    display: flex;\n    flex-direction: column;\n    gap: 6px;\n}\n\n.bk-input-group.full-width {\n    grid-column: 1 / -1;\n}\n\n.bk-input-group label {\n    font-size: 13.5px;\n    font-weight: 600;\n    color: #334155;\n}\n\n.bk-input-group label span {\n    color: #e11d48;\n}\n\n.bk-input-wrap {\n    position: relative;\n    display: flex;\n    align-items: center;\n}\n\n.bk-input-wrap i {\n    position: absolute;\n    left: 14px;\n    color: #94a3b8;\n    font-size: 14px;\n    pointer-events: none;\n}\n\n.bk-input, \n.bk-select, \n.bk-textarea {\n    width: 100%;\n    padding: 12px 14px 12px 40px;\n    border: 1.5px solid #cbd5e1;\n    border-radius: 10px;\n    font-size: 14.5px;\n    color: #1e293b;\n    background-color: #ffffff;\n    transition: all 0.25s ease;\n    font-family: inherit;\n}\n\n.bk-input:focus, \n.bk-select:focus, \n.bk-textarea:focus {\n    outline: none;\n    border-color: #0f766e;\n    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);\n}\n\n.bk-textarea {\n    padding-left: 14px;\n    min-height: 95px;\n    resize: vertical;\n}\n\n/* TIME SLOT SELECTOR - ENHANCED STRUCTURE & AESTHETICS */\n.bk-slot-options {\n    display: grid;\n    grid-template-columns: repeat(3, 1fr);\n    gap: 12px;\n}\n\n.bk-slot-label {\n    display: block;\n    cursor: pointer;\n    margin: 0;\n    user-select: none;\n}\n\n.bk-slot-label input[type=\"radio\"] {\n    position: absolute;\n    opacity: 0;\n    pointer-events: none;\n}\n\n.bk-slot-box {\n    border: 1.5px solid #cbd5e1;\n    border-radius: 12px;\n    padding: 14px 10px;\n    text-align: center;\n    background: #ffffff;\n    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    justify-content: center;\n    position: relative;\n    min-height: 86px;\n}\n\n.bk-slot-box:hover {\n    border-color: #0f766e;\n    background: #f8fafc;\n    transform: translateY(-2px);\n}\n\n.bk-slot-icon {\n    font-size: 16px;\n    margin-bottom: 5px;\n}\n\n.bk-slot-box strong {\n    display: block;\n    font-size: 13.5px;\n    font-weight: 700;\n    color: #0f172a;\n    margin-bottom: 2px;\n    line-height: 1.2;\n}\n\n.bk-slot-box span {\n    font-size: 11.5px;\n    color: #64748b;\n    font-weight: 500;\n}\n\n.bk-slot-label input[type=\"radio\"]:checked + .bk-slot-box {\n    border-color: #0f766e;\n    background: #f0fdfa;\n    box-shadow: 0 4px 14px rgba(15, 118, 110, 0.15);\n}\n\n.bk-slot-label input[type=\"radio\"]:checked + .bk-slot-box strong {\n    color: #0f766e;\n}\n\n.bk-slot-label input[type=\"radio\"]:checked + .bk-slot-box .bk-slot-icon {\n    color: #0f766e !important;\n}\n\n/* SUBMIT BUTTON */\n.bk-submit-btn {\n    width: 100%;\n    background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);\n    color: #ffffff;\n    border: none;\n    padding: 16px 28px;\n    border-radius: 12px;\n    font-size: 16px;\n    font-weight: 700;\n    cursor: pointer;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 10px;\n    box-shadow: 0 6px 20px rgba(20, 184, 166, 0.35);\n    transition: all 0.3s ease;\n}\n\n.bk-submit-btn:hover:not(:disabled) {\n    transform: translateY(-2px);\n    box-shadow: 0 10px 25px rgba(20, 184, 166, 0.45);\n}\n\n.bk-submit-btn:disabled {\n    opacity: 0.7;\n    cursor: not-allowed;\n}\n\n.bk-form-footer-note {\n    text-align: center;\n    font-size: 12.5px;\n    color: #64748b;\n    margin-top: 15px;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 6px;\n}\n\n/* ALERT / STATUS BOX */\n.bk-alert-box {\n    padding: 18px 20px;\n    border-radius: 14px;\n    margin-bottom: 24px;\n    display: none;\n    animation: bkFadeIn 0.35s ease forwards;\n}\n\n@keyframes bkFadeIn {\n    0% { opacity: 0; transform: translateY(-8px); }\n    100% { opacity: 1; transform: translateY(0); }\n}\n\n.bk-alert-box.success {\n    background: #ecfdf5;\n    border: 1.5px solid #6ee7b7;\n    color: #065f46;\n    display: block;\n}\n\n.bk-alert-box.error {\n    background: #fff1f2;\n    border: 1.5px solid #fecdd3;\n    color: #9f1239;\n    display: block;\n}\n\n.bk-alert-title {\n    font-size: 16px;\n    font-weight: 700;\n    display: flex;\n    align-items: center;\n    gap: 8px;\n    margin-bottom: 6px;\n}\n\n.bk-alert-desc {\n    font-size: 14px;\n    line-height: 1.55;\n    margin: 0;\n}\n\n/* SIDEBAR CARDS */\n.bk-sidebar {\n    display: flex;\n    flex-direction: column;\n    gap: 24px;\n}\n\n.bk-side-card {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 16px;\n    padding: 28px;\n    box-shadow: 0 4px 15px rgba(0,0,0,0.03);\n}\n\n.bk-helpline-card {\n    background: linear-gradient(135deg, #092532 0%, #0d3b4f 100%);\n    color: #ffffff;\n    border-bottom: 4px solid #14b8a6;\n}\n\n.bk-helpline-card h3 {\n    color: #ffffff !important;\n    font-size: 20px !important;\n    margin-bottom: 12px !important;\n    display: flex;\n    align-items: center;\n    gap: 10px;\n}\n\n.bk-helpline-card p {\n    color: #cbd5e1;\n    font-size: 14px;\n    margin-bottom: 20px;\n    line-height: 1.6;\n}\n\n.bk-phone-btn {\n    display: flex;\n    align-items: center;\n    gap: 12px;\n    background: rgba(255, 255, 255, 0.1);\n    border: 1px solid rgba(255, 255, 255, 0.2);\n    border-radius: 12px;\n    padding: 12px 18px;\n    color: #ffffff;\n    text-decoration: none;\n    margin-bottom: 10px;\n    transition: all 0.3s ease;\n}\n\n.bk-phone-btn:hover {\n    background: rgba(45, 212, 191, 0.2);\n    border-color: #2dd4bf;\n    color: #2dd4bf;\n    transform: translateX(4px);\n}\n\n.bk-phone-btn i {\n    font-size: 18px;\n    color: #2dd4bf;\n}\n\n.bk-phone-btn strong {\n    display: block;\n    font-size: 15px;\n}\n\n.bk-phone-btn span {\n    font-size: 11px;\n    color: #94a3b8;\n}\n\n/* TIMINGS LIST */\n.bk-timings-list {\n    list-style: none;\n    padding: 0;\n    margin: 0;\n}\n\n.bk-timings-list li {\n    display: flex;\n    justify-content: space-between;\n    padding: 10px 0;\n    border-bottom: 1px solid #f1f5f9;\n    font-size: 14px;\n}\n\n.bk-timings-list li:last-child {\n    border-bottom: none;\n    padding-bottom: 0;\n}\n\n.bk-timings-list .day {\n    font-weight: 600;\n    color: #334155;\n}\n\n.bk-timings-list .time {\n    color: #0f766e;\n    font-weight: 700;\n}\n\n/* TRUST BADGES */\n.bk-trust-list {\n    list-style: none;\n    padding: 0;\n    margin: 0;\n    display: flex;\n    flex-direction: column;\n    gap: 14px;\n}\n\n.bk-trust-list li {\n    display: flex;\n    align-items: flex-start;\n    gap: 12px;\n    font-size: 14px;\n    color: #475569;\n}\n\n.bk-trust-list i {\n    color: #0f766e;\n    font-size: 16px;\n    margin-top: 2px;\n}\n\n/* RESPONSIVE */\n@media (max-width: 992px) {\n    .bk-layout-grid {\n        grid-template-columns: 1fr;\n    }\n}\n\n@media (max-width: 640px) {\n    .bk-form-card {\n        padding: 24px 18px;\n    }\n    .bk-input-row,\n    .bk-slot-options {\n        grid-template-columns: 1fr;\n    }\n    .bk-hero-content h1 {\n        font-size: 28px !important;\n    }\n}\n</style>\n<main class=\"bk-page-wrap\">\n\n<section class=\"bk-hero-section\">\n<div class=\"bk-container\">\n<ul class=\"bk-breadcrumb\">\n<li><a href=\"/\">Home</a></li>\n<li>»</li>\n<li>Book Appointment</li>\n</ul>\n<div class=\"bk-hero-content\">\n<div class=\"bk-hero-badge\">\n<i class=\"fa-regular fa-calendar-check\"></i> Priority Consultation Desk\n                </div>\n<h1>Book Doctor Consultation Online</h1>\n<p>Schedule your in-person or surgical consultation with Dr. Rajesh Khosla &amp; our senior urology team at Khosla Stone Kidney &amp; Surgical Centre, Model Town, Ludhiana.</p>\n</div>\n</div>\n</section>\n\n<section class=\"bk-main-section\">\n<div class=\"bk-container\">\n<div class=\"bk-layout-grid\">\n\n<div class=\"bk-form-card\">\n<div class=\"bk-form-header\">\n<h2>Appointment Request Form</h2>\n<p>Please fill out the form below. Our hospital coordinator will confirm your time slot within 30 minutes.</p>\n</div>\n\n<div class=\"bk-alert-box\" id=\"bkStatusAlert\" role=\"alert\"></div>\n<form action=\"/api/submit-inquiry.php\" id=\"appointmentForm\" method=\"POST\">\n<input name=\"form_type\" type=\"hidden\" value=\"Appointment Booking\"/>\n<input name=\"page_url\" type=\"hidden\" value=\"/book-appointment/\"/>\n\n<div aria-hidden=\"true\" style=\"display:none !important; position:absolute !important; left:-9999px !important;\">\n<label for=\"bk_website_url\">Leave this empty</label>\n<input autocomplete=\"off\" id=\"bk_website_url\" name=\"website_url\" tabindex=\"-1\" type=\"text\"/>\n<input autocomplete=\"off\" id=\"bk_hospital_dept_hp\" name=\"hospital_dept_hp\" tabindex=\"-1\" type=\"text\"/>\n</div>\n\n<div class=\"bk-step-group\">\n<div class=\"bk-step-title\">\n<span class=\"bk-step-badge\">1</span> Select Doctor &amp; Specialty\n                            </div>\n<div class=\"bk-input-row\">\n<div class=\"bk-input-group\">\n<label for=\"doctorSelect\">Select Doctor <span>*</span></label>\n<div class=\"bk-input-wrap\">\n<i class=\"fa-solid fa-user-doctor\"></i>\n<select class=\"bk-select\" id=\"doctorSelect\" name=\"doctor\" required=\"\">\n<option value=\"Dr. Rajesh Khosla (Chief Urologist &amp; Laparoscopic Surgeon)\">Dr. Rajesh Khosla (Chief Urologist &amp; Laparoscopic Surgeon)</option>\n<option value=\"Dr. Puneet Khosla (Senior Urologist &amp; Andrology Specialist)\">Dr. Puneet Khosla (Senior Urologist &amp; Andrology)</option>\n<option value=\"Any Available Senior Specialist\">Any Available Senior Specialist</option>\n</select>\n</div>\n</div>\n<div class=\"bk-input-group\">\n<label for=\"serviceSelect\">Department / Treatment <span>*</span></label>\n<div class=\"bk-input-wrap\">\n<i class=\"fa-solid fa-stethoscope\"></i>\n<select class=\"bk-select\" id=\"serviceSelect\" name=\"service\" required=\"\">\n<option value=\"Kidney Stone (RIRS / PCNL / Laser)\">Kidney Stone (RIRS / PCNL / Laser)</option>\n<option value=\"Gallbladder Stone Treatment\">Gallbladder Stone Treatment</option>\n<option value=\"Prostate Enlargement (HoLEP / TURP)\">Prostate Enlargement (HoLEP / TURP)</option>\n<option value=\"Laparoscopic &amp; General Surgery\">Laparoscopic &amp; General Surgery</option>\n<option value=\"Erectile Dysfunction / Men's Health\">Erectile Dysfunction / Men's Health</option>\n<option value=\"General Urology / Second Opinion\">General Urology / Second Opinion</option>\n</select>\n</div>\n</div>\n</div>\n</div>\n\n<div class=\"bk-step-group\">\n<div class=\"bk-step-title\">\n<span class=\"bk-step-badge\">2</span> Preferred Date &amp; Time Slot\n                            </div>\n<div class=\"bk-input-row\">\n<div class=\"bk-input-group\">\n<label for=\"preferredDate\">Preferred Appointment Date <span>*</span></label>\n<div class=\"bk-input-wrap\">\n<i class=\"fa-regular fa-calendar\"></i>\n<input class=\"bk-input\" id=\"preferredDate\" min=\"2026-12-09\" name=\"preferred_date\" required=\"\" type=\"date\" value=\"2026-12-09\"/>\n</div>\n</div>\n<div class=\"bk-input-group\">\n<label>Preferred Time Slot <span>*</span></label>\n<div class=\"bk-slot-options\">\n\n<label class=\"bk-slot-label\">\n<input checked=\"\" name=\"time_slot\" type=\"radio\" value=\"Morning (10:00 AM - 01:00 PM)\"/>\n<div class=\"bk-slot-box\">\n<i class=\"fa-regular fa-sun bk-slot-icon\" style=\"color: #f59e0b;\"></i>\n<strong>Morning</strong>\n<span>10 AM - 1 PM</span>\n</div>\n</label>\n\n<label class=\"bk-slot-label\">\n<input name=\"time_slot\" type=\"radio\" value=\"Afternoon (01:00 PM - 04:00 PM)\"/>\n<div class=\"bk-slot-box\">\n<i class=\"fa-solid fa-cloud-sun bk-slot-icon\" style=\"color: #0ea5e9;\"></i>\n<strong>Afternoon</strong>\n<span>1 PM - 4 PM</span>\n</div>\n</label>\n\n<label class=\"bk-slot-label\">\n<input name=\"time_slot\" type=\"radio\" value=\"Evening (05:00 PM - 08:00 PM)\"/>\n<div class=\"bk-slot-box\">\n<i class=\"fa-solid fa-moon bk-slot-icon\" style=\"color: #6366f1;\"></i>\n<strong>Evening</strong>\n<span>5 PM - 8 PM</span>\n</div>\n</label>\n</div>\n</div>\n</div>\n</div>\n\n<div class=\"bk-step-group\">\n<div class=\"bk-step-title\">\n<span class=\"bk-step-badge\">3</span> Patient Contact Details\n                            </div>\n<div class=\"bk-input-row\">\n<div class=\"bk-input-group\">\n<label for=\"patientName\">Patient Full Name <span>*</span></label>\n<div class=\"bk-input-wrap\">\n<i class=\"fa-regular fa-user\"></i>\n<input class=\"bk-input\" id=\"patientName\" name=\"name\" placeholder=\"e.g. Ramesh Kumar\" required=\"\" type=\"text\"/>\n</div>\n</div>\n<div class=\"bk-input-group\">\n<label for=\"patientPhone\">Contact Phone Number <span>*</span></label>\n<div class=\"bk-input-wrap\">\n<i class=\"fa-solid fa-phone\"></i>\n<input class=\"bk-input\" id=\"patientPhone\" maxlength=\"10\" minlength=\"10\" name=\"phone\" pattern=\"[6-9][0-9]{9}\" placeholder=\"e.g. 98150XXXXX\" required=\"\" title=\"Please enter a valid 10-digit Indian mobile number starting with 6, 7, 8, or 9\" type=\"tel\"/>\n</div>\n</div>\n</div>\n<div class=\"bk-input-row\">\n<div class=\"bk-input-group\">\n<label for=\"patientCity\">City / District <span>*</span></label>\n<div class=\"bk-input-wrap\">\n<i class=\"fa-solid fa-location-dot\"></i>\n<input class=\"bk-input\" id=\"patientCity\" name=\"city\" placeholder=\"e.g. Ludhiana, Moga, Bathinda\" required=\"\" type=\"text\"/>\n</div>\n</div>\n<div class=\"bk-input-group\">\n<label for=\"patientEmail\">Email Address (Optional)</label>\n<div class=\"bk-input-wrap\">\n<i class=\"fa-regular fa-envelope\"></i>\n<input class=\"bk-input\" id=\"patientEmail\" name=\"email\" placeholder=\"e.g. yourname@gmail.com\" type=\"email\"/>\n</div>\n</div>\n</div>\n<div class=\"bk-input-group full-width\">\n<label for=\"patientNotes\">Describe Symptoms / Medical Query (Optional)</label>\n<textarea class=\"bk-textarea\" id=\"patientNotes\" name=\"message\" placeholder=\"Briefly describe your symptoms, stone size, previous reports, or questions...\"></textarea>\n</div>\n</div>\n\n<div class=\"bk-turnstile-wrap\" style=\"margin: 18px 0;\">\n<div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"light\"></div>\n</div>\n\n<button class=\"bk-submit-btn\" id=\"bkSubmitBtn\" type=\"submit\">\n<i class=\"fa-solid fa-calendar-check\"></i>\n<span id=\"bkSubmitBtnText\">Confirm &amp; Request Appointment</span>\n</button>\n<div class=\"bk-form-footer-note\">\n<i class=\"fa-solid fa-lock\"></i> Your medical details are 100% confidential and secure.\n                        </div>\n</form>\n</div>\n\n<aside class=\"bk-sidebar\">\n\n<div class=\"bk-side-card bk-helpline-card\">\n<h3><i class=\"fa-solid fa-phone-volume\"></i> Direct Hospital Helplines</h3>\n<p>Need urgent surgical consultation or emergency assistance? Call our dedicated hospital desk directly:</p>\n<a class=\"bk-phone-btn\" href=\"tel:9815825257\">\n<i class=\"fa-solid fa-mobile-screen-button\"></i>\n<div>\n<strong>+91 98158-25257</strong>\n<span>Main Hospital &amp; OPD Desk</span>\n</div>\n</a>\n<a class=\"bk-phone-btn\" href=\"tel:9878027290\">\n<i class=\"fa-solid fa-truck-medical\"></i>\n<div>\n<strong>+91 98780-27290</strong>\n<span>24/7 Surgical Helpline</span>\n</div>\n</a>\n</div>\n\n<div class=\"bk-side-card\">\n<h4 style=\"font-size: 18px !important; margin-bottom: 14px !important; display: flex; align-items: center; gap: 8px;\">\n<i class=\"fa-regular fa-clock\" style=\"color: #0f766e;\"></i> OPD Consultation Hours\n                        </h4>\n<ul class=\"bk-timings-list\">\n<li>\n<span class=\"day\">Monday - Saturday:</span>\n<span class=\"time\">09:00 AM - 02:00 PM</span>\n</li>\n<li>\n<span class=\"day\">After 02:00 PM:</span>\n<span class=\"time\">By Appointment Only</span>\n</li>\n<li>\n<span class=\"day\">Sunday:</span>\n<span class=\"time\">By Appointment till 1 PM</span>\n</li>\n<li>\n<span class=\"day\">Emergency:</span>\n<span class=\"time\" style=\"color: #e11d48;\">24 Hours Open</span>\n</li>\n</ul>\n</div>\n\n<div class=\"bk-side-card\">\n<h4 style=\"font-size: 18px !important; margin-bottom: 14px !important; display: flex; align-items: center; gap: 8px;\">\n<i class=\"fa-solid fa-shield-heart\" style=\"color: #0f766e;\"></i> Hospital Distinction\n                        </h4>\n<ul class=\"bk-trust-list\">\n<li>\n<i class=\"fa-solid fa-circle-check\"></i>\n<span><strong>NABH Pre-Accredited</strong> super-specialty urology centre.</span>\n</li>\n<li>\n<i class=\"fa-solid fa-circle-check\"></i>\n<span><strong>25+ Years</strong> of clinical excellence led by Dr. Rajesh Khosla.</span>\n</li>\n<li>\n<i class=\"fa-solid fa-circle-check\"></i>\n<span><strong>100% Cashless</strong> treatment with 30+ TPAs &amp; Insurance.</span>\n</li>\n<li>\n<i class=\"fa-solid fa-circle-check\"></i>\n<span>Prime location in <strong>Model Town, Ludhiana</strong> with convenient parking.</span>\n</li>\n</ul>\n</div>\n</aside>\n</div>\n</div>\n</section>\n</main>\n<script>\ndocument.addEventListener('DOMContentLoaded', function() {\n    const form = document.getElementById('appointmentForm');\n    const submitBtn = document.getElementById('bkSubmitBtn');\n    const submitBtnText = document.getElementById('bkSubmitBtnText');\n    const alertBox = document.getElementById('bkStatusAlert');\n\n    if (form) {\n        form.addEventListener('submit', function(e) {\n            e.preventDefault();\n\n            const formData = new FormData(form);\n            const turnstileWidget = form.querySelector('.cf-turnstile');\n            if (turnstileWidget && !formData.get('cf-turnstile-response')) {\n                alertBox.className = 'bk-alert-box error';\n                alertBox.innerHTML = `\n                    <div class=\"bk-alert-title\"><i class=\"fa-solid fa-shield-halved\"></i> Security Verification Required</div>\n                    <p class=\"bk-alert-desc\">Please complete the security check (CAPTCHA) above before submitting your request.</p>\n                `;\n                alertBox.style.display = 'block';\n                alertBox.scrollIntoView({ behavior: 'smooth', block: 'center' });\n                return;\n            }\n\n            // Disable submit button & show loading\n            submitBtn.disabled = true;\n            submitBtnText.innerHTML = '<i class=\"fa-solid fa-circle-notch fa-spin\"></i> Submitting Request...';\n            alertBox.style.display = 'none';\n            alertBox.className = 'bk-alert-box';\n\n            fetch('/api/submit-inquiry.php', {\n                method: 'POST',\n                body: formData\n            })\n            .then(res => res.json())\n            .then(data => {\n                submitBtn.disabled = false;\n                submitBtnText.innerHTML = 'Confirm &amp; Request Appointment';\n                if (window.turnstile) { try { window.turnstile.reset(); } catch(err) {} }\n\n                if (data.success) {\n                    alertBox.className = 'bk-alert-box success';\n                    alertBox.innerHTML = `\n                        <div class=\"bk-alert-title\"><i class=\"fa-solid fa-circle-check\"></i> Appointment Request Received!</div>\n                        <p class=\"bk-alert-desc\">Thank you! Your appointment request has been logged successfully (Ref #${data.inquiry_id || 'KH-REQ'}). Our hospital coordinator will call you shortly to confirm your time slot.</p>\n                    `;\n                    alertBox.style.display = 'block';\n                    form.reset();\n                    // Scroll to alert\n                    alertBox.scrollIntoView({ behavior: 'smooth', block: 'center' });\n                } else {\n                    alertBox.className = 'bk-alert-box error';\n                    alertBox.innerHTML = `\n                        <div class=\"bk-alert-title\"><i class=\"fa-solid fa-triangle-exclamation\"></i> Submission Error</div>\n                        <p class=\"bk-alert-desc\">${data.message || 'Unable to submit your request. Please call us directly at +91 98158-25257.'}</p>\n                    `;\n                    alertBox.style.display = 'block';\n                }\n            })\n            .catch(err => {\n                submitBtn.disabled = false;\n                submitBtnText.innerHTML = 'Confirm &amp; Request Appointment';\n                if (window.turnstile) { try { window.turnstile.reset(); } catch(e) {} }\n                alertBox.className = 'bk-alert-box error';\n                alertBox.innerHTML = `\n                    <div class=\"bk-alert-title\"><i class=\"fa-solid fa-triangle-exclamation\"></i> Network Connection Error</div>\n                    <p class=\"bk-alert-desc\">Failed to connect to the hospital desk. Please call our 24/7 surgical helpline at <a href=\"tel:+919815825257\" style=\"color: inherit; font-weight: bold; text-decoration: underline;\">+91 98158-25257</a>.</p>\n                `;\n                alertBox.style.display = 'block';\n            });\n        });\n    }\n});\n</script>\n<script async=\"\" defer=\"\" src=\"https://challenges.cloudflare.com/turnstile/v0/api.js\"></script>",
+    "inline_styles": [
+      "/* BOOK APPOINTMENT CUSTOM STYLES */\n.bk-page-wrap {\n    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n    color: #1e293b;\n    background-color: #f8fafc;\n    line-height: 1.6;\n}\n\n.bk-page-wrap * {\n    box-sizing: border-box;\n}\n\n.bk-container {\n    max-width: 1200px;\n    margin: 0 auto;\n    padding: 0 20px;\n}\n\n/* TYPOGRAPHY */\n.bk-page-wrap h1, \n.bk-page-wrap h2, \n.bk-page-wrap h3, \n.bk-page-wrap h4 {\n    font-family: 'Lora', Georgia, 'Times New Roman', serif !important;\n    font-weight: 700 !important;\n    color: #092532;\n    letter-spacing: -0.01em;\n}\n\n/* HERO SECTION */\n.bk-hero-section {\n    background: linear-gradient(135deg, #061c28 0%, #0d3b4f 55%, #082836 100%);\n    color: #ffffff;\n    padding: 50px 0 65px;\n    position: relative;\n    overflow: hidden;\n}\n\n.bk-hero-section::after {\n    content: '';\n    position: absolute;\n    bottom: -30%;\n    right: -10%;\n    width: 450px;\n    height: 450px;\n    background: radial-gradient(circle, rgba(20, 184, 166, 0.15) 0%, transparent 70%);\n    border-radius: 50%;\n    pointer-events: none;\n}\n\n.bk-breadcrumb {\n    list-style: none;\n    padding: 0;\n    margin: 0 0 18px 0;\n    display: flex;\n    flex-wrap: wrap;\n    gap: 8px;\n    font-size: 13.5px;\n    color: #94a3b8;\n}\n\n.bk-breadcrumb a {\n    color: #94a3b8;\n    text-decoration: none;\n    transition: color 0.2s ease;\n}\n\n.bk-breadcrumb a:hover {\n    color: #2dd4bf;\n}\n\n.bk-hero-badge {\n    display: inline-flex;\n    align-items: center;\n    gap: 8px;\n    background: rgba(20, 184, 166, 0.18);\n    color: #2dd4bf;\n    border: 1px solid rgba(45, 212, 191, 0.35);\n    padding: 6px 14px;\n    border-radius: 30px;\n    font-size: 12.5px;\n    font-weight: 700;\n    letter-spacing: 0.05em;\n    text-transform: uppercase;\n    margin-bottom: 16px;\n}\n\n.bk-hero-content h1 {\n    color: #ffffff !important;\n    font-size: 38px !important;\n    line-height: 1.25 !important;\n    margin-bottom: 14px;\n}\n\n.bk-hero-content p {\n    font-size: 16.5px;\n    color: #cbd5e1;\n    max-width: 780px;\n    margin: 0;\n    line-height: 1.65;\n}\n\n/* MAIN LAYOUT GRID */\n.bk-main-section {\n    padding: 60px 0 80px;\n}\n\n.bk-layout-grid {\n    display: grid;\n    grid-template-columns: 1.35fr 0.85fr;\n    gap: 40px;\n    align-items: flex-start;\n}\n\n/* APPOINTMENT FORM CARD */\n.bk-form-card {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 20px;\n    padding: 40px;\n    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);\n}\n\n.bk-form-header {\n    margin-bottom: 30px;\n    padding-bottom: 20px;\n    border-bottom: 1px solid #f1f5f9;\n}\n\n.bk-form-header h2 {\n    font-size: 24px !important;\n    margin-bottom: 8px !important;\n}\n\n.bk-form-header p {\n    font-size: 14.5px;\n    color: #64748b;\n    margin: 0;\n}\n\n.bk-step-group {\n    margin-bottom: 32px;\n}\n\n.bk-step-title {\n    font-size: 16px !important;\n    font-family: 'DM Sans', sans-serif !important;\n    font-weight: 700 !important;\n    color: #0f766e !important;\n    display: flex;\n    align-items: center;\n    gap: 10px;\n    margin-bottom: 18px !important;\n    text-transform: uppercase;\n    letter-spacing: 0.04em;\n}\n\n.bk-step-badge {\n    width: 26px;\n    height: 26px;\n    border-radius: 50%;\n    background: #f0fdfa;\n    color: #0f766e;\n    border: 1px solid #99f6e4;\n    font-size: 12px;\n    font-weight: 800;\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n}\n\n/* FORM FIELDS */\n.bk-input-row {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 18px;\n    margin-bottom: 18px;\n}\n\n.bk-input-group {\n    display: flex;\n    flex-direction: column;\n    gap: 6px;\n}\n\n.bk-input-group.full-width {\n    grid-column: 1 / -1;\n}\n\n.bk-input-group label {\n    font-size: 13.5px;\n    font-weight: 600;\n    color: #334155;\n}\n\n.bk-input-group label span {\n    color: #e11d48;\n}\n\n.bk-input-wrap {\n    position: relative;\n    display: flex;\n    align-items: center;\n}\n\n.bk-input-wrap i {\n    position: absolute;\n    left: 14px;\n    color: #94a3b8;\n    font-size: 14px;\n    pointer-events: none;\n}\n\n.bk-input, \n.bk-select, \n.bk-textarea {\n    width: 100%;\n    padding: 12px 14px 12px 40px;\n    border: 1.5px solid #cbd5e1;\n    border-radius: 10px;\n    font-size: 14.5px;\n    color: #1e293b;\n    background-color: #ffffff;\n    transition: all 0.25s ease;\n    font-family: inherit;\n}\n\n.bk-input:focus, \n.bk-select:focus, \n.bk-textarea:focus {\n    outline: none;\n    border-color: #0f766e;\n    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);\n}\n\n.bk-textarea {\n    padding-left: 14px;\n    min-height: 95px;\n    resize: vertical;\n}\n\n/* TIME SLOT SELECTOR - ENHANCED STRUCTURE & AESTHETICS */\n.bk-slot-options {\n    display: grid;\n    grid-template-columns: repeat(3, 1fr);\n    gap: 12px;\n}\n\n.bk-slot-label {\n    display: block;\n    cursor: pointer;\n    margin: 0;\n    user-select: none;\n}\n\n.bk-slot-label input[type=\"radio\"] {\n    position: absolute;\n    opacity: 0;\n    pointer-events: none;\n}\n\n.bk-slot-box {\n    border: 1.5px solid #cbd5e1;\n    border-radius: 12px;\n    padding: 14px 10px;\n    text-align: center;\n    background: #ffffff;\n    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);\n    display: flex;\n    flex-direction: column;\n    align-items: center;\n    justify-content: center;\n    position: relative;\n    min-height: 86px;\n}\n\n.bk-slot-box:hover {\n    border-color: #0f766e;\n    background: #f8fafc;\n    transform: translateY(-2px);\n}\n\n.bk-slot-icon {\n    font-size: 16px;\n    margin-bottom: 5px;\n}\n\n.bk-slot-box strong {\n    display: block;\n    font-size: 13.5px;\n    font-weight: 700;\n    color: #0f172a;\n    margin-bottom: 2px;\n    line-height: 1.2;\n}\n\n.bk-slot-box span {\n    font-size: 11.5px;\n    color: #64748b;\n    font-weight: 500;\n}\n\n.bk-slot-label input[type=\"radio\"]:checked + .bk-slot-box {\n    border-color: #0f766e;\n    background: #f0fdfa;\n    box-shadow: 0 4px 14px rgba(15, 118, 110, 0.15);\n}\n\n.bk-slot-label input[type=\"radio\"]:checked + .bk-slot-box strong {\n    color: #0f766e;\n}\n\n.bk-slot-label input[type=\"radio\"]:checked + .bk-slot-box .bk-slot-icon {\n    color: #0f766e !important;\n}\n\n/* SUBMIT BUTTON */\n.bk-submit-btn {\n    width: 100%;\n    background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);\n    color: #ffffff;\n    border: none;\n    padding: 16px 28px;\n    border-radius: 12px;\n    font-size: 16px;\n    font-weight: 700;\n    cursor: pointer;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 10px;\n    box-shadow: 0 6px 20px rgba(20, 184, 166, 0.35);\n    transition: all 0.3s ease;\n}\n\n.bk-submit-btn:hover:not(:disabled) {\n    transform: translateY(-2px);\n    box-shadow: 0 10px 25px rgba(20, 184, 166, 0.45);\n}\n\n.bk-submit-btn:disabled {\n    opacity: 0.7;\n    cursor: not-allowed;\n}\n\n.bk-form-footer-note {\n    text-align: center;\n    font-size: 12.5px;\n    color: #64748b;\n    margin-top: 15px;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 6px;\n}\n\n/* ALERT / STATUS BOX */\n.bk-alert-box {\n    padding: 18px 20px;\n    border-radius: 14px;\n    margin-bottom: 24px;\n    display: none;\n    animation: bkFadeIn 0.35s ease forwards;\n}\n\n@keyframes bkFadeIn {\n    0% { opacity: 0; transform: translateY(-8px); }\n    100% { opacity: 1; transform: translateY(0); }\n}\n\n.bk-alert-box.success {\n    background: #ecfdf5;\n    border: 1.5px solid #6ee7b7;\n    color: #065f46;\n    display: block;\n}\n\n.bk-alert-box.error {\n    background: #fff1f2;\n    border: 1.5px solid #fecdd3;\n    color: #9f1239;\n    display: block;\n}\n\n.bk-alert-title {\n    font-size: 16px;\n    font-weight: 700;\n    display: flex;\n    align-items: center;\n    gap: 8px;\n    margin-bottom: 6px;\n}\n\n.bk-alert-desc {\n    font-size: 14px;\n    line-height: 1.55;\n    margin: 0;\n}\n\n/* SIDEBAR CARDS */\n.bk-sidebar {\n    display: flex;\n    flex-direction: column;\n    gap: 24px;\n}\n\n.bk-side-card {\n    background: #ffffff;\n    border: 1px solid #e2e8f0;\n    border-radius: 16px;\n    padding: 28px;\n    box-shadow: 0 4px 15px rgba(0,0,0,0.03);\n}\n\n.bk-helpline-card {\n    background: linear-gradient(135deg, #092532 0%, #0d3b4f 100%);\n    color: #ffffff;\n    border-bottom: 4px solid #14b8a6;\n}\n\n.bk-helpline-card h3 {\n    color: #ffffff !important;\n    font-size: 20px !important;\n    margin-bottom: 12px !important;\n    display: flex;\n    align-items: center;\n    gap: 10px;\n}\n\n.bk-helpline-card p {\n    color: #cbd5e1;\n    font-size: 14px;\n    margin-bottom: 20px;\n    line-height: 1.6;\n}\n\n.bk-phone-btn {\n    display: flex;\n    align-items: center;\n    gap: 12px;\n    background: rgba(255, 255, 255, 0.1);\n    border: 1px solid rgba(255, 255, 255, 0.2);\n    border-radius: 12px;\n    padding: 12px 18px;\n    color: #ffffff;\n    text-decoration: none;\n    margin-bottom: 10px;\n    transition: all 0.3s ease;\n}\n\n.bk-phone-btn:hover {\n    background: rgba(45, 212, 191, 0.2);\n    border-color: #2dd4bf;\n    color: #2dd4bf;\n    transform: translateX(4px);\n}\n\n.bk-phone-btn i {\n    font-size: 18px;\n    color: #2dd4bf;\n}\n\n.bk-phone-btn strong {\n    display: block;\n    font-size: 15px;\n}\n\n.bk-phone-btn span {\n    font-size: 11px;\n    color: #94a3b8;\n}\n\n/* TIMINGS LIST */\n.bk-timings-list {\n    list-style: none;\n    padding: 0;\n    margin: 0;\n}\n\n.bk-timings-list li {\n    display: flex;\n    justify-content: space-between;\n    padding: 10px 0;\n    border-bottom: 1px solid #f1f5f9;\n    font-size: 14px;\n}\n\n.bk-timings-list li:last-child {\n    border-bottom: none;\n    padding-bottom: 0;\n}\n\n.bk-timings-list .day {\n    font-weight: 600;\n    color: #334155;\n}\n\n.bk-timings-list .time {\n    color: #0f766e;\n    font-weight: 700;\n}\n\n/* TRUST BADGES */\n.bk-trust-list {\n    list-style: none;\n    padding: 0;\n    margin: 0;\n    display: flex;\n    flex-direction: column;\n    gap: 14px;\n}\n\n.bk-trust-list li {\n    display: flex;\n    align-items: flex-start;\n    gap: 12px;\n    font-size: 14px;\n    color: #475569;\n}\n\n.bk-trust-list i {\n    color: #0f766e;\n    font-size: 16px;\n    margin-top: 2px;\n}\n\n/* RESPONSIVE */\n@media (max-width: 992px) {\n    .bk-layout-grid {\n        grid-template-columns: 1fr;\n    }\n}\n\n@media (max-width: 640px) {\n    .bk-form-card {\n        padding: 24px 18px;\n    }\n    .bk-input-row,\n    .bk-slot-options {\n        grid-template-columns: 1fr;\n    }\n    .bk-hero-content h1 {\n        font-size: 28px !important;\n    }\n}"
+    ],
+    "inline_scripts": [
+      {
+        "src": null,
+        "content": "document.addEventListener('DOMContentLoaded', function() {\n    const form = document.getElementById('appointmentForm');\n    const submitBtn = document.getElementById('bkSubmitBtn');\n    const submitBtnText = document.getElementById('bkSubmitBtnText');\n    const alertBox = document.getElementById('bkStatusAlert');\n\n    if (form) {\n        form.addEventListener('submit', function(e) {\n            e.preventDefault();\n\n            const formData = new FormData(form);\n            const turnstileWidget = form.querySelector('.cf-turnstile');\n            if (turnstileWidget && !formData.get('cf-turnstile-response')) {\n                alertBox.className = 'bk-alert-box error';\n                alertBox.innerHTML = `\n                    <div class=\"bk-alert-title\"><i class=\"fa-solid fa-shield-halved\"></i> Security Verification Required</div>\n                    <p class=\"bk-alert-desc\">Please complete the security check (CAPTCHA) above before submitting your request.</p>\n                `;\n                alertBox.style.display = 'block';\n                alertBox.scrollIntoView({ behavior: 'smooth', block: 'center' });\n                return;\n            }\n\n            // Disable submit button & show loading\n            submitBtn.disabled = true;\n            submitBtnText.innerHTML = '<i class=\"fa-solid fa-circle-notch fa-spin\"></i> Submitting Request...';\n            alertBox.style.display = 'none';\n            alertBox.className = 'bk-alert-box';\n\n            fetch('/api/submit-inquiry.php', {\n                method: 'POST',\n                body: formData\n            })\n            .then(res => res.json())\n            .then(data => {\n                submitBtn.disabled = false;\n                submitBtnText.innerHTML = 'Confirm &amp; Request Appointment';\n                if (window.turnstile) { try { window.turnstile.reset(); } catch(err) {} }\n\n                if (data.success) {\n                    alertBox.className = 'bk-alert-box success';\n                    alertBox.innerHTML = `\n                        <div class=\"bk-alert-title\"><i class=\"fa-solid fa-circle-check\"></i> Appointment Request Received!</div>\n                        <p class=\"bk-alert-desc\">Thank you! Your appointment request has been logged successfully (Ref #${data.inquiry_id || 'KH-REQ'}). Our hospital coordinator will call you shortly to confirm your time slot.</p>\n                    `;\n                    alertBox.style.display = 'block';\n                    form.reset();\n                    // Scroll to alert\n                    alertBox.scrollIntoView({ behavior: 'smooth', block: 'center' });\n                } else {\n                    alertBox.className = 'bk-alert-box error';\n                    alertBox.innerHTML = `\n                        <div class=\"bk-alert-title\"><i class=\"fa-solid fa-triangle-exclamation\"></i> Submission Error</div>\n                        <p class=\"bk-alert-desc\">${data.message || 'Unable to submit your request. Please call us directly at +91 98158-25257.'}</p>\n                    `;\n                    alertBox.style.display = 'block';\n                }\n            })\n            .catch(err => {\n                submitBtn.disabled = false;\n                submitBtnText.innerHTML = 'Confirm &amp; Request Appointment';\n                if (window.turnstile) { try { window.turnstile.reset(); } catch(e) {} }\n                alertBox.className = 'bk-alert-box error';\n                alertBox.innerHTML = `\n                    <div class=\"bk-alert-title\"><i class=\"fa-solid fa-triangle-exclamation\"></i> Network Connection Error</div>\n                    <p class=\"bk-alert-desc\">Failed to connect to the hospital desk. Please call our 24/7 surgical helpline at <a href=\"tel:+919815825257\" style=\"color: inherit; font-weight: bold; text-decoration: underline;\">+91 98158-25257</a>.</p>\n                `;\n                alertBox.style.display = 'block';\n            });\n        });\n    }\n});"
+      },
+      {
+        "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+        "content": ""
+      }
+    ]
+  },
+  "media": {
+    "images": [
+      {
+        "src": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "resolved_url": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "local_path": "/external-media/www.facebook.com/tr",
+        "alt": "",
+        "title": "",
+        "width": "1",
+        "height": "1",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/logo/logo-khosla.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "local_path": "/assets/images/logo/logo-khosla.webp",
+        "alt": "Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": "280",
+        "height": "86",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      }
+    ],
+    "background_images": [],
+    "embeds": [],
+    "documents": [],
+    "video_links_in_scripts": [],
+    "stylesheets": [
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621"
+    ]
+  },
+  "links": {
+    "internal": [
+      {
+        "href": "/",
+        "resolved_url": "https://khoslastonekidney.com/",
+        "text": ""
+      },
+      {
+        "href": "/about-us/",
+        "resolved_url": "https://khoslastonekidney.com/about-us/",
+        "text": "About Us"
+      },
+      {
+        "href": "/endourology/",
+        "resolved_url": "https://khoslastonekidney.com/endourology/",
+        "text": "Endourology"
+      },
+      {
+        "href": "/rirs/",
+        "resolved_url": "https://khoslastonekidney.com/rirs/",
+        "text": "RIRS"
+      },
+      {
+        "href": "/mini-pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/mini-pcnl/",
+        "text": "Mini PCNL"
+      },
+      {
+        "href": "/pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/pcnl/",
+        "text": "PCNL"
+      },
+      {
+        "href": "/semirigid-ureteroscopy/",
+        "resolved_url": "https://khoslastonekidney.com/semirigid-ureteroscopy/",
+        "text": "Semirigid Ureteroscopy"
+      },
+      {
+        "href": "/trans-urethral-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/trans-urethral-surgery/",
+        "text": "Trans Urethral Surgery"
+      },
+      {
+        "href": "/holep-for-prostate-enlargement/",
+        "resolved_url": "https://khoslastonekidney.com/holep-for-prostate-enlargement/",
+        "text": "HOLEP for Prostate Enlargement"
+      },
+      {
+        "href": "/laparoscopic-urology/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-urology/",
+        "text": "Laparoscopic Urology"
+      },
+      {
+        "href": "/erectile-dysfunction-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/erectile-dysfunction-treatment/",
+        "text": "Erectile Dysfunction Treatment"
+      },
+      {
+        "href": "/gallbladder-stone-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+        "text": "Gallbladder Stone Treatment"
+      },
+      {
+        "href": "/laparoscopic-and-general-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-and-general-surgery/",
+        "text": "Laparoscopic and General Surgery"
+      },
+      {
+        "href": "/laparoscopic-cholecystectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+        "text": "Laparoscopic Cholecystectomy"
+      },
+      {
+        "href": "/laparoscopic-appendicectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-appendicectomy/",
+        "text": "Laparoscopic Appendicectomy"
+      },
+      {
+        "href": "/laparoscopic-hysterectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hysterectomy/",
+        "text": "Laparoscopic Hysterectomy"
+      },
+      {
+        "href": "/laparoscopic-hernia-repair/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+        "text": "Laparoscopic Hernia Repair"
+      },
+      {
+        "href": "/our-team/",
+        "resolved_url": "https://khoslastonekidney.com/our-team/",
+        "text": "Our Team"
+      },
+      {
+        "href": "/blog/",
+        "resolved_url": "https://khoslastonekidney.com/blog/",
+        "text": "Blog"
+      },
+      {
+        "href": "/empanelments/",
+        "resolved_url": "https://khoslastonekidney.com/empanelments/",
+        "text": "Empanelments"
+      },
+      {
+        "href": "/virtual-tour/",
+        "resolved_url": "https://khoslastonekidney.com/virtual-tour/",
+        "text": "Virtual Tour"
+      },
+      {
+        "href": "/video/",
+        "resolved_url": "https://khoslastonekidney.com/video/",
+        "text": "Video"
+      },
+      {
+        "href": "/contact-us/",
+        "resolved_url": "https://khoslastonekidney.com/contact-us/",
+        "text": "Contact Us"
+      },
+      {
+        "href": "/book-appointment/",
+        "resolved_url": "https://khoslastonekidney.com/book-appointment/",
+        "text": "Book Appointment"
+      },
+      {
+        "href": "/best-urologist-near-moga/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-moga/",
+        "text": "› Best Urologist Near Moga"
+      },
+      {
+        "href": "/urologist-in-srinagar/",
+        "resolved_url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+        "text": "› Best Urologist in Srinagar"
+      },
+      {
+        "href": "/best-urologist-near-bathinda/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-bathinda/",
+        "text": "› Best Urologist Near Bathinda"
+      },
+      {
+        "href": "/best-urologist-near-patiala/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-patiala/",
+        "text": "› Best Urologist Near Patiala"
+      },
+      {
+        "href": "/best-urologist-near-jagraon/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-jagraon/",
+        "text": "› Best Urologist Near Jagraon"
+      }
+    ],
+    "external": [
+      {
+        "href": "https://wa.me/919878027290",
+        "text": ""
+      },
+      {
+        "href": "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/@khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://twitter.com/khosla_stone",
+        "text": ""
+      },
+      {
+        "href": "https://in.pinterest.com/khoslastone/",
+        "text": ""
+      }
+    ]
+  }
+}

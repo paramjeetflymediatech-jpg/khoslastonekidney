@@ -1,0 +1,526 @@
+{
+  "url": "https://khoslastonekidney.com/about-us/",
+  "final_url": "https://khoslastonekidney.com/about-us/",
+  "slug": "about-us",
+  "category": "core",
+  "status_code": 200,
+  "sitemap": {
+    "url": "https://khoslastonekidney.com/about-us/",
+    "slug": "about-us",
+    "category": "core",
+    "lastmod": "2026-11-20",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  "seo": {
+    "title": "Best Kidney Stone Doctor in Ludhiana | Dr. Rajesh Khosla",
+    "description": "Dr. Rajesh Khosla, with 25+ years of experience is one of the best kidney surgeons in Ludhiana, Punjab. Offering expert urology & UTI Kidney disease treatments",
+    "keywords": "Best Kidney Specialist Doctor in Ludhiana, Dr. Rajesh Khosla",
+    "canonical": "https://khoslastonekidney.com/about-us/",
+    "robots": "",
+    "og": {
+      "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+      "og:type": "website",
+      "og:title": "Best Kidney Specialist Doctor in Ludhiana | Dr. Rajesh Khosla",
+      "og:description": "Dr. Rajesh Khosla, with 25+ years of experience is one of the best kidney surgeons in Ludhiana, Punjab.",
+      "og:url": "https://khoslastonekidney.com/about-us/",
+      "og:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:secure_url": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:type": "image/png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Best Kidney Stone Doctor in Ludhiana | Dr. Rajesh Khosla"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Best Kidney Specialist Doctor in Ludhiana | Dr. Rajesh Khosla",
+      "twitter:description": "Dr. Rajesh Khosla, with 25+ years of experience is one of the best kidney surgeons in Ludhiana, Punjab.",
+      "twitter:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png"
+    },
+    "other_meta": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "google-site-verification": "x1qHkGPcsywQ2Thds_I0-t8Kj9jSD2IvpKD61qPeKMA"
+    },
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
+        "@id": "https://khoslastonekidney.com/#hospital",
+        "name": "Khosla Stone Kidney & Surgical Centre",
+        "alternateName": "Khosla Hospital",
+        "url": "https://khoslastonekidney.com/",
+        "logo": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "description": "Find the best Kidney Hospital in Ludhiana, Punjab where the most trusted and Award winning Khosla Stone Kidney & Surgical Centre provides urology, nephrology, and kidney treatments at an affordable cost.",
+        "telephone": "+91-98158-25257",
+        "emergencyTelephone": "+91-98780-27290",
+        "priceRange": "₹10,000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141002",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59",
+            "description": "24/7 Emergency Service"
+          }
+        ],
+        "medicalSpecialty": [
+          "Urology",
+          "Nephrology",
+          "Surgical",
+          "LaparoscopicSurgery"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+          "https://twitter.com/khosla_stone",
+          "https://www.instagram.com/khoslastonekidney",
+          "https://in.pinterest.com/khoslastone/",
+          "https://www.youtube.com/@khoslastonekidney"
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Product",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "150"
+        },
+        "description": "Find the best urologist in Ludhiana, Punjab, where the most trusted and Award winning Urology Kidney Hospital in Ludhiana, Khosla Stone Kidney & Surgical Centre, provides urology, nephrology, and gallstones stones, kidney stones, and treatments at an affordable cost.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Khosla Stone Kidney & Surgical Centre"
+        },
+        "name": "Urologist Treatments",
+        "sku": "1",
+        "mpn": "1",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2000",
+          "highPrice": "200000",
+          "offerCount": "2"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jaspal Singh"
+            },
+            "datePublished": "2023-06-03",
+            "description": "Best doctor for urology. Dr Rajesh Khosla Urologist in Ludhiana is well qualified and very hard working. He has a very vast knowledge about his profession. This hospital has a very kind and generous staff. I would recommend this hospital for all your urology and general surgeries.",
+            "name": "Jaspal Singh",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "1",
+              "worstRating": "1"
+            }
+          },
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jas Pavan"
+            },
+            "datePublished": "2023-06-01",
+            "description": "Wonderful experience with khosla hospital. Dr.Rajesh khosla Urologist in Ludhiana is a wonderful surgeon, and the staff was always helpful and kind. They ensured I had a smooth prep, surgery, and follow-up. I am so glad I chose khosla hospital and would highly recommend to anyone.",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "4",
+              "worstRating": "1"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org/",
+        "@type": "Physician",
+        "name": "Dr. Rajesh Khosla",
+        "url": "https://khoslastonekidney.com/advanced-urology/",
+        "currenciesAccepted": "INR",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+        "photo": [
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+          },
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour8.jpg"
+          }
+        ],
+        "openingHours": [
+          "open 24 hours"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressRegion": "ludhiana"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "priceRange": 500,
+        "telephone": "+91-98158-25257",
+        "branchOf": {
+          "@type": "MedicalClinic",
+          "name": "Khosla Stone Kidney & Surgical Centre",
+          "url": "https://khoslastonekidney.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+            "addressRegion": "ludhiana"
+          },
+          "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+        },
+        "medicalSpecialty": "Urologist",
+        "availableService": {
+          "@type": "MedicalTherapy",
+          "name": "Urologist"
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": "ABOUT US",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "ABOUT US",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Kidney Specialist in Ludhiana, Punjab | Dr Rajesh Khosla",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "NABH PRE ACCREDITED & ISO-9001-2015 CERTIFIED",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Happy Patients And Skills",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Advanced Technology",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Patients Served",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Satisfied Patients",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Surgical Leadership",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Cashless Treatment & Corporate Empanelments",
+        "id": null
+      },
+      {
+        "level": "h4",
+        "text": "100% Cashless Support",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Ready to Consult Dr. Rajesh Khosla?",
+        "id": null
+      }
+    ],
+    "breadcrumbs": [
+      "Home",
+      "About Us"
+    ],
+    "word_count": 564,
+    "text": "Home\n»\nAbout Us\nCENTRE OF CLINICAL DISTINCTION\nCashless Treatment Available\n→\nABOUT US\nPremier NABH Pre-Accredited Super-Specialty Urology & Surgical Hospital in Model Town, Ludhiana.\nABOUT THE HOSPITAL\nKidney Specialist in Ludhiana, Punjab | Dr Rajesh Khosla\nKidney Specialist in Ludhiana, Punjab,\nKhosla Stone Kidney & Surgical Centre\nis a one-stop destination that gives kidney stone treatment based on international standards. As one of the\nBest Urology hospital in Ludhiana, Punjab\n, located in Model town, one of the posh areas. The advancement in the medical field is endless, and we make sure to serve what’s best every time.\nNABH PRE ACCREDITED & ISO-9001-2015 CERTIFIED\nNational Standards for Patient Safety and Healthcare Quality\nTo strengthen the healthcare and serve the patients well, we have proper infrastructure and care for the patients looking to get Kidney Stone treatment. We aim to ensure no one gets deprived of getting healthcare facilities. And with that approach, we have made our hospital\n‘Hi-Tech Treatment at affordable cost’\nfor the problems involved with urology,\nlaparoscopy\n, and general surgery.\nAt Khosla Stone Kidney and Surgical Centre: the best Kidney hospital in Ludhiana, the entire team works tirelessly to serve the patient well. Additionally, as the\nISO-9001-2015 Certified Hospital\n, we don’t just adhere to international practices but ensure our urology hospital serves the best to improve the well-being of the patient and his loved ones.\nAt our hospital, we have excellence and brilliance at every step &, including the team: Urology and laparoscopy, doctors, nurses & technicians, and management professionals. We offer advanced and emergency care through modern technology and quality equipment to boost the success rate of the results. Moreover, the use of international standard & high success rate has ensured many Multinationals, PSUs, and Insurance companies have empanelled us.\nBook Consultation\nCashless Treatment Details\nNABH Pre-Accredited\nQuality Healthcare Protocols\n📍\nModel Town, Ludhiana\nNear Char Khamba Chowk\n24/7\nEmergency Surgical Readiness\nISO\n9001:2015 Certified Hospital\nPSU & TPA\nCashless Insurance Empanelled\nPATIENT SATISFACTION & CAPABILITIES\nHappy Patients And Skills\nDecades of surgical mastery coupled with state-of-the-art laser lithotripsy infrastructure deliver exceptional clinical outcomes and lasting patient trust.\nWe Have Experience Of\n+25 Years\nOf Surgical Distinction\n100%\nAdvanced Technology\nHolmium:YAG laser systems, digital flexible ureterorenoscopes, and micro-access PCNL instrumentation for zero-cut surgery.\n85%\nPatients Served\nTrusted healthcare destination serving patients across Punjab (Moga, Bathinda, Patiala, Jagraon), J&K, and Northern India.\n90%\nSatisfied Patients\nExemplary surgical clearance, minimal post-operative discomfort, same-day mobilization, and compassionate nursing care.\n+25Y\nSurgical Leadership\nSenior Consultant Dr. Rajesh Khosla has led pioneering endourology, RIRS, and prostate surgery with over 25+ years of excellence.\nTPA & INSURANCE ALLIANCES\nCashless Treatment & Corporate Empanelments\nTo ensure seamless healthcare without financial stress, Khosla Stone Kidney & Surgical Centre is empanelled with leading public sector undertakings (PSUs), multinational corporations, and all major third-party administrators (TPAs) and health insurance providers.\n✓\nHassle-Free Cashless Hospitalization Assistance\n✓\nEmpanelled with Reputed Insurance & TPA Networks\n✓\nDedicated Desk for Pre-Authorization & Fast Approvals\nCheck Cashless Insurance Coverage\nView All Empanelments\n100% Cashless Support\nOur dedicated insurance helpdesk coordinates directly with your TPA to ensure smooth pre-authorization for surgical procedures.\nInsurance Assistance Helpline:\n+91-98780-27290\nPATIENT-FIRST HEALTHCARE\nReady to Consult Dr. Rajesh Khosla?\nSchedule your visit at Khosla Stone Kidney & Surgical Centre, Model Town, Ludhiana for precise diagnosis, ethical advice, and modern laser stone solutions.\nBook An Appointment\nCall +91-98158-25257",
+    "main_html": "<div id=\"mainContent\"></div>\n<main class=\"page-main about-page\" id=\"mainContent\">\n\n<section class=\"about-hero-banner\" id=\"aboutBanner\">\n<div aria-hidden=\"true\" class=\"banner-overlay-glow\"></div>\n<div class=\"container banner-container\">\n<nav aria-label=\"Breadcrumb\" class=\"breadcrumb-nav\">\n<ol class=\"breadcrumb-list\">\n<li class=\"breadcrumb-item\"><a class=\"breadcrumb-link\" href=\"/\">Home</a></li>\n<li aria-hidden=\"true\" class=\"breadcrumb-separator\">»</li>\n<li aria-current=\"page\" class=\"breadcrumb-item is-active\">About Us</li>\n</ol>\n</nav>\n<div class=\"banner-content-wrap\">\n<div class=\"banner-badge-row\">\n<span class=\"banner-badge\">CENTRE OF CLINICAL DISTINCTION</span>\n<a class=\"banner-cashless-badge\" href=\"/empanelments/\" title=\"View Cashless Treatment &amp; Insurance Details\">\n<svg aria-hidden=\"true\" fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.2\" viewbox=\"0 0 24 24\" width=\"15\">\n<rect height=\"16\" rx=\"2\" width=\"20\" x=\"2\" y=\"4\"></rect>\n<line x1=\"2\" x2=\"22\" y1=\"10\" y2=\"10\"></line>\n</svg>\n<span>Cashless Treatment Available</span>\n<span class=\"badge-arrow\">→</span>\n</a>\n</div>\n<h1 class=\"banner-page-title\">ABOUT US</h1>\n<p class=\"banner-page-subtitle\">\n                    Premier NABH Pre-Accredited Super-Specialty Urology &amp; Surgical Hospital in Model Town, Ludhiana.\n                </p>\n</div>\n</div>\n</section>\n\n<section class=\"section-about-profile\" id=\"aboutHospital\">\n<div class=\"container about-profile-container\">\n<div class=\"about-profile-grid\">\n\n<div class=\"about-text-column\">\n<div class=\"profile-section-badge\">\n<span aria-hidden=\"true\" class=\"sub-badge-icon\">\n<svg fill=\"none\" height=\"14\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"14\"><path d=\"M22 12h-4l-3 9L9 3l-3 9H2\"></path></svg>\n</span>\n<span>ABOUT THE HOSPITAL</span>\n</div>\n<h2 class=\"about-primary-heading\">\n                        Kidney Specialist in Ludhiana, Punjab | Dr Rajesh Khosla\n                    </h2>\n\n<p class=\"about-lead-paragraph\">\n                        Kidney Specialist in Ludhiana, Punjab, <strong>Khosla Stone Kidney &amp; Surgical Centre</strong> is a one-stop destination that gives kidney stone treatment based on international standards. As one of the <a class=\"inline-text-link\" href=\"/\">Best Urology hospital in Ludhiana, Punjab</a>, located in Model town, one of the posh areas. The advancement in the medical field is endless, and we make sure to serve what’s best every time.\n                    </p>\n\n<div class=\"accreditation-callout-card\">\n<div class=\"callout-header\">\n<div aria-hidden=\"true\" class=\"callout-seal-icon\">\n<svg fill=\"none\" height=\"24\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.2\" viewbox=\"0 0 24 24\" width=\"24\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path></svg>\n</div>\n<div class=\"callout-titles\">\n<h3 class=\"callout-title\">NABH PRE ACCREDITED &amp; ISO-9001-2015 CERTIFIED</h3>\n<span class=\"callout-sub\">National Standards for Patient Safety and Healthcare Quality</span>\n</div>\n</div>\n<p class=\"callout-text\">\n                            To strengthen the healthcare and serve the patients well, we have proper infrastructure and care for the patients looking to get Kidney Stone treatment. We aim to ensure no one gets deprived of getting healthcare facilities. And with that approach, we have made our hospital <em>‘Hi-Tech Treatment at affordable cost’</em> for the problems involved with urology, <a class=\"inline-text-link\" href=\"/laparoscopic-and-general-surgery/\">laparoscopy</a>, and general surgery.\n                        </p>\n</div>\n\n<div class=\"about-paragraphs-body\">\n<p>\n                            At Khosla Stone Kidney and Surgical Centre: the best Kidney hospital in Ludhiana, the entire team works tirelessly to serve the patient well. Additionally, as the <strong>ISO-9001-2015 Certified Hospital</strong>, we don’t just adhere to international practices but ensure our urology hospital serves the best to improve the well-being of the patient and his loved ones.\n                        </p>\n<p>\n                            At our hospital, we have excellence and brilliance at every step &amp;, including the team: Urology and laparoscopy, doctors, nurses &amp; technicians, and management professionals. We offer advanced and emergency care through modern technology and quality equipment to boost the success rate of the results. Moreover, the use of international standard &amp; high success rate has ensured many Multinationals, PSUs, and Insurance companies have empanelled us.\n                        </p>\n</div>\n\n<div class=\"about-action-row\">\n<a class=\"btn-about-appointment\" href=\"/book-appointment/\">\n<svg aria-hidden=\"true\" fill=\"none\" height=\"18\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"18\"><rect height=\"18\" rx=\"2\" ry=\"2\" width=\"18\" x=\"3\" y=\"4\"></rect><line x1=\"16\" x2=\"16\" y1=\"2\" y2=\"6\"></line><line x1=\"8\" x2=\"8\" y1=\"2\" y2=\"6\"></line><line x1=\"3\" x2=\"21\" y1=\"10\" y2=\"10\"></line></svg>\n<span>Book Consultation</span>\n</a>\n<a class=\"btn-cashless-outline\" href=\"/empanelments/\">\n<svg aria-hidden=\"true\" fill=\"none\" height=\"18\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"18\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path></svg>\n<span>Cashless Treatment Details</span>\n</a>\n</div>\n</div>\n\n<div class=\"about-visual-column\">\n<div class=\"visual-stack-wrapper\">\n\n<div class=\"collage-card-frame\">\n<img alt=\"Khosla Hospital Reception, Organogram and Modern Operation Theatre\" class=\"collage-media-img\" height=\"600\" loading=\"lazy\" src=\"/assets/images/general/about-hospital-collage.png\" width=\"600\"/>\n</div>\n\n<div class=\"floating-facility-badge badge-top-right\">\n<span class=\"pulse-indicator-dot\"></span>\n<div class=\"badge-content\">\n<strong>NABH Pre-Accredited</strong>\n<span>Quality Healthcare Protocols</span>\n</div>\n</div>\n<div class=\"floating-facility-badge badge-bottom-left\">\n<span aria-hidden=\"true\" class=\"badge-icon-tag\">📍</span>\n<div class=\"badge-content\">\n<strong>Model Town, Ludhiana</strong>\n<span>Near Char Khamba Chowk</span>\n</div>\n</div>\n</div>\n\n<div class=\"about-quick-specs-grid\">\n<div class=\"quick-spec-card\">\n<span class=\"quick-spec-num\">24/7</span>\n<span class=\"quick-spec-label\">Emergency Surgical Readiness</span>\n</div>\n<div class=\"quick-spec-card\">\n<span class=\"quick-spec-num\">ISO</span>\n<span class=\"quick-spec-label\">9001:2015 Certified Hospital</span>\n</div>\n<div class=\"quick-spec-card\">\n<span class=\"quick-spec-num\">PSU &amp; TPA</span>\n<span class=\"quick-spec-label\">Cashless Insurance Empanelled</span>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"section-about-skills\" id=\"aboutSkills\">\n<div aria-hidden=\"true\" class=\"skills-atmosphere-mesh\"></div>\n<div class=\"container skills-container\">\n<div class=\"skills-header-row\">\n<div class=\"skills-headline-col\">\n<span class=\"skills-kicker-badge\">PATIENT SATISFACTION &amp; CAPABILITIES</span>\n<h2 class=\"skills-main-title\">Happy Patients And Skills</h2>\n<p class=\"skills-lead-desc\">\n                        Decades of surgical mastery coupled with state-of-the-art laser lithotripsy infrastructure deliver exceptional clinical outcomes and lasting patient trust.\n                    </p>\n</div>\n<div class=\"skills-experience-callout\">\n<div class=\"exp-badge-inner\">\n<span class=\"exp-badge-prefix\">We Have Experience Of</span>\n<strong class=\"exp-badge-number\">+25 Years</strong>\n<span class=\"exp-badge-sub\">Of Surgical Distinction</span>\n</div>\n</div>\n</div>\n\n<div class=\"skills-cards-grid\">\n\n<div class=\"skill-metric-card\">\n<div class=\"card-bar-accent accent-cyan\"></div>\n<div class=\"skill-card-top\">\n<div class=\"skill-icon-circle bg-cyan-soft\">\n<svg aria-hidden=\"true\" fill=\"none\" height=\"24\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"24\">\n<polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"></polygon>\n</svg>\n</div>\n<div class=\"skill-percentage-wrap text-cyan\">\n<span class=\"skill-percentage-value\">100%</span>\n</div>\n</div>\n<h3 class=\"skill-card-title\">Advanced Technology</h3>\n<p class=\"skill-card-text\">\n                        Holmium:YAG laser systems, digital flexible ureterorenoscopes, and micro-access PCNL instrumentation for zero-cut surgery.\n                    </p>\n<div aria-label=\"Advanced Technology 100%\" aria-valuemax=\"100\" aria-valuemin=\"0\" aria-valuenow=\"100\" class=\"skill-progress-rail\" role=\"progressbar\">\n<div class=\"skill-progress-bar bar-fill-100 bar-gradient-cyan\"></div>\n</div>\n</div>\n\n<div class=\"skill-metric-card\">\n<div class=\"card-bar-accent accent-blue\"></div>\n<div class=\"skill-card-top\">\n<div class=\"skill-icon-circle bg-blue-soft\">\n<svg aria-hidden=\"true\" fill=\"none\" height=\"24\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"24\">\n<path d=\"M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2\"></path>\n<circle cx=\"9\" cy=\"7\" r=\"4\"></circle>\n<path d=\"M23 21v-2a4 4 0 0 0-3-3.87\"></path>\n<path d=\"M16 3.13a4 4 0 0 1 0 7.75\"></path>\n</svg>\n</div>\n<div class=\"skill-percentage-wrap text-blue\">\n<span class=\"skill-percentage-value\">85%</span>\n</div>\n</div>\n<h3 class=\"skill-card-title\">Patients Served</h3>\n<p class=\"skill-card-text\">\n                        Trusted healthcare destination serving patients across Punjab (Moga, Bathinda, Patiala, Jagraon), J&amp;K, and Northern India.\n                    </p>\n<div aria-label=\"Patients Served 85%\" aria-valuemax=\"100\" aria-valuemin=\"0\" aria-valuenow=\"85\" class=\"skill-progress-rail\" role=\"progressbar\">\n<div class=\"skill-progress-bar bar-fill-85 bar-gradient-blue\"></div>\n</div>\n</div>\n\n<div class=\"skill-metric-card\">\n<div class=\"card-bar-accent accent-green\"></div>\n<div class=\"skill-card-top\">\n<div class=\"skill-icon-circle bg-green-soft\">\n<svg aria-hidden=\"true\" fill=\"none\" height=\"24\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"24\">\n<path d=\"M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3\"></path>\n</svg>\n</div>\n<div class=\"skill-percentage-wrap text-green\">\n<span class=\"skill-percentage-value\">90%</span>\n</div>\n</div>\n<h3 class=\"skill-card-title\">Satisfied Patients</h3>\n<p class=\"skill-card-text\">\n                        Exemplary surgical clearance, minimal post-operative discomfort, same-day mobilization, and compassionate nursing care.\n                    </p>\n<div aria-label=\"Satisfied Patients 90%\" aria-valuemax=\"100\" aria-valuemin=\"0\" aria-valuenow=\"90\" class=\"skill-progress-rail\" role=\"progressbar\">\n<div class=\"skill-progress-bar bar-fill-90 bar-gradient-green\"></div>\n</div>\n</div>\n\n<div class=\"skill-metric-card\">\n<div class=\"card-bar-accent accent-red\"></div>\n<div class=\"skill-card-top\">\n<div class=\"skill-icon-circle bg-red-soft\">\n<svg aria-hidden=\"true\" fill=\"none\" height=\"24\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"24\">\n<circle cx=\"12\" cy=\"12\" r=\"10\"></circle>\n<polyline points=\"12 6 12 12 16 14\"></polyline>\n</svg>\n</div>\n<div class=\"skill-percentage-wrap text-red\">\n<span class=\"skill-percentage-value\">+25Y</span>\n</div>\n</div>\n<h3 class=\"skill-card-title\">Surgical Leadership</h3>\n<p class=\"skill-card-text\">\n                        Senior Consultant Dr. Rajesh Khosla has led pioneering endourology, RIRS, and prostate surgery with over 25+ years of excellence.\n                    </p>\n<div aria-label=\"Surgical Leadership +25 Years\" aria-valuemax=\"100\" aria-valuemin=\"0\" aria-valuenow=\"100\" class=\"skill-progress-rail\" role=\"progressbar\">\n<div class=\"skill-progress-bar bar-fill-100 bar-gradient-red\"></div>\n</div>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"section-about-empanelments\" id=\"aboutEmpanelments\">\n<div class=\"container empanelments-container\">\n<div class=\"empanelments-card-banner\">\n<div class=\"empanelments-content-left\">\n<span class=\"empanelments-tag\">TPA &amp; INSURANCE ALLIANCES</span>\n<h2 class=\"empanelments-title\">Cashless Treatment &amp; Corporate Empanelments</h2>\n<p class=\"empanelments-desc\">\n                        To ensure seamless healthcare without financial stress, Khosla Stone Kidney &amp; Surgical Centre is empanelled with leading public sector undertakings (PSUs), multinational corporations, and all major third-party administrators (TPAs) and health insurance providers.\n                    </p>\n<ul class=\"empanelment-features-list\">\n<li><span class=\"feat-chk\">✓</span> Hassle-Free Cashless Hospitalization Assistance</li>\n<li><span class=\"feat-chk\">✓</span> Empanelled with Reputed Insurance &amp; TPA Networks</li>\n<li><span class=\"feat-chk\">✓</span> Dedicated Desk for Pre-Authorization &amp; Fast Approvals</li>\n</ul>\n<div class=\"empanelment-cta-group\">\n<a class=\"btn-empanelment-primary\" href=\"/empanelments/\">\n<span>Check Cashless Insurance Coverage</span>\n<svg aria-hidden=\"true\" fill=\"none\" height=\"16\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"16\"><line x1=\"7\" x2=\"17\" y1=\"17\" y2=\"7\"></line><polyline points=\"7 7 17 7 17 17\"></polyline></svg>\n</a>\n<a class=\"btn-empanelment-outline\" href=\"/empanelments/\">\n<span>View All Empanelments</span>\n</a>\n</div>\n</div>\n<div class=\"empanelments-card-right\">\n<div class=\"insurance-trust-box\">\n<div aria-hidden=\"true\" class=\"trust-shield-icon\">\n<svg fill=\"none\" height=\"40\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"40\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path></svg>\n</div>\n<h4 class=\"trust-shield-title\">100% Cashless Support</h4>\n<p class=\"trust-shield-desc\">\n                            Our dedicated insurance helpdesk coordinates directly with your TPA to ensure smooth pre-authorization for surgical procedures.\n                        </p>\n<div class=\"trust-helpline-row\">\n<span class=\"helpline-label\">Insurance Assistance Helpline:</span>\n<a class=\"helpline-number\" href=\"tel:+919878027290\">\n                                +91-98780-27290                            </a>\n</div>\n</div>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"section-about-cta\" id=\"aboutCta\">\n<div class=\"container about-cta-container\">\n<div class=\"cta-inner-box\">\n<div class=\"cta-text-left\">\n<span class=\"cta-mini-tag\">PATIENT-FIRST HEALTHCARE</span>\n<h2 class=\"cta-big-heading\">Ready to Consult Dr. Rajesh Khosla?</h2>\n<p class=\"cta-sub-text\">\n                        Schedule your visit at Khosla Stone Kidney &amp; Surgical Centre, Model Town, Ludhiana for precise diagnosis, ethical advice, and modern laser stone solutions.\n                    </p>\n</div>\n<div class=\"cta-actions-right\">\n<a class=\"btn-cta-primary-white\" href=\"/book-appointment/\">\n<svg aria-hidden=\"true\" fill=\"none\" height=\"18\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"18\"><rect height=\"18\" rx=\"2\" ry=\"2\" width=\"18\" x=\"3\" y=\"4\"></rect><line x1=\"16\" x2=\"16\" y1=\"2\" y2=\"6\"></line><line x1=\"8\" x2=\"8\" y1=\"2\" y2=\"6\"></line><line x1=\"3\" x2=\"21\" y1=\"10\" y2=\"10\"></line></svg>\n<span>Book An Appointment</span>\n</a>\n<a class=\"btn-cta-call-glass\" href=\"tel:+919815825257\">\n<svg aria-hidden=\"true\" fill=\"none\" height=\"18\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\" width=\"18\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n<span>Call +91-98158-25257</span>\n</a>\n</div>\n</div>\n</div>\n</section>\n</main>",
+    "inline_styles": [],
+    "inline_scripts": []
+  },
+  "media": {
+    "images": [
+      {
+        "src": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "resolved_url": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "local_path": "/external-media/www.facebook.com/tr",
+        "alt": "",
+        "title": "",
+        "width": "1",
+        "height": "1",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/logo/logo-khosla.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "local_path": "/assets/images/logo/logo-khosla.webp",
+        "alt": "Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": "280",
+        "height": "86",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/general/about-hospital-collage.png",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/general/about-hospital-collage.png",
+        "local_path": "/assets/images/general/about-hospital-collage.png",
+        "alt": "Khosla Hospital Reception, Organogram and Modern Operation Theatre",
+        "title": "",
+        "width": "600",
+        "height": "600",
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      }
+    ],
+    "background_images": [],
+    "embeds": [],
+    "documents": [],
+    "video_links_in_scripts": [],
+    "stylesheets": [
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621"
+    ]
+  },
+  "links": {
+    "internal": [
+      {
+        "href": "/",
+        "resolved_url": "https://khoslastonekidney.com/",
+        "text": ""
+      },
+      {
+        "href": "/about-us/",
+        "resolved_url": "https://khoslastonekidney.com/about-us/",
+        "text": "About Us"
+      },
+      {
+        "href": "/endourology/",
+        "resolved_url": "https://khoslastonekidney.com/endourology/",
+        "text": "Endourology"
+      },
+      {
+        "href": "/rirs/",
+        "resolved_url": "https://khoslastonekidney.com/rirs/",
+        "text": "RIRS"
+      },
+      {
+        "href": "/mini-pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/mini-pcnl/",
+        "text": "Mini PCNL"
+      },
+      {
+        "href": "/pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/pcnl/",
+        "text": "PCNL"
+      },
+      {
+        "href": "/semirigid-ureteroscopy/",
+        "resolved_url": "https://khoslastonekidney.com/semirigid-ureteroscopy/",
+        "text": "Semirigid Ureteroscopy"
+      },
+      {
+        "href": "/trans-urethral-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/trans-urethral-surgery/",
+        "text": "Trans Urethral Surgery"
+      },
+      {
+        "href": "/holep-for-prostate-enlargement/",
+        "resolved_url": "https://khoslastonekidney.com/holep-for-prostate-enlargement/",
+        "text": "HOLEP for Prostate Enlargement"
+      },
+      {
+        "href": "/laparoscopic-urology/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-urology/",
+        "text": "Laparoscopic Urology"
+      },
+      {
+        "href": "/erectile-dysfunction-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/erectile-dysfunction-treatment/",
+        "text": "Erectile Dysfunction Treatment"
+      },
+      {
+        "href": "/gallbladder-stone-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+        "text": "Gallbladder Stone Treatment"
+      },
+      {
+        "href": "/laparoscopic-and-general-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-and-general-surgery/",
+        "text": "Laparoscopic and General Surgery"
+      },
+      {
+        "href": "/laparoscopic-cholecystectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+        "text": "Laparoscopic Cholecystectomy"
+      },
+      {
+        "href": "/laparoscopic-appendicectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-appendicectomy/",
+        "text": "Laparoscopic Appendicectomy"
+      },
+      {
+        "href": "/laparoscopic-hysterectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hysterectomy/",
+        "text": "Laparoscopic Hysterectomy"
+      },
+      {
+        "href": "/laparoscopic-hernia-repair/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+        "text": "Laparoscopic Hernia Repair"
+      },
+      {
+        "href": "/our-team/",
+        "resolved_url": "https://khoslastonekidney.com/our-team/",
+        "text": "Our Team"
+      },
+      {
+        "href": "/blog/",
+        "resolved_url": "https://khoslastonekidney.com/blog/",
+        "text": "Blog"
+      },
+      {
+        "href": "/empanelments/",
+        "resolved_url": "https://khoslastonekidney.com/empanelments/",
+        "text": "Empanelments"
+      },
+      {
+        "href": "/virtual-tour/",
+        "resolved_url": "https://khoslastonekidney.com/virtual-tour/",
+        "text": "Virtual Tour"
+      },
+      {
+        "href": "/video/",
+        "resolved_url": "https://khoslastonekidney.com/video/",
+        "text": "Video"
+      },
+      {
+        "href": "/contact-us/",
+        "resolved_url": "https://khoslastonekidney.com/contact-us/",
+        "text": "Contact Us"
+      },
+      {
+        "href": "/book-appointment/",
+        "resolved_url": "https://khoslastonekidney.com/book-appointment/",
+        "text": "Book Appointment"
+      },
+      {
+        "href": "/best-urologist-near-moga/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-moga/",
+        "text": "› Best Urologist Near Moga"
+      },
+      {
+        "href": "/urologist-in-srinagar/",
+        "resolved_url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+        "text": "› Best Urologist in Srinagar"
+      },
+      {
+        "href": "/best-urologist-near-bathinda/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-bathinda/",
+        "text": "› Best Urologist Near Bathinda"
+      },
+      {
+        "href": "/best-urologist-near-patiala/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-patiala/",
+        "text": "› Best Urologist Near Patiala"
+      },
+      {
+        "href": "/best-urologist-near-jagraon/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-jagraon/",
+        "text": "› Best Urologist Near Jagraon"
+      }
+    ],
+    "external": [
+      {
+        "href": "https://wa.me/919878027290",
+        "text": ""
+      },
+      {
+        "href": "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/@khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://twitter.com/khosla_stone",
+        "text": ""
+      },
+      {
+        "href": "https://in.pinterest.com/khoslastone/",
+        "text": ""
+      }
+    ]
+  }
+}

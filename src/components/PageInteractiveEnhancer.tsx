@@ -1,0 +1,714 @@
+"use client";
+
+import { usePathname, useRouter } from "next/navigation";
+import { useEffect } from "react";
+
+const STATIC_EXT_RE =
+  /\.(?:pdf|png|jpe?g|webp|gif|svg|ico|avif|mp4|webm|zip|docx?|xlsx?|css|js)$/i;
+
+export function PageInteractiveEnhancer() {
+  const pathname = usePathname();
+  const router = useRouter();
+
+  useEffect(() => {
+    const cleanups: Array<() => void> = [];
+    const root = document.querySelector(".page-content-root");
+    if (!root) return;
+
+    // 0. SPA Navigation Interceptor for internal links inside static/imported HTML
+    const onRootClick = (e: Event) => {
+      const mouseEvent = e as MouseEvent;
+      if (
+        mouseEvent.defaultPrevented ||
+        mouseEvent.button !== 0 ||
+        mouseEvent.metaKey ||
+        mouseEvent.ctrlKey ||
+        mouseEvent.shiftKey ||
+        mouseEvent.altKey
+      ) {
+        return;
+      }
+
+      const target = mouseEvent.target as HTMLElement | null;
+      const anchor = target?.closest("a");
+      if (!anchor) return;
+
+      const href = anchor.getAttribute("href");
+      if (
+        !href ||
+        href.startsWith("#") ||
+        href.startsWith("mailto:") ||
+        href.startsWith("tel:") ||
+        href.startsWith("javascript:") ||
+        anchor.hasAttribute("download") ||
+        anchor.getAttribute("target") === "_blank" ||
+        anchor.classList.contains("play-video-trigger")
+      ) {
+        return;
+      }
+
+      try {
+        const parsed = new URL(href, window.location.origin);
+        if (
+          parsed.origin !== window.location.origin &&
+          !parsed.hostname.endsWith("khoslastonekidney.com")
+        ) {
+          return;
+        }
+        if (STATIC_EXT_RE.test(parsed.pathname)) {
+          return;
+        }
+
+        mouseEvent.preventDefault();
+        const dest = `${parsed.pathname}${parsed.search}${parsed.hash}`;
+        router.push(dest);
+      } catch {
+        // let browser handle malformed href
+      }
+    };
+
+    root.addEventListener("click", onRootClick);
+    cleanups.push(() => root.removeEventListener("click", onRootClick));
+
+    // 1. Universal Mouse-Tracking Spotlight Engine
+    root.querySelectorAll<HTMLElement>(".hsp-spotlight-area").forEach((area) => {
+      const onMove = (e: MouseEvent) => {
+        const rect = area.getBoundingClientRect();
+        area.style.setProperty("--mouse-x", `${e.clientX - rect.left}px`);
+        area.style.setProperty("--mouse-y", `${e.clientY - rect.top}px`);
+      };
+      area.addEventListener("mousemove", onMove);
+      cleanups.push(() => area.removeEventListener("mousemove", onMove));
+    });
+
+    // 2. Hero Carousel
+    const slides = Array.from(root.querySelectorAll<HTMLElement>(".hsp-slide"));
+    const dotsContainer = root.querySelector<HTMLElement>("#carouselDots");
+    const prevBtn = root.querySelector<HTMLElement>("#carouselPrev");
+    const nextBtn = root.querySelector<HTMLElement>("#carouselNext");
+    if (slides.length > 0 && dotsContainer) {
+      let currentIndex = 0;
+      let autoPlayTimer: ReturnType<typeof setInterval> | null = null;
+      dotsContainer.innerHTML = "";
+
+      const dots: HTMLElement[] = slides.map((_, idx) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = idx === 0 ? "hsp-dot active" : "hsp-dot";
+        dot.setAttribute("aria-label", `Go to slide ${idx + 1}`);
+        dotsContainer.appendChild(dot);
+        return dot;
+      });
+
+      const goToSlide = (index: number) => {
+        slides[currentIndex]?.classList.remove("active");
+        dots[currentIndex]?.classList.remove("active");
+        currentIndex = (index + slides.length) % slides.length;
+        slides[currentIndex]?.classList.add("active");
+        dots[currentIndex]?.classList.add("active");
+      };
+
+      const startAutoPlay = () => {
+        if (autoPlayTimer) clearInterval(autoPlayTimer);
+        autoPlayTimer = setInterval(() => goToSlide(currentIndex + 1), 5000);
+      };
+
+      const resetAutoPlay = () => {
+        if (autoPlayTimer) clearInterval(autoPlayTimer);
+        startAutoPlay();
+      };
+
+      dots.forEach((dot, idx) => {
+        const handler = () => {
+          goToSlide(idx);
+          resetAutoPlay();
+        };
+        dot.addEventListener("click", handler);
+        cleanups.push(() => dot.removeEventListener("click", handler));
+      });
+
+      if (nextBtn) {
+        const onNext = () => {
+          goToSlide(currentIndex + 1);
+          resetAutoPlay();
+        };
+        nextBtn.addEventListener("click", onNext);
+        cleanups.push(() => nextBtn.removeEventListener("click", onNext));
+      }
+
+      if (prevBtn) {
+        const onPrev = () => {
+          goToSlide(currentIndex - 1);
+          resetAutoPlay();
+        };
+        prevBtn.addEventListener("click", onPrev);
+        cleanups.push(() => prevBtn.removeEventListener("click", onPrev));
+      }
+
+      const carouselEl = root.querySelector<HTMLElement>("#heroCarousel");
+      if (carouselEl) {
+        const onEnter = () => {
+          if (autoPlayTimer) clearInterval(autoPlayTimer);
+        };
+        const onLeave = () => startAutoPlay();
+        carouselEl.addEventListener("mouseenter", onEnter);
+        carouselEl.addEventListener("mouseleave", onLeave);
+        cleanups.push(() => {
+          carouselEl.removeEventListener("mouseenter", onEnter);
+          carouselEl.removeEventListener("mouseleave", onLeave);
+        });
+      }
+
+      startAutoPlay();
+      cleanups.push(() => {
+        if (autoPlayTimer) clearInterval(autoPlayTimer);
+      });
+    }
+
+    // 3. Centres of Surgical Distinction Split-Stage Controller
+    const navItems = Array.from(root.querySelectorAll<HTMLElement>(".hsp-stage-nav-item"));
+    const screenItems = Array.from(root.querySelectorAll<HTMLElement>(".hsp-screen-item"));
+    if (navItems.length > 0 && screenItems.length > 0) {
+      let stageTimer: ReturnType<typeof setInterval> | null = null;
+      let activeNavIndex = 0;
+
+      const activateStage = (index: number) => {
+        navItems.forEach((n) => n.classList.remove("active"));
+        screenItems.forEach((s) => s.classList.remove("active"));
+        activeNavIndex = index;
+        const targetId = navItems[index]?.getAttribute("data-target");
+        navItems[index]?.classList.add("active");
+        if (targetId) {
+          root.querySelector(`#${CSS.escape(targetId)}`)?.classList.add("active");
+        }
+      };
+
+      const startStageAuto = () => {
+        if (stageTimer) clearInterval(stageTimer);
+        stageTimer = setInterval(() => {
+          activateStage((activeNavIndex + 1) % navItems.length);
+        }, 6000);
+      };
+
+      navItems.forEach((item, index) => {
+        const onHoverOrClick = () => {
+          activateStage(index);
+          if (stageTimer) clearInterval(stageTimer);
+        };
+        item.addEventListener("mouseenter", onHoverOrClick);
+        item.addEventListener("click", onHoverOrClick);
+        cleanups.push(() => {
+          item.removeEventListener("mouseenter", onHoverOrClick);
+          item.removeEventListener("click", onHoverOrClick);
+        });
+      });
+
+      const stageSection = root.querySelector<HTMLElement>(".hsp-stage-section");
+      if (stageSection) {
+        const onEnter = () => {
+          if (stageTimer) clearInterval(stageTimer);
+        };
+        const onLeave = () => startStageAuto();
+        stageSection.addEventListener("mouseenter", onEnter);
+        stageSection.addEventListener("mouseleave", onLeave);
+        cleanups.push(() => {
+          stageSection.removeEventListener("mouseenter", onEnter);
+          stageSection.removeEventListener("mouseleave", onLeave);
+        });
+      }
+
+      startStageAuto();
+      cleanups.push(() => {
+        if (stageTimer) clearInterval(stageTimer);
+      });
+    }
+
+    // 4. Clinical Trajectory Interactive Stage Showcase
+    const pills = Array.from(root.querySelectorAll<HTMLElement>(".stage-nav-pill"));
+    const trajSlides = Array.from(root.querySelectorAll<HTMLElement>(".trajectory-slide"));
+    const narratives = Array.from(root.querySelectorAll<HTMLElement>(".narrative-content-slot"));
+    if (pills.length > 0 && trajSlides.length > 0) {
+      const stageStatuses: Record<number, string> = {
+        1: "Real-Time Diagnostic Localization",
+        2: "Endourological Access Evaluation",
+        3: "Holmium Laser Lithotripsy Active",
+        4: "Complete Clearance & Restoration",
+      };
+      const liveStatus = root.querySelector<HTMLElement>("#trajectoryLiveStatus");
+      const stepIndicator = root.querySelector<HTMLElement>("#trajectoryStepIndicator");
+      const trajPrev = root.querySelector<HTMLElement>("#trajectoryPrevBtn");
+      const trajNext = root.querySelector<HTMLElement>("#trajectoryNextBtn");
+      const trajSection = root.querySelector<HTMLElement>("#precisionStory");
+
+      let currentPhase = 1;
+      let isPaused = false;
+      const totalPhases = pills.length;
+
+      const goToPhase = (phaseNum: number) => {
+        currentPhase = phaseNum;
+        pills.forEach((pill) => {
+          const p = parseInt(pill.dataset.phase || "0", 10);
+          const isActive = p === phaseNum;
+          pill.classList.toggle("is-active", isActive);
+          pill.setAttribute("aria-selected", String(isActive));
+        });
+        trajSlides.forEach((slide) => {
+          const s = parseInt(slide.dataset.slide || "0", 10);
+          slide.classList.toggle("is-active", s === phaseNum);
+        });
+        narratives.forEach((narrative) => {
+          const n = parseInt(narrative.dataset.narrative || "0", 10);
+          narrative.classList.toggle("is-active", n === phaseNum);
+        });
+        if (liveStatus && stageStatuses[phaseNum]) {
+          liveStatus.textContent = stageStatuses[phaseNum];
+        }
+        if (stepIndicator) {
+          stepIndicator.textContent = `Phase ${phaseNum} of ${totalPhases}`;
+        }
+      };
+
+      pills.forEach((pill) => {
+        const onClick = () => {
+          const phase = parseInt(pill.dataset.phase || "0", 10);
+          if (phase) goToPhase(phase);
+        };
+        pill.addEventListener("click", onClick);
+        cleanups.push(() => pill.removeEventListener("click", onClick));
+      });
+
+      if (trajPrev) {
+        const onPrev = () => goToPhase(currentPhase === 1 ? totalPhases : currentPhase - 1);
+        trajPrev.addEventListener("click", onPrev);
+        cleanups.push(() => trajPrev.removeEventListener("click", onPrev));
+      }
+      if (trajNext) {
+        const onNext = () => goToPhase(currentPhase === totalPhases ? 1 : currentPhase + 1);
+        trajNext.addEventListener("click", onNext);
+        cleanups.push(() => trajNext.removeEventListener("click", onNext));
+      }
+
+      if (trajSection) {
+        const pause = () => { isPaused = true; };
+        const resume = () => { isPaused = false; };
+        trajSection.addEventListener("mouseenter", pause);
+        trajSection.addEventListener("mouseleave", resume);
+        trajSection.addEventListener("focusin", pause);
+        trajSection.addEventListener("focusout", resume);
+        cleanups.push(() => {
+          trajSection.removeEventListener("mouseenter", pause);
+          trajSection.removeEventListener("mouseleave", resume);
+          trajSection.removeEventListener("focusin", pause);
+          trajSection.removeEventListener("focusout", resume);
+        });
+      }
+
+      goToPhase(1);
+      const trajTimer = setInterval(() => {
+        if (!isPaused) {
+          goToPhase(currentPhase >= totalPhases ? 1 : currentPhase + 1);
+        }
+      }, 5500);
+      cleanups.push(() => clearInterval(trajTimer));
+    }
+
+    // 5. Surgical Spectrum Modality Filter
+    const spectrumBtns = Array.from(root.querySelectorAll<HTMLElement>(".spectrum-filter-btn"));
+    const spectrumCards = Array.from(root.querySelectorAll<HTMLElement>(".spectrum-card"));
+    if (spectrumBtns.length > 0 && spectrumCards.length > 0) {
+      spectrumBtns.forEach((btn) => {
+        const onClick = () => {
+          spectrumBtns.forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+          const filter = btn.dataset.filter;
+          spectrumCards.forEach((card) => {
+            const matches = filter === "all" || card.dataset.category === filter;
+            if (matches) {
+              card.style.display = "flex";
+              requestAnimationFrame(() => {
+                card.style.opacity = "1";
+                card.style.transform = "translateY(0)";
+              });
+            } else {
+              card.style.opacity = "0";
+              card.style.transform = "translateY(10px)";
+              setTimeout(() => {
+                if (card.style.opacity === "0") card.style.display = "none";
+              }, 200);
+            }
+          });
+        };
+        btn.addEventListener("click", onClick);
+        cleanups.push(() => btn.removeEventListener("click", onClick));
+      });
+    }
+
+    // 6. Verified Patient Reviews Carousel
+    const testiSlides = Array.from(root.querySelectorAll<HTMLElement>(".hsp-testi-slide"));
+    const testiDotsWrap = root.querySelector<HTMLElement>("#testiDots");
+    const testiPrev = root.querySelector<HTMLElement>("#testiPrevBtn");
+    const testiNext = root.querySelector<HTMLElement>("#testiNextBtn");
+    if (testiSlides.length > 0 && testiDotsWrap) {
+      let currentTestiIdx = 0;
+      let testiAutoTimer: ReturnType<typeof setInterval> | null = null;
+      testiDotsWrap.innerHTML = "";
+
+      const tDots: HTMLElement[] = testiSlides.map((_, idx) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = idx === 0 ? "hsp-testi-dot active" : "hsp-testi-dot";
+        dot.setAttribute("aria-label", `Go to review ${idx + 1}`);
+        testiDotsWrap.appendChild(dot);
+        return dot;
+      });
+
+      const goTesti = (idx: number) => {
+        testiSlides[currentTestiIdx]?.classList.remove("active");
+        tDots[currentTestiIdx]?.classList.remove("active");
+        currentTestiIdx = (idx + testiSlides.length) % testiSlides.length;
+        testiSlides[currentTestiIdx]?.classList.add("active");
+        tDots[currentTestiIdx]?.classList.add("active");
+      };
+
+      const startTestiAuto = () => {
+        if (testiAutoTimer) clearInterval(testiAutoTimer);
+        testiAutoTimer = setInterval(() => goTesti(currentTestiIdx + 1), 5500);
+      };
+
+      const resetTestiAuto = () => {
+        if (testiAutoTimer) clearInterval(testiAutoTimer);
+        startTestiAuto();
+      };
+
+      tDots.forEach((dot, idx) => {
+        const onDot = () => {
+          goTesti(idx);
+          resetTestiAuto();
+        };
+        dot.addEventListener("click", onDot);
+        cleanups.push(() => dot.removeEventListener("click", onDot));
+      });
+
+      if (testiNext) {
+        const onNext = () => {
+          goTesti(currentTestiIdx + 1);
+          resetTestiAuto();
+        };
+        testiNext.addEventListener("click", onNext);
+        cleanups.push(() => testiNext.removeEventListener("click", onNext));
+      }
+      if (testiPrev) {
+        const onPrev = () => {
+          goTesti(currentTestiIdx - 1);
+          resetTestiAuto();
+        };
+        testiPrev.addEventListener("click", onPrev);
+        cleanups.push(() => testiPrev.removeEventListener("click", onPrev));
+      }
+
+      const testiBox = root.querySelector<HTMLElement>(".hsp-testi-dark-box");
+      if (testiBox) {
+        const onEnter = () => {
+          if (testiAutoTimer) clearInterval(testiAutoTimer);
+        };
+        const onLeave = () => startTestiAuto();
+        testiBox.addEventListener("mouseenter", onEnter);
+        testiBox.addEventListener("mouseleave", onLeave);
+        cleanups.push(() => {
+          testiBox.removeEventListener("mouseenter", onEnter);
+          testiBox.removeEventListener("mouseleave", onLeave);
+        });
+      }
+
+      startTestiAuto();
+      cleanups.push(() => {
+        if (testiAutoTimer) clearInterval(testiAutoTimer);
+      });
+    }
+
+    // 7. Hero Depth Parallax (respects prefers-reduced-motion)
+    const heroCard = root.querySelector<HTMLElement>("#heroVisualCard");
+    if (
+      heroCard &&
+      !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      let ticking = false;
+      const onScroll = () => {
+        if (!ticking && window.scrollY < 800) {
+          requestAnimationFrame(() => {
+            const y = window.scrollY;
+            heroCard.style.transform = `translateY(${y * 0.08}px) scale(${1 - y * 0.00015})`;
+            ticking = false;
+          });
+          ticking = true;
+        }
+      };
+      window.addEventListener("scroll", onScroll, { passive: true });
+      cleanups.push(() => window.removeEventListener("scroll", onScroll));
+    }
+
+    // 8. Unified FAQ Accordions (Homepage, Specialties, Locations)
+    const faqConfigs = [
+      { btnSel: ".hsp-faq-btn", cardSel: ".hsp-faq-card", singleOpen: false },
+      { btnSel: ".rirs-faq-question-btn", cardSel: ".rirs-faq-card", singleOpen: true },
+      { btnSel: ".pcnl-faq-question-btn", cardSel: ".pcnl-faq-card", singleOpen: true },
+      { btnSel: ".gb-faq-question-btn", cardSel: ".gb-faq-card", singleOpen: true },
+      { btnSel: ".loc-faq-question", cardSel: ".loc-faq-item", singleOpen: true },
+    ];
+
+    faqConfigs.forEach(({ btnSel, cardSel, singleOpen }) => {
+      const btns = Array.from(root.querySelectorAll<HTMLButtonElement>(btnSel));
+      btns.forEach((btn) => {
+        const card = btn.closest(cardSel) || btn.parentElement;
+        if (!card) return;
+        const onToggle = () => {
+          const isActive = card.classList.contains("active");
+          if (singleOpen) {
+            root.querySelectorAll(cardSel).forEach((c) => {
+              c.classList.remove("active");
+              c.querySelector(btnSel)?.setAttribute("aria-expanded", "false");
+            });
+          }
+          const nextState = !isActive;
+          card.classList.toggle("active", nextState);
+          btn.setAttribute("aria-expanded", String(nextState));
+        };
+        btn.addEventListener("click", onToggle);
+        cleanups.push(() => btn.removeEventListener("click", onToggle));
+      });
+    });
+
+    // 9. Video Gallery Modal & Category Filtering (/video/)
+    const vgModal = root.querySelector<HTMLElement>("#vgModal");
+    const vgModalClose = root.querySelector<HTMLButtonElement>("#vgModalClose");
+    const vgIframe = root.querySelector<HTMLIFrameElement>("#vgIframe");
+    const vgModalTitle = root.querySelector<HTMLElement>("#vgModalTitle");
+    const vgTriggers = Array.from(root.querySelectorAll<HTMLElement>(".play-video-trigger"));
+    if (vgModal && vgIframe && vgModalTitle && vgTriggers.length > 0) {
+      let lastFocused: HTMLElement | null = null;
+
+      const closeModal = () => {
+        vgModal.classList.remove("active");
+        vgModal.setAttribute("aria-hidden", "true");
+        vgIframe.src = "";
+        lastFocused?.focus();
+      };
+
+      vgTriggers.forEach((trigger) => {
+        const onClick = (e: Event) => {
+          e.preventDefault();
+          const ytId = trigger.getAttribute("data-yt");
+          const title = trigger.getAttribute("data-title") || "Hospital Surgical Video";
+          if (ytId) {
+            lastFocused = trigger;
+            vgIframe.src = `https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0`;
+            vgModalTitle.textContent = title;
+            vgModal.classList.add("active");
+            vgModal.setAttribute("aria-hidden", "false");
+            vgModalClose?.focus();
+          }
+        };
+        trigger.addEventListener("click", onClick);
+        cleanups.push(() => trigger.removeEventListener("click", onClick));
+      });
+
+      if (vgModalClose) {
+        vgModalClose.addEventListener("click", closeModal);
+        cleanups.push(() => vgModalClose.removeEventListener("click", closeModal));
+      }
+
+      const onBackdropClick = (e: MouseEvent) => {
+        if (e.target === vgModal) closeModal();
+      };
+      const onEsc = (e: KeyboardEvent) => {
+        if (e.key === "Escape" && vgModal.classList.contains("active")) {
+          closeModal();
+        }
+      };
+      vgModal.addEventListener("click", onBackdropClick);
+      document.addEventListener("keydown", onEsc);
+      cleanups.push(() => {
+        vgModal.removeEventListener("click", onBackdropClick);
+        document.removeEventListener("keydown", onEsc);
+      });
+    }
+
+    const vgFilterBtns = Array.from(root.querySelectorAll<HTMLElement>(".vg-cat-btn"));
+    const vgCards = Array.from(root.querySelectorAll<HTMLElement>(".vg-video-card"));
+    const vgCounter = root.querySelector<HTMLElement>("#vgCounterText");
+    if (vgFilterBtns.length > 0 && vgCards.length > 0) {
+      vgFilterBtns.forEach((btn) => {
+        const onFilter = () => {
+          vgFilterBtns.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          const val = btn.getAttribute("data-filter");
+          let count = 0;
+          vgCards.forEach((card) => {
+            const match = val === "All" || card.getAttribute("data-category") === val;
+            card.style.display = match ? "flex" : "none";
+            if (match) count++;
+          });
+          if (vgCounter) vgCounter.textContent = `Showing ${count} clinical videos`;
+        };
+        btn.addEventListener("click", onFilter);
+        cleanups.push(() => btn.removeEventListener("click", onFilter));
+      });
+    }
+
+    // 10. Inquiry, Contact, and Appointment Forms
+    const forms = Array.from(
+      root.querySelectorAll<HTMLFormElement>(
+        "#appointmentForm, #mainContactForm, #locInquiryForm"
+      )
+    );
+    forms.forEach((form) => {
+      const statusBox =
+        form.querySelector<HTMLElement>("#bkStatusAlert, #mainFormStatus, #locFormStatus") ||
+        root.querySelector<HTMLElement>("#bkStatusAlert, #mainFormStatus, #locFormStatus");
+      const submitBtn = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+      const originalBtnHtml = submitBtn?.innerHTML || "Submit";
+
+      if (statusBox) {
+        statusBox.setAttribute("role", "status");
+        statusBox.setAttribute("aria-live", "polite");
+      }
+
+      const validateInput = (el: HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement) => {
+        if (el.type === "hidden" || el.disabled) return true;
+        const val = (el.value || "").trim();
+        let valid = el.checkValidity();
+
+        if (valid && (el.name.toLowerCase().includes("phone") || el.type === "tel")) {
+          const digits = val.replace(/\D/g, "");
+          valid = /^[6-9]\d{9}$/.test(digits);
+        }
+        if (valid && el.name.toLowerCase().includes("name")) {
+          valid = !/^(test|testing|trial|dummy|asdf)$/i.test(val);
+        }
+
+        el.setAttribute("aria-invalid", valid ? "false" : "true");
+        return valid;
+      };
+
+      const inputs = Array.from(
+        form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>(
+          "input, textarea, select"
+        )
+      );
+
+      inputs.forEach((inp) => {
+        const onBlur = () => {
+          if (inp.value.trim()) validateInput(inp);
+        };
+        const onInput = () => {
+          inp.setAttribute("aria-invalid", "false");
+        };
+        inp.addEventListener("blur", onBlur);
+        inp.addEventListener("input", onInput);
+        cleanups.push(() => {
+          inp.removeEventListener("blur", onBlur);
+          inp.removeEventListener("input", onInput);
+        });
+      });
+
+      const onSubmit = async (e: Event) => {
+        e.preventDefault();
+        let firstInvalid: HTMLElement | null = null;
+
+        for (const inp of inputs) {
+          if (!validateInput(inp) && !firstInvalid) {
+            firstInvalid = inp;
+          }
+        }
+
+        if (firstInvalid) {
+          firstInvalid.focus();
+          if (statusBox) {
+            statusBox.style.display = "block";
+            statusBox.className =
+              form.id === "appointmentForm"
+                ? "bk-alert-box error"
+                : "form-status-msg is-error";
+            statusBox.textContent =
+              "Please check the highlighted fields (enter your full name and a valid 10-digit mobile number starting with 6-9).";
+          }
+          return;
+        }
+
+        const formData = new FormData(form);
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = "Submitting Request...";
+        }
+
+        try {
+          const res = await fetch("/api/submit-inquiry/", {
+            method: "POST",
+            body: formData,
+          });
+          const data = (await res.json()) as {
+            success?: boolean;
+            status?: string;
+            inquiry_id?: string;
+            message?: string;
+          };
+
+          if (statusBox) {
+            statusBox.style.display = "block";
+            if (res.ok && (data.success || data.status === "success")) {
+              if (form.id === "appointmentForm") {
+                statusBox.className = "bk-alert-box success";
+                statusBox.innerHTML = `<div class="bk-alert-title"><i class="fa-solid fa-circle-check"></i> Appointment Request Received!</div><p class="bk-alert-desc">${
+                  data.message ||
+                  `Thank you! Your appointment request has been logged (Ref #${
+                    data.inquiry_id || "KH-REQ"
+                  }). Our hospital coordinator will call you shortly.`
+                }</p>`;
+              } else {
+                statusBox.className = "form-status-msg is-success";
+                statusBox.textContent =
+                  data.message ||
+                  "Thank you! Your inquiry has been received. Our team will contact you shortly.";
+              }
+              form.reset();
+              inputs.forEach((i) => i.removeAttribute("aria-invalid"));
+            } else {
+              statusBox.className =
+                form.id === "appointmentForm"
+                  ? "bk-alert-box error"
+                  : "form-status-msg is-error";
+              statusBox.textContent =
+                data.message ||
+                "Unable to submit request. Please call +91-98780-27290 directly.";
+            }
+            statusBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          }
+        } catch {
+          if (statusBox) {
+            statusBox.style.display = "block";
+            statusBox.className =
+              form.id === "appointmentForm"
+                ? "bk-alert-box error"
+                : "form-status-msg is-error";
+            statusBox.textContent =
+              "Network error. Please call +91-98780-27290 directly.";
+          }
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalBtnHtml;
+          }
+        }
+      };
+
+      form.addEventListener("submit", onSubmit);
+      cleanups.push(() => form.removeEventListener("submit", onSubmit));
+    });
+
+    return () => {
+      cleanups.forEach((fn) => fn());
+    };
+  }, [pathname, router]);
+
+  return null;
+}

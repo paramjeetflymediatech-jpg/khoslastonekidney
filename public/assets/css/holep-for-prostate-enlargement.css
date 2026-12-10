@@ -1,0 +1,544 @@
+  
+        :root {
+            --holep-primary: #0284c7;
+            --holep-primary-dark: #0369a1;
+            --holep-navy: #0f172a;
+            --holep-slate: #334155;
+            --holep-muted: #64748b;
+            --holep-border: #e2e8f0;
+            --holep-bg-light: #f8fafc;
+            --holep-white: #ffffff;
+            --holep-success: #0d9488;
+            --holep-amber-bg: #fffbeeb;
+            --holep-amber-border: #fde68a;
+            --holep-amber-text: #b45309;
+            
+            --holep-font-heading: 'Lora', serif;
+            --holep-font-body: 'DM Sans', sans-serif;
+            --holep-max-width: 1200px;
+            --holep-transition: all 0.3s ease;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--holep-font-body);
+            font-size: 1.05rem;
+            line-height: 1.75;
+            color: var(--holep-slate);
+            background: var(--holep-bg-light);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .holep-container {
+            width: 100%;
+            max-width: var(--holep-max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .holep-btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--holep-primary);
+            color: var(--holep-white);
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-family: var(--holep-font-body);
+            font-size: 0.95rem;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3);
+            transition: var(--holep-transition);
+            border: 2px solid transparent;
+        }
+
+        .holep-btn-primary i {
+            font-size: 0.85rem;
+        }
+
+        .holep-btn-primary:hover {
+            background: var(--holep-primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(2, 132, 199, 0.5);
+        }
+
+        /* HERO SECTION */
+        .holep-hero-section {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: var(--holep-white);
+            padding: 90px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .holep-hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .holep-hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(2, 132, 199, 0.2);
+            color: #38bdf8;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            font-family: var(--holep-font-body);
+        }
+
+        .holep-hero-content h1 {
+            font-family: var(--holep-font-heading);
+            font-size: clamp(2rem, 3.8vw, 3rem);
+            font-weight: 700;
+            line-height: 1.25;
+            color: var(--holep-white);
+            margin-bottom: 16px;
+        }
+
+        .holep-hero-content p {
+            font-family: var(--holep-font-body);
+            font-size: 1.1rem;
+            color: #94a3b8;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .holep-hero-image-wrapper {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            border: 3px solid rgba(255, 255, 255, 0.1);
+            background: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .holep-hero-image-wrapper img {
+            width: 100%;
+            height: 340px;
+            object-fit: contain;
+            transition: var(--holep-transition);
+        }
+
+        .holep-hero-image-wrapper:hover img {
+            transform: scale(1.03);
+        }
+
+        /* SECTION BASE */
+        .holep-content-section {
+            padding: 80px 0;
+            background: var(--holep-white);
+            border-bottom: 1px solid var(--holep-border);
+        }
+
+        .holep-content-section:nth-child(even) {
+            background: #f1f5f9;
+        }
+
+        .holep-section-title {
+            font-family: var(--holep-font-heading);
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--holep-navy);
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .holep-section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 60px;
+            height: 4px;
+            background: var(--holep-primary);
+            border-radius: 2px;
+        }
+
+        p.holep-section-desc {
+            font-family: var(--holep-font-body);
+            margin-bottom: 20px;
+            color: var(--holep-slate);
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        /* SYMPTOMS GRID */
+        .holep-symptoms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .holep-symptom-card {
+            background: var(--holep-white);
+            border: 1px solid var(--holep-border);
+            border-radius: 16px;
+            padding: 24px;
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+            transition: var(--holep-transition);
+        }
+
+        .holep-symptom-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--holep-primary);
+            box-shadow: 0 8px 20px rgba(2, 132, 199, 0.1);
+        }
+
+        .holep-symptom-card i {
+            font-size: 1.5rem;
+            color: var(--holep-primary);
+            background: #e0f2fe;
+            padding: 12px;
+            border-radius: 12px;
+            flex-shrink: 0;
+        }
+
+        .holep-symptom-card h4 {
+            font-family: var(--holep-font-heading);
+            font-size: 1.1rem;
+            color: var(--holep-navy);
+            margin-bottom: 4px;
+        }
+
+        .holep-symptom-card p {
+            font-family: var(--holep-font-body);
+            font-size: 0.95rem;
+            color: var(--holep-muted);
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        /* OVERVIEW & SPOTLIGHT */
+        .holep-overview-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 40px;
+            align-items: center;
+            margin-top: 30px;
+        }
+
+        .holep-center-spotlight {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            border: 1px solid #bae6fd;
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: 0 10px 25px rgba(2, 132, 199, 0.05);
+        }
+
+        .holep-center-spotlight h3 {
+            font-family: var(--holep-font-heading);
+            font-size: 1.35rem;
+            color: var(--holep-navy);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .holep-center-spotlight h3 i {
+            color: var(--holep-primary);
+            font-size: 1.6rem;
+        }
+
+        .holep-center-spotlight p {
+            font-family: var(--holep-font-body);
+            color: var(--holep-slate);
+            font-size: 1rem;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        /* CARD GRIDS */
+        .holep-card-grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 35px;
+        }
+
+        .holep-info-card {
+            background: var(--holep-white);
+            border: 1px solid var(--holep-border);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+            transition: var(--holep-transition);
+        }
+
+        .holep-info-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.05);
+            border-color: #cbd5e1;
+        }
+
+        .holep-info-card h3 {
+            font-family: var(--holep-font-heading);
+            font-size: 1.25rem;
+            color: var(--holep-navy);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .holep-info-card h3 i {
+            color: var(--holep-primary);
+        }
+
+        .holep-bullet-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .holep-bullet-list li {
+            font-family: var(--holep-font-body);
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            background: var(--holep-bg-light);
+            padding: 12px 18px;
+            border-radius: 10px;
+            font-weight: 600;
+            color: var(--holep-navy);
+            font-size: 0.98rem;
+            border: 1px solid var(--holep-border);
+        }
+
+        .holep-bullet-list li i {
+            color: var(--holep-success);
+            margin-top: 4px;
+            flex-shrink: 0;
+        }
+
+        /* BENEFITS GRID */
+        .holep-benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .holep-benefit-card {
+            background: var(--holep-white);
+            border: 1px solid var(--holep-border);
+            border-radius: 18px;
+            padding: 28px;
+            position: relative;
+            overflow: hidden;
+            transition: var(--holep-transition);
+        }
+
+        .holep-benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(0,0,0,0.06);
+            border-color: var(--holep-primary);
+        }
+
+        .holep-benefit-num {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-family: var(--holep-font-heading);
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #f1f5f9;
+            line-height: 1;
+        }
+
+        .holep-benefit-card h3 {
+            font-family: var(--holep-font-heading);
+            font-size: 1.2rem;
+            color: var(--holep-navy);
+            margin-bottom: 12px;
+            position: relative;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .holep-benefit-card h3 i {
+            color: var(--holep-primary);
+        }
+
+        .holep-benefit-card p {
+            font-family: var(--holep-font-body);
+            font-size: 0.98rem;
+            color: var(--holep-slate);
+            line-height: 1.6;
+            margin: 0;
+            position: relative;
+            z-index: 1;
+        }
+
+/* WARNING/COMPLICATION CARD */
+.holep-warning-card {
+    background: #fffbeb; /* ✅ Fixed 6-digit hex color */
+    border: 1px solid #fde68a;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(180, 83, 9, 0.03);
+    margin-top: 35px;
+}
+
+        .holep-warning-card h3 {
+            font-family: var(--holep-font-heading);
+            font-size: 1.25rem;
+            color: #b45309;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .holep-warning-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .holep-warning-list li {
+            font-family: var(--holep-font-body);
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.95rem;
+            color: #78350f;
+            font-weight: 600;
+            background: rgba(255, 255, 255, 0.6);
+            padding: 12px 16px;
+            border-radius: 10px;
+            border: 1px solid #fef3c7;
+        }
+
+        .holep-warning-list li i {
+            color: #d97706;
+            margin-top: 4px;
+            flex-shrink: 0;
+        }
+
+        /* FAQ ACCORDION-STYLE CARDS */
+        .holep-faq-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 35px;
+        }
+
+        .holep-faq-card {
+            background: var(--holep-white);
+            border: 1px solid var(--holep-border);
+            border-radius: 16px;
+            padding: 28px;
+        }
+
+        .holep-faq-card h3 {
+            font-family: var(--holep-font-heading);
+            font-size: 1.2rem;
+            color: var(--holep-navy);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .holep-faq-card h3 i {
+            color: var(--holep-primary);
+        }
+
+        /* CTA BANNER SECTION */
+        .holep-cta-section {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: var(--holep-white);
+            padding: 90px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .holep-cta-box {
+            background: linear-gradient(135deg, rgba(2, 132, 199, 0.15) 0%, rgba(15, 23, 42, 0.8) 100%);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            border-radius: 24px;
+            padding: 55px 40px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .holep-cta-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(13, 148, 136, 0.2);
+            color: #2dd4bf;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(45, 212, 191, 0.3);
+            font-family: var(--holep-font-body);
+        }
+
+        .holep-cta-box h2 {
+            font-family: var(--holep-font-heading);
+            font-size: clamp(2rem, 3.5vw, 2.8rem);
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--holep-white);
+        }
+
+        .holep-cta-box p {
+            font-family: var(--holep-font-body);
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #94a3b8;
+            max-width: 700px;
+            margin: 0 auto 35px auto;
+        }
+
+        /* Responsive Layouts */
+        @media (max-width: 900px) {
+            .holep-hero-grid, .holep-overview-grid, .holep-card-grid-2, .holep-faq-grid {
+                grid-template-columns: 1fr;
+                flex-direction: column;
+            }
+        }
+    

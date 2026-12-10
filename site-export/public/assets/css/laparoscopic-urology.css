@@ -1,0 +1,417 @@
+  
+        :root {
+            --lap-uro-primary: #0284c7;
+            --lap-uro-primary-dark: #0369a1;
+            --lap-uro-navy: #0f172a;
+            --lap-uro-slate: #334155;
+            --lap-uro-muted: #64748b;
+            --lap-uro-border: #e2e8f0;
+            --lap-uro-bg-light: #f8fafc;
+            --lap-uro-white: #ffffff;
+            --lap-uro-teal: #0d9488;
+            --lap-uro-teal-light: #ccfbf1;
+            
+            /* Font Definitions */
+            --lap-uro-font-heading: 'Lora', serif;
+            --lap-uro-font-body: 'DM Sans', sans-serif;
+            --lap-uro-max-width: 1200px;
+            --lap-uro-transition: all 0.3s ease;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--lap-uro-font-body);
+            font-size: 1.05rem;
+            line-height: 1.75;
+            color: var(--lap-uro-slate);
+            background: var(--lap-uro-bg-light);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .lap-uro-container {
+            width: 100%;
+            max-width: var(--lap-uro-max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .lap-uro-btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--lap-uro-primary);
+            color: var(--lap-uro-white);
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-family: var(--lap-uro-font-body);
+            font-size: 0.95rem;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3);
+            transition: var(--lap-uro-transition);
+            border: 2px solid transparent;
+        }
+
+        .lap-uro-btn-primary i {
+            font-size: 0.85rem;
+        }
+
+        .lap-uro-btn-primary:hover {
+            background: var(--lap-uro-primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(2, 132, 199, 0.5);
+        }
+
+        /* HERO SECTION */
+        .lap-uro-hero-section {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: var(--lap-uro-white);
+            padding: 90px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .lap-uro-hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .lap-uro-hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(2, 132, 199, 0.2);
+            color: #38bdf8;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            font-family: var(--lap-uro-font-body);
+        }
+
+        .lap-uro-hero-content h1 {
+            font-family: var(--lap-uro-font-heading);
+            font-size: clamp(2rem, 3.8vw, 3rem);
+            font-weight: 700;
+            line-height: 1.25;
+            color: var(--lap-uro-white);
+            margin-bottom: 16px;
+        }
+
+        .lap-uro-hero-content p {
+            font-family: var(--lap-uro-font-body);
+            font-size: 1.1rem;
+            color: #94a3b8;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .lap-uro-hero-image-wrapper {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            border: 3px solid rgba(255, 255, 255, 0.1);
+            background: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .lap-uro-hero-image-wrapper img {
+            width: 100%;
+            height: 340px;
+            object-fit: contain;
+            transition: var(--lap-uro-transition);
+        }
+
+        .lap-uro-hero-image-wrapper:hover img {
+            transform: scale(1.03);
+        }
+
+        /* CONTENT SECTION BASE */
+        .lap-uro-content-section {
+            padding: 80px 0;
+            background: var(--lap-uro-white);
+            border-bottom: 1px solid var(--lap-uro-border);
+        }
+
+        .lap-uro-content-section:nth-child(even) {
+            background: #f1f5f9;
+        }
+
+        .lap-uro-section-title {
+            font-family: var(--lap-uro-font-heading);
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--lap-uro-navy);
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .lap-uro-section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 60px;
+            height: 4px;
+            background: var(--lap-uro-primary);
+            border-radius: 2px;
+        }
+
+        p.lap-uro-section-desc {
+            font-family: var(--lap-uro-font-body);
+            margin-bottom: 20px;
+            color: var(--lap-uro-slate);
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        /* OVERVIEW & SPOTLIGHT */
+        .lap-uro-overview-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 40px;
+            align-items: center;
+            margin-top: 30px;
+        }
+
+        .lap-uro-center-spotlight {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            border: 1px solid #bae6fd;
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: 0 10px 25px rgba(2, 132, 199, 0.05);
+        }
+
+        .lap-uro-center-spotlight h3 {
+            font-family: var(--lap-uro-font-heading);
+            font-size: 1.35rem;
+            color: var(--lap-uro-navy);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .lap-uro-center-spotlight h3 i {
+            color: var(--lap-uro-primary);
+            font-size: 1.6rem;
+        }
+
+        .lap-uro-center-spotlight p {
+            font-family: var(--lap-uro-font-body);
+            color: var(--lap-uro-slate);
+            font-size: 1rem;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        /* AILMENTS / CONDITIONS GRID */
+        .lap-uro-ailments-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 16px;
+            margin-top: 30px;
+        }
+
+        .lap-uro-ailment-card {
+            background: var(--lap-uro-white);
+            border: 1px solid var(--lap-uro-border);
+            border-radius: 12px;
+            padding: 16px 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+            transition: var(--lap-uro-transition);
+        }
+
+        .lap-uro-ailment-card:hover {
+            transform: translateY(-3px);
+            border-color: var(--lap-uro-primary);
+            box-shadow: 0 8px 18px rgba(2, 132, 199, 0.08);
+        }
+
+        .lap-uro-ailment-card i {
+            color: var(--lap-uro-primary);
+            font-size: 1.1rem;
+            background: #e0f2fe;
+            padding: 10px;
+            border-radius: 10px;
+            flex-shrink: 0;
+        }
+
+        .lap-uro-ailment-card span {
+            font-family: var(--lap-uro-font-body);
+            font-weight: 600;
+            color: var(--lap-uro-navy);
+            font-size: 0.98rem;
+        }
+
+        /* BENEFITS GRID */
+        .lap-uro-benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .lap-uro-benefit-card {
+            background: var(--lap-uro-white);
+            border: 1px solid var(--lap-uro-border);
+            border-radius: 18px;
+            padding: 28px;
+            position: relative;
+            overflow: hidden;
+            transition: var(--lap-uro-transition);
+        }
+
+        .lap-uro-benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(0,0,0,0.06);
+            border-color: var(--lap-uro-primary);
+        }
+
+        .lap-uro-benefit-num {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-family: var(--lap-uro-font-heading);
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #f1f5f9;
+            line-height: 1;
+        }
+
+        .lap-uro-benefit-card h3 {
+            font-family: var(--lap-uro-font-heading);
+            font-size: 1.2rem;
+            color: var(--lap-uro-navy);
+            margin-bottom: 12px;
+            position: relative;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .lap-uro-benefit-card h3 i {
+            color: var(--lap-uro-primary);
+        }
+
+        .lap-uro-benefit-card p {
+            font-family: var(--lap-uro-font-body);
+            font-size: 0.98rem;
+            color: var(--lap-uro-slate);
+            line-height: 1.6;
+            margin: 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* FAQ SECTION */
+        .lap-uro-faq-card {
+            background: var(--lap-uro-white);
+            border: 1px solid var(--lap-uro-border);
+            border-radius: 18px;
+            padding: 30px;
+            margin-top: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+        }
+
+        .lap-uro-faq-card h3 {
+            font-family: var(--lap-uro-font-heading);
+            font-size: 1.25rem;
+            color: var(--lap-uro-navy);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .lap-uro-faq-card h3 i {
+            color: var(--lap-uro-primary);
+        }
+
+        /* CTA BANNER SECTION */
+        .lap-uro-cta-section {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: var(--lap-uro-white);
+            padding: 90px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .lap-uro-cta-box {
+            background: linear-gradient(135deg, rgba(2, 132, 199, 0.15) 0%, rgba(15, 23, 42, 0.8) 100%);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            border-radius: 24px;
+            padding: 55px 40px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .lap-uro-cta-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(13, 148, 136, 0.2);
+            color: #2dd4bf;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(45, 212, 191, 0.3);
+            font-family: var(--lap-uro-font-body);
+        }
+
+        .lap-uro-cta-box h2 {
+            font-family: var(--lap-uro-font-heading);
+            font-size: clamp(2rem, 3.5vw, 2.8rem);
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--lap-uro-white);
+        }
+
+        .lap-uro-cta-box p {
+            font-family: var(--lap-uro-font-body);
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #94a3b8;
+            max-width: 700px;
+            margin: 0 auto 35px auto;
+        }
+
+        /* Responsive Layouts */
+        @media (max-width: 900px) {
+            .lap-uro-hero-grid, .lap-uro-overview-grid {
+                grid-template-columns: 1fr;
+                flex-direction: column;
+            }
+        }
+    

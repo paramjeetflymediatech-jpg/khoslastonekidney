@@ -1,0 +1,556 @@
+{
+  "url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+  "final_url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+  "slug": "urologist-in-srinagar",
+  "category": "location",
+  "status_code": 200,
+  "sitemap": {
+    "url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+    "slug": "urologist-in-srinagar",
+    "category": "location",
+    "lastmod": "2026-12-05",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  "seo": {
+    "title": "Best Urologist in Srinagar | Kidney Stone Treatment in J&K",
+    "description": "Looking for the best urologist in Srinagar for kidney stone problem? Get expert Kidney Stone Treatment in Jammu & Kashmir at Khosla Stone Kidney & Surgical Centre",
+    "keywords": "Best Urologist in Srinagar, Kidney Stone Treatment in J&K",
+    "canonical": "https://khoslastonekidney.com/urologist-in-srinagar/",
+    "robots": "",
+    "og": {
+      "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+      "og:type": "website",
+      "og:title": "Best Urologist in Srinagar | Kidney Stone Treatment in J&K",
+      "og:description": "Looking for the best urologist in Srinagar for kidney stone problem?",
+      "og:url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+      "og:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:secure_url": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:type": "image/png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Best Urologist in Srinagar | Kidney Stone Treatment in J&K"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Best Urologist in Srinagar | Kidney Stone Treatment in J&K",
+      "twitter:description": "Looking for the best urologist in Srinagar for kidney stone problem?",
+      "twitter:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png"
+    },
+    "other_meta": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "google-site-verification": "x1qHkGPcsywQ2Thds_I0-t8Kj9jSD2IvpKD61qPeKMA"
+    },
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
+        "@id": "https://khoslastonekidney.com/#hospital",
+        "name": "Khosla Stone Kidney & Surgical Centre",
+        "alternateName": "Khosla Hospital",
+        "url": "https://khoslastonekidney.com/",
+        "logo": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "description": "Find the best Kidney Hospital in Ludhiana, Punjab where the most trusted and Award winning Khosla Stone Kidney & Surgical Centre provides urology, nephrology, and kidney treatments at an affordable cost.",
+        "telephone": "+91-98158-25257",
+        "emergencyTelephone": "+91-98780-27290",
+        "priceRange": "₹10,000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141002",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59",
+            "description": "24/7 Emergency Service"
+          }
+        ],
+        "medicalSpecialty": [
+          "Urology",
+          "Nephrology",
+          "Surgical",
+          "LaparoscopicSurgery"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+          "https://twitter.com/khosla_stone",
+          "https://www.instagram.com/khoslastonekidney",
+          "https://in.pinterest.com/khoslastone/",
+          "https://www.youtube.com/@khoslastonekidney"
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Product",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "150"
+        },
+        "description": "Find the best urologist in Ludhiana, Punjab, where the most trusted and Award winning Urology Kidney Hospital in Ludhiana, Khosla Stone Kidney & Surgical Centre, provides urology, nephrology, and gallstones stones, kidney stones, and treatments at an affordable cost.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Khosla Stone Kidney & Surgical Centre"
+        },
+        "name": "Urologist Treatments",
+        "sku": "1",
+        "mpn": "1",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2000",
+          "highPrice": "200000",
+          "offerCount": "2"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jaspal Singh"
+            },
+            "datePublished": "2023-06-03",
+            "description": "Best doctor for urology. Dr Rajesh Khosla Urologist in Ludhiana is well qualified and very hard working. He has a very vast knowledge about his profession. This hospital has a very kind and generous staff. I would recommend this hospital for all your urology and general surgeries.",
+            "name": "Jaspal Singh",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "1",
+              "worstRating": "1"
+            }
+          },
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jas Pavan"
+            },
+            "datePublished": "2023-06-01",
+            "description": "Wonderful experience with khosla hospital. Dr.Rajesh khosla Urologist in Ludhiana is a wonderful surgeon, and the staff was always helpful and kind. They ensured I had a smooth prep, surgery, and follow-up. I am so glad I chose khosla hospital and would highly recommend to anyone.",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "4",
+              "worstRating": "1"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org/",
+        "@type": "Physician",
+        "name": "Dr. Rajesh Khosla",
+        "url": "https://khoslastonekidney.com/advanced-urology/",
+        "currenciesAccepted": "INR",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+        "photo": [
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+          },
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour8.jpg"
+          }
+        ],
+        "openingHours": [
+          "open 24 hours"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressRegion": "ludhiana"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "priceRange": 500,
+        "telephone": "+91-98158-25257",
+        "branchOf": {
+          "@type": "MedicalClinic",
+          "name": "Khosla Stone Kidney & Surgical Centre",
+          "url": "https://khoslastonekidney.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+            "addressRegion": "ludhiana"
+          },
+          "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+        },
+        "medicalSpecialty": "Urologist",
+        "availableService": {
+          "@type": "MedicalTherapy",
+          "name": "Urologist"
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": "Best Urologist in Srinagar",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Best Urologist in Srinagar",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Book Priority Consultation",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "100W Holmium Laser",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "20+ Years Experience",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "NABH Pre-Accredited",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Fast 24-Hr Discharge",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Specialized Outstation Assistance for Srinagar Patients",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "The Best Ways to Prevent Kidney Stones and Ensure Proper Kidney Health",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Introduction",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Major causes",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Preventive Measures",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Advanced Treatments Available",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "RIRS Laser Stone Surgery",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Mini-PCNL Keyhole Surgery",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "HoLEP Laser Prostate Enucleation",
+        "id": null
+      },
+      {
+        "level": "h3",
+        "text": "Laparoscopic Gallbladder Surgery",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Frequently Asked Questions",
+        "id": null
+      }
+    ],
+    "breadcrumbs": [
+      "Home",
+      "Locations",
+      "Srinagar"
+    ],
+    "word_count": 1248,
+    "text": "Home\n»\nLocations\n»\nSrinagar\nNABH PRE-ACCREDITED CENTRE\nPATIENTS FROM SRINAGAR\nBest Urologist in Srinagar\nSearching for the best urologist in Srinagar for your kidney stone problem? Look no further than Khosla Stone Kidney & Surgical Centre. We are the top-rated urology hospital in Jammu & Kashmir and provide the best solution at a low cost.\nTravel Transit: Direct air connectivity & express train/road routes to Ludhiana with dedicated Outstation Patient Support.\nDedicated Outstation Patient Coordinator\nSingle-Stage Complete Stone Clearance\n100W Holmium Laser & Digital Flexible Scopes\nPre-Arranged Fast-Track Surgery & Discharge\n24/7 Helpline: 98780-27290\nCashless Mediclaim & TPA\nBook Priority Consultation\nDirect OPD appointment & scan report review with Senior Urologist Dr. Rajesh Khosla.\nLeave this empty\nFull Name *\nPhone Number *\nTreatment Needed\nRIRS Laser Kidney Stone\nPCNL / Mini-PCNL Stone\nHoLEP Laser Prostate (BPH)\nGallbladder Stone Laparoscopy\nGeneral Urology Consultation\nSymptoms or Scan Details\nConfirm Consultation Request\n100W Holmium Laser\nHigh-power dusting pulverizes kidney & ureter stones to fine sand with zero skin cuts.\n20+ Years Experience\nLed by Senior Urologist Dr. Rajesh Khosla with over 10,000+ successful surgical procedures.\nNABH Pre-Accredited\nStringent infection control, modular laminar-flow OTs, and evidence-based patient safety.\nFast 24-Hr Discharge\nMinimally invasive keyhole techniques ensure same-day or 24-hour return to Srinagar.\nSpecialized Outstation Assistance for Srinagar Patients\nPatients traveling from\nSrinagar\nreceive prioritized OPD consultations, same-day digital ultrasound/CT review, and fast-tracked admission scheduling so your entire treatment journey is comfortable, efficient, and seamless.\nThe Best Ways to Prevent Kidney Stones and Ensure Proper Kidney Health\nIntroduction\nKidney stones are always a cause of worry for many of us. Our whole urinary functioning gets compromised and affected due to these formations that are harmful to our kidneys.\nOur lifestyle, diet choices and unhealthy habits are the contributors to this condition. These choices are also impactful on our overall health. They can also bring in dangerous problems like UTIs and kidney infections.\nWith this article, we aim to educate the readers about the major problems in our lifestyles that cause these issues and the ways to avoid them.\nMajor causes\nWe tend to experience the formation of such elements in our kidneys due to the lifestyle choices mentioned above. And most of these problems have serious effects on our overall functioning.\nHere are the list of reasons for this condition in our body:\nImproper hydration\n: low water consumption can lead to more concentration of urine and minerals, which will crystallize and form into stones. You need to hydrate yourself enough to prevent such things inside your kidneys to preserve them in a better way.\nExcessive consumption of certain foods\n: If you consume high amounts of foods and veggies like spinach, beets, nuts, chocolates and foods high in calcium and salt, you can experience more calcium excretion in your urine. This can be harmful to the kidneys.\nLow Calcium Diet\n: Interestingly, if your diet doesn’t provide you with the required calcium content, it will be harmful to the kidneys, as proper calcium intake can help in the prevention of stones or crystals.\nlarge consumption of red meat\n: It is the best source of animal protein, which is good for us. However, if we consume it in an excessive amount of in our diet, which leads to the formation of uric acid stones.\nZero Physical Activities\n: lack of physical activities can lead to obesity, which also causes other problems like diabetes and stone formation.\nHigher intake of alcohol and caffeine, high fructose corn syrup and high doses of vitamins D and C can also cause this condition in the kidneys.\nPreventive Measures\nThe doctors performing\nKidney Stones Treatment in Jammu and Kashmir\nsternly believe in the proverb that says prevention is better than cure. They share the best ways to prevent this situation with the best ways given below:\nLimit Your Calcium Consumption\n: Calcium helps in the prevention of oxalate stones but can also cause them if taken uncontrollably. Hence, it is important to take calcium in a moderate amount to avoid such things.\nDietary Changes\n: You need to curb your intake of foods that are excessive in things like sodium, animal protein and high-oxalate properties.\nLower your caffeine consumption\n: You should avoid caffeine and alcohol to enhance your hydration and avoid stone formation.\nConsuming lemonade, weight control and regular follow-ups to treat any underlying conditions can help you effectively maintain your kidney.\nTo know more about the best kidney preservation methods, you can consult a\nurologist in Srinagar\n, whose knowledge of this topic will help you in a better way. We also have a\nurologist in Ludhiana\n, whose methods and treatment will help you improve your kidney functioning and health in an effective way. You just need to take a two hour drive from your present location to get this treatment.\nVisit our hospital for the best kidney treatment and care made possible by advanced technologies and methods.\nCLINICAL SUPER-SPECIALTIES\nAdvanced Treatments Available\nExplore our minimally invasive surgical departments trusted by patients across Punjab & North India.\nRIRS Laser Stone Surgery\nUltra-flexible digital endoscopy via natural urinary pathway with zero cuts.\nExplore RIRS →\nMini-PCNL Keyhole Surgery\nDirect visual keyhole extraction for large and complex staghorn stones.\nExplore Mini-PCNL →\nHoLEP Laser Prostate Enucleation\nPermanent tissue clearance for enlarged prostate (BPH) of any gland size.\nExplore HoLEP →\nLaparoscopic Gallbladder Surgery\nHD laparoscopic cholecystectomy for gallstones with next-day normalcy.\nExplore Gallbladder →\nPATIENT GUIDANCE\nFrequently Asked Questions\nCommon queries about urological laparoscopy surgery, recovery timelines, and post-operative care.\n1. What types of urological problems need treatment using Laparoscopy Surgery in Ludhiana?\nPatients who are suffering from kidney, ureter, bladder, and prostate conditions may need laparoscopy surgery because it allows surgeons to treat both cancerous and non-cancerous diseases through a small opening.\n2. Is it a bad choice to choose laparoscopy surgery?\nNo, because the surgeons will only make a small incision instead of a large cut that leaves you with complications that take time to heal. This surgery has a low risk of experiencing too much pain and wound infection.\n3. Which factors encourage patients to undergo laparoscopic surgery in Ludhiana?\nBecause that is where patients find the best laparoscopic surgeons in Punjab, who perform the surgery with maximum care and ensure they go back to work within a few days.\n4. What should I do to help my small incision heal faster after laparoscopic surgery?\nYou should keep the area clean at all times; avoid applying powders and other lotions that were not prescribed by your surgeon.\n5. How long does a wound from laparoscopic surgery take to heal?\nUsually, it takes two to three weeks to close the incision; for internal healing, it might take 4-6 weeks, and overall healing needs 3 to 12 months.\n6. How do people sleep after having laparoscopic surgery?\nThey are supposed to sleep on their back or side with a supportive pillow. When going to bed, you are supposed to take tablets prescribed by doctors to relieve pain while you are sleeping.\n7. What is the best diet after laparoscopic surgery?\nSoon after the surgery, you are supposed to start with sips of water, coconut water and herbal teas, which help calm your stomach and gas.\n8. Which physical activities can I do after surgery to keep my body fit and strong?\nSafe physical activities depend on the type of surgery you have, and your surgeon will suggest the ones that fit your condition.",
+    "main_html": "<div id=\"mainContent\"></div>\n<style>\n    /* ==============================================\n       5. FAQS SECTION STYLES\n       ============================================== */\n    .loc-faq-section {\n        background-color: #f1f5f9;\n        border-radius: 18px;\n        padding: 45px 50px;\n        margin: 50px 0 40px;\n        border: 1px solid #e2e8f0;\n    }\n\n    .loc-faq-header {\n        text-align: center;\n        max-width: 720px;\n        margin: 0 auto 32px;\n    }\n\n    .loc-faq-title {\n        font-family: 'Lora', serif;\n        font-size: 32px;\n        color: #0a2540;\n        margin: 0 0 10px;\n    }\n\n    .loc-faq-subtitle {\n        color: #64748b;\n        font-size: 15px;\n        margin: 0;\n    }\n\n    .loc-faq-list {\n        display: flex;\n        flex-direction: column;\n        gap: 14px;\n        max-width: 960px;\n        margin: 0 auto;\n    }\n\n    .loc-faq-item {\n        background-color: #ffffff;\n        border: 1px solid #e2e8f0;\n        border-radius: 12px;\n        overflow: hidden;\n        transition: all 0.25s ease;\n    }\n\n    .loc-faq-item:hover {\n        border-color: #cbd5e1;\n        box-shadow: 0 4px 14px rgba(10, 37, 64, 0.05);\n    }\n\n    .loc-faq-question {\n        list-style: none;\n        padding: 18px 24px;\n        font-size: 16px;\n        font-weight: 600;\n        color: #0a2540;\n        cursor: pointer;\n        display: flex;\n        justify-content: space-between;\n        align-items: center;\n        gap: 16px;\n        user-select: none;\n    }\n\n    .loc-faq-question::-webkit-details-marker {\n        display: none;\n    }\n\n    .loc-faq-question::after {\n        content: \"+\";\n        font-size: 22px;\n        font-weight: 400;\n        color: #0f766e;\n        line-height: 1;\n        flex-shrink: 0;\n        transition: transform 0.2s ease;\n    }\n\n    .loc-faq-item[open] .loc-faq-question::after {\n        content: \"−\";\n    }\n\n    .loc-faq-item[open] .loc-faq-question {\n        border-bottom: 1px solid #e2e8f0;\n        color: #0f766e;\n        background-color: #f8fafc;\n    }\n\n    .loc-faq-answer {\n        padding: 18px 24px;\n        font-size: 15px;\n        line-height: 1.75;\n        color: #334155;\n        background-color: #ffffff;\n    }\n\n    @media (max-width: 768px) {\n        .loc-faq-section {\n            padding: 32px 20px;\n            margin: 35px 0 25px;\n        }\n\n        .loc-faq-title {\n            font-size: 26px;\n        }\n\n        .loc-faq-question {\n            font-size: 15px;\n            padding: 16px 18px;\n        }\n\n        .loc-faq-answer {\n            padding: 16px 18px;\n            font-size: 14.5px;\n        }\n    }\n</style>\n<main class=\"page-main location-landing-page\" id=\"mainContent\">\n\n<section class=\"location-hero-banner\" id=\"locationHero\">\n<div aria-hidden=\"true\" class=\"banner-overlay-glow\"></div>\n<div class=\"location-container\">\n<nav aria-label=\"Breadcrumb\" class=\"breadcrumb-nav\">\n<ol class=\"breadcrumb-list\">\n<li><a href=\"/\">Home</a></li>\n<li aria-hidden=\"true\" class=\"breadcrumb-separator\">»</li>\n<li><a href=\"/#\">Locations</a></li>\n<li aria-hidden=\"true\" class=\"breadcrumb-separator\">»</li>\n<li aria-current=\"page\" class=\"breadcrumb-item is-active\">Srinagar</li>\n</ol>\n</nav>\n<div class=\"loc-hero-split\">\n\n<div class=\"loc-hero-content\">\n<div class=\"banner-badge-row\">\n<span class=\"banner-badge\">\n<svg fill=\"none\" height=\"13\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"13\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path></svg>\n                            NABH PRE-ACCREDITED CENTRE\n                        </span>\n<span class=\"banner-badge-secondary\">PATIENTS FROM SRINAGAR</span>\n</div>\n<h1 class=\"banner-page-title\">Best Urologist in Srinagar</h1>\n<p class=\"banner-page-subtitle\">Searching for the best urologist in Srinagar for your kidney stone problem? Look no further than Khosla Stone Kidney &amp; Surgical Centre. We are the top-rated urology hospital in Jammu &amp; Kashmir and provide the best solution at a low cost.</p>\n<div style=\"margin-bottom: 25px;\">\n<div style=\"display:flex; align-items:center; gap:10px; color:#2dd4bf; font-weight:600; font-size:15px; margin-bottom:12px;\">\n<i class=\"fa-solid fa-route\"></i> Travel Transit: Direct air connectivity &amp; express train/road routes to Ludhiana with dedicated Outstation Patient Support.\n                        </div>\n<div style=\"display:flex; flex-direction:column; gap:8px;\">\n<div style=\"display:flex; align-items:center; gap:10px; color:#e2e8f0; font-size:14.5px;\">\n<i class=\"fa-solid fa-circle-check\" style=\"color:#2dd4bf;\"></i>\n<span>Dedicated Outstation Patient Coordinator</span>\n</div>\n<div style=\"display:flex; align-items:center; gap:10px; color:#e2e8f0; font-size:14.5px;\">\n<i class=\"fa-solid fa-circle-check\" style=\"color:#2dd4bf;\"></i>\n<span>Single-Stage Complete Stone Clearance</span>\n</div>\n<div style=\"display:flex; align-items:center; gap:10px; color:#e2e8f0; font-size:14.5px;\">\n<i class=\"fa-solid fa-circle-check\" style=\"color:#2dd4bf;\"></i>\n<span>100W Holmium Laser &amp; Digital Flexible Scopes</span>\n</div>\n<div style=\"display:flex; align-items:center; gap:10px; color:#e2e8f0; font-size:14.5px;\">\n<i class=\"fa-solid fa-circle-check\" style=\"color:#2dd4bf;\"></i>\n<span>Pre-Arranged Fast-Track Surgery &amp; Discharge</span>\n</div>\n</div>\n</div>\n<div class=\"hero-stats-strip\">\n<a class=\"hero-stat-pill pill-emergency\" href=\"tel:+919878027290\">\n<i class=\"fa-solid fa-phone-volume\"></i> 24/7 Helpline: 98780-27290\n                        </a>\n<a class=\"hero-stat-pill\" href=\"/empanelments/\">\n<i class=\"fa-solid fa-credit-card\"></i> Cashless Mediclaim &amp; TPA\n                        </a>\n</div>\n</div>\n\n<div class=\"loc-hero-form-card\">\n<h3 class=\"loc-hero-form-title\">Book Priority Consultation</h3>\n<p class=\"loc-hero-form-sub\">Direct OPD appointment &amp; scan report review with Senior Urologist Dr. Rajesh Khosla.</p>\n<form action=\"/api/submit-inquiry.php\" class=\"main-inquiry-form\" id=\"locInquiryForm\" method=\"POST\">\n<input name=\"form_type\" type=\"hidden\" value=\"Location Landing: Srinagar\"/>\n<input name=\"page_url\" type=\"hidden\" value=\"/urologist-in-srinagar/\"/>\n<input name=\"city\" type=\"hidden\" value=\"Srinagar\"/>\n\n<div aria-hidden=\"true\" style=\"display:none !important; position:absolute !important; left:-9999px !important;\">\n<label for=\"loc_website_url\">Leave this empty</label>\n<input autocomplete=\"off\" id=\"loc_website_url\" name=\"website_url\" tabindex=\"-1\" type=\"text\"/>\n<input autocomplete=\"off\" id=\"loc_hospital_dept_hp\" name=\"hospital_dept_hp\" tabindex=\"-1\" type=\"text\"/>\n</div>\n<div class=\"form-group-item\">\n<label class=\"form-item-label\" style=\"color:#e2e8f0;\">Full Name *</label>\n<input class=\"form-item-input\" name=\"name\" placeholder=\"e.g. Gurpreet Singh\" required=\"\" style=\"background:rgba(255,255,255,0.95);\" type=\"text\"/>\n</div>\n<div class=\"form-row-2col\">\n<div class=\"form-group-item\">\n<label class=\"form-item-label\" style=\"color:#e2e8f0;\">Phone Number *</label>\n<input class=\"form-item-input\" name=\"phone\" placeholder=\"e.g. 9815825257\" required=\"\" style=\"background:rgba(255,255,255,0.95);\" type=\"tel\"/>\n</div>\n<div class=\"form-group-item\">\n<label class=\"form-item-label\" style=\"color:#e2e8f0;\">Treatment Needed</label>\n<select class=\"form-item-select\" name=\"service\" style=\"background:rgba(255,255,255,0.95);\">\n<option value=\"RIRS Laser Kidney Stone\">RIRS Laser Kidney Stone</option>\n<option value=\"PCNL / Mini-PCNL Stone\">PCNL / Mini-PCNL Stone</option>\n<option value=\"HoLEP Laser Prostate\">HoLEP Laser Prostate (BPH)</option>\n<option value=\"Gallbladder Stone Laparoscopy\">Gallbladder Stone Laparoscopy</option>\n<option value=\"General Urology Consult\">General Urology Consultation</option>\n</select>\n</div>\n</div>\n<div class=\"form-group-item\">\n<label class=\"form-item-label\" style=\"color:#e2e8f0;\">Symptoms or Scan Details</label>\n<textarea class=\"form-item-textarea\" name=\"message\" placeholder=\"Describe stone size, scan findings or pain symptoms...\" rows=\"2\" style=\"background:rgba(255,255,255,0.95);\"></textarea>\n</div>\n<div class=\"cf-turnstile-wrap\" style=\"margin: 12px 0 4px;\">\n<div class=\"cf-turnstile\" data-sitekey=\"0x4AAAAAAGhDFeKEsUoPWhNj\" data-theme=\"dark\"></div>\n</div>\n<button class=\"btn-main-submit\" id=\"locSubmitBtn\" style=\"margin-top:10px;\" type=\"submit\">\n<span>Confirm Consultation Request</span>\n<i class=\"fa-solid fa-arrow-right\"></i>\n</button>\n<div class=\"form-status-msg\" id=\"locFormStatus\" style=\"display:none; margin-top:12px;\"></div>\n</form>\n</div>\n</div>\n</div>\n</section>\n\n<section class=\"page-main-wrap\" style=\"padding-top: 50px;\">\n<div class=\"container\">\n<div class=\"loc-features-strip\">\n<div class=\"loc-feature-box\">\n<div class=\"loc-feature-icon\"><i class=\"fa-solid fa-bolt\"></i></div>\n<h3 class=\"loc-feature-title\">100W Holmium Laser</h3>\n<p class=\"loc-feature-desc\">High-power dusting pulverizes kidney &amp; ureter stones to fine sand with zero skin cuts.</p>\n</div>\n<div class=\"loc-feature-box\">\n<div class=\"loc-feature-icon\"><i class=\"fa-solid fa-user-doctor\"></i></div>\n<h3 class=\"loc-feature-title\">20+ Years Experience</h3>\n<p class=\"loc-feature-desc\">Led by Senior Urologist Dr. Rajesh Khosla with over 10,000+ successful surgical procedures.</p>\n</div>\n<div class=\"loc-feature-box\">\n<div class=\"loc-feature-icon\"><i class=\"fa-solid fa-shield-heart\"></i></div>\n<h3 class=\"loc-feature-title\">NABH Pre-Accredited</h3>\n<p class=\"loc-feature-desc\">Stringent infection control, modular laminar-flow OTs, and evidence-based patient safety.</p>\n</div>\n<div class=\"loc-feature-box\">\n<div class=\"loc-feature-icon\"><i class=\"fa-solid fa-clock-rotate-left\"></i></div>\n<h3 class=\"loc-feature-title\">Fast 24-Hr Discharge</h3>\n<p class=\"loc-feature-desc\">Minimally invasive keyhole techniques ensure same-day or 24-hour return to Srinagar.</p>\n</div>\n</div>\n\n<div class=\"loc-travel-guide-card\">\n<i class=\"fa-solid fa-location-dot\" style=\"font-size:38px; color:#0f766e; flex-shrink:0;\"></i>\n<div>\n<h3 style=\"font-family:'Lora',serif; font-size:22px; color:#0a2540; margin:0 0 6px;\">\n                        Specialized Outstation Assistance for Srinagar Patients\n                    </h3>\n<p style=\"font-size:14.5px; color:#334155; margin:0; line-height:1.6;\">\n                        Patients traveling from <strong>Srinagar</strong> receive prioritized OPD consultations, same-day digital ultrasound/CT review, and fast-tracked admission scheduling so your entire treatment journey is comfortable, efficient, and seamless.\n                    </p>\n</div>\n</div>\n\n<div class=\"loc-original-article-card\" style=\"background:#ffffff; border:1px solid #e2e8f0; border-radius:18px; padding:45px 50px; margin: 45px 0; box-shadow:0 4px 24px rgba(0,0,0,0.03);\">\n<div class=\"loc-article-body\" style=\"font-size:16px; line-height:1.85; color:#334155;\">\n<h2 class=\"loc-content-h2\" style=\"text-align: justify;\">The Best Ways to Prevent Kidney Stones and Ensure Proper Kidney Health</h2>\n<h3 class=\"loc-content-h3\" style=\"text-align: justify;\"><strong>Introduction</strong></h3>\n<p class=\"loc-content-p\" style=\"text-align: justify;\"><span style=\"font-weight: 400;\">Kidney stones are always a cause of worry for many of us. Our whole urinary functioning gets compromised and affected due to these formations that are harmful to our kidneys.</span></p>\n<p class=\"loc-content-p\" style=\"text-align: justify;\"><span style=\"font-weight: 400;\">Our lifestyle, diet choices and unhealthy habits are the contributors to this condition. These choices are also impactful on our overall health. They can also bring in dangerous problems like UTIs and kidney infections. </span></p>\n<p class=\"loc-content-p\" style=\"text-align: justify;\"><span style=\"font-weight: 400;\">With this article, we aim to educate the readers about the major problems in our lifestyles that cause these issues and the ways to avoid them.</span></p>\n<h2 class=\"loc-content-h2\" style=\"text-align: justify;\"><b>Major causes</b></h2>\n<p class=\"loc-content-p\" style=\"text-align: justify;\"><span style=\"font-weight: 400;\">We tend to experience the formation of such elements in our kidneys due to the lifestyle choices mentioned above. And most of these problems have serious effects on our overall functioning.</span></p>\n<p class=\"loc-content-p\" style=\"text-align: justify;\"><span style=\"font-weight: 400;\">Here are the list of reasons for this condition in our body:</span></p>\n<ol style=\"text-align: justify;\">\n<li aria-level=\"1\" style=\"font-weight: 400;\"><b>Improper hydration</b><span style=\"font-weight: 400;\">: low water consumption can lead to more concentration of urine and minerals, which will crystallize and form into stones. You need to hydrate yourself enough to prevent such things inside your kidneys to preserve them in a better way.</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><b>Excessive consumption of certain foods</b><span style=\"font-weight: 400;\">: If you consume high amounts of foods and veggies like spinach, beets, nuts, chocolates and foods high in calcium and salt, you can experience more calcium excretion in your urine. This can be harmful to the kidneys.</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><b>Low Calcium Diet</b><span style=\"font-weight: 400;\">: Interestingly, if your diet doesn’t provide you with the required calcium content, it will be harmful to the kidneys, as proper calcium intake can help in the prevention of stones or crystals.</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><b>large consumption of red meat</b><span style=\"font-weight: 400;\">: It is the best source of animal protein, which is good for us. However, if we consume it in an excessive amount of in our diet, which leads to the formation of uric acid stones.</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><b>Zero Physical Activities</b><span style=\"font-weight: 400;\">: lack of physical activities can lead to obesity, which also causes other problems like diabetes and stone formation.</span></li>\n</ol>\n<p class=\"loc-content-p\" style=\"text-align: justify;\"><span style=\"font-weight: 400;\">Higher intake of alcohol and caffeine, high fructose corn syrup and high doses of vitamins D and C can also cause this condition in the kidneys.</span></p>\n<h2 class=\"loc-content-h2\" style=\"text-align: justify;\"><b>Preventive Measures</b></h2>\n<p class=\"loc-content-p\" style=\"text-align: justify;\"><span style=\"font-weight: 400;\">The doctors performing </span><b>Kidney Stones Treatment in Jammu and Kashmir</b><span style=\"font-weight: 400;\"> sternly believe in the proverb that says prevention is better than cure. They share the best ways to prevent this situation with the best ways given below:</span></p>\n<ol style=\"text-align: justify;\">\n<li aria-level=\"1\" style=\"font-weight: 400;\"><b>Limit Your Calcium Consumption</b><span style=\"font-weight: 400;\">: Calcium helps in the prevention of oxalate stones but can also cause them if taken uncontrollably. Hence, it is important to take calcium in a moderate amount to avoid such things.</span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><b>Dietary Changes</b><span style=\"font-weight: 400;\">: You need to curb your intake of foods that are excessive in things like sodium, animal protein and high-oxalate properties. </span></li>\n<li aria-level=\"1\" style=\"font-weight: 400;\"><b>Lower your caffeine consumption</b><span style=\"font-weight: 400;\">: You should avoid caffeine and alcohol to enhance your hydration and avoid stone formation.</span></li>\n</ol>\n<p class=\"loc-content-p\" style=\"text-align: justify;\"><span style=\"font-weight: 400;\">Consuming lemonade, weight control and regular follow-ups to treat any underlying conditions can help you effectively maintain your kidney.</span></p>\n<p class=\"loc-content-p\" style=\"text-align: justify;\"><span style=\"font-weight: 400;\">To know more about the best kidney preservation methods, you can consult a </span><b>urologist in Srinagar</b><span style=\"font-weight: 400;\">, whose knowledge of this topic will help you in a better way. We also have a <a href=\"https://khoslastonekidney.com/\"><strong>urologist in Ludhiana</strong></a>, whose methods and treatment will help you improve your kidney functioning and health in an effective way. You just need to take a two hour drive from your present location to get this treatment.</span></p>\n<p class=\"loc-content-p\" style=\"text-align: justify;\"><span style=\"font-weight: 400;\">Visit our hospital for the best kidney treatment and care made possible by advanced technologies and methods.</span></p>\n</div>\n</div>\n\n<div style=\"margin: 50px 0 20px;\">\n<div style=\"text-align:center; max-width:700px; margin:0 auto 40px;\">\n<span class=\"banner-badge\" style=\"background:#ccfbf1; color:#0f766e; border:none; margin-bottom:10px;\">CLINICAL SUPER-SPECIALTIES</span>\n<h2 style=\"font-family:'Lora',serif; font-size:32px; color:#0a2540; margin:0 0 10px;\">Advanced Treatments Available</h2>\n<p style=\"color:#64748b; font-size:15px;\">Explore our minimally invasive surgical departments trusted by patients across Punjab &amp; North India.</p>\n</div>\n<div class=\"contact-cards-grid\">\n<div class=\"contact-info-card\">\n<h3 class=\"contact-card-title\">RIRS Laser Stone Surgery</h3>\n<p class=\"contact-card-text\">Ultra-flexible digital endoscopy via natural urinary pathway with zero cuts.</p>\n<a class=\"contact-card-link\" href=\"/rirs/\">Explore RIRS →</a>\n</div>\n<div class=\"contact-info-card\">\n<h3 class=\"contact-card-title\">Mini-PCNL Keyhole Surgery</h3>\n<p class=\"contact-card-text\">Direct visual keyhole extraction for large and complex staghorn stones.</p>\n<a class=\"contact-card-link\" href=\"/mini-pcnl/\">Explore Mini-PCNL →</a>\n</div>\n<div class=\"contact-info-card\">\n<h3 class=\"contact-card-title\">HoLEP Laser Prostate Enucleation</h3>\n<p class=\"contact-card-text\">Permanent tissue clearance for enlarged prostate (BPH) of any gland size.</p>\n<a class=\"contact-card-link\" href=\"/holep-for-prostate-enlargement/\">Explore HoLEP →</a>\n</div>\n<div class=\"contact-info-card\">\n<h3 class=\"contact-card-title\">Laparoscopic Gallbladder Surgery</h3>\n<p class=\"contact-card-text\">HD laparoscopic cholecystectomy for gallstones with next-day normalcy.</p>\n<a class=\"contact-card-link\" href=\"/gallbladder-stone-treatment/\">Explore Gallbladder →</a>\n</div>\n</div>\n</div>\n\n<section class=\"loc-faq-section\" id=\"faqSection\">\n<div class=\"loc-faq-header\">\n<span class=\"banner-badge\" style=\"background:#ccfbf1; color:#0f766e; border:none; margin-bottom:10px;\">PATIENT GUIDANCE</span>\n<h2 class=\"loc-faq-title\">Frequently Asked Questions</h2>\n<p class=\"loc-faq-subtitle\">Common queries about urological laparoscopy surgery, recovery timelines, and post-operative care.</p>\n</div>\n<div class=\"loc-faq-list\">\n<details class=\"loc-faq-item\" open=\"\">\n<summary class=\"loc-faq-question\">\n                            1. What types of urological problems need treatment using Laparoscopy Surgery in Ludhiana?\n                        </summary>\n<div class=\"loc-faq-answer\">\n                            Patients who are suffering from kidney, ureter, bladder, and prostate conditions may need laparoscopy surgery because it allows surgeons to treat both cancerous and non-cancerous diseases through a small opening.\n                        </div>\n</details>\n<details class=\"loc-faq-item\">\n<summary class=\"loc-faq-question\">\n                            2. Is it a bad choice to choose laparoscopy surgery?\n                        </summary>\n<div class=\"loc-faq-answer\">\n                            No, because the surgeons will only make a small incision instead of a large cut that leaves you with complications that take time to heal. This surgery has a low risk of experiencing too much pain and wound infection.\n                        </div>\n</details>\n<details class=\"loc-faq-item\">\n<summary class=\"loc-faq-question\">\n                            3. Which factors encourage patients to undergo laparoscopic surgery in Ludhiana?\n                        </summary>\n<div class=\"loc-faq-answer\">\n                            Because that is where patients find the best laparoscopic surgeons in Punjab, who perform the surgery with maximum care and ensure they go back to work within a few days.\n                        </div>\n</details>\n<details class=\"loc-faq-item\">\n<summary class=\"loc-faq-question\">\n                            4. What should I do to help my small incision heal faster after laparoscopic surgery?\n                        </summary>\n<div class=\"loc-faq-answer\">\n                            You should keep the area clean at all times; avoid applying powders and other lotions that were not prescribed by your surgeon.\n                        </div>\n</details>\n<details class=\"loc-faq-item\">\n<summary class=\"loc-faq-question\">\n                            5. How long does a wound from laparoscopic surgery take to heal?\n                        </summary>\n<div class=\"loc-faq-answer\">\n                            Usually, it takes two to three weeks to close the incision; for internal healing, it might take 4-6 weeks, and overall healing needs 3 to 12 months.\n                        </div>\n</details>\n<details class=\"loc-faq-item\">\n<summary class=\"loc-faq-question\">\n                            6. How do people sleep after having laparoscopic surgery?\n                        </summary>\n<div class=\"loc-faq-answer\">\n                            They are supposed to sleep on their back or side with a supportive pillow. When going to bed, you are supposed to take tablets prescribed by doctors to relieve pain while you are sleeping.\n                        </div>\n</details>\n<details class=\"loc-faq-item\">\n<summary class=\"loc-faq-question\">\n                            7. What is the best diet after laparoscopic surgery?\n                        </summary>\n<div class=\"loc-faq-answer\">\n                            Soon after the surgery, you are supposed to start with sips of water, coconut water and herbal teas, which help calm your stomach and gas.\n                        </div>\n</details>\n<details class=\"loc-faq-item\">\n<summary class=\"loc-faq-question\">\n                            8. Which physical activities can I do after surgery to keep my body fit and strong?\n                        </summary>\n<div class=\"loc-faq-answer\">\n                            Safe physical activities depend on the type of surgery you have, and your surgeon will suggest the ones that fit your condition.\n                        </div>\n</details>\n</div>\n</section>\n</div>\n</section>\n</main>\n<script>\ndocument.addEventListener('DOMContentLoaded', function() {\n    const locForm = document.getElementById('locInquiryForm');\n    const statusDiv = document.getElementById('locFormStatus');\n    const submitBtn = document.getElementById('locSubmitBtn');\n\n    if (locForm) {\n        locForm.addEventListener('submit', function(e) {\n            e.preventDefault();\n            const formData = new FormData(locForm);\n            const turnstileWidget = locForm.querySelector('.cf-turnstile');\n            if (turnstileWidget && !formData.get('cf-turnstile-response')) {\n                statusDiv.style.display = 'block';\n                statusDiv.className = 'form-status-msg is-error';\n                statusDiv.style.color = '#f87171';\n                statusDiv.innerHTML = 'Please complete the security verification (CAPTCHA) before submitting.';\n                return;\n            }\n            submitBtn.disabled = true;\n            submitBtn.innerHTML = '<span>Processing Consultation Request...</span>';\n            statusDiv.style.display = 'none';\n            fetch(locForm.action, {\n                method: 'POST',\n                body: formData\n            })\n            .then(res => res.json())\n            .then(data => {\n                statusDiv.style.display = 'block';\n                if (data.success || data.status === 'success') {\n                    statusDiv.className = 'form-status-msg is-success';\n                    statusDiv.style.color = '#2dd4bf';\n                    statusDiv.innerHTML = data.message || 'Thank you! Your appointment request has been received. Our coordinator will call you shortly.';\n                    locForm.reset();\n                } else {\n                    statusDiv.className = 'form-status-msg is-error';\n                    statusDiv.style.color = '#f87171';\n                    statusDiv.innerHTML = data.message || 'Submission failed. Please call our surgical helpline at 98780-27290.';\n                }\n            })\n            .catch(err => {\n                statusDiv.style.display = 'block';\n                statusDiv.style.color = '#f87171';\n                statusDiv.innerHTML = 'Network error. Please call +91-98780-27290 directly.';\n            })\n            .finally(() => {\n                submitBtn.disabled = false;\n                submitBtn.innerHTML = '<span>Confirm Consultation Request</span> <i class=\"fa-solid fa-arrow-right\"></i>';\n                if (window.turnstile) { try { window.turnstile.reset(); } catch(err) {} }\n            });\n        });\n    }\n});\n</script>\n<script async=\"\" defer=\"\" src=\"https://challenges.cloudflare.com/turnstile/v0/api.js\"></script>",
+    "inline_styles": [
+      "/* ==============================================\n       5. FAQS SECTION STYLES\n       ============================================== */\n    .loc-faq-section {\n        background-color: #f1f5f9;\n        border-radius: 18px;\n        padding: 45px 50px;\n        margin: 50px 0 40px;\n        border: 1px solid #e2e8f0;\n    }\n\n    .loc-faq-header {\n        text-align: center;\n        max-width: 720px;\n        margin: 0 auto 32px;\n    }\n\n    .loc-faq-title {\n        font-family: 'Lora', serif;\n        font-size: 32px;\n        color: #0a2540;\n        margin: 0 0 10px;\n    }\n\n    .loc-faq-subtitle {\n        color: #64748b;\n        font-size: 15px;\n        margin: 0;\n    }\n\n    .loc-faq-list {\n        display: flex;\n        flex-direction: column;\n        gap: 14px;\n        max-width: 960px;\n        margin: 0 auto;\n    }\n\n    .loc-faq-item {\n        background-color: #ffffff;\n        border: 1px solid #e2e8f0;\n        border-radius: 12px;\n        overflow: hidden;\n        transition: all 0.25s ease;\n    }\n\n    .loc-faq-item:hover {\n        border-color: #cbd5e1;\n        box-shadow: 0 4px 14px rgba(10, 37, 64, 0.05);\n    }\n\n    .loc-faq-question {\n        list-style: none;\n        padding: 18px 24px;\n        font-size: 16px;\n        font-weight: 600;\n        color: #0a2540;\n        cursor: pointer;\n        display: flex;\n        justify-content: space-between;\n        align-items: center;\n        gap: 16px;\n        user-select: none;\n    }\n\n    .loc-faq-question::-webkit-details-marker {\n        display: none;\n    }\n\n    .loc-faq-question::after {\n        content: \"+\";\n        font-size: 22px;\n        font-weight: 400;\n        color: #0f766e;\n        line-height: 1;\n        flex-shrink: 0;\n        transition: transform 0.2s ease;\n    }\n\n    .loc-faq-item[open] .loc-faq-question::after {\n        content: \"−\";\n    }\n\n    .loc-faq-item[open] .loc-faq-question {\n        border-bottom: 1px solid #e2e8f0;\n        color: #0f766e;\n        background-color: #f8fafc;\n    }\n\n    .loc-faq-answer {\n        padding: 18px 24px;\n        font-size: 15px;\n        line-height: 1.75;\n        color: #334155;\n        background-color: #ffffff;\n    }\n\n    @media (max-width: 768px) {\n        .loc-faq-section {\n            padding: 32px 20px;\n            margin: 35px 0 25px;\n        }\n\n        .loc-faq-title {\n            font-size: 26px;\n        }\n\n        .loc-faq-question {\n            font-size: 15px;\n            padding: 16px 18px;\n        }\n\n        .loc-faq-answer {\n            padding: 16px 18px;\n            font-size: 14.5px;\n        }\n    }"
+    ],
+    "inline_scripts": [
+      {
+        "src": null,
+        "content": "document.addEventListener('DOMContentLoaded', function() {\n    const locForm = document.getElementById('locInquiryForm');\n    const statusDiv = document.getElementById('locFormStatus');\n    const submitBtn = document.getElementById('locSubmitBtn');\n\n    if (locForm) {\n        locForm.addEventListener('submit', function(e) {\n            e.preventDefault();\n            const formData = new FormData(locForm);\n            const turnstileWidget = locForm.querySelector('.cf-turnstile');\n            if (turnstileWidget && !formData.get('cf-turnstile-response')) {\n                statusDiv.style.display = 'block';\n                statusDiv.className = 'form-status-msg is-error';\n                statusDiv.style.color = '#f87171';\n                statusDiv.innerHTML = 'Please complete the security verification (CAPTCHA) before submitting.';\n                return;\n            }\n            submitBtn.disabled = true;\n            submitBtn.innerHTML = '<span>Processing Consultation Request...</span>';\n            statusDiv.style.display = 'none';\n            fetch(locForm.action, {\n                method: 'POST',\n                body: formData\n            })\n            .then(res => res.json())\n            .then(data => {\n                statusDiv.style.display = 'block';\n                if (data.success || data.status === 'success') {\n                    statusDiv.className = 'form-status-msg is-success';\n                    statusDiv.style.color = '#2dd4bf';\n                    statusDiv.innerHTML = data.message || 'Thank you! Your appointment request has been received. Our coordinator will call you shortly.';\n                    locForm.reset();\n                } else {\n                    statusDiv.className = 'form-status-msg is-error';\n                    statusDiv.style.color = '#f87171';\n                    statusDiv.innerHTML = data.message || 'Submission failed. Please call our surgical helpline at 98780-27290.';\n                }\n            })\n            .catch(err => {\n                statusDiv.style.display = 'block';\n                statusDiv.style.color = '#f87171';\n                statusDiv.innerHTML = 'Network error. Please call +91-98780-27290 directly.';\n            })\n            .finally(() => {\n                submitBtn.disabled = false;\n                submitBtn.innerHTML = '<span>Confirm Consultation Request</span> <i class=\"fa-solid fa-arrow-right\"></i>';\n                if (window.turnstile) { try { window.turnstile.reset(); } catch(err) {} }\n            });\n        });\n    }\n});"
+      },
+      {
+        "src": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+        "content": ""
+      }
+    ]
+  },
+  "media": {
+    "images": [
+      {
+        "src": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "resolved_url": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "local_path": "/external-media/www.facebook.com/tr",
+        "alt": "",
+        "title": "",
+        "width": "1",
+        "height": "1",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/logo/logo-khosla.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "local_path": "/assets/images/logo/logo-khosla.webp",
+        "alt": "Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": "280",
+        "height": "86",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      }
+    ],
+    "background_images": [],
+    "embeds": [],
+    "documents": [],
+    "video_links_in_scripts": [],
+    "stylesheets": [
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621"
+    ]
+  },
+  "links": {
+    "internal": [
+      {
+        "href": "/",
+        "resolved_url": "https://khoslastonekidney.com/",
+        "text": ""
+      },
+      {
+        "href": "/about-us/",
+        "resolved_url": "https://khoslastonekidney.com/about-us/",
+        "text": "About Us"
+      },
+      {
+        "href": "/endourology/",
+        "resolved_url": "https://khoslastonekidney.com/endourology/",
+        "text": "Endourology"
+      },
+      {
+        "href": "/rirs/",
+        "resolved_url": "https://khoslastonekidney.com/rirs/",
+        "text": "RIRS"
+      },
+      {
+        "href": "/mini-pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/mini-pcnl/",
+        "text": "Mini PCNL"
+      },
+      {
+        "href": "/pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/pcnl/",
+        "text": "PCNL"
+      },
+      {
+        "href": "/semirigid-ureteroscopy/",
+        "resolved_url": "https://khoslastonekidney.com/semirigid-ureteroscopy/",
+        "text": "Semirigid Ureteroscopy"
+      },
+      {
+        "href": "/trans-urethral-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/trans-urethral-surgery/",
+        "text": "Trans Urethral Surgery"
+      },
+      {
+        "href": "/holep-for-prostate-enlargement/",
+        "resolved_url": "https://khoslastonekidney.com/holep-for-prostate-enlargement/",
+        "text": "HOLEP for Prostate Enlargement"
+      },
+      {
+        "href": "/laparoscopic-urology/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-urology/",
+        "text": "Laparoscopic Urology"
+      },
+      {
+        "href": "/erectile-dysfunction-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/erectile-dysfunction-treatment/",
+        "text": "Erectile Dysfunction Treatment"
+      },
+      {
+        "href": "/gallbladder-stone-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+        "text": "Gallbladder Stone Treatment"
+      },
+      {
+        "href": "/laparoscopic-and-general-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-and-general-surgery/",
+        "text": "Laparoscopic and General Surgery"
+      },
+      {
+        "href": "/laparoscopic-cholecystectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+        "text": "Laparoscopic Cholecystectomy"
+      },
+      {
+        "href": "/laparoscopic-appendicectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-appendicectomy/",
+        "text": "Laparoscopic Appendicectomy"
+      },
+      {
+        "href": "/laparoscopic-hysterectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hysterectomy/",
+        "text": "Laparoscopic Hysterectomy"
+      },
+      {
+        "href": "/laparoscopic-hernia-repair/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+        "text": "Laparoscopic Hernia Repair"
+      },
+      {
+        "href": "/our-team/",
+        "resolved_url": "https://khoslastonekidney.com/our-team/",
+        "text": "Our Team"
+      },
+      {
+        "href": "/blog/",
+        "resolved_url": "https://khoslastonekidney.com/blog/",
+        "text": "Blog"
+      },
+      {
+        "href": "/empanelments/",
+        "resolved_url": "https://khoslastonekidney.com/empanelments/",
+        "text": "Empanelments"
+      },
+      {
+        "href": "/virtual-tour/",
+        "resolved_url": "https://khoslastonekidney.com/virtual-tour/",
+        "text": "Virtual Tour"
+      },
+      {
+        "href": "/video/",
+        "resolved_url": "https://khoslastonekidney.com/video/",
+        "text": "Video"
+      },
+      {
+        "href": "/contact-us/",
+        "resolved_url": "https://khoslastonekidney.com/contact-us/",
+        "text": "Contact Us"
+      },
+      {
+        "href": "/book-appointment/",
+        "resolved_url": "https://khoslastonekidney.com/book-appointment/",
+        "text": "Book Appointment"
+      },
+      {
+        "href": "/best-urologist-near-moga/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-moga/",
+        "text": "› Best Urologist Near Moga"
+      },
+      {
+        "href": "/urologist-in-srinagar/",
+        "resolved_url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+        "text": "› Best Urologist in Srinagar"
+      },
+      {
+        "href": "/best-urologist-near-bathinda/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-bathinda/",
+        "text": "› Best Urologist Near Bathinda"
+      },
+      {
+        "href": "/best-urologist-near-patiala/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-patiala/",
+        "text": "› Best Urologist Near Patiala"
+      },
+      {
+        "href": "/best-urologist-near-jagraon/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-jagraon/",
+        "text": "› Best Urologist Near Jagraon"
+      }
+    ],
+    "external": [
+      {
+        "href": "https://wa.me/919878027290",
+        "text": ""
+      },
+      {
+        "href": "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/@khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://twitter.com/khosla_stone",
+        "text": ""
+      },
+      {
+        "href": "https://in.pinterest.com/khoslastone/",
+        "text": ""
+      }
+    ]
+  }
+}

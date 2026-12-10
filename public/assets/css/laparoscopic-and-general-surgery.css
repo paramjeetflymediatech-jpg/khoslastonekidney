@@ -1,0 +1,470 @@
+  
+        :root {
+            --khs-primary: #0284c7;
+            --khs-primary-dark: #0369a1;
+            --khs-navy: #0f172a;
+            --khs-slate: #334155;
+            --khs-muted: #64748b;
+            --khs-border: #e2e8f0;
+            --khs-bg-light: #f8fafc;
+            --khs-white: #ffffff;
+            --khs-success: #0d9488;
+            
+            --khs-font-heading: 'Lora', serif;
+            --khs-font-body: 'DM Sans', sans-serif;
+            --khs-max-width: 1200px;
+            --khs-transition: all 0.3s ease;
+        }
+
+        .khs-wrapper *, .khs-wrapper *::before, .khs-wrapper *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        .khs-wrapper {
+            font-family: var(--khs-font-body);
+            font-size: 1.05rem;
+            line-height: 1.75;
+            color: var(--khs-slate);
+            background: var(--khs-bg-light);
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        .khs-wrapper img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .khs-container {
+            width: 100%;
+            max-width: var(--khs-max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* BUTTON STYLE */
+        .khs-btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--khs-primary);
+            color: var(--khs-white);
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-family: var(--khs-font-heading);
+            font-size: 0.95rem;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3);
+            transition: var(--khs-transition);
+            border: 2px solid transparent;
+        }
+
+        .khs-btn-primary i {
+            font-size: 0.85rem;
+        }
+
+        .khs-btn-primary:hover {
+            background: var(--khs-primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(2, 132, 199, 0.5);
+        }
+
+        /* 1. HERO SECTION */
+        .khs-hero-section {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: var(--khs-white);
+            padding: 90px 0;
+            position: relative;
+        }
+
+        .khs-hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .khs-hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(2, 132, 199, 0.2);
+            color: #38bdf8;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+        }
+
+        .khs-hero-content h1 {
+            font-family: var(--khs-font-heading);
+            font-size: clamp(2.2rem, 4vw, 3.2rem);
+            font-weight: 800;
+            line-height: 1.2;
+            color: var(--khs-white);
+            margin-bottom: 16px;
+        }
+
+        .khs-hero-content p {
+            font-size: 1.1rem;
+            color: #94a3b8;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .khs-hero-image-wrapper {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            border: 3px solid rgba(255, 255, 255, 0.1);
+            background: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .khs-hero-image-wrapper img {
+            width: 100%;
+            height: 340px;
+            object-fit: contain;
+            transition: var(--khs-transition);
+        }
+
+        .khs-hero-image-wrapper:hover img {
+            transform: scale(1.03);
+        }
+
+        /* SECTION BASE */
+        .khs-content-section {
+            padding: 80px 0;
+            background: var(--khs-white);
+            border-bottom: 1px solid var(--khs-border);
+        }
+
+        .khs-content-section:nth-child(even) {
+            background: #f1f5f9;
+        }
+
+        .khs-section-title {
+            font-family: var(--khs-font-heading);
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--khs-navy);
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .khs-section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 60px;
+            height: 4px;
+            background: var(--khs-primary);
+            border-radius: 2px;
+        }
+
+        .khs-section-desc {
+            margin-bottom: 20px;
+            color: var(--khs-slate);
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        /* 2. OVERVIEW SPLIT LAYOUT */
+        .khs-overview-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 40px;
+            align-items: center;
+            margin-top: 30px;
+        }
+
+        .khs-doctor-spotlight {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            border: 1px solid #bae6fd;
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: 0 10px 25px rgba(2, 132, 199, 0.05);
+        }
+
+        .khs-doctor-spotlight h3 {
+            font-family: var(--khs-font-heading);
+            font-size: 1.35rem;
+            color: var(--khs-navy);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .khs-doctor-spotlight h3 i {
+            color: var(--khs-primary);
+            font-size: 1.6rem;
+        }
+
+        .khs-doctor-spotlight p {
+            color: var(--khs-slate);
+            font-size: 1rem;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        /* 3. GRID CARDS FOR PURPOSES & ORGANS */
+        .khs-info-card-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 35px;
+        }
+
+        .khs-info-card-box {
+            background: var(--khs-white);
+            border: 1px solid var(--khs-border);
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+        }
+
+        .khs-info-card-box h3 {
+            font-family: var(--khs-font-heading);
+            font-size: 1.35rem;
+            color: var(--khs-navy);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .khs-info-card-box h3 i {
+            color: var(--khs-primary);
+        }
+
+        .khs-bullet-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .khs-bullet-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            background: var(--khs-bg-light);
+            padding: 12px 18px;
+            border-radius: 10px;
+            font-weight: 600;
+            color: var(--khs-navy);
+            font-size: 0.98rem;
+            border: 1px solid var(--khs-border);
+        }
+
+        .khs-bullet-list li i {
+            color: var(--khs-success);
+            margin-top: 4px;
+            flex-shrink: 0;
+        }
+
+        /* 4. LAPAROSCOPIC SPECIALIZED SECTION */
+        .khs-laparoscopy-features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .khs-lap-card {
+            background: var(--khs-white);
+            border: 1px solid var(--khs-border);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+            transition: var(--khs-transition);
+        }
+
+        .khs-lap-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.05);
+            border-color: #cbd5e1;
+        }
+
+        .khs-lap-card h3 {
+            font-family: var(--khs-font-heading);
+            font-size: 1.2rem;
+            color: var(--khs-navy);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .khs-lap-card h3 i {
+            color: var(--khs-primary);
+        }
+
+        .khs-lap-card p {
+            color: var(--khs-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* 5. TAGS GRID FOR ORGANS */
+        .khs-organ-tag-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .khs-organ-tag {
+            background: var(--khs-bg-light);
+            border: 1px solid var(--khs-border);
+            color: var(--khs-slate);
+            padding: 10px 18px;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+
+        /* 6. FAQ SECTION */
+        .khs-faq-container {
+            margin-top: 35px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .khs-faq-card {
+            background: var(--khs-white);
+            border: 1px solid var(--khs-border);
+            border-radius: 16px;
+            padding: 25px 30px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+        }
+
+        .khs-faq-card h4 {
+            font-family: var(--khs-font-heading);
+            font-size: 1.1rem;
+            color: var(--khs-navy);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .khs-faq-card h4 i {
+            color: var(--khs-primary);
+            font-size: 1rem;
+        }
+
+        .khs-faq-card p {
+            color: var(--khs-muted);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .khs-discharge-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .khs-discharge-list li {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.92rem;
+            color: var(--khs-slate);
+            font-weight: 500;
+        }
+
+        .khs-discharge-list li i {
+            color: var(--khs-primary);
+            font-size: 0.8rem;
+        }
+
+        /* 7. CTA BANNER SECTION */
+        .khs-cta-section {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: var(--khs-white);
+            padding: 90px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .khs-cta-box {
+            background: linear-gradient(135deg, rgba(2, 132, 199, 0.15) 0%, rgba(15, 23, 42, 0.8) 100%);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            border-radius: 24px;
+            padding: 55px 40px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .khs-cta-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(13, 148, 136, 0.2);
+            color: #2dd4bf;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(45, 212, 191, 0.3);
+        }
+
+        .khs-cta-box h2 {
+            font-family: var(--khs-font-heading);
+            font-size: clamp(2rem, 3.5vw, 2.8rem);
+            font-weight: 800;
+            margin-bottom: 16px;
+            color: var(--khs-white);
+        }
+
+        .khs-cta-box p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #94a3b8;
+            max-width: 700px;
+            margin: 0 auto 35px auto;
+        }
+
+        /* Responsive Layouts */
+        @media (max-width: 1024px) {
+            .khs-laparoscopy-features {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .khs-hero-grid, .khs-overview-grid, .khs-info-card-grid, .khs-faq-container {
+                grid-template-columns: 1fr;
+            }
+            .khs-section-title::after {
+                left: 0;
+            }
+        }
+ 

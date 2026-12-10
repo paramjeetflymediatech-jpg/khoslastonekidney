@@ -1,0 +1,666 @@
+{
+  "url": "https://khoslastonekidney.com/virtual-tour/",
+  "final_url": "https://khoslastonekidney.com/virtual-tour/",
+  "slug": "virtual-tour",
+  "category": "core",
+  "status_code": 200,
+  "sitemap": {
+    "url": "https://khoslastonekidney.com/virtual-tour/",
+    "slug": "virtual-tour",
+    "category": "core",
+    "lastmod": "2026-11-19",
+    "changefreq": "monthly",
+    "priority": "0.7"
+  },
+  "seo": {
+    "title": "Virtual Tour: Khosla Stone Kidney & Surgical Centre",
+    "description": "Check out Khosla Stone Kidney & Surgical Centre images and videos of the reception area, wards area, operation theatres, Departments of Urology & Pediatrics.",
+    "keywords": "virtual tour hospital ludhiana",
+    "canonical": "https://khoslastonekidney.com/virtual-tour/",
+    "robots": "",
+    "og": {
+      "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+      "og:type": "website",
+      "og:title": "Virtual Tour: Khosla Stone Kidney & Surgical Centre",
+      "og:description": "Check out Khosla Stone Kidney & Surgical Centre images and videos.",
+      "og:url": "https://khoslastonekidney.com/virtual-tour/",
+      "og:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:secure_url": "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+      "og:image:type": "image/png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Virtual Tour: Khosla Stone Kidney & Surgical Centre"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Virtual Tour: Khosla Stone Kidney & Surgical Centre",
+      "twitter:description": "Check out Khosla Stone Kidney & Surgical Centre images and videos.",
+      "twitter:image": "https://khoslastonekidney.com/assets/images/og-share-preview.png"
+    },
+    "other_meta": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "google-site-verification": "x1qHkGPcsywQ2Thds_I0-t8Kj9jSD2IvpKD61qPeKMA"
+    },
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": [
+          "Hospital",
+          "MedicalOrganization",
+          "LocalBusiness"
+        ],
+        "@id": "https://khoslastonekidney.com/#hospital",
+        "name": "Khosla Stone Kidney & Surgical Centre",
+        "alternateName": "Khosla Hospital",
+        "url": "https://khoslastonekidney.com/",
+        "logo": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "description": "Find the best Kidney Hospital in Ludhiana, Punjab where the most trusted and Award winning Khosla Stone Kidney & Surgical Centre provides urology, nephrology, and kidney treatments at an affordable cost.",
+        "telephone": "+91-98158-25257",
+        "emergencyTelephone": "+91-98780-27290",
+        "priceRange": "₹10,000",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressLocality": "Ludhiana",
+          "addressRegion": "Punjab",
+          "postalCode": "141002",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59",
+            "description": "24/7 Emergency Service"
+          }
+        ],
+        "medicalSpecialty": [
+          "Urology",
+          "Nephrology",
+          "Surgical",
+          "LaparoscopicSurgery"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+          "https://twitter.com/khosla_stone",
+          "https://www.instagram.com/khoslastonekidney",
+          "https://in.pinterest.com/khoslastone/",
+          "https://www.youtube.com/@khoslastonekidney"
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Product",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "150"
+        },
+        "description": "Find the best urologist in Ludhiana, Punjab, where the most trusted and Award winning Urology Kidney Hospital in Ludhiana, Khosla Stone Kidney & Surgical Centre, provides urology, nephrology, and gallstones stones, kidney stones, and treatments at an affordable cost.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Khosla Stone Kidney & Surgical Centre"
+        },
+        "name": "Urologist Treatments",
+        "sku": "1",
+        "mpn": "1",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2000",
+          "highPrice": "200000",
+          "offerCount": "2"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jaspal Singh"
+            },
+            "datePublished": "2023-06-03",
+            "description": "Best doctor for urology. Dr Rajesh Khosla Urologist in Ludhiana is well qualified and very hard working. He has a very vast knowledge about his profession. This hospital has a very kind and generous staff. I would recommend this hospital for all your urology and general surgeries.",
+            "name": "Jaspal Singh",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "1",
+              "worstRating": "1"
+            }
+          },
+          {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Jas Pavan"
+            },
+            "datePublished": "2023-06-01",
+            "description": "Wonderful experience with khosla hospital. Dr.Rajesh khosla Urologist in Ludhiana is a wonderful surgeon, and the staff was always helpful and kind. They ensured I had a smooth prep, surgery, and follow-up. I am so glad I chose khosla hospital and would highly recommend to anyone.",
+            "reviewRating": {
+              "@type": "Rating",
+              "bestRating": "5",
+              "ratingValue": "4",
+              "worstRating": "1"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org/",
+        "@type": "Physician",
+        "name": "Dr. Rajesh Khosla",
+        "url": "https://khoslastonekidney.com/advanced-urology/",
+        "currenciesAccepted": "INR",
+        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+        "photo": [
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+          },
+          {
+            "@type": "CreativeWork",
+            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour8.jpg"
+          }
+        ],
+        "openingHours": [
+          "open 24 hours"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+          "addressRegion": "ludhiana"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.885792,
+          "longitude": 75.840753
+        },
+        "priceRange": 500,
+        "telephone": "+91-98158-25257",
+        "branchOf": {
+          "@type": "MedicalClinic",
+          "name": "Khosla Stone Kidney & Surgical Centre",
+          "url": "https://khoslastonekidney.com/",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+            "addressRegion": "ludhiana"
+          },
+          "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+        },
+        "medicalSpecialty": "Urologist",
+        "availableService": {
+          "@type": "MedicalTherapy",
+          "name": "Urologist"
+        }
+      }
+    ]
+  },
+  "content": {
+    "h1": "VIRTUAL TOUR",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "VIRTUAL TOUR",
+        "id": null
+      },
+      {
+        "level": "h2",
+        "text": "Explore Our Facilities",
+        "id": null
+      }
+    ],
+    "breadcrumbs": [],
+    "word_count": 58,
+    "text": "Home\n»\nVirtual Tour\nCENTRE OF CLINICAL DISTINCTION\nCashless Treatment Available\n→\nVIRTUAL TOUR\nTake an interactive visual walk-through of Khosla Stone Kidney Hospital's state-of-the-art medical facilities and infrastructure in Ludhiana.\nHospital Infrastructure\nExplore Our Facilities\nView Image\nView Image\nView Image\nView Image\nView Image\nView Image\nView Image\nView Image\nView Image\nView Image\nView Image",
+    "main_html": "<div id=\"mainContent\"></div>\n<link href=\"../assets/css/vitrual-tour.css\" rel=\"stylesheet\"/>\n<main>\n<div class=\"kst-page-container\">\n\n<section class=\"kst-hero-banner\">\n<div class=\"kst-inner-wrap\">\n<ul class=\"kst-breadcrumb\">\n<li><a href=\"/\">Home</a></li>\n<li class=\"kst-sep\">»</li>\n<li class=\"kst-active\">Virtual Tour</li>\n</ul>\n<div class=\"kst-badge-row\">\n<span class=\"kst-tag-distinction\">CENTRE OF CLINICAL DISTINCTION</span>\n<a class=\"kst-tag-cashless\" href=\"https://khoslastonekidney.com/\" rel=\"noopener noreferrer\" target=\"_blank\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2.2\" viewbox=\"0 0 24 24\" width=\"15\">\n<rect height=\"16\" rx=\"2\" width=\"20\" x=\"2\" y=\"4\"></rect>\n<line x1=\"2\" x2=\"22\" y1=\"10\" y2=\"10\"></line>\n</svg>\n<span>Cashless Treatment Available</span>\n<span>→</span>\n</a>\n</div>\n<h1>VIRTUAL TOUR</h1>\n<p>Take an interactive visual walk-through of Khosla Stone Kidney Hospital's state-of-the-art medical facilities and infrastructure in Ludhiana.</p>\n</div>\n</section>\n\n<section class=\"kst-tour-section\">\n<div class=\"kst-inner-wrap\">\n<div class=\"kst-section-header\">\n<span class=\"kst-section-tag\">Hospital Infrastructure</span>\n<h2>Explore Our Facilities</h2>\n<div class=\"kst-divider\"></div>\n</div>\n\n<div class=\"kst-tour-grid\">\n\n<a class=\"kst-tour-card\" href=\"../assets/images/vitrual-tour/virtual-tour1.avif\" target=\"_blank\">\n<div class=\"kst-img-wrapper\">\n<img alt=\"Virtual Tour Image 1\" loading=\"lazy\" src=\"../assets/images/vitrual-tour/virtual-tour1.avif\"/>\n<div class=\"kst-img-overlay\">\n<span class=\"kst-view-badge\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle></svg>\n                                View Image\n                            </span>\n</div>\n</div>\n</a>\n\n<a class=\"kst-tour-card\" href=\"../assets/images/vitrual-tour/virtual-tour2.avif\" target=\"_blank\">\n<div class=\"kst-img-wrapper\">\n<img alt=\"Virtual Tour Image 2\" loading=\"lazy\" src=\"../assets/images/vitrual-tour/virtual-tour2.avif\"/>\n<div class=\"kst-img-overlay\">\n<span class=\"kst-view-badge\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle></svg>\n                                View Image\n                            </span>\n</div>\n</div>\n</a>\n\n<a class=\"kst-tour-card\" href=\"../assets/images/vitrual-tour/virtual-tour3.avif\" target=\"_blank\">\n<div class=\"kst-img-wrapper\">\n<img alt=\"Virtual Tour Image 2\" loading=\"lazy\" src=\"../assets/images/vitrual-tour/virtual-tour3.avif\"/>\n<div class=\"kst-img-overlay\">\n<span class=\"kst-view-badge\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle></svg>\n                                View Image\n                            </span>\n</div>\n</div>\n</a>\n\n<a class=\"kst-tour-card\" href=\"../assets/images/vitrual-tour/virtual-tour4.avif\" target=\"_blank\">\n<div class=\"kst-img-wrapper\">\n<img alt=\"Virtual Tour Image 2\" loading=\"lazy\" src=\"../assets/images/vitrual-tour/virtual-tour4.avif\"/>\n<div class=\"kst-img-overlay\">\n<span class=\"kst-view-badge\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle></svg>\n                                View Image\n                            </span>\n</div>\n</div>\n</a>\n\n<a class=\"kst-tour-card\" href=\"../assets/images/vitrual-tour/virtual-tour5.avif\" target=\"_blank\">\n<div class=\"kst-img-wrapper\">\n<img alt=\"Virtual Tour Image 2\" loading=\"lazy\" src=\"../assets/images/vitrual-tour/virtual-tour5.avif\"/>\n<div class=\"kst-img-overlay\">\n<span class=\"kst-view-badge\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle></svg>\n                                View Image\n                            </span>\n</div>\n</div>\n</a>\n\n<a class=\"kst-tour-card\" href=\"../assets/images/vitrual-tour/virtual-tour6.avif\" target=\"_blank\">\n<div class=\"kst-img-wrapper\">\n<img alt=\"Virtual Tour Image 2\" loading=\"lazy\" src=\"../assets/images/vitrual-tour/virtual-tour6.avif\"/>\n<div class=\"kst-img-overlay\">\n<span class=\"kst-view-badge\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle></svg>\n                                View Image\n                            </span>\n</div>\n</div>\n</a>\n\n<a class=\"kst-tour-card\" href=\"../assets/images/vitrual-tour/virtual-tour7.avif\" target=\"_blank\">\n<div class=\"kst-img-wrapper\">\n<img alt=\"Virtual Tour Image 2\" loading=\"lazy\" src=\"../assets/images/vitrual-tour/virtual-tour7.avif\"/>\n<div class=\"kst-img-overlay\">\n<span class=\"kst-view-badge\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle></svg>\n                                View Image\n                            </span>\n</div>\n</div>\n</a>\n\n<a class=\"kst-tour-card\" href=\"../assets/images/vitrual-tour/virtual-tour8.avif\" target=\"_blank\">\n<div class=\"kst-img-wrapper\">\n<img alt=\"Virtual Tour Image 2\" loading=\"lazy\" src=\"../assets/images/vitrual-tour/virtual-tour8.avif\"/>\n<div class=\"kst-img-overlay\">\n<span class=\"kst-view-badge\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle></svg>\n                                View Image\n                            </span>\n</div>\n</div>\n</a>\n\n<a class=\"kst-tour-card\" href=\"../assets/images/vitrual-tour/virtual-tour9.avif\" target=\"_blank\">\n<div class=\"kst-img-wrapper\">\n<img alt=\"Virtual Tour Image 2\" loading=\"lazy\" src=\"../assets/images/vitrual-tour/virtual-tour9.avif\"/>\n<div class=\"kst-img-overlay\">\n<span class=\"kst-view-badge\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle></svg>\n                                View Image\n                            </span>\n</div>\n</div>\n</a>\n\n<a class=\"kst-tour-card\" href=\"../assets/images/vitrual-tour/virtual-tour10.avif\" target=\"_blank\">\n<div class=\"kst-img-wrapper\">\n<img alt=\"Virtual Tour Image 2\" loading=\"lazy\" src=\"../assets/images/vitrual-tour/virtual-tour10.avif\"/>\n<div class=\"kst-img-overlay\">\n<span class=\"kst-view-badge\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle></svg>\n                                View Image\n                            </span>\n</div>\n</div>\n</a>\n\n<a class=\"kst-tour-card\" href=\"https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour3.jpg\" target=\"_blank\">\n<div class=\"kst-img-wrapper\">\n<img alt=\"Virtual Tour Image 3\" loading=\"lazy\" src=\"https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour11.avif\"/>\n<div class=\"kst-img-overlay\">\n<span class=\"kst-view-badge\">\n<svg fill=\"none\" height=\"15\" stroke=\"currentColor\" stroke-width=\"2.5\" viewbox=\"0 0 24 24\" width=\"15\"><path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"></path><circle cx=\"12\" cy=\"12\" r=\"3\"></circle></svg>\n                                View Image\n                            </span>\n</div>\n</div>\n</a>\n</div>\n</div>\n</section>\n</div>\n</main>",
+    "inline_styles": [],
+    "inline_scripts": []
+  },
+  "media": {
+    "images": [
+      {
+        "src": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "resolved_url": "https://www.facebook.com/tr?id=1540514026918157&ev=PageView&noscript=1",
+        "local_path": "/external-media/www.facebook.com/tr",
+        "alt": "",
+        "title": "",
+        "width": "1",
+        "height": "1",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "/assets/images/logo/logo-khosla.webp",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+        "local_path": "/assets/images/logo/logo-khosla.webp",
+        "alt": "Khosla Stone Kidney & Surgical Centre",
+        "title": "",
+        "width": "280",
+        "height": "86",
+        "loading": null,
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/vitrual-tour/virtual-tour1.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour1.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour1.avif",
+        "alt": "Virtual Tour Image 1",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/vitrual-tour/virtual-tour2.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour2.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour2.avif",
+        "alt": "Virtual Tour Image 2",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/vitrual-tour/virtual-tour3.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour3.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour3.avif",
+        "alt": "Virtual Tour Image 2",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/vitrual-tour/virtual-tour4.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour4.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour4.avif",
+        "alt": "Virtual Tour Image 2",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/vitrual-tour/virtual-tour5.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour5.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour5.avif",
+        "alt": "Virtual Tour Image 2",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/vitrual-tour/virtual-tour6.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour6.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour6.avif",
+        "alt": "Virtual Tour Image 2",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/vitrual-tour/virtual-tour7.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour7.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour7.avif",
+        "alt": "Virtual Tour Image 2",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/vitrual-tour/virtual-tour8.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour8.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour8.avif",
+        "alt": "Virtual Tour Image 2",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/vitrual-tour/virtual-tour9.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour9.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour9.avif",
+        "alt": "Virtual Tour Image 2",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "../assets/images/vitrual-tour/virtual-tour10.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour10.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour10.avif",
+        "alt": "Virtual Tour Image 2",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": true
+      },
+      {
+        "src": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour11.avif",
+        "resolved_url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour11.avif",
+        "local_path": "/wp-content/uploads/2022/06/virtual-tour11.avif",
+        "alt": "Virtual Tour Image 3",
+        "title": "",
+        "width": null,
+        "height": null,
+        "loading": "lazy",
+        "srcset_urls": [],
+        "downloaded": false
+      }
+    ],
+    "background_images": [],
+    "embeds": [],
+    "documents": [
+      {
+        "href": "../assets/images/vitrual-tour/virtual-tour1.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour1.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour1.avif",
+        "text": "View Image"
+      },
+      {
+        "href": "../assets/images/vitrual-tour/virtual-tour2.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour2.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour2.avif",
+        "text": "View Image"
+      },
+      {
+        "href": "../assets/images/vitrual-tour/virtual-tour3.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour3.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour3.avif",
+        "text": "View Image"
+      },
+      {
+        "href": "../assets/images/vitrual-tour/virtual-tour4.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour4.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour4.avif",
+        "text": "View Image"
+      },
+      {
+        "href": "../assets/images/vitrual-tour/virtual-tour5.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour5.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour5.avif",
+        "text": "View Image"
+      },
+      {
+        "href": "../assets/images/vitrual-tour/virtual-tour6.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour6.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour6.avif",
+        "text": "View Image"
+      },
+      {
+        "href": "../assets/images/vitrual-tour/virtual-tour7.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour7.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour7.avif",
+        "text": "View Image"
+      },
+      {
+        "href": "../assets/images/vitrual-tour/virtual-tour8.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour8.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour8.avif",
+        "text": "View Image"
+      },
+      {
+        "href": "../assets/images/vitrual-tour/virtual-tour9.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour9.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour9.avif",
+        "text": "View Image"
+      },
+      {
+        "href": "../assets/images/vitrual-tour/virtual-tour10.avif",
+        "resolved_url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour10.avif",
+        "local_path": "/assets/images/vitrual-tour/virtual-tour10.avif",
+        "text": "View Image"
+      },
+      {
+        "href": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour3.jpg",
+        "resolved_url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour3.jpg",
+        "local_path": "/wp-content/uploads/2022/06/virtual-tour3.jpg",
+        "text": "View Image"
+      }
+    ],
+    "video_links_in_scripts": [],
+    "stylesheets": [
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/style.css?v=1795087619",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/responsive.css?v=1795087623",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/home-clean-theme.css?v=1795087621",
+      "https://khoslastonekidney.com/assets/css/vitrual-tour.css"
+    ]
+  },
+  "links": {
+    "internal": [
+      {
+        "href": "/",
+        "resolved_url": "https://khoslastonekidney.com/",
+        "text": ""
+      },
+      {
+        "href": "/about-us/",
+        "resolved_url": "https://khoslastonekidney.com/about-us/",
+        "text": "About Us"
+      },
+      {
+        "href": "/endourology/",
+        "resolved_url": "https://khoslastonekidney.com/endourology/",
+        "text": "Endourology"
+      },
+      {
+        "href": "/rirs/",
+        "resolved_url": "https://khoslastonekidney.com/rirs/",
+        "text": "RIRS"
+      },
+      {
+        "href": "/mini-pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/mini-pcnl/",
+        "text": "Mini PCNL"
+      },
+      {
+        "href": "/pcnl/",
+        "resolved_url": "https://khoslastonekidney.com/pcnl/",
+        "text": "PCNL"
+      },
+      {
+        "href": "/semirigid-ureteroscopy/",
+        "resolved_url": "https://khoslastonekidney.com/semirigid-ureteroscopy/",
+        "text": "Semirigid Ureteroscopy"
+      },
+      {
+        "href": "/trans-urethral-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/trans-urethral-surgery/",
+        "text": "Trans Urethral Surgery"
+      },
+      {
+        "href": "/holep-for-prostate-enlargement/",
+        "resolved_url": "https://khoslastonekidney.com/holep-for-prostate-enlargement/",
+        "text": "HOLEP for Prostate Enlargement"
+      },
+      {
+        "href": "/laparoscopic-urology/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-urology/",
+        "text": "Laparoscopic Urology"
+      },
+      {
+        "href": "/erectile-dysfunction-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/erectile-dysfunction-treatment/",
+        "text": "Erectile Dysfunction Treatment"
+      },
+      {
+        "href": "/gallbladder-stone-treatment/",
+        "resolved_url": "https://khoslastonekidney.com/gallbladder-stone-treatment/",
+        "text": "Gallbladder Stone Treatment"
+      },
+      {
+        "href": "/laparoscopic-and-general-surgery/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-and-general-surgery/",
+        "text": "Laparoscopic and General Surgery"
+      },
+      {
+        "href": "/laparoscopic-cholecystectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-cholecystectomy/",
+        "text": "Laparoscopic Cholecystectomy"
+      },
+      {
+        "href": "/laparoscopic-appendicectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-appendicectomy/",
+        "text": "Laparoscopic Appendicectomy"
+      },
+      {
+        "href": "/laparoscopic-hysterectomy/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hysterectomy/",
+        "text": "Laparoscopic Hysterectomy"
+      },
+      {
+        "href": "/laparoscopic-hernia-repair/",
+        "resolved_url": "https://khoslastonekidney.com/laparoscopic-hernia-repair/",
+        "text": "Laparoscopic Hernia Repair"
+      },
+      {
+        "href": "/our-team/",
+        "resolved_url": "https://khoslastonekidney.com/our-team/",
+        "text": "Our Team"
+      },
+      {
+        "href": "/blog/",
+        "resolved_url": "https://khoslastonekidney.com/blog/",
+        "text": "Blog"
+      },
+      {
+        "href": "/empanelments/",
+        "resolved_url": "https://khoslastonekidney.com/empanelments/",
+        "text": "Empanelments"
+      },
+      {
+        "href": "/virtual-tour/",
+        "resolved_url": "https://khoslastonekidney.com/virtual-tour/",
+        "text": "Virtual Tour"
+      },
+      {
+        "href": "/video/",
+        "resolved_url": "https://khoslastonekidney.com/video/",
+        "text": "Video"
+      },
+      {
+        "href": "/contact-us/",
+        "resolved_url": "https://khoslastonekidney.com/contact-us/",
+        "text": "Contact Us"
+      },
+      {
+        "href": "/book-appointment/",
+        "resolved_url": "https://khoslastonekidney.com/book-appointment/",
+        "text": "Book Appointment"
+      },
+      {
+        "href": "/best-urologist-near-moga/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-moga/",
+        "text": "› Best Urologist Near Moga"
+      },
+      {
+        "href": "/urologist-in-srinagar/",
+        "resolved_url": "https://khoslastonekidney.com/urologist-in-srinagar/",
+        "text": "› Best Urologist in Srinagar"
+      },
+      {
+        "href": "/best-urologist-near-bathinda/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-bathinda/",
+        "text": "› Best Urologist Near Bathinda"
+      },
+      {
+        "href": "/best-urologist-near-patiala/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-patiala/",
+        "text": "› Best Urologist Near Patiala"
+      },
+      {
+        "href": "/best-urologist-near-jagraon/",
+        "resolved_url": "https://khoslastonekidney.com/best-urologist-near-jagraon/",
+        "text": "› Best Urologist Near Jagraon"
+      }
+    ],
+    "external": [
+      {
+        "href": "https://wa.me/919878027290",
+        "text": ""
+      },
+      {
+        "href": "https://www.facebook.com/Khosla.Stone.Kidney.Centre",
+        "text": ""
+      },
+      {
+        "href": "https://www.instagram.com/khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://www.youtube.com/@khoslastonekidney",
+        "text": ""
+      },
+      {
+        "href": "https://twitter.com/khosla_stone",
+        "text": ""
+      },
+      {
+        "href": "https://in.pinterest.com/khoslastone/",
+        "text": ""
+      }
+    ]
+  }
+}
