@@ -53,7 +53,23 @@ export async function GET() {
 
   const [recentInquiries] = await pool.query<RowDataPacket[]>(
     `SELECT id, inquiry_ref, form_type, name, phone, city, service, status, created_at
-     FROM inquiries ORDER BY created_at DESC LIMIT 8`
+     FROM inquiries ORDER BY created_at DESC LIMIT 30`
+  );
+
+  const [sidebarPageRows] = await pool.query<
+    Array<
+      RowDataPacket & {
+        slug: string;
+        h1: string;
+        seo_title: string;
+        category: string;
+      }
+    >
+  >(
+    `SELECT slug, h1, seo_title, category
+     FROM pages
+     WHERE is_redirect = 0
+     ORDER BY FIELD(category, 'core', 'specialty', 'location', 'other', 'blog'), id ASC`
   );
 
   const categories: Record<string, number> = {};
@@ -62,6 +78,12 @@ export async function GET() {
     categories[r.category] = Number(r.cnt);
     totalPages += Number(r.cnt);
   }
+
+  const sidebarPages = sidebarPageRows.map((p) => ({
+    slug: p.slug,
+    label: (p.h1 || p.seo_title || p.slug).trim(),
+    category: p.category,
+  }));
 
   return NextResponse.json({
     totalPages,
@@ -79,5 +101,6 @@ export async function GET() {
     redirectsCount: Number(redirRows[0]?.cnt || 0),
     faqsCount: Number(faqRows[0]?.cnt || 0),
     recentInquiries,
+    sidebarPages,
   });
 }

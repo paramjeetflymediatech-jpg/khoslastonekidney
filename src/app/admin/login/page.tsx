@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { FormEvent, useState } from "react";
 
@@ -48,11 +49,15 @@ export default function AdminLoginPage() {
             alt="Khosla Stone Kidney & Surgical Centre"
             height={52}
             src="/assets/images/logo/logo-khosla.webp"
-            style={{ width: "auto", maxWidth: "190px", height: "auto" }}
+            style={{ width: "auto", maxWidth: "185px", height: "auto" }}
             width={180}
           />
-          <h1>Hospital CMS &amp; SEO Admin</h1>
-          <p>Sign in to manage pages, dynamic SEO, head schemas, and inquiries.</p>
+          <span className="adm-login-pill">Hospital CMS &amp; SEO Portal</span>
+          <h1>Sign in to Admin Dashboard</h1>
+          <p>
+            Manage all site pages, dynamic blogs, SEO schemas, FAQs, patient
+            inquiries, and global header/footer scripts.
+          </p>
         </div>
 
         {error ? (
@@ -130,6 +135,13 @@ export default function AdminLoginPage() {
             {loading ? "Signing in..." : "Sign In"}
           </button>
         </form>
+
+        <div className="adm-login-footer">
+          <span>Protected MySQL CMS</span>
+          <Link className="adm-login-back" href="/">
+            ← Back to Website
+          </Link>
+        </div>
       </div>
     </main>
   );

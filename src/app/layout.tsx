@@ -14,6 +14,7 @@ import {
   mergeDynamicFaqSchema,
   pathnameToSlug,
 } from "@/lib/content";
+import { renderSnippetNodes } from "@/lib/script-snippets";
 import "./globals.css";
 
 export const dynamic = "force-dynamic";
@@ -87,14 +88,17 @@ export default async function RootLayout({
 
   let currentPage = null;
   let pageFaqs = [] as Awaited<ReturnType<typeof getPageFaqs>>;
+  let siteSettings: Record<string, string> = {};
   try {
-    [currentPage, pageFaqs] = await Promise.all([
+    [currentPage, pageFaqs, siteSettings] = await Promise.all([
       getPageBySlug(slug),
       getPageFaqs(slug),
+      getSiteSettings(),
     ]);
   } catch {
     currentPage = null;
     pageFaqs = [];
+    siteSettings = {};
   }
 
   const extraCss = currentPage?.extra_css || [];
@@ -104,6 +108,14 @@ export default async function RootLayout({
     pageFaqs
   );
   const headScripts = currentPage?.head_scripts || "";
+  const globalHeaderScripts = siteSettings.global_header_scripts || "";
+  const globalFooterScripts = siteSettings.global_footer_scripts || "";
+  const turnstileEnabled = siteSettings.turnstile_enabled !== "false";
+  const turnstileSiteKey = (
+    siteSettings.turnstile_site_key ||
+    process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ||
+    ""
+  ).trim();
 
   return (
     <html className={`${dmSans.variable} ${lora.variable}`} lang="en">
@@ -134,13 +146,13 @@ export default async function RootLayout({
         {/* Dynamic JSON-LD structured data schemas from MySQL (kept strictly in <head>) */}
         <JsonLdScripts schemas={jsonLdSchemas} />
 
+        {/* Global Header Scripts configured in Admin Panel */}
+        {renderSnippetNodes(globalHeaderScripts, "head", "global-head")}
+
         {/* Optional custom per-page head scripts from MySQL */}
-        {headScripts ? (
-          <script
-            data-khosla-head="1"
-            dangerouslySetInnerHTML={{ __html: headScripts }}
-          />
-        ) : null}
+        {renderSnippetNodes(headScripts, "head", "page-head", {
+          "data-khosla-head": "1",
+        })}
       </head>
       <body>
         <SiteHeader />
@@ -148,7 +160,13 @@ export default async function RootLayout({
         <WhatsAppFloat />
         <SiteFooter />
         <HeadSyncOnNavigation />
-        <PageInteractiveEnhancer />
+        <PageInteractiveEnhancer
+          turnstileEnabled={turnstileEnabled}
+          turnstileSiteKey={turnstileSiteKey}
+        />
+
+        {/* Global Footer Scripts configured in Admin Panel */}
+        {renderSnippetNodes(globalFooterScripts, "footer", "global-footer")}
       </body>
     </html>
   );

@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import type { ResultSetHeader } from "mysql2";
 import { requireAdminApi } from "@/lib/admin-auth";
 import { getPool } from "@/lib/db";
 
@@ -11,49 +12,64 @@ export async function PATCH(
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
 
-  const { id } = await context.params;
-  const body = (await request.json()) as {
-    page_slug?: string;
-    question?: string;
-    answer?: string;
-    sort_order?: number;
-    is_active?: boolean | number;
-  };
+  try {
+    const { id } = await context.params;
+    const numericId = Number(id);
+    if (!Number.isInteger(numericId) || numericId <= 0) {
+      return NextResponse.json({ error: "Invalid FAQ id" }, { status: 400 });
+    }
 
-  const updates: string[] = [];
-  const params: Array<string | number> = [];
+    const body = (await request.json()) as {
+      page_slug?: string;
+      question?: string;
+      answer?: string;
+      sort_order?: number;
+      is_active?: boolean | number;
+    };
 
-  if (typeof body.page_slug === "string" && body.page_slug.trim()) {
-    updates.push("page_slug = ?");
-    params.push(body.page_slug.trim());
-  }
-  if (typeof body.question === "string" && body.question.trim()) {
-    updates.push("question = ?");
-    params.push(body.question.trim());
-  }
-  if (typeof body.answer === "string" && body.answer.trim()) {
-    updates.push("answer = ?");
-    params.push(body.answer.trim());
-  }
-  if (body.sort_order !== undefined && Number.isFinite(Number(body.sort_order))) {
-    updates.push("sort_order = ?");
-    params.push(Number(body.sort_order));
-  }
-  if (body.is_active !== undefined) {
-    updates.push("is_active = ?");
-    params.push(body.is_active ? 1 : 0);
-  }
+    const updates: string[] = [];
+    const params: Array<string | number> = [];
 
-  if (updates.length === 0) {
-    return NextResponse.json({ error: "No fields to update" }, { status: 400 });
-  }
+    if (typeof body.page_slug === "string" && body.page_slug.trim()) {
+      updates.push("page_slug = ?");
+      params.push(body.page_slug.trim());
+    }
+    if (typeof body.question === "string" && body.question.trim()) {
+      updates.push("question = ?");
+      params.push(body.question.trim());
+    }
+    if (typeof body.answer === "string" && body.answer.trim()) {
+      updates.push("answer = ?");
+      params.push(body.answer.trim());
+    }
+    if (body.sort_order !== undefined && Number.isFinite(Number(body.sort_order))) {
+      updates.push("sort_order = ?");
+      params.push(Number(body.sort_order));
+    }
+    if (body.is_active !== undefined) {
+      updates.push("is_active = ?");
+      params.push(body.is_active ? 1 : 0);
+    }
 
-  const pool = getPool();
-  await pool.execute(
-    `UPDATE faqs SET ${updates.join(", ")} WHERE id = ?`,
-    [...params, Number(id)]
-  );
-  return NextResponse.json({ ok: true });
+    if (updates.length === 0) {
+      return NextResponse.json({ error: "No fields to update" }, { status: 400 });
+    }
+
+    const pool = getPool();
+    const [res] = await pool.execute<ResultSetHeader>(
+      `UPDATE faqs SET ${updates.join(", ")} WHERE id = ?`,
+      [...params, numericId]
+    );
+
+    if (res.affectedRows === 0) {
+      return NextResponse.json({ error: "FAQ not found" }, { status: 404 });
+    }
+
+    return NextResponse.json({ ok: true });
+  } catch (err) {
+    const message = err instanceof Error ? err.message : "Failed to update FAQ";
+    return NextResponse.json({ error: message }, { status: 400 });
+  }
 }
 
 export async function DELETE(
@@ -63,8 +79,24 @@ export async function DELETE(
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
 
-  const { id } = await context.params;
-  const pool = getPool();
-  await pool.execute(`DELETE FROM faqs WHERE id = ?`, [Number(id)]);
-  return NextResponse.json({ ok: true });
+  try {
+    const { id } = await context.params;
+    const numericId = Number(id);
+    if (!Number.isInteger(numericId) || numericId <= 0) {
+      return NextResponse.json({ error: "Invalid FAQ id" }, { status: 400 });
+    }
+
+    const pool = getPool();
+    const [res] = await pool.execute<ResultSetHeader>(
+      `DELETE FROM faqs WHERE id = ?`,
+      [numericId]
+    );
+    if (res.affectedRows === 0) {
+      return NextResponse.json({ error: "FAQ not found" }, { status: 404 });
+    }
+    return NextResponse.json({ ok: true });
+  } catch (err) {
+    const message = err instanceof Error ? err.message : "Failed to delete FAQ";
+    return NextResponse.json({ error: message }, { status: 500 });
+  }
 }

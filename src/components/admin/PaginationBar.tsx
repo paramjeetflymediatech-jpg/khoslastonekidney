@@ -46,6 +46,8 @@ export function PaginationBar({
             value={limit}
             onChange={(e) => onLimitChange(Number(e.target.value))}
           >
+            <option value={5}>5 / page</option>
+            <option value={10}>10 / page</option>
             <option value={15}>15 / page</option>
             <option value={20}>20 / page</option>
             <option value={40}>40 / page</option>
@@ -84,6 +86,13 @@ export function PaginationBar({
                 key={num}
                 aria-current={num === currentPage ? "page" : undefined}
                 className={`adm-page-btn${num === currentPage ? " is-active" : ""}`}
+                data-far={
+                  num !== 1 &&
+                  num !== totalPages &&
+                  Math.abs(num - currentPage) > 1
+                    ? "true"
+                    : undefined
+                }
                 type="button"
                 onClick={() => onPageChange((num - 1) * limit)}
               >

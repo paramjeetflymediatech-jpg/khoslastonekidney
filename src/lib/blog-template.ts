@@ -9,6 +9,27 @@ function escapeHtml(str: string): string {
     .replace(/'/g, "&#039;");
 }
 
+export function normalizeInnerArticleHtml(raw: string): string {
+  let inner = raw.trim();
+  const articleWrapMatch = inner.match(/^<article\b[^>]*>([\s\S]*)<\/article>$/i);
+  if (articleWrapMatch) {
+    inner = articleWrapMatch[1].trim();
+  }
+  inner = inner
+    .replace(
+      /^<div\s+class=["']post-featured-(?:media|image)["'][^>]*>[\s\S]*?<\/div>\s*/i,
+      ""
+    )
+    .trim();
+  const bodyWrapMatch = inner.match(
+    /^<div\s+class=["']post-(?:content|article)-body["'][^>]*>([\s\S]*)<\/div>$/i
+  );
+  if (bodyWrapMatch) {
+    inner = bodyWrapMatch[1].trim();
+  }
+  return inner;
+}
+
 export function buildBlogMainHtml(params: {
   slug: string;
   title: string;
@@ -31,6 +52,7 @@ export function buildBlogMainHtml(params: {
     existingMainHtml,
   } = params;
 
+  const cleanArticleHtml = normalizeInnerArticleHtml(articleHtml);
   const safeTitle = escapeHtml(title);
   const safeAuthor = escapeHtml(author || "Dr. Rajesh Khosla");
   const safeDate = escapeHtml(publishedDate);
@@ -50,15 +72,16 @@ export function buildBlogMainHtml(params: {
     let updated = existingMainHtml;
     updated = updated.replace(
       /<h1([^>]*)>[\s\S]*?<\/h1>/i,
-      `<h1$1>${safeTitle}</h1>`
+      (_m, attrs: string) => `<h1${attrs}>${safeTitle}</h1>`
     );
     updated = updated.replace(
       /<article([^>]*)>[\s\S]*?<\/article>/i,
-      `<article$1>${
-        featuredImage
-          ? `<div class="post-featured-image" style="margin-bottom:24px;"><img src="${safeImg}" alt="${safeTitle}" style="width:100%;height:auto;border-radius:12px;object-fit:cover;max-height:460px;" /></div>`
-          : ""
-      }${articleHtml}</article>`
+      (_m, attrs: string) =>
+        `<article${attrs}>${
+          featuredImage
+            ? `<div class="post-featured-image" style="margin-bottom:24px;"><img src="${safeImg}" alt="${safeTitle}" style="width:100%;height:auto;border-radius:12px;object-fit:cover;max-height:460px;" /></div>`
+            : ""
+        }<div class="post-article-body">${cleanArticleHtml}</div></article>`
     );
     return updated;
   }
@@ -96,7 +119,7 @@ export function buildBlogMainHtml(params: {
           : ""
       }
       <div class="post-article-body">
-        ${articleHtml}
+        ${cleanArticleHtml}
       </div>
     </article>
     <aside class="post-sidebar">
@@ -122,12 +145,17 @@ export function buildBlogPostingSchema(params: {
   author: string;
   publishedDate: string;
   featuredImage: string;
+  siteUrl?: string;
 }): Array<Record<string, unknown>> {
+  const baseUrl = (params.siteUrl || "https://khoslastonekidney.com").replace(
+    /\/+$/,
+    ""
+  );
   const imgUrl = params.featuredImage.startsWith("http")
     ? params.featuredImage
-    : `https://khoslastonekidney.com${
-        params.featuredImage.startsWith("/") ? "" : "/"
-      }${params.featuredImage || "assets/images/og-share-preview.png"}`;
+    : `${baseUrl}${params.featuredImage.startsWith("/") ? "" : "/"}${
+        params.featuredImage || "assets/images/og-share-preview.png"
+      }`;
 
   return [
     {
@@ -145,7 +173,7 @@ export function buildBlogPostingSchema(params: {
         name: "Khosla Stone Kidney & Surgical Centre",
         logo: {
           "@type": "ImageObject",
-          url: "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
+          url: `${baseUrl}/assets/images/logo/logo-khosla.webp`,
         },
       },
       datePublished: params.publishedDate,
@@ -165,7 +193,12 @@ export function buildArticleMeta(params: {
   readingTime: string;
   categoryBadge: string;
   featuredImage: string;
+  siteUrl?: string;
 }): ArticleMeta {
+  const baseUrl = (params.siteUrl || "https://khoslastonekidney.com").replace(
+    /\/+$/,
+    ""
+  );
   const localPath = params.featuredImage.startsWith("http")
     ? (() => {
         try {
@@ -185,7 +218,7 @@ export function buildArticleMeta(params: {
     category_badge: params.categoryBadge || "Urology Insights",
     featured_image: params.featuredImage.startsWith("http")
       ? params.featuredImage
-      : `https://khoslastonekidney.com${localPath.startsWith("/") ? "" : "/"}${localPath}`,
+      : `${baseUrl}${localPath.startsWith("/") ? "" : "/"}${localPath}`,
     featured_image_local: localPath,
   };
 }

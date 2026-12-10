@@ -120,6 +120,10 @@ async function main() {
   const user = process.env.MYSQL_USER || "root";
   const password = process.env.MYSQL_PASSWORD || "";
   const database = process.env.MYSQL_DATABASE || "khoslastonekidney";
+  const useSsl =
+    process.env.MYSQL_SSL === "true" || process.env.MYSQL_SSL === "1";
+  const useAllowPublicKeyRetrieval =
+    !useSsl && process.env.MYSQL_ALLOW_PUBLIC_KEY_RETRIEVAL !== "false";
 
   console.log(`Connecting to MySQL ${user}@${host}:${port} ...`);
   const conn = await mysql.createConnection({
@@ -128,6 +132,14 @@ async function main() {
     user,
     password,
     multipleStatements: true,
+    ...(useSsl
+      ? {
+          ssl: {
+            rejectUnauthorized:
+              process.env.MYSQL_SSL_REJECT_UNAUTHORIZED !== "false",
+          },
+        }
+      : { allowPublicKeyRetrieval: useAllowPublicKeyRetrieval }),
   });
 
   const schemaSql = fs.readFileSync(
@@ -313,6 +325,24 @@ async function main() {
       `INSERT INTO site_settings (setting_key, setting_value)
        VALUES (?, ?)
        ON DUPLICATE KEY UPDATE setting_value = VALUES(setting_value)`,
+      [k, v]
+    );
+  }
+  const scriptSettings = [
+    ["global_header_scripts", ""],
+    ["global_footer_scripts", ""],
+    ["robots_txt", ""],
+    ["llms_txt", ""],
+    ["sitemap_exclude_slugs", ""],
+    ["turnstile_enabled", "true"],
+    ["turnstile_site_key", "0x4AAAAAAGhDFeKEsUoPWhNj"],
+    ["turnstile_secret_key", ""],
+    ["faq_global_fallback", "true"],
+  ];
+  for (const [k, v] of scriptSettings) {
+    await conn.execute(
+      `INSERT IGNORE INTO site_settings (setting_key, setting_value)
+       VALUES (?, ?)`,
       [k, v]
     );
   }

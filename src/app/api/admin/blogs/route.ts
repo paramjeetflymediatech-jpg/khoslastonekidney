@@ -5,7 +5,9 @@ import {
   buildArticleMeta,
   buildBlogMainHtml,
   buildBlogPostingSchema,
+  normalizeInnerArticleHtml,
 } from "@/lib/blog-template";
+import { getSiteSettings, resolveBlogFeaturedImage } from "@/lib/content";
 import { getPool } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
@@ -26,63 +28,70 @@ export async function GET(request: Request) {
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
 
-  const { searchParams } = new URL(request.url);
-  const search = (searchParams.get("search") || "").trim();
-  const limit = Math.min(Math.max(Number(searchParams.get("limit") || 20), 1), 100);
-  const offset = Math.max(Number(searchParams.get("offset") || 0), 0);
+  try {
+    const { searchParams } = new URL(request.url);
+    const search = (searchParams.get("search") || "").trim();
+    const limit = Math.min(Math.max(Number(searchParams.get("limit") || 20), 1), 100);
+    const offset = Math.max(Number(searchParams.get("offset") || 0), 0);
 
-  const where = ["category = 'blog'", "is_redirect = 0"];
-  const params: Array<string | number> = [];
+    const where = ["category = 'blog'", "is_redirect = 0"];
+    const params: Array<string | number> = [];
 
-  if (search) {
-    where.push("(slug LIKE ? OR h1 LIKE ? OR seo_title LIKE ?)");
-    const like = `%${search}%`;
-    params.push(like, like, like);
+    if (search) {
+      where.push("(slug LIKE ? OR h1 LIKE ? OR seo_title LIKE ?)");
+      const like = `%${search}%`;
+      params.push(like, like, like);
+    }
+
+    const whereSql = where.join(" AND ");
+    const pool = getPool();
+
+    const [countRows] = await pool.query<Array<RowDataPacket & { total: number }>>(
+      `SELECT COUNT(*) AS total FROM pages WHERE ${whereSql}`,
+      params
+    );
+
+    const [rows] = await pool.query<RowDataPacket[]>(
+      `SELECT id, slug, url, h1, seo_title, seo_description, word_count, article_meta_json, og_json, images_json, updated_at
+       FROM pages
+       WHERE ${whereSql}
+       ORDER BY id DESC
+       LIMIT ? OFFSET ?`,
+      [...params, limit, offset]
+    );
+
+    const blogs = rows.map((r) => {
+      const meta = parseJsonSafe<Record<string, string>>(r.article_meta_json, {});
+      const ogJson = parseJsonSafe<Record<string, string>>(r.og_json, {});
+      const images = parseJsonSafe<Array<{ local_path?: string; resolved_url?: string }>>(
+        r.images_json,
+        []
+      );
+      return {
+        id: r.id,
+        slug: r.slug,
+        url: r.url,
+        title: r.h1 || r.seo_title,
+        seo_title: r.seo_title,
+        seo_description: r.seo_description || "",
+        author: meta.author || "Dr. Rajesh Khosla",
+        published_date: meta.published_date || "",
+        reading_time: meta.reading_time || "",
+        category_badge: meta.category_badge || "Urology Insights",
+        featured_image: resolveBlogFeaturedImage({ meta, ogJson, images }),
+        word_count: r.word_count,
+        updated_at: r.updated_at,
+      };
+    });
+
+    return NextResponse.json({
+      total: Number(countRows[0]?.total || 0),
+      blogs,
+    });
+  } catch (err) {
+    const message = err instanceof Error ? err.message : "Failed to load blogs";
+    return NextResponse.json({ error: message }, { status: 500 });
   }
-
-  const whereSql = where.join(" AND ");
-  const pool = getPool();
-
-  const [countRows] = await pool.query<Array<RowDataPacket & { total: number }>>(
-    `SELECT COUNT(*) AS total FROM pages WHERE ${whereSql}`,
-    params
-  );
-
-  const [rows] = await pool.query<RowDataPacket[]>(
-    `SELECT id, slug, url, h1, seo_title, seo_description, word_count, article_meta_json, updated_at
-     FROM pages
-     WHERE ${whereSql}
-     ORDER BY id DESC
-     LIMIT ? OFFSET ?`,
-    [...params, limit, offset]
-  );
-
-  const blogs = rows.map((r) => {
-    const meta = parseJsonSafe<Record<string, string>>(r.article_meta_json, {});
-    return {
-      id: r.id,
-      slug: r.slug,
-      url: r.url,
-      title: r.h1 || r.seo_title,
-      seo_title: r.seo_title,
-      seo_description: r.seo_description || "",
-      author: meta.author || "Dr. Rajesh Khosla",
-      published_date: meta.published_date || "",
-      reading_time: meta.reading_time || "",
-      category_badge: meta.category_badge || "Urology Insights",
-      featured_image:
-        meta.featured_image_local ||
-        meta.featured_image ||
-        "/assets/images/og-share-preview.png",
-      word_count: r.word_count,
-      updated_at: r.updated_at,
-    };
-  });
-
-  return NextResponse.json({
-    total: Number(countRows[0]?.total || 0),
-    blogs,
-  });
 }
 
 export async function POST(request: Request) {
@@ -99,25 +108,34 @@ export async function POST(request: Request) {
       );
     }
 
-    const rawSlug = String(body.slug || title)
+    const explicitSlug = String(body.slug || "").trim();
+    let rawSlug = (explicitSlug || title)
       .trim()
       .toLowerCase()
+      .replace(/^\/+|\/+$/g, "")
       .replace(/[^a-z0-9\s-]/g, "")
       .replace(/\s+/g, "-")
       .replace(/-+/g, "-")
       .replace(/^-|-$/g, "");
 
+    if (!rawSlug && !explicitSlug) {
+      // Allow non-ASCII blog titles (e.g. Hindi) to auto-generate a safe URL slug
+      rawSlug = `blog-${Date.now().toString(36)}`;
+    }
+
     if (!rawSlug) {
       return NextResponse.json(
-        { error: "Unable to generate a valid slug." },
+        { error: "Unable to generate a valid URL slug. Use letters, numbers, or hyphens." },
         { status: 400 }
       );
     }
 
-    const articleHtml = String(body.article_html || "")
-      .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "")
-      .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, "")
-      .trim();
+    const articleHtml = normalizeInnerArticleHtml(
+      String(body.article_html || "")
+        .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "")
+        .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, "")
+        .trim()
+    );
 
     if (!articleHtml) {
       return NextResponse.json(
@@ -125,6 +143,12 @@ export async function POST(request: Request) {
         { status: 400 }
       );
     }
+
+    const settings = await getSiteSettings().catch(() => ({} as Record<string, string>));
+    const baseUrl = (settings.site_url || "https://khoslastonekidney.com").replace(
+      /\/+$/,
+      ""
+    );
 
     const author = String(body.author || "Dr. Rajesh Khosla").trim();
     const publishedDate = String(
@@ -145,7 +169,7 @@ export async function POST(request: Request) {
     const autoReadMin = Math.max(1, Math.ceil(wordCount / 200));
     const readingTime = String(body.reading_time || `${autoReadMin} min read`).trim();
 
-    const url = `https://khoslastonekidney.com/${rawSlug}/`;
+    const url = `${baseUrl}/${rawSlug}/`;
     const seoTitle = String(
       body.seo_title || `${title} | Khosla Stone Kidney & Surgical Centre`
     ).trim();
@@ -154,6 +178,11 @@ export async function POST(request: Request) {
     ).trim();
     const seoKeywords = String(body.seo_keywords || "").trim();
     const canonicalUrl = String(body.canonical_url || url).trim();
+    const robots = String(body.robots || "index, follow").trim() || "index, follow";
+    const headScripts =
+      typeof body.head_scripts === "string" && body.head_scripts.trim()
+        ? body.head_scripts
+        : null;
 
     const mainHtml = buildBlogMainHtml({
       slug: rawSlug,
@@ -173,17 +202,25 @@ export async function POST(request: Request) {
       readingTime,
       categoryBadge,
       featuredImage,
+      siteUrl: baseUrl,
     });
 
-    const jsonLd = buildBlogPostingSchema({
-      url: canonicalUrl,
-      title,
-      description: seoDescription,
-      author,
-      publishedDate,
-      featuredImage,
-    });
+    const jsonLd = Array.isArray(body.json_ld_schemas)
+      ? body.json_ld_schemas
+      : buildBlogPostingSchema({
+          url: canonicalUrl,
+          title,
+          description: seoDescription,
+          author,
+          publishedDate,
+          featuredImage,
+          siteUrl: baseUrl,
+        });
 
+    const bodyOg =
+      body.og_json && typeof body.og_json === "object" && !Array.isArray(body.og_json)
+        ? (body.og_json as Record<string, string>)
+        : null;
     const ogJson = {
       "og:site_name": "Khosla Stone Kidney & Surgical Centre",
       "og:type": "article",
@@ -191,12 +228,21 @@ export async function POST(request: Request) {
       "og:description": seoDescription,
       "og:url": canonicalUrl,
       "og:image": articleMeta.featured_image,
+      ...(bodyOg || {}),
     };
+
+    const bodyTwitter =
+      body.twitter_json &&
+      typeof body.twitter_json === "object" &&
+      !Array.isArray(body.twitter_json)
+        ? (body.twitter_json as Record<string, string>)
+        : null;
     const twitterJson = {
       "twitter:card": "summary_large_image",
       "twitter:title": seoTitle,
       "twitter:description": seoDescription,
-      "twitter:image": articleMeta.featured_image,
+      "twitter:image": ogJson["og:image"] || articleMeta.featured_image,
+      ...(bodyTwitter || {}),
     };
 
     const pool = getPool();
@@ -218,7 +264,7 @@ export async function POST(request: Request) {
         inline_styles_json, extra_css_json, article_meta_json, article_html,
         images_json, links_json,
         sitemap_lastmod, sitemap_changefreq, sitemap_priority
-      ) VALUES (?, ?, ?, 'blog', 0, ?, ?, ?, ?, 'index, follow', ?, ?, '{}', ?, NULL, ?, '[]', '[]', ?, ?, ?, ?, '[]', ?, ?, '[]', '{}', ?, 'weekly', 0.80)`,
+      ) VALUES (?, ?, ?, 'blog', 0, ?, ?, ?, ?, ?, ?, ?, '{}', ?, ?, ?, '[]', '[]', ?, ?, ?, ?, '[]', ?, ?, '[]', '{}', ?, 'weekly', 0.80)`,
       [
         rawSlug,
         url,
@@ -227,9 +273,11 @@ export async function POST(request: Request) {
         seoDescription,
         seoKeywords,
         canonicalUrl,
+        robots,
         JSON.stringify(ogJson),
         JSON.stringify(twitterJson),
         JSON.stringify(jsonLd),
+        headScripts,
         title,
         wordCount,
         plainText,
@@ -243,6 +291,13 @@ export async function POST(request: Request) {
 
     return NextResponse.json({ ok: true, slug: rawSlug, url }, { status: 201 });
   } catch (err) {
+    const code = (err as { code?: string } | null)?.code;
+    if (code === "ER_DUP_ENTRY") {
+      return NextResponse.json(
+        { error: "A blog or page with that URL slug already exists. Choose a different slug." },
+        { status: 409 }
+      );
+    }
     const message = err instanceof Error ? err.message : "Failed to create blog post";
     return NextResponse.json({ error: message }, { status: 400 });
   }

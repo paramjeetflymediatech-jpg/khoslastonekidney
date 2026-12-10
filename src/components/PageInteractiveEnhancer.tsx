@@ -6,11 +6,75 @@ import { useEffect } from "react";
 const STATIC_EXT_RE =
   /\.(?:pdf|png|jpe?g|webp|gif|svg|ico|avif|mp4|webm|zip|docx?|xlsx?|css|js)$/i;
 
-export function PageInteractiveEnhancer() {
+interface TurnstileApi {
+  render: (
+    container: HTMLElement,
+    options: {
+      sitekey: string;
+      theme?: "light" | "dark" | "auto";
+      callback?: (token: string) => void;
+      "expired-callback"?: () => void;
+      "error-callback"?: () => void;
+    }
+  ) => string;
+  reset: (widgetId?: string) => void;
+  remove: (widgetId: string) => void;
+}
+
+declare global {
+  interface Window {
+    turnstile?: TurnstileApi;
+  }
+}
+
+let turnstileScriptPromise: Promise<TurnstileApi | null> | null = null;
+
+function loadTurnstileScript(): Promise<TurnstileApi | null> {
+  if (typeof window === "undefined") return Promise.resolve(null);
+  if (window.turnstile) return Promise.resolve(window.turnstile);
+  if (turnstileScriptPromise) return turnstileScriptPromise;
+
+  turnstileScriptPromise = new Promise((resolve) => {
+    const existing = document.querySelector<HTMLScriptElement>(
+      'script[data-khosla-turnstile="1"]'
+    );
+    if (existing) {
+      existing.addEventListener("load", () => resolve(window.turnstile || null), {
+        once: true,
+      });
+      existing.addEventListener("error", () => resolve(null), { once: true });
+      return;
+    }
+
+    const script = document.createElement("script");
+    script.src =
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+    script.async = true;
+    script.defer = true;
+    script.setAttribute("data-khosla-turnstile", "1");
+    script.onload = () => resolve(window.turnstile || null);
+    script.onerror = () => {
+      turnstileScriptPromise = null;
+      resolve(null);
+    };
+    document.head.appendChild(script);
+  });
+
+  return turnstileScriptPromise;
+}
+
+export function PageInteractiveEnhancer({
+  turnstileEnabled = true,
+  turnstileSiteKey = "",
+}: {
+  turnstileEnabled?: boolean;
+  turnstileSiteKey?: string;
+} = {}) {
   const pathname = usePathname();
   const router = useRouter();
 
   useEffect(() => {
+    let isDisposed = false;
     const cleanups: Array<() => void> = [];
     const root = document.querySelector(".page-content-root");
     if (!root) return;
@@ -555,7 +619,57 @@ export function PageInteractiveEnhancer() {
       });
     }
 
-    // 10. Inquiry, Contact, and Appointment Forms
+    // 10. Cloudflare Turnstile + Inquiry, Contact, and Appointment Forms
+    const turnstileContainers = Array.from(
+      root.querySelectorAll<HTMLElement>(".cf-turnstile")
+    );
+    const renderedWidgetIds = new Map<HTMLElement, string>();
+
+    if (!turnstileEnabled) {
+      root
+        .querySelectorAll<HTMLElement>(
+          ".cf-turnstile-wrap, .bk-turnstile-wrap, .cf-turnstile"
+        )
+        .forEach((el) => {
+          el.style.display = "none";
+        });
+    } else if (turnstileContainers.length > 0) {
+      loadTurnstileScript().then((ts) => {
+        if (!ts || isDisposed) return;
+        turnstileContainers.forEach((container) => {
+          const sitekey = (
+            turnstileSiteKey ||
+            container.getAttribute("data-sitekey") ||
+            ""
+          ).trim();
+          if (!sitekey) return;
+          const rawTheme = container.getAttribute("data-theme");
+          const theme: "light" | "dark" | "auto" =
+            rawTheme === "dark" || rawTheme === "auto" ? rawTheme : "light";
+
+          container.innerHTML = "";
+          try {
+            const widgetId = ts.render(container, { sitekey, theme });
+            renderedWidgetIds.set(container, widgetId);
+          } catch {
+            // ignore duplicate render attempt
+          }
+        });
+      });
+
+      cleanups.push(() => {
+        renderedWidgetIds.forEach((widgetId, container) => {
+          try {
+            window.turnstile?.remove(widgetId);
+          } catch {
+            // ignore cleanup errors
+          }
+          container.innerHTML = "";
+        });
+        renderedWidgetIds.clear();
+      });
+    }
+
     const forms = Array.from(
       root.querySelectorAll<HTMLFormElement>(
         "#appointmentForm, #mainContactForm, #locInquiryForm"
@@ -611,6 +725,19 @@ export function PageInteractiveEnhancer() {
         });
       });
 
+      const resetFormTurnstile = () => {
+        const tsContainer = form.querySelector<HTMLElement>(".cf-turnstile");
+        if (!tsContainer) return;
+        const widgetId = renderedWidgetIds.get(tsContainer);
+        if (widgetId) {
+          try {
+            window.turnstile?.reset(widgetId);
+          } catch {
+            // ignore
+          }
+        }
+      };
+
       const onSubmit = async (e: Event) => {
         e.preventDefault();
         let firstInvalid: HTMLElement | null = null;
@@ -631,6 +758,29 @@ export function PageInteractiveEnhancer() {
                 : "form-status-msg is-error";
             statusBox.textContent =
               "Please check the highlighted fields (enter your full name and a valid 10-digit mobile number starting with 6-9).";
+          }
+          return;
+        }
+
+        const formTurnstileEl = form.querySelector<HTMLElement>(".cf-turnstile");
+        const turnstileResponseInput = form.querySelector<HTMLInputElement>(
+          'input[name="cf-turnstile-response"]'
+        );
+        if (
+          turnstileEnabled &&
+          formTurnstileEl &&
+          renderedWidgetIds.has(formTurnstileEl) &&
+          !turnstileResponseInput?.value
+        ) {
+          if (statusBox) {
+            statusBox.style.display = "block";
+            statusBox.className =
+              form.id === "appointmentForm"
+                ? "bk-alert-box error"
+                : "form-status-msg is-error";
+            statusBox.textContent =
+              "Please complete the Cloudflare security check before submitting.";
+            statusBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
           }
           return;
         }
@@ -694,6 +844,7 @@ export function PageInteractiveEnhancer() {
               "Network error. Please call +91-98780-27290 directly.";
           }
         } finally {
+          resetFormTurnstile();
           if (submitBtn) {
             submitBtn.disabled = false;
             submitBtn.innerHTML = originalBtnHtml;
@@ -706,9 +857,10 @@ export function PageInteractiveEnhancer() {
     });
 
     return () => {
+      isDisposed = true;
       cleanups.forEach((fn) => fn());
     };
-  }, [pathname, router]);
+  }, [pathname, router, turnstileEnabled, turnstileSiteKey]);
 
   return null;
 }

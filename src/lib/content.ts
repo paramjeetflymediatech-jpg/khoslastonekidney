@@ -17,7 +17,7 @@ const LEGACY_404_FALLBACKS: Record<string, string> = {
   "/wp-content/uploads/2022/06/about-us-1.jpg": "/assets/images/banner/banner1.webp",
   "/wp-content/uploads/2022/06/about-us-2-2.jpg": "/assets/images/banner/banner1.webp",
   "/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg":
-    "/assets/images/doctors/dr-rajesh-khosla.webp",
+    "/assets/images/our team/our-team..rajesh-khosla.avif",
   "/wp-content/uploads/2022/06/virtual-tour3.jpg":
     "/assets/images/vitrual-tour/virtual-tour1.webp",
   "/wp-content/uploads/2022/06/virtual-tour8.jpg":
@@ -25,6 +25,85 @@ const LEGACY_404_FALLBACKS: Record<string, string> = {
   "/wp-content/uploads/2022/06/virtual-tour11.avif":
     "/assets/images/vitrual-tour/virtual-tour1.webp",
 };
+
+function stripSiteOrigin(url: string): string {
+  return url.replace(/^https?:\/\/(?:www\.)?khoslastonekidney\.com/i, "");
+}
+
+function normalizeLocalAssetUrl(raw: string | null | undefined): string {
+  if (!raw) return "";
+  let clean = stripSiteOrigin(raw.trim());
+  clean = clean.replace(/^\.\.\/(assets|uploads)\//i, "/$1/");
+  return LEGACY_404_FALLBACKS[clean] || clean;
+}
+
+function isLocalPublicAssetPresent(relPath: string): boolean {
+  if (!relPath || /^https?:\/\//i.test(relPath)) return false;
+  const trimmed = relPath.split("?")[0].split("#")[0].replace(/^\/+/, "");
+  if (!trimmed) return false;
+  const publicDir = path.join(process.cwd(), "public");
+  if (fs.existsSync(path.join(publicDir, trimmed))) return true;
+  try {
+    return fs.existsSync(path.join(publicDir, decodeURIComponent(trimmed)));
+  } catch {
+    return false;
+  }
+}
+
+function isBogusAuthorBlogThumb(url: string): boolean {
+  const lower = url.toLowerCase();
+  return (
+    lower.includes("our-team..rajesh-khosla") ||
+    lower.includes("/wp-content/") ||
+    lower.endsWith("/doctor.jpeg")
+  );
+}
+
+export function resolveBlogFeaturedImage(params: {
+  meta?: ArticleMeta | Record<string, string | null | undefined>;
+  ogJson?: Record<string, string>;
+  images?: Array<{ local_path?: string; resolved_url?: string }>;
+}): string {
+  const { meta, ogJson, images } = params;
+
+  const metaCandidates = [meta?.featured_image_local, meta?.featured_image];
+  for (const raw of metaCandidates) {
+    const norm = normalizeLocalAssetUrl(raw);
+    if (!norm || isBogusAuthorBlogThumb(norm)) continue;
+    if (/^https?:\/\//i.test(norm) || isLocalPublicAssetPresent(norm)) {
+      return norm;
+    }
+  }
+
+  const ogRaw = ogJson?.["og:image"];
+  if (ogRaw) {
+    const normOg = normalizeLocalAssetUrl(ogRaw);
+    if (
+      normOg &&
+      !isBogusAuthorBlogThumb(normOg) &&
+      (/^https?:\/\//i.test(normOg) || isLocalPublicAssetPresent(normOg))
+    ) {
+      return normOg;
+    }
+  }
+
+  for (const img of images || []) {
+    const normImg = normalizeLocalAssetUrl(img.local_path);
+    if (
+      !normImg ||
+      isBogusAuthorBlogThumb(normImg) ||
+      normImg.includes("/logo") ||
+      normImg.includes("/external-media/")
+    ) {
+      continue;
+    }
+    if (isLocalPublicAssetPresent(normImg)) {
+      return normImg;
+    }
+  }
+
+  return "/assets/images/og-share-preview.png";
+}
 
 interface PageRow extends RowDataPacket {
   slug: string;
@@ -95,7 +174,11 @@ function escapeHtml(str: string): string {
 }
 
 export function pathnameToSlug(pathname: string): string {
-  const clean = pathname.split("?")[0].split("#")[0].replace(/^\/+|\/+$/g, "");
+  const clean = pathname
+    .split("?")[0]
+    .split("#")[0]
+    .replace(/^\/+|\/+$/g, "")
+    .toLowerCase();
   if (!clean) return "index";
   return clean.replace(/\//g, "__");
 }
@@ -181,19 +264,62 @@ export const getPageFaqs = cache(async (slug: string): Promise<FaqItem[]> => {
   const [rows] = await pool.query<FaqRow[]>(
     `SELECT id, page_slug, question, answer, sort_order, is_active
      FROM faqs
-     WHERE is_active = 1 AND (page_slug = ? OR (page_slug = 'global' AND ? != 'blog'))
+     WHERE is_active = 1 AND (page_slug = ? OR page_slug = 'global')
      ORDER BY CASE WHEN page_slug = ? THEN 0 ELSE 1 END, sort_order ASC, id ASC`,
-    [slug, slug, slug]
+    [slug, slug]
   );
-  return rows;
+  if (rows.length > 0) return rows;
+
+  const settings = await getSiteSettings().catch(() => ({} as Record<string, string>));
+  if (settings.faq_global_fallback === "false") {
+    return [];
+  }
+
+  const [fallbackRows] = await pool.query<FaqRow[]>(
+    `SELECT id, page_slug, question, answer, sort_order, is_active
+     FROM faqs
+     WHERE is_active = 1 AND page_slug = 'index'
+     ORDER BY sort_order ASC, id ASC
+     LIMIT 5`
+  );
+  return fallbackRows;
 });
+
+function isFaqType(typeVal: unknown): boolean {
+  if (typeVal === "FAQPage") return true;
+  if (Array.isArray(typeVal)) return typeVal.includes("FAQPage");
+  return false;
+}
 
 export function mergeDynamicFaqSchema(
   schemas: Array<Record<string, unknown>>,
   faqs: FaqItem[]
 ): Array<Record<string, unknown>> {
   if (!faqs || faqs.length === 0) return schemas;
-  const filtered = schemas.filter((s) => s?.["@type"] !== "FAQPage");
+
+  const filtered = schemas
+    .map((s) => {
+      if (!s || typeof s !== "object") return null;
+      if (isFaqType(s["@type"])) return null;
+      if ("_raw" in s && typeof s._raw === "string" && s._raw.includes("FAQPage")) {
+        try {
+          const parsed = JSON.parse(s._raw) as Record<string, unknown>;
+          if (isFaqType(parsed["@type"])) return null;
+        } catch {
+          // keep raw if not parseable
+        }
+      }
+      if (Array.isArray(s["@graph"])) {
+        const nextGraph = (s["@graph"] as Array<Record<string, unknown>>).filter(
+          (node) => !node || typeof node !== "object" || !isFaqType(node["@type"])
+        );
+        if (nextGraph.length === 0) return null;
+        return { ...s, "@graph": nextGraph };
+      }
+      return s;
+    })
+    .filter((s): s is Record<string, unknown> => s !== null);
+
   const faqSchema: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -232,21 +358,19 @@ export const getBlogsCount = cache(async (): Promise<number> => {
 export const getBlogsSummary = cache(async (): Promise<BlogSummaryItem[]> => {
   const pool = getPool();
   const [rows] = await pool.query<PageRow[]>(
-    `SELECT slug, url, h1, seo_title, seo_description, word_count, article_meta_json, images_json, updated_at
+    `SELECT slug, url, h1, seo_title, seo_description, word_count, article_meta_json, og_json, images_json, updated_at
      FROM pages
      WHERE category = 'blog' AND is_redirect = 0
      ORDER BY id DESC`
   );
   return rows.map((row) => {
     const meta = parseJsonField<ArticleMeta>(row.article_meta_json, {});
+    const ogJson = parseJsonField<Record<string, string>>(row.og_json, {});
     const imgs = parseJsonField<Array<{ local_path?: string; resolved_url?: string }>>(
       row.images_json,
       []
     );
-    const fallbackLocal =
-      meta.featured_image_local ||
-      imgs.find((i) => i.local_path && !i.local_path.includes("logo"))?.local_path ||
-      "/assets/images/og-share-preview.png";
+    const fallbackLocal = resolveBlogFeaturedImage({ meta, ogJson, images: imgs });
 
     return {
       slug: row.slug,
@@ -269,19 +393,71 @@ export const getBlogsSummary = cache(async (): Promise<BlogSummaryItem[]> => {
 
 export const getSitemapEntries = cache(async (): Promise<SitemapEntry[]> => {
   const pool = getPool();
-  const [rows] = await pool.query<PageRow[]>(
-    `SELECT url, slug, category, sitemap_lastmod, sitemap_changefreq, sitemap_priority
-     FROM pages
-     WHERE is_redirect = 0 AND sitemap_lastmod IS NOT NULL
-     ORDER BY id ASC`
+  const [rows, settings] = await Promise.all([
+    pool.query<Array<PageRow & { fallback_lastmod: string | null }>>(
+      `SELECT url, slug, category, sitemap_lastmod,
+              DATE_FORMAT(updated_at, '%Y-%m-%d') AS fallback_lastmod,
+              sitemap_changefreq, sitemap_priority
+       FROM pages
+       WHERE is_redirect = 0
+         AND (robots IS NULL OR LOWER(robots) NOT LIKE '%noindex%')
+       ORDER BY FIELD(category, 'core', 'specialty', 'location', 'blog', 'other'), id ASC`
+    ),
+    getSiteSettings().catch(() => ({} as Record<string, string>)),
+  ]);
+
+  const [pageRows] = rows;
+  const baseUrl = (settings.site_url || "https://khoslastonekidney.com").replace(
+    /\/+$/,
+    ""
   );
+  const excludedSlugs = new Set(
+    (settings.sitemap_exclude_slugs || "")
+      .split(/[\s,]+/)
+      .map((s) => s.trim().replace(/^\/+|\/+$/g, ""))
+      .filter(Boolean)
+  );
+
+  return pageRows
+    .filter((r) => !excludedSlugs.has(r.slug))
+    .map((r) => {
+      const normalizedUrl =
+        r.slug === "index"
+          ? `${baseUrl}/`
+          : `${baseUrl}/${r.slug}/`;
+      return {
+        url: normalizedUrl,
+        slug: r.slug,
+        category: r.category,
+        lastmod: r.sitemap_lastmod || r.fallback_lastmod || "",
+        changefreq: r.sitemap_changefreq || "weekly",
+        priority: String(r.sitemap_priority ?? (r.slug === "index" ? "1.0" : "0.8")),
+      };
+    });
+});
+
+export interface LlmsPageSummary {
+  slug: string;
+  category: PageData["category"];
+  title: string;
+  description: string;
+}
+
+export const getLlmsPages = cache(async (): Promise<LlmsPageSummary[]> => {
+  const pool = getPool();
+  const [rows] = await pool.query<PageRow[]>(
+    `SELECT slug, category, h1, seo_title, seo_description
+     FROM pages
+     WHERE is_redirect = 0
+       AND (robots IS NULL OR LOWER(robots) NOT LIKE '%noindex%')
+     ORDER BY FIELD(category, 'core', 'specialty', 'location', 'other', 'blog'), id DESC`
+  );
+
   return rows.map((r) => ({
-    url: r.url,
     slug: r.slug,
     category: r.category,
-    lastmod: r.sitemap_lastmod || "",
-    changefreq: r.sitemap_changefreq || "weekly",
-    priority: String(r.sitemap_priority ?? "0.8"),
+    title: (r.h1 || r.seo_title || r.slug).replace(/\s+/g, " ").trim(),
+    description: (r.seo_description || "").replace(/\s+/g, " ").trim(),
   }));
 });
 
@@ -375,6 +551,19 @@ const FAQ_CONTAINER_PATTERNS: Array<{
         )
         .join(""),
   },
+  {
+    regex: /(<div class="lap-uro-faq-list"[^>]*>)[\s\S]*?(<\/div>\s*<\/div>\s*<\/div>\s*<\/section>)/i,
+    render: (faqs) =>
+      faqs
+        .map(
+          (f, i) => `
+          <details class="lap-uro-faq-accordion"${i === 0 ? " open" : ""}>
+            <summary class="lap-uro-faq-summary">${i + 1}. ${escapeHtml(f.question)}</summary>
+            <div class="lap-uro-faq-body">${escapeHtml(f.answer)}</div>
+          </details>`
+        )
+        .join(""),
+  },
 ];
 
 export function prepareMainHtml(
@@ -388,11 +577,18 @@ export function prepareMainHtml(
   html = html.replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, "");
   html = html.replace(/<link\b[^>]*>/gi, "");
 
-  // Normalize internal absolute URLs to relative paths for Next.js SPA navigation
+  // Normalize internal absolute URLs to relative paths for Next.js SPA navigation & local assets
   html = html.replace(
-    /(href|action)=["']https?:\/\/(?:www\.)?khoslastonekidney\.com(\/[^"']*)?["']/gi,
+    /(href|action|src)=["']https?:\/\/(?:www\.)?khoslastonekidney\.com(\/[^"']*)?["']/gi,
     (_match, attr: string, relPath: string | undefined) =>
-      `${attr}="${relPath || "/"}"`
+      `${attr}="${(relPath || "/").trim()}"`
+  );
+
+  // Normalize relative ../assets/ and ../uploads/ asset paths and strip accidental newlines inside src
+  html = html.replace(
+    /src=["']\s*(?:\.\.\/)?(assets|uploads)\/([^"']+)["']/gi,
+    (_match, folder: string, rest: string) =>
+      `src="/${folder}/${rest.trim()}"`
   );
 
   // Route legacy PHP inquiry endpoint to Next.js API Route Handler

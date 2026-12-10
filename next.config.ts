@@ -40,6 +40,7 @@ function loadRedirects() {
 
 const nextConfig: NextConfig = {
   trailingSlash: true,
+  skipTrailingSlashRedirect: true,
   htmlLimitedBots: /.*/,
   images: {
     unoptimized: true,

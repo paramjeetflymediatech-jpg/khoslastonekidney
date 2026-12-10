@@ -37,6 +37,9 @@ export function getPool(): mysql.Pool {
   let user = process.env.MYSQL_USER;
   let password = process.env.MYSQL_PASSWORD;
   let database = process.env.MYSQL_DATABASE;
+  let ssl = process.env.MYSQL_SSL;
+  let sslRejectUnauthorized = process.env.MYSQL_SSL_REJECT_UNAUTHORIZED;
+  let allowPublicKeyRetrieval = process.env.MYSQL_ALLOW_PUBLIC_KEY_RETRIEVAL;
 
   // Fallback for running dev servers started before .env/.env.local was saved
   if (!password) {
@@ -46,17 +49,28 @@ export function getPool(): mysql.Pool {
     user = user || fileEnv.MYSQL_USER;
     password = password || fileEnv.MYSQL_PASSWORD;
     database = database || fileEnv.MYSQL_DATABASE;
+    ssl = ssl || fileEnv.MYSQL_SSL;
+    sslRejectUnauthorized =
+      sslRejectUnauthorized || fileEnv.MYSQL_SSL_REJECT_UNAUTHORIZED;
+    allowPublicKeyRetrieval =
+      allowPublicKeyRetrieval || fileEnv.MYSQL_ALLOW_PUBLIC_KEY_RETRIEVAL;
   }
 
-  const cfg = {
+  const useSsl = ssl === "true" || ssl === "1";
+  const useAllowPublicKeyRetrieval = !useSsl && allowPublicKeyRetrieval !== "false";
+
+  const cfg: mysql.PoolOptions = {
     host: host || "127.0.0.1",
     port: Number(port || "3306"),
     user: user || "root",
     password: password || "",
     database: database || "khoslastonekidney",
+    ...(useSsl
+      ? { ssl: { rejectUnauthorized: sslRejectUnauthorized !== "false" } }
+      : { allowPublicKeyRetrieval: useAllowPublicKeyRetrieval }),
   };
 
-  const poolKey = `${cfg.user}@${cfg.host}:${cfg.port}/${cfg.database}:${Boolean(cfg.password)}`;
+  const poolKey = `${cfg.user}@${cfg.host}:${cfg.port}/${cfg.database}:${Boolean(cfg.password)}:${useSsl}:${useAllowPublicKeyRetrieval}`;
 
   if (!globalThis.__khoslaMysqlPool || globalThis.__khoslaMysqlPoolKey !== poolKey) {
     if (globalThis.__khoslaMysqlPool) {

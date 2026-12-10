@@ -1,5 +1,7 @@
 import { NextResponse } from "next/server";
+import { getSiteSettings } from "@/lib/content";
 import { getPool } from "@/lib/db";
+import { verifyTurnstileToken } from "@/lib/turnstile";
 
 export async function POST(request: Request) {
   try {
@@ -15,6 +17,55 @@ export async function POST(request: Request) {
       const formData = await request.formData();
       for (const [k, v] of formData.entries()) {
         if (typeof v === "string") payload[k] = v.trim();
+      }
+    }
+
+    const turnstileToken = payload["cf-turnstile-response"] || "";
+    delete payload["cf-turnstile-response"];
+
+    const settings = await getSiteSettings().catch(() => ({} as Record<string, string>));
+    const turnstileEnabled = settings.turnstile_enabled !== "false";
+    const turnstileSecret = (
+      settings.turnstile_secret_key ||
+      process.env.TURNSTILE_SECRET_KEY ||
+      ""
+    ).trim();
+
+    if (turnstileEnabled && turnstileSecret) {
+      if (!turnstileToken) {
+        return NextResponse.json(
+          {
+            success: false,
+            status: "error",
+            message:
+              "Please complete the Cloudflare security verification (CAPTCHA) and try again.",
+          },
+          { status: 400 }
+        );
+      }
+
+      const forwardedFor = request.headers.get("x-forwarded-for");
+      const remoteIp =
+        forwardedFor?.split(",")[0]?.trim() ||
+        request.headers.get("x-real-ip") ||
+        null;
+
+      const verify = await verifyTurnstileToken({
+        token: turnstileToken,
+        secretKey: turnstileSecret,
+        remoteIp,
+      });
+
+      if (!verify.success) {
+        return NextResponse.json(
+          {
+            success: false,
+            status: "error",
+            message:
+              "Security verification failed or expired. Please complete the CAPTCHA again.",
+          },
+          { status: 400 }
+        );
       }
     }
 

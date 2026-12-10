@@ -1,8 +1,45 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
+
+const BlogCkEditor = dynamic(
+  () => import("@/components/admin/BlogCkEditor").then((m) => m.BlogCkEditor),
+  {
+    ssr: false,
+    loading: () => (
+      <div
+        style={{
+          border: "1px solid var(--adm-border-strong)",
+          borderRadius: "9px",
+          padding: "24px",
+          minHeight: "360px",
+          background: "#f8fafc",
+          color: "#64748b",
+          fontSize: "14px",
+        }}
+      >
+        Loading CKEditor...
+      </div>
+    ),
+  }
+);
+import {
+  IconBlog,
+  IconClose,
+  IconDashboard,
+  IconFaq,
+  IconInquiry,
+  IconMedia,
+  IconMenu,
+  IconPages,
+  IconRedirect,
+  IconRefresh,
+  IconSettings,
+} from "@/components/admin/AdminIcons";
+import { PageFaqsManager } from "@/components/admin/PageFaqsManager";
 import { PaginationBar } from "@/components/admin/PaginationBar";
 
 type SectionKey =
@@ -15,7 +52,8 @@ type SectionKey =
   | "media"
   | "settings";
 
-type EditorTab = "seo" | "head" | "content" | "sitemap";
+type EditorTab = "seo" | "head" | "content" | "faqs" | "sitemap";
+type BlogEditorTab = "article" | "seo" | "head" | "faqs" | "sitemap";
 
 interface OverviewData {
   totalPages: number;
@@ -108,6 +146,14 @@ interface EditableBlog {
   seo_description: string;
   seo_keywords: string;
   canonical_url: string;
+  robots: string;
+  head_scripts: string;
+  og_json_str: string;
+  twitter_json_str: string;
+  json_ld_str: string;
+  sitemap_lastmod: string;
+  sitemap_changefreq: string;
+  sitemap_priority: string;
   article_html: string;
 }
 
@@ -180,6 +226,16 @@ function slugify(text: string): string {
     .replace(/^-|-$/g, "");
 }
 
+async function readJsonSafe<T = Record<string, unknown>>(
+  res: Response
+): Promise<T & { error?: string }> {
+  try {
+    return (await res.json()) as T & { error?: string };
+  } catch {
+    return {} as T & { error?: string };
+  }
+}
+
 export function AdminDashboard({
   username,
   role,
@@ -190,30 +246,34 @@ export function AdminDashboard({
   const router = useRouter();
   const [section, setSection] = useState<SectionKey>("overview");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+  const [refreshing, setRefreshing] = useState(false);
   const [toast, setToast] = useState<{ type: "success" | "error"; text: string } | null>(
     null
   );
 
   // Overview
   const [overview, setOverview] = useState<OverviewData | null>(null);
+  const [overviewInqLimit, setOverviewInqLimit] = useState(5);
+  const [overviewInqOffset, setOverviewInqOffset] = useState(0);
 
   // Blogs
   const [blogs, setBlogs] = useState<BlogListItem[]>([]);
   const [blogsTotal, setBlogsTotal] = useState(0);
   const [blogSearch, setBlogSearch] = useState("");
-  const [blogLimit, setBlogLimit] = useState(20);
+  const [blogLimit, setBlogLimit] = useState(10);
   const [blogOffset, setBlogOffset] = useState(0);
   const [editingBlog, setEditingBlog] = useState<EditableBlog | null>(null);
-  const [blogPreviewMode, setBlogPreviewMode] = useState(false);
+  const [blogTab, setBlogTab] = useState<BlogEditorTab>("article");
+  const [blogEditorMode, setBlogEditorMode] = useState<"ck" | "html" | "preview">("ck");
   const [savingBlog, setSavingBlog] = useState(false);
-  const blogTextareaRef = useRef<HTMLTextAreaElement>(null);
 
   // FAQs
   const [faqs, setFaqs] = useState<FaqRowItem[]>([]);
   const [faqsTotal, setFaqsTotal] = useState(0);
   const [faqSlugFilter, setFaqSlugFilter] = useState("all");
   const [faqSearch, setFaqSearch] = useState("");
-  const [faqLimit, setFaqLimit] = useState(20);
+  const [faqLimit, setFaqLimit] = useState(10);
   const [faqOffset, setFaqOffset] = useState(0);
   const [availableSlugs, setAvailableSlugs] = useState<string[]>([
     "global",
@@ -231,7 +291,8 @@ export function AdminDashboard({
   const [pagesTotal, setPagesTotal] = useState(0);
   const [pageSearch, setPageSearch] = useState("");
   const [pageCat, setPageCat] = useState("all");
-  const [pageLimit, setPageLimit] = useState(20);
+  const [pageSeoFilter, setPageSeoFilter] = useState("all");
+  const [pageLimit, setPageLimit] = useState(10);
   const [pageOffset, setPageOffset] = useState(0);
   const [editingPage, setEditingPage] = useState<EditablePage | null>(null);
   const [editorTab, setEditorTab] = useState<EditorTab>("seo");
@@ -245,21 +306,29 @@ export function AdminDashboard({
     label: string;
   } | null>(null);
 
-  // Media Picker dialog for Blog featured image
+  // Media Picker dialog for Blog featured image, Page og:image, and Default OG image
   const mediaPickerRef = useRef<HTMLDialogElement>(null);
   const [pickerImages, setPickerImages] = useState<MediaFile[]>([]);
+  const [pickerTotal, setPickerTotal] = useState(0);
+  const [pickerOffset, setPickerOffset] = useState(0);
   const [pickerQuery, setPickerQuery] = useState("");
+  const [pickerTarget, setPickerTarget] = useState<
+    "blog" | "blog-og" | "page-og" | "default-og"
+  >("blog");
+  const [uploadingImage, setUploadingImage] = useState(false);
+  const [mediaUploadFolder, setMediaUploadFolder] = useState<"seo" | "blog" | "uploads">("seo");
 
   // Inquiries
   const [inquiries, setInquiries] = useState<InquiryRow[]>([]);
   const [inquiriesTotal, setInquiriesTotal] = useState(0);
   const [inqStatusFilter, setInqStatusFilter] = useState("all");
   const [inqSearch, setInqSearch] = useState("");
-  const [inqLimit, setInqLimit] = useState(20);
+  const [inqLimit, setInqLimit] = useState(10);
   const [inqOffset, setInqOffset] = useState(0);
 
   // Redirects
   const [redirects, setRedirects] = useState<RedirectRow[]>([]);
+  const [redirLimit, setRedirLimit] = useState(10);
   const [redirOffset, setRedirOffset] = useState(0);
   const [newSource, setNewSource] = useState("");
   const [newDest, setNewDest] = useState("");
@@ -268,11 +337,12 @@ export function AdminDashboard({
   const [mediaFiles, setMediaFiles] = useState<MediaFile[]>([]);
   const [mediaTotal, setMediaTotal] = useState(0);
   const [mediaQuery, setMediaQuery] = useState("");
-  const [mediaLimit, setMediaLimit] = useState(24);
+  const [mediaLimit, setMediaLimit] = useState(12);
   const [mediaOffset, setMediaOffset] = useState(0);
 
   // Settings
   const [settings, setSettings] = useState<Record<string, string>>({});
+  const [settingsPage, setSettingsPage] = useState<0 | 1 | 2>(0);
   const [savingSettings, setSavingSettings] = useState(false);
 
   const showToast = useCallback((type: "success" | "error", text: string) => {
@@ -327,6 +397,7 @@ export function AdminDashboard({
     const qs = new URLSearchParams({
       search: pageSearch,
       category: pageCat,
+      seo_issue: pageSeoFilter,
       limit: String(pageLimit),
       offset: String(pageOffset),
     });
@@ -336,7 +407,7 @@ export function AdminDashboard({
       setPages(data.pages || []);
       setPagesTotal(data.total || 0);
     }
-  }, [pageSearch, pageCat, pageLimit, pageOffset]);
+  }, [pageSearch, pageCat, pageSeoFilter, pageLimit, pageOffset]);
 
   const loadInquiries = useCallback(async () => {
     const qs = new URLSearchParams({
@@ -388,6 +459,41 @@ export function AdminDashboard({
   }, [loadOverview]);
 
   useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const tab = params.get("section") as SectionKey | null;
+    const validTabs: SectionKey[] = [
+      "overview",
+      "blogs",
+      "faqs",
+      "pages",
+      "inquiries",
+      "redirects",
+      "media",
+      "settings",
+    ];
+    if (tab && validTabs.includes(tab)) {
+      setSection(tab);
+    }
+  }, []);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const url = new URL(window.location.href);
+    url.searchParams.set("section", section);
+    window.history.replaceState({}, "", `${url.pathname}${url.search}`);
+  }, [section]);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setMobileMenuOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [mobileMenuOpen]);
+
+  useEffect(() => {
     if (section === "blogs") loadBlogs();
     else if (section === "faqs") loadFaqs();
     else if (section === "pages") loadPages();
@@ -414,9 +520,36 @@ export function AdminDashboard({
     setSection(next);
   };
 
+  const toggleSidebar = () => {
+    if (typeof window !== "undefined" && window.innerWidth < 1100) {
+      setMobileMenuOpen((v) => !v);
+    } else {
+      setSidebarCollapsed((v) => !v);
+    }
+  };
+
+  const refreshCurrentSection = async () => {
+    setRefreshing(true);
+    try {
+      await loadOverview();
+      if (section === "blogs") await loadBlogs();
+      else if (section === "faqs") await loadFaqs();
+      else if (section === "pages") await loadPages();
+      else if (section === "inquiries") await loadInquiries();
+      else if (section === "redirects") await loadRedirects();
+      else if (section === "media") await loadMedia();
+      else if (section === "settings") await loadSettings();
+      showToast("success", "Synced latest data from MySQL.");
+    } finally {
+      setRefreshing(false);
+    }
+  };
+
   // --- BLOG HANDLERS ---
   const openNewBlog = () => {
-    setBlogPreviewMode(false);
+    setBlogTab("article");
+    setBlogEditorMode("ck");
+    const today = new Date().toISOString().slice(0, 10);
     setEditingBlog({
       isNew: true,
       slug: "",
@@ -434,20 +567,85 @@ export function AdminDashboard({
       seo_description: "",
       seo_keywords: "",
       canonical_url: "",
+      robots: "index, follow",
+      head_scripts: "",
+      og_json_str: JSON.stringify(
+        {
+          "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+          "og:type": "article",
+          "og:image": "/assets/images/og-share-preview.png",
+        },
+        null,
+        2
+      ),
+      twitter_json_str: JSON.stringify(
+        {
+          "twitter:card": "summary_large_image",
+          "twitter:image": "/assets/images/og-share-preview.png",
+        },
+        null,
+        2
+      ),
+      json_ld_str: "[]",
+      sitemap_lastmod: today,
+      sitemap_changefreq: "weekly",
+      sitemap_priority: "0.80",
       article_html:
         "<p>Write your clinical article introduction here.</p>\n<h2>Symptoms &amp; Diagnosis</h2>\n<p>Explain symptoms and diagnostic evaluation.</p>\n<h2>Treatment Options</h2>\n<p>Describe minimally invasive laser or surgical care.</p>",
     });
   };
 
-  const openEditBlog = async (slug: string) => {
-    const res = await fetch(`/api/admin/blogs/${encodeURIComponent(slug)}/`);
-    if (!res.ok) {
-      showToast("error", "Failed to load blog post.");
-      return;
+  const openEditBlog = async (slug: string, initialTab: BlogEditorTab = "article") => {
+    try {
+      const res = await fetch(`/api/admin/blogs/${encodeURIComponent(slug)}/`);
+      const data = await readJsonSafe<{
+        blog?: Record<string, unknown>;
+      }>(res);
+      if (!res.ok || !data.blog) {
+        showToast("error", data.error || "Failed to load blog post.");
+        return;
+      }
+      const b = data.blog;
+      setBlogTab(initialTab);
+      setBlogEditorMode("ck");
+      setEditingBlog({
+        isNew: false,
+        slug: String(b.slug || slug),
+        title: String(b.title || ""),
+        author: String(b.author || "Dr. Rajesh Khosla"),
+        published_date: String(b.published_date || ""),
+        reading_time: String(b.reading_time || ""),
+        category_badge: String(b.category_badge || "Urology Insights"),
+        featured_image: String(
+          b.featured_image || "/assets/images/og-share-preview.png"
+        ),
+        seo_title: String(b.seo_title || ""),
+        seo_description: String(b.seo_description || ""),
+        seo_keywords: String(b.seo_keywords || ""),
+        canonical_url: String(b.canonical_url || ""),
+        robots: String(b.robots || "index, follow"),
+        head_scripts: String(b.head_scripts || ""),
+        og_json_str: JSON.stringify(parseJsonSafe(b.og_json, {}), null, 2),
+        twitter_json_str: JSON.stringify(
+          parseJsonSafe(b.twitter_json, {}),
+          null,
+          2
+        ),
+        json_ld_str: JSON.stringify(
+          parseJsonSafe(b.json_ld_schemas, []),
+          null,
+          2
+        ),
+        sitemap_lastmod: String(
+          b.sitemap_lastmod || new Date().toISOString().slice(0, 10)
+        ),
+        sitemap_changefreq: String(b.sitemap_changefreq || "weekly"),
+        sitemap_priority: String(b.sitemap_priority ?? "0.80"),
+        article_html: String(b.article_html || ""),
+      });
+    } catch {
+      showToast("error", "Network error while loading blog post.");
     }
-    const { blog } = await res.json();
-    setBlogPreviewMode(false);
-    setEditingBlog({ ...blog, isNew: false });
   };
 
   const handleSaveBlog = async () => {
@@ -457,24 +655,57 @@ export function AdminDashboard({
       return;
     }
 
+    let ogObj: Record<string, string> | undefined;
+    let twitterObj: Record<string, string> | undefined;
+    let jsonLdArr: Array<Record<string, unknown>> | undefined;
+    try {
+      if (editingBlog.og_json_str.trim()) {
+        ogObj = JSON.parse(editingBlog.og_json_str) as Record<string, string>;
+      }
+      if (editingBlog.twitter_json_str.trim()) {
+        twitterObj = JSON.parse(editingBlog.twitter_json_str) as Record<
+          string,
+          string
+        >;
+      }
+      if (editingBlog.json_ld_str.trim() && !editingBlog.isNew) {
+        jsonLdArr = JSON.parse(editingBlog.json_ld_str) as Array<
+          Record<string, unknown>
+        >;
+      }
+    } catch {
+      showToast(
+        "error",
+        "Invalid JSON in Blog Open Graph, Twitter Card, or JSON-LD fields."
+      );
+      return;
+    }
+
+    const payload = {
+      ...editingBlog,
+      ...(ogObj ? { og_json: ogObj } : {}),
+      ...(twitterObj ? { twitter_json: twitterObj } : {}),
+      ...(jsonLdArr ? { json_ld_schemas: jsonLdArr } : {}),
+    };
+
     setSavingBlog(true);
     try {
       const res = editingBlog.isNew
         ? await fetch("/api/admin/blogs/", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(editingBlog),
+            body: JSON.stringify(payload),
           })
         : await fetch(
             `/api/admin/blogs/${encodeURIComponent(editingBlog.slug)}/`,
             {
               method: "PATCH",
               headers: { "Content-Type": "application/json" },
-              body: JSON.stringify(editingBlog),
+              body: JSON.stringify(payload),
             }
           );
 
-      const data = await res.json();
+      const data = await readJsonSafe<{ slug?: string }>(res);
       if (!res.ok) {
         showToast("error", data.error || "Failed to save blog post.");
         return;
@@ -489,39 +720,133 @@ export function AdminDashboard({
       setEditingBlog(null);
       loadBlogs();
       loadOverview();
+    } catch {
+      showToast("error", "Network error while saving blog post.");
     } finally {
       setSavingBlog(false);
     }
   };
 
-  const insertHtmlSnippet = (openTag: string, closeTag: string) => {
-    if (!editingBlog) return;
-    const ta = blogTextareaRef.current;
-    if (!ta) {
-      setEditingBlog({
-        ...editingBlog,
-        article_html: `${editingBlog.article_html}\n${openTag}Text${closeTag}`,
-      });
-      return;
+  const getPageOgImage = (ogJsonStr: string): string => {
+    try {
+      const obj = JSON.parse(ogJsonStr || "{}") as Record<string, string>;
+      return obj["og:image"] || obj["og:image:secure_url"] || "";
+    } catch {
+      return "";
     }
-    const start = ta.selectionStart;
-    const end = ta.selectionEnd;
-    const val = editingBlog.article_html;
-    const selected = val.slice(start, end) || "Text";
-    const nextVal = `${val.slice(0, start)}${openTag}${selected}${closeTag}${val.slice(end)}`;
-    setEditingBlog({ ...editingBlog, article_html: nextVal });
   };
 
-  const openMediaPicker = async (q = "") => {
+  const setPageOgImage = (nextImgPath: string) => {
+    setEditingPage((prev) => {
+      if (!prev) return prev;
+      let ogObj: Record<string, string> = {};
+      try {
+        const parsed = JSON.parse(prev.og_json_str || "{}");
+        if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+          ogObj = { ...(parsed as Record<string, string>) };
+        }
+      } catch {
+        ogObj = {};
+      }
+      if (nextImgPath) {
+        ogObj["og:image"] = nextImgPath;
+      } else {
+        delete ogObj["og:image"];
+      }
+      return {
+        ...prev,
+        og_json_str: JSON.stringify(ogObj, null, 2),
+      };
+    });
+  };
+
+  const setBlogOgImage = (nextImgPath: string) => {
+    setEditingBlog((prev) => {
+      if (!prev) return prev;
+      let ogObj: Record<string, string> = {};
+      try {
+        const parsed = JSON.parse(prev.og_json_str || "{}");
+        if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+          ogObj = { ...(parsed as Record<string, string>) };
+        }
+      } catch {
+        ogObj = {};
+      }
+      if (nextImgPath) {
+        ogObj["og:image"] = nextImgPath;
+      } else {
+        delete ogObj["og:image"];
+      }
+      return {
+        ...prev,
+        og_json_str: JSON.stringify(ogObj, null, 2),
+      };
+    });
+  };
+
+  const applyPickedImagePath = (
+    imagePath: string,
+    target: "blog" | "blog-og" | "page-og" | "default-og" = pickerTarget
+  ) => {
+    if (target === "blog" && editingBlog) {
+      setEditingBlog({ ...editingBlog, featured_image: imagePath });
+    } else if (target === "blog-og") {
+      setBlogOgImage(imagePath);
+    } else if (target === "page-og") {
+      setPageOgImage(imagePath);
+    } else if (target === "default-og") {
+      setSettings((prev) => ({ ...prev, default_og_image: imagePath }));
+    }
+  };
+
+  const uploadLocalImage = async (
+    file: File,
+    folder: "seo" | "blog" | "uploads" = "seo"
+  ): Promise<string | null> => {
+    setUploadingImage(true);
+    try {
+      const formData = new FormData();
+      formData.append("file", file);
+      formData.append("folder", folder);
+      const res = await fetch("/api/admin/media/", {
+        method: "POST",
+        body: formData,
+      });
+      const data = await readJsonSafe<{ path?: string }>(res);
+      if (!res.ok || !data.path) {
+        showToast("error", data.error || "Image upload failed.");
+        return null;
+      }
+      showToast("success", `Uploaded image: ${data.path}`);
+      return data.path;
+    } catch {
+      showToast("error", "Network error while uploading image.");
+      return null;
+    } finally {
+      setUploadingImage(false);
+    }
+  };
+
+  const PICKER_LIMIT = 12;
+  const openMediaPicker = async (
+    q = "",
+    offset = 0,
+    target?: "blog" | "blog-og" | "page-og" | "default-og"
+  ) => {
+    if (target) setPickerTarget(target);
     setPickerQuery(q);
+    setPickerOffset(offset);
     const res = await fetch(
-      `/api/admin/media/?q=${encodeURIComponent(q)}&limit=36&offset=0`
+      `/api/admin/media/?q=${encodeURIComponent(q)}&limit=${PICKER_LIMIT}&offset=${offset}`
     );
     if (res.ok) {
       const d = await res.json();
       setPickerImages(d.files || []);
+      setPickerTotal(Number(d.total || 0));
     }
-    mediaPickerRef.current?.showModal();
+    if (!mediaPickerRef.current?.open) {
+      mediaPickerRef.current?.showModal();
+    }
   };
 
   // --- FAQ HANDLERS ---
@@ -554,7 +879,7 @@ export function AdminDashboard({
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify(editingFaq),
           });
-      const data = await res.json();
+      const data = await readJsonSafe(res);
       if (!res.ok) {
         showToast("error", data.error || "Failed to save FAQ.");
         return;
@@ -566,71 +891,86 @@ export function AdminDashboard({
       setEditingFaq(null);
       loadFaqs();
       loadOverview();
+    } catch {
+      showToast("error", "Network error while saving FAQ.");
     } finally {
       setSavingFaq(false);
     }
   };
 
   const toggleFaqActive = async (faq: FaqRowItem) => {
-    const res = await fetch(`/api/admin/faqs/${faq.id}/`, {
-      method: "PATCH",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ is_active: faq.is_active ? 0 : 1 }),
-    });
-    if (res.ok) {
-      showToast("success", `FAQ ${faq.is_active ? "disabled" : "enabled"}.`);
-      loadFaqs();
-      loadOverview();
+    try {
+      const res = await fetch(`/api/admin/faqs/${faq.id}/`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ is_active: faq.is_active ? 0 : 1 }),
+      });
+      const data = await readJsonSafe(res);
+      if (res.ok) {
+        showToast("success", `FAQ ${faq.is_active ? "disabled" : "enabled"}.`);
+        loadFaqs();
+        loadOverview();
+      } else {
+        showToast("error", data.error || "Failed to update FAQ status.");
+      }
+    } catch {
+      showToast("error", "Network error while updating FAQ.");
     }
   };
 
   // --- PAGE HANDLERS ---
-  const openEditPage = async (slug: string) => {
-    const res = await fetch(`/api/admin/pages/${encodeURIComponent(slug)}/`);
-    if (!res.ok) {
-      showToast("error", "Failed to load page data.");
-      return;
+  const openEditPage = async (slug: string, initialTab: EditorTab = "seo") => {
+    try {
+      const res = await fetch(`/api/admin/pages/${encodeURIComponent(slug)}/`);
+      const data = await readJsonSafe<{ page?: Record<string, unknown> }>(res);
+      if (!res.ok || !data.page) {
+        showToast("error", data.error || "Failed to load page data.");
+        return;
+      }
+      const page = data.page;
+      setEditorTab(initialTab);
+      setEditingPage({
+        isNew: false,
+        slug: String(page.slug || slug),
+        category: String(page.category || "core"),
+        h1: String(page.h1 || ""),
+        seo_title: String(page.seo_title || ""),
+        seo_description: String(page.seo_description || ""),
+        seo_keywords: String(page.seo_keywords || ""),
+        canonical_url: String(page.canonical_url || ""),
+        robots: String(page.robots || "index, follow"),
+        og_json_str: JSON.stringify(parseJsonSafe(page.og_json, {}), null, 2),
+        twitter_json_str: JSON.stringify(
+          parseJsonSafe(page.twitter_json, {}),
+          null,
+          2
+        ),
+        json_ld_str: JSON.stringify(
+          parseJsonSafe(page.json_ld_schemas, []),
+          null,
+          2
+        ),
+        extra_css_str: JSON.stringify(
+          parseJsonSafe(page.extra_css_json, []),
+          null,
+          2
+        ),
+        inline_styles_str: JSON.stringify(
+          parseJsonSafe(page.inline_styles_json, []),
+          null,
+          2
+        ),
+        head_scripts: String(page.head_scripts || ""),
+        main_html: String(page.main_html || ""),
+        sitemap_lastmod: String(
+          page.sitemap_lastmod || new Date().toISOString().slice(0, 10)
+        ),
+        sitemap_changefreq: String(page.sitemap_changefreq || "weekly"),
+        sitemap_priority: String(page.sitemap_priority ?? "0.8"),
+      });
+    } catch {
+      showToast("error", "Network error while loading page data.");
     }
-    const { page } = await res.json();
-    setEditorTab("seo");
-    setEditingPage({
-      isNew: false,
-      slug: page.slug,
-      category: page.category || "core",
-      h1: page.h1 || "",
-      seo_title: page.seo_title || "",
-      seo_description: page.seo_description || "",
-      seo_keywords: page.seo_keywords || "",
-      canonical_url: page.canonical_url || "",
-      robots: page.robots || "index, follow",
-      og_json_str: JSON.stringify(parseJsonSafe(page.og_json, {}), null, 2),
-      twitter_json_str: JSON.stringify(
-        parseJsonSafe(page.twitter_json, {}),
-        null,
-        2
-      ),
-      json_ld_str: JSON.stringify(
-        parseJsonSafe(page.json_ld_schemas, []),
-        null,
-        2
-      ),
-      extra_css_str: JSON.stringify(
-        parseJsonSafe(page.extra_css_json, []),
-        null,
-        2
-      ),
-      inline_styles_str: JSON.stringify(
-        parseJsonSafe(page.inline_styles_json, []),
-        null,
-        2
-      ),
-      head_scripts: page.head_scripts || "",
-      main_html: page.main_html || "",
-      sitemap_lastmod:
-        page.sitemap_lastmod || new Date().toISOString().slice(0, 10),
-      sitemap_changefreq: page.sitemap_changefreq || "weekly",
-      sitemap_priority: String(page.sitemap_priority ?? "0.8"),
-    });
   };
 
   const openNewPage = () => {
@@ -685,6 +1025,10 @@ export function AdminDashboard({
 
   const handleSavePage = async () => {
     if (!editingPage) return;
+    if (editingPage.isNew && !slugify(editingPage.slug)) {
+      showToast("error", "A valid URL slug is required (e.g. kidney-care).");
+      return;
+    }
     let ogObj, twitterObj, jsonLdArr, extraCssArr, inlineStylesArr;
     try {
       ogObj = JSON.parse(editingPage.og_json_str || "{}");
@@ -740,19 +1084,22 @@ export function AdminDashboard({
             }
           );
 
-      const data = await res.json();
+      const data = await readJsonSafe<{ slug?: string }>(res);
       if (!res.ok) {
         showToast("error", data.error || "Save failed.");
         return;
       }
 
+      const savedSlug = data.slug || editingPage.slug;
       showToast(
         "success",
-        `Saved '${editingPage.slug}' to MySQL (head SEO & schemas updated).`
+        `Saved '${savedSlug}' to MySQL (head SEO & schemas updated).`
       );
       setEditingPage(null);
       loadPages();
       loadOverview();
+    } catch {
+      showToast("error", "Network error while saving page.");
     } finally {
       setSavingPage(false);
     }
@@ -761,36 +1108,42 @@ export function AdminDashboard({
   // --- DELETE DIALOG HANDLER ---
   const executeDelete = async () => {
     if (!pendingDelete) return;
-    let res: Response;
-    if (pendingDelete.kind === "page") {
-      res = await fetch(
-        `/api/admin/pages/${encodeURIComponent(String(pendingDelete.idOrSlug))}/`,
-        { method: "DELETE" }
-      );
-    } else if (pendingDelete.kind === "blog") {
-      res = await fetch(
-        `/api/admin/blogs/${encodeURIComponent(String(pendingDelete.idOrSlug))}/`,
-        { method: "DELETE" }
-      );
-    } else {
-      res = await fetch(`/api/admin/faqs/${pendingDelete.idOrSlug}/`, {
-        method: "DELETE",
-      });
-    }
+    try {
+      let res: Response;
+      if (pendingDelete.kind === "page") {
+        res = await fetch(
+          `/api/admin/pages/${encodeURIComponent(String(pendingDelete.idOrSlug))}/`,
+          { method: "DELETE" }
+        );
+      } else if (pendingDelete.kind === "blog") {
+        res = await fetch(
+          `/api/admin/blogs/${encodeURIComponent(String(pendingDelete.idOrSlug))}/`,
+          { method: "DELETE" }
+        );
+      } else {
+        res = await fetch(`/api/admin/faqs/${pendingDelete.idOrSlug}/`, {
+          method: "DELETE",
+        });
+      }
 
-    deleteDialogRef.current?.close();
-    const deletedKind = pendingDelete.kind;
-    setPendingDelete(null);
+      const d = await readJsonSafe(res);
+      deleteDialogRef.current?.close();
+      const deletedKind = pendingDelete.kind;
+      setPendingDelete(null);
 
-    if (res.ok) {
-      showToast("success", `Deleted ${deletedKind} from MySQL.`);
-      if (deletedKind === "page") loadPages();
-      else if (deletedKind === "blog") loadBlogs();
-      else loadFaqs();
-      loadOverview();
-    } else {
-      const d = await res.json();
-      showToast("error", d.error || "Delete failed.");
+      if (res.ok) {
+        showToast("success", `Deleted ${deletedKind} from MySQL.`);
+        if (deletedKind === "page") loadPages();
+        else if (deletedKind === "blog") loadBlogs();
+        else loadFaqs();
+        loadOverview();
+      } else {
+        showToast("error", d.error || "Delete failed.");
+      }
+    } catch {
+      deleteDialogRef.current?.close();
+      setPendingDelete(null);
+      showToast("error", "Network error while deleting record.");
     }
   };
 
@@ -878,112 +1231,193 @@ export function AdminDashboard({
     router.refresh();
   };
 
-  const REDIR_LIMIT = 20;
-  const pagedRedirects = redirects.slice(redirOffset, redirOffset + REDIR_LIMIT);
+  const pagedRedirects = redirects.slice(redirOffset, redirOffset + redirLimit);
+  const recentInquiriesAll = overview?.recentInquiries || [];
+  const pagedRecentInquiries = recentInquiriesAll.slice(
+    overviewInqOffset,
+    overviewInqOffset + overviewInqLimit
+  );
+
+  const sectionLabels: Record<SectionKey, string> = {
+    overview: "Dashboard Overview",
+    blogs: editingBlog ? (editingBlog.isNew ? "New Blog Post" : `Edit Blog: /${editingBlog.slug}/`) : "Blogs Manager",
+    faqs: "Dynamic FAQs",
+    pages: editingPage ? (editingPage.isNew ? "Create New Page" : `Edit Page: ${editingPage.slug === "index" ? "/" : `/${editingPage.slug}/`}`) : "All Pages & Head SEO",
+    inquiries: "Appointments & Inquiries",
+    redirects: "URL Redirects",
+    media: "Media Library",
+    settings: "Global Scripts & SEO",
+  };
+
+  const seoScore = overview && overview.totalPages > 0
+    ? Math.max(
+        0,
+        Math.round(
+          ((overview.totalPages * 4 -
+            (Number(overview.seoAudit.missing_title) +
+              Number(overview.seoAudit.missing_desc) +
+              Number(overview.seoAudit.missing_h1) +
+              Number(overview.seoAudit.missing_schema))) /
+            (overview.totalPages * 4)) *
+            100
+        )
+      )
+    : 100;
 
   return (
-    <div className="adm-layout">
-      {/* Mobile Header Bar */}
-      <div className="adm-mobile-bar">
-        <strong>Khosla Hospital CMS</strong>
-        <button
-          aria-expanded={mobileMenuOpen}
-          className="adm-btn adm-btn-secondary"
-          type="button"
-          onClick={() => setMobileMenuOpen((v) => !v)}
-        >
-          {mobileMenuOpen ? "Close Menu" : "Menu"}
-        </button>
-      </div>
+    <div
+      className={`adm-layout${mobileMenuOpen ? " is-drawer-open" : ""}${
+        sidebarCollapsed ? " is-sidebar-collapsed" : ""
+      }`}
+    >
+      {/* Tablet / Mobile Drawer Backdrop */}
+      <div
+        aria-hidden="true"
+        className="adm-backdrop"
+        onClick={() => setMobileMenuOpen(false)}
+      />
 
       {/* Sidebar */}
-      <aside className={`adm-sidebar${mobileMenuOpen ? " is-open" : ""}`}>
+      <aside aria-label="Admin navigation sidebar" className="adm-sidebar">
         <div className="adm-brand">
-          <p className="adm-brand-title">Khosla Hospital CMS</p>
-          <p className="adm-brand-sub">
-            Signed in as {username} ({role})
-          </p>
+          <div className="adm-brand-logo">
+            <span aria-hidden="true" className="adm-brand-mark">
+              K
+            </span>
+            <div style={{ minWidth: 0 }}>
+              <p className="adm-brand-title">Khosla Hospital CMS</p>
+              <p className="adm-brand-sub">
+                {username} • {role}
+              </p>
+            </div>
+          </div>
+          <button
+            aria-label="Close navigation menu"
+            className="adm-drawer-close"
+            type="button"
+            onClick={() => setMobileMenuOpen(false)}
+          >
+            <IconClose />
+          </button>
         </div>
 
-        <nav aria-label="Admin sections" className="adm-nav">
-          <button
-            aria-current={section === "overview" ? "page" : undefined}
-            className="adm-nav-btn"
-            type="button"
-            onClick={() => switchSection("overview")}
-          >
-            <span>Overview</span>
-          </button>
+        <div className="adm-sidebar-scroll">
+          <div>
+            <p className="adm-nav-group-label">Workspace</p>
+            <nav aria-label="Admin sections" className="adm-nav">
+              <button
+                aria-current={section === "overview" ? "page" : undefined}
+                className="adm-nav-btn"
+                type="button"
+                onClick={() => switchSection("overview")}
+              >
+                <span className="adm-nav-btn-left">
+                  <IconDashboard />
+                  <span>Overview</span>
+                </span>
+              </button>
 
-          <button
-            aria-current={section === "blogs" ? "page" : undefined}
-            className="adm-nav-btn"
-            type="button"
-            onClick={() => switchSection("blogs")}
-          >
-            <span>Blogs</span>
-            {overview ? <span>{overview.categories.blog || 0}</span> : null}
-          </button>
+              <button
+                aria-current={section === "pages" ? "page" : undefined}
+                className="adm-nav-btn"
+                type="button"
+                onClick={() => switchSection("pages")}
+              >
+                <span className="adm-nav-btn-left">
+                  <IconPages />
+                  <span>All Pages &amp; SEO</span>
+                </span>
+                {overview ? (
+                  <span className="adm-nav-count">{overview.totalPages}</span>
+                ) : null}
+              </button>
 
-          <button
-            aria-current={section === "faqs" ? "page" : undefined}
-            className="adm-nav-btn"
-            type="button"
-            onClick={() => switchSection("faqs")}
-          >
-            <span>Dynamic FAQs</span>
-            {overview ? <span>{overview.faqsCount}</span> : null}
-          </button>
+              <button
+                aria-current={section === "blogs" ? "page" : undefined}
+                className="adm-nav-btn"
+                type="button"
+                onClick={() => switchSection("blogs")}
+              >
+                <span className="adm-nav-btn-left">
+                  <IconBlog />
+                  <span>Blogs</span>
+                </span>
+                {overview ? (
+                  <span className="adm-nav-count">{overview.categories.blog || 0}</span>
+                ) : null}
+              </button>
 
-          <button
-            aria-current={section === "pages" ? "page" : undefined}
-            className="adm-nav-btn"
-            type="button"
-            onClick={() => switchSection("pages")}
-          >
-            <span>Pages &amp; Head SEO</span>
-            {overview ? <span>{overview.totalPages}</span> : null}
-          </button>
+              <button
+                aria-current={section === "faqs" ? "page" : undefined}
+                className="adm-nav-btn"
+                type="button"
+                onClick={() => switchSection("faqs")}
+              >
+                <span className="adm-nav-btn-left">
+                  <IconFaq />
+                  <span>Dynamic FAQs</span>
+                </span>
+                {overview ? (
+                  <span className="adm-nav-count">{overview.faqsCount}</span>
+                ) : null}
+              </button>
 
-          <button
-            aria-current={section === "inquiries" ? "page" : undefined}
-            className="adm-nav-btn"
-            type="button"
-            onClick={() => switchSection("inquiries")}
-          >
-            <span>Appointments &amp; Inquiries</span>
-            {overview && overview.inquiries.newCount > 0 ? (
-              <span className="adm-badge">{overview.inquiries.newCount}</span>
-            ) : null}
-          </button>
+              <button
+                aria-current={section === "inquiries" ? "page" : undefined}
+                className="adm-nav-btn"
+                type="button"
+                onClick={() => switchSection("inquiries")}
+              >
+                <span className="adm-nav-btn-left">
+                  <IconInquiry />
+                  <span>Inquiries</span>
+                </span>
+                {overview && overview.inquiries.newCount > 0 ? (
+                  <span className="adm-badge">{overview.inquiries.newCount}</span>
+                ) : null}
+              </button>
 
-          <button
-            aria-current={section === "redirects" ? "page" : undefined}
-            className="adm-nav-btn"
-            type="button"
-            onClick={() => switchSection("redirects")}
-          >
-            <span>Redirects</span>
-          </button>
+              <button
+                aria-current={section === "redirects" ? "page" : undefined}
+                className="adm-nav-btn"
+                type="button"
+                onClick={() => switchSection("redirects")}
+              >
+                <span className="adm-nav-btn-left">
+                  <IconRedirect />
+                  <span>Redirects</span>
+                </span>
+                {overview ? (
+                  <span className="adm-nav-count">{overview.redirectsCount}</span>
+                ) : null}
+              </button>
 
-          <button
-            aria-current={section === "media" ? "page" : undefined}
-            className="adm-nav-btn"
-            type="button"
-            onClick={() => switchSection("media")}
-          >
-            <span>Media Library</span>
-          </button>
+              <button
+                aria-current={section === "media" ? "page" : undefined}
+                className="adm-nav-btn"
+                type="button"
+                onClick={() => switchSection("media")}
+              >
+                <span className="adm-nav-btn-left">
+                  <IconMedia />
+                  <span>Media Library</span>
+                </span>
+              </button>
 
-          <button
-            aria-current={section === "settings" ? "page" : undefined}
-            className="adm-nav-btn"
-            type="button"
-            onClick={() => switchSection("settings")}
-          >
-            <span>Global SEO Settings</span>
-          </button>
-        </nav>
+              <button
+                aria-current={section === "settings" ? "page" : undefined}
+                className="adm-nav-btn"
+                type="button"
+                onClick={() => switchSection("settings")}
+              >
+                <span className="adm-nav-btn-left">
+                  <IconSettings />
+                  <span>Global Scripts &amp; SEO</span>
+                </span>
+              </button>
+            </nav>
+          </div>
+        </div>
 
         <div className="adm-sidebar-footer">
           <Link
@@ -992,7 +1426,7 @@ export function AdminDashboard({
             rel="noopener noreferrer"
             target="_blank"
           >
-            View Live Website ↗
+            Live Site ↗
           </Link>
           <button
             className="adm-btn adm-btn-secondary"
@@ -1004,156 +1438,376 @@ export function AdminDashboard({
         </div>
       </aside>
 
-      {/* Main Content */}
-      <main className="adm-main">
-        {toast ? (
-          <div
-            aria-live="polite"
-            className={`adm-alert ${
-              toast.type === "success" ? "adm-alert-success" : "adm-alert-error"
-            }`}
-            role="status"
-          >
-            {toast.text}
-          </div>
-        ) : null}
-
-        {/* ================= OVERVIEW ================= */}
-        {section === "overview" && (
-          <>
-            <div className="adm-topbar">
-              <h1>Dashboard Overview</h1>
-              <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
-                <button
-                  className="adm-btn adm-btn-primary"
-                  type="button"
-                  onClick={() => {
-                    switchSection("blogs");
-                    openNewBlog();
-                  }}
-                >
-                  + Add New Blog
-                </button>
-                <button
-                  className="adm-btn adm-btn-secondary"
-                  type="button"
-                  onClick={() => {
-                    switchSection("faqs");
-                    openNewFaq("index");
-                  }}
-                >
-                  + Add Dynamic FAQ
-                </button>
-                <button
-                  className="adm-btn adm-btn-secondary"
-                  type="button"
-                  onClick={() => {
-                    switchSection("pages");
-                    openNewPage();
-                  }}
-                >
-                  + New Page
-                </button>
-              </div>
+      {/* Content Column */}
+      <div className="adm-content-col">
+        {/* Sticky Top Workspace Header (Mobile, Tablet, Desktop) */}
+        <header className="adm-workspace-bar">
+          <div className="adm-workspace-left">
+            <button
+              aria-label="Toggle navigation sidebar"
+              className="adm-sidebar-toggle-btn"
+              type="button"
+              onClick={toggleSidebar}
+            >
+              <IconMenu />
+            </button>
+            <div className="adm-breadcrumb">
+              <span className="adm-hide-mobile">Admin</span>
+              <span className="adm-hide-mobile">/</span>
+              <strong>{sectionLabels[section]}</strong>
             </div>
+          </div>
 
-            {overview ? (
-              <>
-                <div className="adm-kpi-grid">
-                  <div className="adm-kpi-card">
-                    <p className="adm-kpi-label">Total Active Pages</p>
-                    <p className="adm-kpi-val">{overview.totalPages}</p>
-                  </div>
-                  <div className="adm-kpi-card">
-                    <p className="adm-kpi-label">Blog Articles</p>
-                    <p className="adm-kpi-val">{overview.categories.blog || 0}</p>
-                  </div>
-                  <div className="adm-kpi-card">
-                    <p className="adm-kpi-label">Active Dynamic FAQs</p>
-                    <p className="adm-kpi-val">{overview.faqsCount}</p>
-                  </div>
-                  <div className="adm-kpi-card">
-                    <p className="adm-kpi-label">New Inquiries</p>
-                    <p className="adm-kpi-val">{overview.inquiries.newCount}</p>
-                  </div>
-                  <div className="adm-kpi-card">
-                    <p className="adm-kpi-label">Redirects</p>
-                    <p className="adm-kpi-val">{overview.redirectsCount}</p>
-                  </div>
-                </div>
+          <div className="adm-workspace-actions">
+            <button
+              aria-label="Refresh current data"
+              className="adm-btn adm-btn-secondary adm-btn-sm"
+              disabled={refreshing}
+              type="button"
+              onClick={refreshCurrentSection}
+            >
+              <IconRefresh />
+              <span className="adm-hide-mobile">
+                {refreshing ? "Syncing..." : "Sync"}
+              </span>
+            </button>
+            <button
+              className="adm-btn adm-btn-primary adm-btn-sm"
+              type="button"
+              onClick={() => {
+                switchSection("blogs");
+                openNewBlog();
+              }}
+            >
+              + New Blog
+            </button>
+          </div>
+        </header>
 
-                <div className="adm-card">
-                  <h2>Dynamic Head SEO Health Check</h2>
-                  <p style={{ margin: "0 0 12px", color: "#475569", fontSize: "14px" }}>
-                    All titles, meta descriptions, canonicals, OG/Twitter tags, and JSON-LD
-                    schemas are served dynamically from MySQL inside <code>&lt;head&gt;</code>.
+        {/* Main Content */}
+        <main className="adm-main">
+          {toast ? (
+            <div
+              aria-live="polite"
+              className={`adm-alert ${
+                toast.type === "success" ? "adm-alert-success" : "adm-alert-error"
+              }`}
+              role="status"
+            >
+              {toast.text}
+            </div>
+          ) : null}
+
+          {/* ================= OVERVIEW ================= */}
+          {section === "overview" && (
+            <>
+              <div className="adm-topbar">
+                <div>
+                  <h1>Dashboard Overview</h1>
+                  <p className="adm-topbar-sub">
+                    Real-time MySQL CMS metrics, SEO diagnostics, and quick publishing tools.
                   </p>
-                  <div className="adm-kpi-grid" style={{ marginBottom: 0 }}>
-                    <div className="adm-kpi-card">
-                      <p className="adm-kpi-label">Missing Title</p>
-                      <p className="adm-kpi-val">{overview.seoAudit.missing_title}</p>
+                </div>
+                <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
+                  <button
+                    className="adm-btn adm-btn-primary"
+                    type="button"
+                    onClick={() => {
+                      switchSection("blogs");
+                      openNewBlog();
+                    }}
+                  >
+                    + Add New Blog
+                  </button>
+                  <button
+                    className="adm-btn adm-btn-secondary"
+                    type="button"
+                    onClick={() => {
+                      switchSection("pages");
+                      openNewPage();
+                    }}
+                  >
+                    + New Page
+                  </button>
+                  <button
+                    className="adm-btn adm-btn-secondary"
+                    type="button"
+                    onClick={() => switchSection("settings")}
+                  >
+                    Header / Footer Scripts
+                  </button>
+                </div>
+              </div>
+
+              {overview ? (
+                <>
+                  <div className="adm-kpi-grid">
+                    <button
+                      className="adm-kpi-card is-clickable"
+                      type="button"
+                      onClick={() => switchSection("pages")}
+                    >
+                      <div className="adm-kpi-head">
+                        <p className="adm-kpi-label">Total Active Pages</p>
+                        <span className="adm-kpi-icon">
+                          <IconPages />
+                        </span>
+                      </div>
+                      <p className="adm-kpi-val">{overview.totalPages}</p>
+                      <p className="adm-kpi-hint">View &amp; edit all pages →</p>
+                    </button>
+
+                    <button
+                      className="adm-kpi-card is-clickable"
+                      type="button"
+                      onClick={() => switchSection("blogs")}
+                    >
+                      <div className="adm-kpi-head">
+                        <p className="adm-kpi-label">Blog Articles</p>
+                        <span className="adm-kpi-icon">
+                          <IconBlog />
+                        </span>
+                      </div>
+                      <p className="adm-kpi-val">{overview.categories.blog || 0}</p>
+                      <p className="adm-kpi-hint">Publish &amp; manage posts →</p>
+                    </button>
+
+                    <button
+                      className="adm-kpi-card is-clickable"
+                      type="button"
+                      onClick={() => switchSection("faqs")}
+                    >
+                      <div className="adm-kpi-head">
+                        <p className="adm-kpi-label">Active FAQs</p>
+                        <span className="adm-kpi-icon">
+                          <IconFaq />
+                        </span>
+                      </div>
+                      <p className="adm-kpi-val">{overview.faqsCount}</p>
+                      <p className="adm-kpi-hint">Synced with FAQPage JSON-LD →</p>
+                    </button>
+
+                    <button
+                      className="adm-kpi-card is-clickable"
+                      type="button"
+                      onClick={() => switchSection("inquiries")}
+                    >
+                      <div className="adm-kpi-head">
+                        <p className="adm-kpi-label">New Inquiries</p>
+                        <span className="adm-kpi-icon">
+                          <IconInquiry />
+                        </span>
+                      </div>
+                      <p className="adm-kpi-val">{overview.inquiries.newCount}</p>
+                      <p className="adm-kpi-hint">
+                        {overview.inquiries.total} total submissions →
+                      </p>
+                    </button>
+
+                    <button
+                      className="adm-kpi-card is-clickable"
+                      type="button"
+                      onClick={() => switchSection("redirects")}
+                    >
+                      <div className="adm-kpi-head">
+                        <p className="adm-kpi-label">Redirects</p>
+                        <span className="adm-kpi-icon">
+                          <IconRedirect />
+                        </span>
+                      </div>
+                      <p className="adm-kpi-val">{overview.redirectsCount}</p>
+                      <p className="adm-kpi-hint">301/302 URL mappings →</p>
+                    </button>
+                  </div>
+
+                  <div className="adm-overview-split">
+                    <div className="adm-card" style={{ marginBottom: 0 }}>
+                      <div
+                        style={{
+                          display: "flex",
+                          justifyContent: "space-between",
+                          alignItems: "center",
+                          gap: "8px",
+                        }}
+                      >
+                        <h2 style={{ margin: 0 }}>Dynamic SEO Health</h2>
+                        <strong style={{ color: "var(--adm-accent)", fontSize: "18px" }}>
+                          {seoScore}%
+                        </strong>
+                      </div>
+                      <p style={{ margin: "6px 0 0", color: "#475569", fontSize: "13.5px" }}>
+                        Titles, meta descriptions, H1s, and JSON-LD schemas served in{" "}
+                        <code>&lt;head&gt;</code>.
+                      </p>
+                      <div
+                        aria-label={`SEO completeness ${seoScore}%`}
+                        className="adm-progress-track"
+                      >
+                        <div
+                          className="adm-progress-fill"
+                          style={{ width: `${seoScore}%` }}
+                        />
+                      </div>
+                      <div className="adm-cat-grid">
+                        {[
+                          {
+                            key: "missing_title",
+                            label: "Missing Title",
+                            val: overview.seoAudit.missing_title,
+                          },
+                          {
+                            key: "missing_desc",
+                            label: "Missing Desc",
+                            val: overview.seoAudit.missing_desc,
+                          },
+                          {
+                            key: "missing_h1",
+                            label: "Missing H1",
+                            val: overview.seoAudit.missing_h1,
+                          },
+                          {
+                            key: "missing_schema",
+                            label: "Missing Schema",
+                            val: overview.seoAudit.missing_schema,
+                          },
+                        ].map((audit) => (
+                          <button
+                            key={audit.key}
+                            className="adm-cat-tile"
+                            type="button"
+                            onClick={() => {
+                              setPageOffset(0);
+                              setPageCat("all");
+                              setPageSeoFilter(audit.key);
+                              switchSection("pages");
+                            }}
+                          >
+                            <span className="adm-cat-tile-name">{audit.label}</span>
+                            <span className="adm-cat-tile-count">{audit.val}</span>
+                          </button>
+                        ))}
+                      </div>
                     </div>
-                    <div className="adm-kpi-card">
-                      <p className="adm-kpi-label">Missing Description</p>
-                      <p className="adm-kpi-val">{overview.seoAudit.missing_desc}</p>
-                    </div>
-                    <div className="adm-kpi-card">
-                      <p className="adm-kpi-label">Missing H1</p>
-                      <p className="adm-kpi-val">{overview.seoAudit.missing_h1}</p>
-                    </div>
-                    <div className="adm-kpi-card">
-                      <p className="adm-kpi-label">Missing JSON-LD</p>
-                      <p className="adm-kpi-val">{overview.seoAudit.missing_schema}</p>
+
+                    <div className="adm-card" style={{ marginBottom: 0 }}>
+                      <h2 style={{ marginTop: 0 }}>All Pages by Category</h2>
+                      <p style={{ margin: "0 0 14px", color: "#475569", fontSize: "13.5px" }}>
+                        Click any category to filter All Pages or use the sidebar page tree.
+                      </p>
+                      <div className="adm-cat-grid">
+                        {[
+                          { key: "core", label: "Core Pages" },
+                          { key: "specialty", label: "Specialties" },
+                          { key: "location", label: "Locations" },
+                          { key: "blog", label: "Blog Posts" },
+                          { key: "other", label: "Other" },
+                        ].map((c) => (
+                          <button
+                            key={c.key}
+                            className="adm-cat-tile"
+                            type="button"
+                            onClick={() => {
+                              setPageOffset(0);
+                              setPageCat(c.key);
+                              switchSection("pages");
+                            }}
+                          >
+                            <span className="adm-cat-tile-name">{c.label}</span>
+                            <span className="adm-cat-tile-count">
+                              {overview.categories[c.key] || 0}
+                            </span>
+                          </button>
+                        ))}
+                      </div>
                     </div>
                   </div>
-                </div>
 
-                <div className="adm-card">
-                  <h2>Recent Patient Inquiries</h2>
-                  {overview.recentInquiries.length === 0 ? (
-                    <p style={{ color: "#64748b", margin: 0 }}>No inquiries recorded yet.</p>
-                  ) : (
+                  <div className="adm-card">
                     <div
-                      aria-label="Recent patient inquiries"
-                      className="adm-table-wrapper"
-                      role="region"
-                      tabIndex={0}
+                      style={{
+                        display: "flex",
+                        justifyContent: "space-between",
+                        alignItems: "center",
+                        flexWrap: "wrap",
+                        gap: "10px",
+                        marginBottom: "14px",
+                      }}
                     >
-                      <table className="adm-table">
-                        <thead>
-                          <tr>
-                            <th>Ref</th>
-                            <th>Patient</th>
-                            <th>Phone</th>
-                            <th>Service / City</th>
-                            <th>Status</th>
-                          </tr>
-                        </thead>
-                        <tbody>
-                          {overview.recentInquiries.map((inq) => (
-                            <tr key={inq.id}>
-                              <th>{inq.inquiry_ref}</th>
-                              <td>{inq.name}</td>
-                              <td>{inq.phone}</td>
-                              <td>{[inq.service, inq.city].filter(Boolean).join(" • ") || "—"}</td>
-                              <td>
-                                <span className={`adm-status-pill adm-pill-${inq.status}`}>
-                                  {inq.status}
-                                </span>
-                              </td>
-                            </tr>
-                          ))}
-                        </tbody>
-                      </table>
+                      <h2 style={{ margin: 0 }}>Recent Patient Inquiries</h2>
+                      <button
+                        className="adm-btn adm-btn-secondary adm-btn-sm"
+                        type="button"
+                        onClick={() => switchSection("inquiries")}
+                      >
+                        Manage All Inquiries →
+                      </button>
                     </div>
-                  )}
+                    {overview.recentInquiries.length === 0 ? (
+                      <p style={{ color: "#64748b", margin: 0 }}>
+                        No inquiries recorded yet.
+                      </p>
+                    ) : (
+                      <div
+                        aria-label="Recent patient inquiries"
+                        className="adm-table-wrapper"
+                        role="region"
+                        tabIndex={0}
+                      >
+                        <table className="adm-table">
+                          <thead>
+                            <tr>
+                              <th>Ref</th>
+                              <th>Patient</th>
+                              <th>Phone</th>
+                              <th>Service / City</th>
+                              <th>Status</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            {pagedRecentInquiries.map((inq) => (
+                              <tr key={inq.id}>
+                                <th data-label="Ref">{inq.inquiry_ref}</th>
+                                <td data-label="Patient">{inq.name}</td>
+                                <td data-label="Phone">{inq.phone}</td>
+                                <td data-label="Service / City">
+                                  {[inq.service, inq.city].filter(Boolean).join(" • ") ||
+                                    "—"}
+                                </td>
+                                <td data-label="Status">
+                                  <span
+                                    className={`adm-status-pill adm-pill-${inq.status}`}
+                                  >
+                                    {inq.status}
+                                  </span>
+                                </td>
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    )}
+                    {recentInquiriesAll.length > 0 ? (
+                      <PaginationBar
+                        itemLabel="recent inquiries"
+                        limit={overviewInqLimit}
+                        offset={overviewInqOffset}
+                        total={recentInquiriesAll.length}
+                        onLimitChange={(l) => {
+                          setOverviewInqOffset(0);
+                          setOverviewInqLimit(l);
+                        }}
+                        onPageChange={setOverviewInqOffset}
+                      />
+                    ) : null}
+                  </div>
+                </>
+              ) : (
+                <div className="adm-card">
+                  <p style={{ margin: 0, color: "#64748b" }}>Loading dashboard...</p>
                 </div>
-              </>
-            ) : (
-              <p>Loading dashboard...</p>
-            )}
-          </>
-        )}
+              )}
+            </>
+          )}
 
         {/* ================= BLOGS LIST ================= */}
         {section === "blogs" && !editingBlog && (
@@ -1214,7 +1868,7 @@ export function AdminDashboard({
                   <tbody>
                     {blogs.map((b) => (
                       <tr key={b.id}>
-                        <td>
+                        <td data-label="Image">
                           <img
                             alt=""
                             loading="lazy"
@@ -1228,7 +1882,7 @@ export function AdminDashboard({
                             }}
                           />
                         </td>
-                        <th>
+                        <th data-label="Title & Slug">
                           <div style={{ fontWeight: 700, marginBottom: "4px" }}>
                             {b.title}
                           </div>
@@ -1236,27 +1890,27 @@ export function AdminDashboard({
                             /{b.slug}/ • {b.word_count} words
                           </div>
                         </th>
-                        <td>
+                        <td data-label="Category / Author">
                           <div>{b.category_badge}</div>
                           <div style={{ fontSize: "12px", color: "#64748b" }}>{b.author}</div>
                         </td>
-                        <td>
+                        <td data-label="Published">
                           <div>{b.published_date || "—"}</div>
                           <div style={{ fontSize: "12px", color: "#64748b" }}>
                             {b.reading_time}
                           </div>
                         </td>
-                        <td>
-                          <div style={{ display: "flex", gap: "8px" }}>
+                        <td data-label="Actions">
+                          <div className="adm-row-actions">
                             <button
-                              className="adm-btn adm-btn-secondary"
+                              className="adm-btn adm-btn-secondary adm-btn-sm"
                               type="button"
                               onClick={() => openEditBlog(b.slug)}
                             >
                               Update Blog
                             </button>
                             <a
-                              className="adm-btn adm-btn-secondary"
+                              className="adm-btn adm-btn-secondary adm-btn-sm"
                               href={`/${b.slug}/`}
                               rel="noopener noreferrer"
                               target="_blank"
@@ -1264,7 +1918,7 @@ export function AdminDashboard({
                               View ↗
                             </a>
                             <button
-                              className="adm-btn adm-btn-danger"
+                              className="adm-btn adm-btn-danger adm-btn-sm"
                               type="button"
                               onClick={() => {
                                 setPendingDelete({
@@ -1309,7 +1963,17 @@ export function AdminDashboard({
                   ? "Add New Blog Post"
                   : `Update Blog: /${editingBlog.slug}/`}
               </h1>
-              <div style={{ display: "flex", gap: "10px" }}>
+              <div className="adm-row-actions">
+                {!editingBlog.isNew ? (
+                  <a
+                    className="adm-btn adm-btn-secondary"
+                    href={`/${editingBlog.slug}/`}
+                    rel="noopener noreferrer"
+                    target="_blank"
+                  >
+                    View Live ↗
+                  </a>
+                ) : null}
                 <button
                   className="adm-btn adm-btn-secondary"
                   type="button"
@@ -1332,269 +1996,586 @@ export function AdminDashboard({
               </div>
             </div>
 
-            <div className="adm-grid-2">
-              <div className="adm-field">
-                <label htmlFor="blogTitle">Blog Title (H1) *</label>
-                <input
-                  className="adm-input"
-                  id="blogTitle"
-                  value={editingBlog.title}
-                  onChange={(e) => {
-                    const nextTitle = e.target.value;
-                    setEditingBlog({
-                      ...editingBlog,
-                      title: nextTitle,
-                      ...(editingBlog.isNew
-                        ? {
-                            slug: slugify(nextTitle),
-                            seo_title: `${nextTitle} | Khosla Stone Kidney & Surgical Centre`,
-                          }
-                        : {}),
-                    });
-                  }}
-                />
-              </div>
-
-              <div className="adm-field">
-                <label htmlFor="blogSlug">URL Slug *</label>
-                <input
-                  className="adm-input"
-                  disabled={!editingBlog.isNew}
-                  id="blogSlug"
-                  placeholder="auto-generated-from-title"
-                  value={editingBlog.slug}
-                  onChange={(e) =>
-                    setEditingBlog({ ...editingBlog, slug: slugify(e.target.value) })
-                  }
-                />
-              </div>
-            </div>
-
-            <div className="adm-grid-2">
-              <div className="adm-field">
-                <label htmlFor="blogCategory">Category Badge</label>
-                <input
-                  className="adm-input"
-                  id="blogCategory"
-                  value={editingBlog.category_badge}
-                  onChange={(e) =>
-                    setEditingBlog({ ...editingBlog, category_badge: e.target.value })
-                  }
-                />
-              </div>
-
-              <div className="adm-field">
-                <label htmlFor="blogAuthor">Author</label>
-                <input
-                  className="adm-input"
-                  id="blogAuthor"
-                  value={editingBlog.author}
-                  onChange={(e) =>
-                    setEditingBlog({ ...editingBlog, author: e.target.value })
-                  }
-                />
-              </div>
-            </div>
-
-            <div className="adm-grid-2">
-              <div className="adm-field">
-                <label htmlFor="blogDate">Published Date</label>
-                <input
-                  className="adm-input"
-                  id="blogDate"
-                  value={editingBlog.published_date}
-                  onChange={(e) =>
-                    setEditingBlog({ ...editingBlog, published_date: e.target.value })
-                  }
-                />
-              </div>
-
-              <div className="adm-field">
-                <label htmlFor="blogReadTime">Reading Time</label>
-                <input
-                  className="adm-input"
-                  id="blogReadTime"
-                  value={editingBlog.reading_time}
-                  onChange={(e) =>
-                    setEditingBlog({ ...editingBlog, reading_time: e.target.value })
-                  }
-                />
-              </div>
-            </div>
-
-            <div className="adm-field">
-              <label htmlFor="blogFeaturedImg">Featured Image URL / Path</label>
-              <div style={{ display: "flex", gap: "10px", alignItems: "center" }}>
-                <input
-                  className="adm-input"
-                  id="blogFeaturedImg"
-                  value={editingBlog.featured_image}
-                  onChange={(e) =>
-                    setEditingBlog({ ...editingBlog, featured_image: e.target.value })
-                  }
-                />
-                <button
-                  className="adm-btn adm-btn-secondary"
-                  style={{ flexShrink: 0 }}
-                  type="button"
-                  onClick={() => openMediaPicker("")}
-                >
-                  Pick Image
-                </button>
-              </div>
-            </div>
-
-            <div className="adm-field">
-              <div
-                style={{
-                  display: "flex",
-                  justifyContent: "space-between",
-                  alignItems: "center",
-                }}
+            <div aria-label="Blog editor tabs" className="adm-tablist" role="tablist">
+              <button
+                aria-selected={blogTab === "article"}
+                className="adm-tab"
+                role="tab"
+                type="button"
+                onClick={() => setBlogTab("article")}
               >
-                <label htmlFor="blogArticleHtml">Article Content (HTML) *</label>
-                <button
-                  className="adm-tool-btn"
-                  type="button"
-                  onClick={() => setBlogPreviewMode((v) => !v)}
-                >
-                  {blogPreviewMode ? "Edit HTML" : "Visual Preview"}
-                </button>
-              </div>
+                Article &amp; Media
+              </button>
+              <button
+                aria-selected={blogTab === "seo"}
+                className="adm-tab"
+                role="tab"
+                type="button"
+                onClick={() => setBlogTab("seo")}
+              >
+                SEO, OG Image &amp; Meta
+              </button>
+              <button
+                aria-selected={blogTab === "head"}
+                className="adm-tab"
+                role="tab"
+                type="button"
+                onClick={() => setBlogTab("head")}
+              >
+                JSON-LD &amp; Head Scripts
+              </button>
+              <button
+                aria-selected={blogTab === "faqs"}
+                className="adm-tab"
+                role="tab"
+                type="button"
+                onClick={() => setBlogTab("faqs")}
+              >
+                Blog FAQs
+              </button>
+              <button
+                aria-selected={blogTab === "sitemap"}
+                className="adm-tab"
+                role="tab"
+                type="button"
+                onClick={() => setBlogTab("sitemap")}
+              >
+                Sitemap
+              </button>
+            </div>
 
-              {!blogPreviewMode ? (
-                <>
-                  <div className="adm-editor-toolbar">
-                    <button
-                      className="adm-tool-btn"
-                      type="button"
-                      onClick={() => insertHtmlSnippet("<h2>", "</h2>")}
-                    >
-                      H2
-                    </button>
-                    <button
-                      className="adm-tool-btn"
-                      type="button"
-                      onClick={() => insertHtmlSnippet("<h3>", "</h3>")}
-                    >
-                      H3
-                    </button>
-                    <button
-                      className="adm-tool-btn"
-                      type="button"
-                      onClick={() => insertHtmlSnippet("<p>", "</p>")}
-                    >
-                      Paragraph
-                    </button>
-                    <button
-                      className="adm-tool-btn"
-                      type="button"
-                      onClick={() => insertHtmlSnippet("<strong>", "</strong>")}
-                    >
-                      Bold
-                    </button>
-                    <button
-                      className="adm-tool-btn"
-                      type="button"
-                      onClick={() =>
-                        insertHtmlSnippet("<ul>\n  <li>", "</li>\n</ul>")
-                      }
-                    >
-                      Bullet List
-                    </button>
-                    <button
-                      className="adm-tool-btn"
-                      type="button"
-                      onClick={() =>
-                        insertHtmlSnippet('<a href="/book-appointment/">', "</a>")
-                      }
-                    >
-                      Link
-                    </button>
+            {blogTab === "article" && (
+              <div>
+                <div className="adm-grid-2">
+                  <div className="adm-field">
+                    <label htmlFor="blogTitle">Blog Title (H1) *</label>
+                    <input
+                      className="adm-input"
+                      id="blogTitle"
+                      value={editingBlog.title}
+                      onChange={(e) => {
+                        const nextTitle = e.target.value;
+                        setEditingBlog({
+                          ...editingBlog,
+                          title: nextTitle,
+                          ...(editingBlog.isNew
+                            ? {
+                                slug: slugify(nextTitle),
+                                seo_title: `${nextTitle} | Khosla Stone Kidney & Surgical Centre`,
+                              }
+                            : {}),
+                        });
+                      }}
+                    />
                   </div>
-                  <textarea
-                    ref={blogTextareaRef}
-                    className="adm-textarea"
-                    id="blogArticleHtml"
+
+                  <div className="adm-field">
+                    <label htmlFor="blogSlug">URL Slug *</label>
+                    <input
+                      className="adm-input"
+                      disabled={!editingBlog.isNew}
+                      id="blogSlug"
+                      placeholder="auto-generated-from-title"
+                      value={editingBlog.slug}
+                      onChange={(e) =>
+                        setEditingBlog({ ...editingBlog, slug: slugify(e.target.value) })
+                      }
+                    />
+                  </div>
+                </div>
+
+                <div className="adm-grid-2">
+                  <div className="adm-field">
+                    <label htmlFor="blogCategory">Category Badge</label>
+                    <input
+                      className="adm-input"
+                      id="blogCategory"
+                      value={editingBlog.category_badge}
+                      onChange={(e) =>
+                        setEditingBlog({ ...editingBlog, category_badge: e.target.value })
+                      }
+                    />
+                  </div>
+
+                  <div className="adm-field">
+                    <label htmlFor="blogAuthor">Author</label>
+                    <input
+                      className="adm-input"
+                      id="blogAuthor"
+                      value={editingBlog.author}
+                      onChange={(e) =>
+                        setEditingBlog({ ...editingBlog, author: e.target.value })
+                      }
+                    />
+                  </div>
+                </div>
+
+                <div className="adm-grid-2">
+                  <div className="adm-field">
+                    <label htmlFor="blogDate">Published Date</label>
+                    <input
+                      className="adm-input"
+                      id="blogDate"
+                      value={editingBlog.published_date}
+                      onChange={(e) =>
+                        setEditingBlog({ ...editingBlog, published_date: e.target.value })
+                      }
+                    />
+                  </div>
+
+                  <div className="adm-field">
+                    <label htmlFor="blogReadTime">Reading Time</label>
+                    <input
+                      className="adm-input"
+                      id="blogReadTime"
+                      value={editingBlog.reading_time}
+                      onChange={(e) =>
+                        setEditingBlog({ ...editingBlog, reading_time: e.target.value })
+                      }
+                    />
+                  </div>
+                </div>
+
+                <div className="adm-field">
+                  <label htmlFor="blogFeaturedImg">
+                    Featured Image URL or Local Upload
+                  </label>
+                  <div
                     style={{
-                      minHeight: "320px",
-                      borderRadius: "0 0 8px 8px",
+                      display: "flex",
+                      flexWrap: "wrap",
+                      gap: "10px",
+                      alignItems: "center",
                     }}
-                    value={editingBlog.article_html}
+                  >
+                    {editingBlog.featured_image ? (
+                      <img
+                        alt="Blog featured preview"
+                        src={editingBlog.featured_image}
+                        style={{
+                          width: "76px",
+                          height: "48px",
+                          objectFit: "cover",
+                          borderRadius: "6px",
+                          border: "1px solid var(--adm-border)",
+                          background: "#f8fafc",
+                          flexShrink: 0,
+                        }}
+                      />
+                    ) : null}
+                    <input
+                      className="adm-input"
+                      id="blogFeaturedImg"
+                      style={{ flex: "1 1 240px" }}
+                      value={editingBlog.featured_image}
+                      onChange={(e) =>
+                        setEditingBlog({ ...editingBlog, featured_image: e.target.value })
+                      }
+                    />
+                    <button
+                      className="adm-btn adm-btn-secondary"
+                      style={{ flexShrink: 0 }}
+                      type="button"
+                      onClick={() => openMediaPicker("", 0, "blog")}
+                    >
+                      Pick Image
+                    </button>
+                    <label
+                      className="adm-btn adm-btn-primary"
+                      style={{ flexShrink: 0, cursor: uploadingImage ? "wait" : "pointer" }}
+                    >
+                      {uploadingImage ? "Uploading..." : "Upload Local Image"}
+                      <input
+                        accept="image/*"
+                        disabled={uploadingImage}
+                        style={{ display: "none" }}
+                        type="file"
+                        onChange={async (e) => {
+                          const file = e.target.files?.[0];
+                          e.target.value = "";
+                          if (!file) return;
+                          const uploadedPath = await uploadLocalImage(file, "blog");
+                          if (uploadedPath) {
+                            setEditingBlog((prev) =>
+                              prev ? { ...prev, featured_image: uploadedPath } : prev
+                            );
+                          }
+                        }}
+                      />
+                    </label>
+                  </div>
+                </div>
+
+                <div className="adm-field" style={{ marginBottom: 0 }}>
+                  <div
+                    style={{
+                      display: "flex",
+                      flexWrap: "wrap",
+                      justifyContent: "space-between",
+                      alignItems: "center",
+                      gap: "8px",
+                      marginBottom: "8px",
+                    }}
+                  >
+                    <label htmlFor="blogArticleHtml" style={{ margin: 0 }}>
+                      Article Content (CKEditor / HTML) *
+                    </label>
+                    <div className="adm-row-actions">
+                      <button
+                        className={`adm-btn adm-btn-sm ${
+                          blogEditorMode === "ck" ? "adm-btn-primary" : "adm-btn-secondary"
+                        }`}
+                        type="button"
+                        onClick={() => setBlogEditorMode("ck")}
+                      >
+                        CKEditor
+                      </button>
+                      <button
+                        className={`adm-btn adm-btn-sm ${
+                          blogEditorMode === "html" ? "adm-btn-primary" : "adm-btn-secondary"
+                        }`}
+                        type="button"
+                        onClick={() => setBlogEditorMode("html")}
+                      >
+                        Raw HTML
+                      </button>
+                      <button
+                        className={`adm-btn adm-btn-sm ${
+                          blogEditorMode === "preview"
+                            ? "adm-btn-primary"
+                            : "adm-btn-secondary"
+                        }`}
+                        type="button"
+                        onClick={() => setBlogEditorMode("preview")}
+                      >
+                        Preview
+                      </button>
+                    </div>
+                  </div>
+
+                  {blogEditorMode === "ck" ? (
+                    <BlogCkEditor
+                      key={editingBlog.isNew ? "new-blog-ck" : `blog-ck-${editingBlog.slug}`}
+                      value={editingBlog.article_html}
+                      onChange={(nextHtml) =>
+                        setEditingBlog((prev) =>
+                          prev ? { ...prev, article_html: nextHtml } : prev
+                        )
+                      }
+                    />
+                  ) : blogEditorMode === "html" ? (
+                    <textarea
+                      className="adm-textarea"
+                      id="blogArticleHtml"
+                      style={{ minHeight: "360px" }}
+                      value={editingBlog.article_html}
+                      onChange={(e) =>
+                        setEditingBlog({
+                          ...editingBlog,
+                          article_html: e.target.value,
+                        })
+                      }
+                    />
+                  ) : (
+                    <div
+                      style={{
+                        border: "1px solid #cbd5e1",
+                        borderRadius: "8px",
+                        padding: "20px",
+                        minHeight: "360px",
+                        background: "#ffffff",
+                        lineHeight: 1.7,
+                      }}
+                      dangerouslySetInnerHTML={{ __html: editingBlog.article_html }}
+                    />
+                  )}
+                </div>
+              </div>
+            )}
+
+            {blogTab === "seo" && (
+              <div>
+                <div className="adm-serp-preview">
+                  <div className="adm-serp-url">
+                    {editingBlog.canonical_url ||
+                      `https://khoslastonekidney.com/${editingBlog.slug || "new-blog"}/`}
+                  </div>
+                  <p className="adm-serp-title">
+                    {editingBlog.seo_title || editingBlog.title || "SEO Title Preview"}
+                  </p>
+                  <p className="adm-serp-desc">
+                    {editingBlog.seo_description || "Meta description preview..."}
+                  </p>
+                </div>
+
+                <div className="adm-grid-2">
+                  <div className="adm-field">
+                    <label htmlFor="blogSeoTitle">
+                      SEO Title (&lt;head&gt;) ({editingBlog.seo_title.length} chars)
+                    </label>
+                    <input
+                      className="adm-input"
+                      id="blogSeoTitle"
+                      value={editingBlog.seo_title}
+                      onChange={(e) =>
+                        setEditingBlog({ ...editingBlog, seo_title: e.target.value })
+                      }
+                    />
+                  </div>
+
+                  <div className="adm-field">
+                    <label htmlFor="blogSeoKeywords">SEO Keywords</label>
+                    <input
+                      className="adm-input"
+                      id="blogSeoKeywords"
+                      value={editingBlog.seo_keywords}
+                      onChange={(e) =>
+                        setEditingBlog({ ...editingBlog, seo_keywords: e.target.value })
+                      }
+                    />
+                  </div>
+                </div>
+
+                <div className="adm-field">
+                  <label htmlFor="blogSeoDesc">
+                    SEO Meta Description (&lt;head&gt;) ({editingBlog.seo_description.length} chars)
+                  </label>
+                  <textarea
+                    className="adm-textarea"
+                    id="blogSeoDesc"
+                    style={{ minHeight: "80px", fontFamily: "inherit" }}
+                    value={editingBlog.seo_description}
+                    onChange={(e) =>
+                      setEditingBlog({ ...editingBlog, seo_description: e.target.value })
+                    }
+                  />
+                </div>
+
+                <div className="adm-grid-2">
+                  <div className="adm-field">
+                    <label htmlFor="blogCanonical">Canonical URL</label>
+                    <input
+                      className="adm-input"
+                      id="blogCanonical"
+                      placeholder={`https://khoslastonekidney.com/${editingBlog.slug || "slug"}/`}
+                      value={editingBlog.canonical_url}
+                      onChange={(e) =>
+                        setEditingBlog({ ...editingBlog, canonical_url: e.target.value })
+                      }
+                    />
+                  </div>
+
+                  <div className="adm-field">
+                    <label htmlFor="blogRobots">Robots Directive</label>
+                    <input
+                      className="adm-input"
+                      id="blogRobots"
+                      placeholder="index, follow"
+                      value={editingBlog.robots}
+                      onChange={(e) =>
+                        setEditingBlog({ ...editingBlog, robots: e.target.value })
+                      }
+                    />
+                  </div>
+                </div>
+
+                <div className="adm-field">
+                  <label htmlFor="blogOgImgInput">
+                    Blog Open Graph Share Image (<code>og:image</code>)
+                  </label>
+                  <div
+                    style={{
+                      display: "flex",
+                      flexWrap: "wrap",
+                      gap: "10px",
+                      alignItems: "center",
+                    }}
+                  >
+                    {getPageOgImage(editingBlog.og_json_str) ? (
+                      <img
+                        alt="Blog Open Graph preview"
+                        src={getPageOgImage(editingBlog.og_json_str)}
+                        style={{
+                          width: "84px",
+                          height: "48px",
+                          objectFit: "cover",
+                          borderRadius: "6px",
+                          border: "1px solid var(--adm-border)",
+                          background: "#f8fafc",
+                          flexShrink: 0,
+                        }}
+                      />
+                    ) : null}
+                    <input
+                      className="adm-input"
+                      id="blogOgImgInput"
+                      placeholder="/assets/images/og-share-preview.png"
+                      style={{ flex: "1 1 240px" }}
+                      value={getPageOgImage(editingBlog.og_json_str)}
+                      onChange={(e) => setBlogOgImage(e.target.value)}
+                    />
+                    <button
+                      className="adm-btn adm-btn-secondary"
+                      type="button"
+                      onClick={() => openMediaPicker("", 0, "blog-og")}
+                    >
+                      Pick from Media
+                    </button>
+                    <label
+                      className="adm-btn adm-btn-primary"
+                      style={{ cursor: uploadingImage ? "wait" : "pointer" }}
+                    >
+                      {uploadingImage ? "Uploading..." : "Upload Local OG Image"}
+                      <input
+                        accept="image/*"
+                        disabled={uploadingImage}
+                        style={{ display: "none" }}
+                        type="file"
+                        onChange={async (e) => {
+                          const file = e.target.files?.[0];
+                          e.target.value = "";
+                          if (!file) return;
+                          const uploadedPath = await uploadLocalImage(file, "seo");
+                          if (uploadedPath) setBlogOgImage(uploadedPath);
+                        }}
+                      />
+                    </label>
+                  </div>
+                </div>
+
+                <div className="adm-field">
+                  <label htmlFor="blogOgJson">Open Graph Tags (JSON)</label>
+                  <textarea
+                    className="adm-textarea"
+                    id="blogOgJson"
+                    value={editingBlog.og_json_str}
+                    onChange={(e) =>
+                      setEditingBlog({ ...editingBlog, og_json_str: e.target.value })
+                    }
+                  />
+                </div>
+
+                <div className="adm-field" style={{ marginBottom: 0 }}>
+                  <label htmlFor="blogTwitterJson">Twitter Card Tags (JSON)</label>
+                  <textarea
+                    className="adm-textarea"
+                    id="blogTwitterJson"
+                    value={editingBlog.twitter_json_str}
                     onChange={(e) =>
                       setEditingBlog({
                         ...editingBlog,
-                        article_html: e.target.value,
+                        twitter_json_str: e.target.value,
                       })
                     }
                   />
-                </>
-              ) : (
-                <div
-                  style={{
-                    border: "1px solid #cbd5e1",
-                    borderRadius: "8px",
-                    padding: "20px",
-                    minHeight: "320px",
-                    background: "#ffffff",
-                    lineHeight: 1.7,
-                  }}
-                  dangerouslySetInnerHTML={{ __html: editingBlog.article_html }}
-                />
-              )}
-            </div>
-
-            <div className="adm-serp-preview">
-              <div className="adm-serp-url">
-                {editingBlog.canonical_url ||
-                  `https://khoslastonekidney.com/${editingBlog.slug || "new-blog"}/`}
+                </div>
               </div>
-              <p className="adm-serp-title">
-                {editingBlog.seo_title || editingBlog.title || "SEO Title Preview"}
-              </p>
-              <p className="adm-serp-desc">
-                {editingBlog.seo_description || "Meta description preview..."}
-              </p>
-            </div>
+            )}
 
-            <div className="adm-grid-2">
-              <div className="adm-field">
-                <label htmlFor="blogSeoTitle">SEO Title (&lt;head&gt;)</label>
-                <input
-                  className="adm-input"
-                  id="blogSeoTitle"
-                  value={editingBlog.seo_title}
-                  onChange={(e) =>
-                    setEditingBlog({ ...editingBlog, seo_title: e.target.value })
-                  }
-                />
+            {blogTab === "head" && (
+              <div>
+                <p style={{ marginTop: 0, color: "#475569", fontSize: "13.5px" }}>
+                  JSON-LD schemas and per-post head scripts rendered inside{" "}
+                  <code>&lt;head&gt;</code>. Dynamic <code>FAQPage</code> schema from{" "}
+                  <strong>Blog FAQs</strong> is merged automatically on SSR View Source.
+                </p>
+                <div className="adm-field">
+                  <label htmlFor="blogJsonLd">JSON-LD Schemas Array (JSON)</label>
+                  <textarea
+                    className="adm-textarea"
+                    id="blogJsonLd"
+                    style={{ minHeight: "240px" }}
+                    value={editingBlog.json_ld_str}
+                    onChange={(e) =>
+                      setEditingBlog({ ...editingBlog, json_ld_str: e.target.value })
+                    }
+                  />
+                </div>
+                <div className="adm-field" style={{ marginBottom: 0 }}>
+                  <label htmlFor="blogHeadScripts">
+                    Per-Post &lt;head&gt; Script Snippet (optional)
+                  </label>
+                  <textarea
+                    className="adm-textarea"
+                    id="blogHeadScripts"
+                    placeholder='<script type="application/ld+json">...</script> or custom JS'
+                    style={{ minHeight: "100px" }}
+                    value={editingBlog.head_scripts}
+                    onChange={(e) =>
+                      setEditingBlog({ ...editingBlog, head_scripts: e.target.value })
+                    }
+                  />
+                </div>
               </div>
+            )}
 
-              <div className="adm-field">
-                <label htmlFor="blogSeoKeywords">SEO Keywords</label>
-                <input
-                  className="adm-input"
-                  id="blogSeoKeywords"
-                  value={editingBlog.seo_keywords}
-                  onChange={(e) =>
-                    setEditingBlog({ ...editingBlog, seo_keywords: e.target.value })
-                  }
-                />
+            {blogTab === "faqs" && (
+              <div>
+                {!editingBlog.isNew && editingBlog.slug ? (
+                  <PageFaqsManager
+                    pageSlug={editingBlog.slug}
+                    onChanged={loadOverview}
+                    onToast={showToast}
+                  />
+                ) : (
+                  <p style={{ margin: 0, fontSize: "13.5px", color: "#64748b" }}>
+                    Save/publish this blog post first to add post-specific FAQs.
+                  </p>
+                )}
               </div>
-            </div>
+            )}
 
-            <div className="adm-field">
-              <label htmlFor="blogSeoDesc">SEO Meta Description (&lt;head&gt;)</label>
-              <textarea
-                className="adm-textarea"
-                id="blogSeoDesc"
-                style={{ minHeight: "76px", fontFamily: "inherit" }}
-                value={editingBlog.seo_description}
-                onChange={(e) =>
-                  setEditingBlog({ ...editingBlog, seo_description: e.target.value })
-                }
-              />
-            </div>
+            {blogTab === "sitemap" && (
+              <div>
+                <div className="adm-field">
+                  <label htmlFor="blogLastmod">Last Modified (YYYY-MM-DD)</label>
+                  <input
+                    className="adm-input"
+                    id="blogLastmod"
+                    value={editingBlog.sitemap_lastmod}
+                    onChange={(e) =>
+                      setEditingBlog({
+                        ...editingBlog,
+                        sitemap_lastmod: e.target.value,
+                      })
+                    }
+                  />
+                </div>
+                <div className="adm-field">
+                  <label htmlFor="blogFreq">Change Frequency</label>
+                  <select
+                    className="adm-select"
+                    id="blogFreq"
+                    value={editingBlog.sitemap_changefreq}
+                    onChange={(e) =>
+                      setEditingBlog({
+                        ...editingBlog,
+                        sitemap_changefreq: e.target.value,
+                      })
+                    }
+                  >
+                    <option value="daily">daily</option>
+                    <option value="weekly">weekly</option>
+                    <option value="monthly">monthly</option>
+                    <option value="yearly">yearly</option>
+                  </select>
+                </div>
+                <div className="adm-field" style={{ marginBottom: 0 }}>
+                  <label htmlFor="blogPriority">Priority (0.0 – 1.0)</label>
+                  <input
+                    className="adm-input"
+                    id="blogPriority"
+                    value={editingBlog.sitemap_priority}
+                    onChange={(e) =>
+                      setEditingBlog({
+                        ...editingBlog,
+                        sitemap_priority: e.target.value,
+                      })
+                    }
+                  />
+                </div>
+              </div>
+            )}
           </div>
         )}
 
@@ -1740,7 +2721,7 @@ export function AdminDashboard({
                 <select
                   aria-label="Filter FAQs by page"
                   className="adm-select"
-                  style={{ maxWidth: "280px" }}
+                  style={{ maxWidth: "320px" }}
                   value={faqSlugFilter}
                   onChange={(e) => {
                     setFaqOffset(0);
@@ -1748,14 +2729,15 @@ export function AdminDashboard({
                   }}
                 >
                   <option value="all">All Pages</option>
-                  <option value="global">Global (All Pages)</option>
-                  <option value="index">Homepage (/)</option>
-                  <option value="rirs">RIRS (/rirs/)</option>
-                  <option value="pcnl">PCNL (/pcnl/)</option>
-                  <option value="gallbladder-stone-treatment">
-                    Gallbladder Stone Treatment
-                  </option>
-                  <option value="urologist-in-srinagar">Urologist in Srinagar</option>
+                  {availableSlugs.map((slug) => (
+                    <option key={slug} value={slug}>
+                      {slug === "global"
+                        ? "Global (All Content Pages)"
+                        : slug === "index"
+                        ? "Homepage (/)"
+                        : `/${slug}/`}
+                    </option>
+                  ))}
                 </select>
               </div>
 
@@ -1778,15 +2760,15 @@ export function AdminDashboard({
                   <tbody>
                     {faqs.map((f) => (
                       <tr key={f.id}>
-                        <th>
+                        <th data-label="Page">
                           {f.page_slug === "index"
                             ? "/"
                             : f.page_slug === "global"
                             ? "global"
                             : `/${f.page_slug}/`}
                         </th>
-                        <td>{f.sort_order}</td>
-                        <td>
+                        <td data-label="Order">{f.sort_order}</td>
+                        <td data-label="Question & Answer">
                           <div style={{ fontWeight: 700, marginBottom: "4px" }}>
                             {f.question}
                           </div>
@@ -1795,7 +2777,7 @@ export function AdminDashboard({
                             {f.answer.length > 160 ? "..." : ""}
                           </div>
                         </td>
-                        <td>
+                        <td data-label="Status">
                           <button
                             className={`adm-status-pill ${
                               f.is_active ? "adm-pill-scheduled" : "adm-pill-closed"
@@ -1807,10 +2789,10 @@ export function AdminDashboard({
                             {f.is_active ? "Active" : "Hidden"}
                           </button>
                         </td>
-                        <td>
-                          <div style={{ display: "flex", gap: "8px" }}>
+                        <td data-label="Actions">
+                          <div className="adm-row-actions">
                             <button
-                              className="adm-btn adm-btn-secondary"
+                              className="adm-btn adm-btn-secondary adm-btn-sm"
                               type="button"
                               onClick={() =>
                                 setEditingFaq({
@@ -1826,7 +2808,7 @@ export function AdminDashboard({
                               Edit
                             </button>
                             <button
-                              className="adm-btn adm-btn-danger"
+                              className="adm-btn adm-btn-danger adm-btn-sm"
                               type="button"
                               onClick={() => {
                                 setPendingDelete({
@@ -1905,6 +2887,23 @@ export function AdminDashboard({
                   <option value="specialty">Specialties</option>
                   <option value="location">Locations</option>
                   <option value="blog">Blog Posts</option>
+                  <option value="other">Other</option>
+                </select>
+                <select
+                  aria-label="Filter by SEO health issue"
+                  className="adm-select"
+                  style={{ maxWidth: "220px" }}
+                  value={pageSeoFilter}
+                  onChange={(e) => {
+                    setPageOffset(0);
+                    setPageSeoFilter(e.target.value);
+                  }}
+                >
+                  <option value="all">All SEO States</option>
+                  <option value="missing_title">Missing SEO Title</option>
+                  <option value="missing_desc">Missing Meta Description</option>
+                  <option value="missing_h1">Missing H1</option>
+                  <option value="missing_schema">Missing JSON-LD Schema</option>
                 </select>
               </div>
 
@@ -1927,13 +2926,13 @@ export function AdminDashboard({
                   <tbody>
                     {pages.map((p) => (
                       <tr key={p.id}>
-                        <th>
+                        <th data-label="Slug">
                           <div style={{ fontWeight: 700 }}>
                             {p.slug === "index" ? "/" : `/${p.slug}/`}
                           </div>
                         </th>
-                        <td>{p.category}</td>
-                        <td>
+                        <td data-label="Category">{p.category}</td>
+                        <td data-label="SEO Title & Description">
                           <div style={{ fontWeight: 600, marginBottom: "4px" }}>
                             {p.seo_title || "(no title)"}
                           </div>
@@ -1942,18 +2941,25 @@ export function AdminDashboard({
                             {(p.seo_description || "").length > 130 ? "..." : ""}
                           </div>
                         </td>
-                        <td>{p.schema_count} JSON-LD</td>
-                        <td>
-                          <div style={{ display: "flex", gap: "8px" }}>
+                        <td data-label="Schemas">{p.schema_count} JSON-LD</td>
+                        <td data-label="Actions">
+                          <div className="adm-row-actions">
                             <button
-                              className="adm-btn adm-btn-secondary"
+                              className="adm-btn adm-btn-secondary adm-btn-sm"
                               type="button"
                               onClick={() => openEditPage(p.slug)}
                             >
                               Edit SEO &amp; Content
                             </button>
+                            <button
+                              className="adm-btn adm-btn-secondary adm-btn-sm"
+                              type="button"
+                              onClick={() => openEditPage(p.slug, "faqs")}
+                            >
+                              FAQs
+                            </button>
                             <a
-                              className="adm-btn adm-btn-secondary"
+                              className="adm-btn adm-btn-secondary adm-btn-sm"
                               href={p.slug === "index" ? "/" : `/${p.slug}/`}
                               rel="noopener noreferrer"
                               target="_blank"
@@ -1962,7 +2968,7 @@ export function AdminDashboard({
                             </a>
                             {p.slug !== "index" && p.slug !== "blog" ? (
                               <button
-                                className="adm-btn adm-btn-danger"
+                                className="adm-btn adm-btn-danger adm-btn-sm"
                                 type="button"
                                 onClick={() => {
                                   setPendingDelete({
@@ -2008,18 +3014,27 @@ export function AdminDashboard({
                   ? "Create New Page"
                   : `Editing: /${editingPage.slug === "index" ? "" : `${editingPage.slug}/`}`}
               </h1>
-              <div style={{ display: "flex", gap: "10px" }}>
+              <div className="adm-row-actions">
+                {!editingPage.isNew && editingPage.category === "blog" ? (
+                  <button
+                    className="adm-btn adm-btn-secondary"
+                    type="button"
+                    onClick={() => {
+                      const targetSlug = editingPage.slug;
+                      setEditingPage(null);
+                      setSection("blogs");
+                      openEditBlog(targetSlug);
+                    }}
+                  >
+                    Open Blog Article Editor
+                  </button>
+                ) : null}
                 <button
                   className="adm-btn adm-btn-secondary"
                   type="button"
-                  onClick={() => {
-                    const targetSlug = editingPage.slug;
-                    switchSection("faqs");
-                    setFaqSlugFilter(targetSlug);
-                    openNewFaq(targetSlug);
-                  }}
+                  onClick={() => setEditorTab("faqs")}
                 >
-                  Manage Page FAQs
+                  Page FAQs
                 </button>
                 <button
                   className="adm-btn adm-btn-secondary"
@@ -2066,6 +3081,15 @@ export function AdminDashboard({
                 onClick={() => setEditorTab("content")}
               >
                 Page Content &amp; H1
+              </button>
+              <button
+                aria-selected={editorTab === "faqs"}
+                className="adm-tab"
+                role="tab"
+                type="button"
+                onClick={() => setEditorTab("faqs")}
+              >
+                Page FAQs
               </button>
               <button
                 aria-selected={editorTab === "sitemap"}
@@ -2200,6 +3224,70 @@ export function AdminDashboard({
                 </div>
 
                 <div className="adm-field">
+                  <label htmlFor="edOgImage">
+                    SEO Open Graph Share Image (<code>og:image</code>)
+                  </label>
+                  <div
+                    style={{
+                      display: "flex",
+                      flexWrap: "wrap",
+                      gap: "10px",
+                      alignItems: "center",
+                    }}
+                  >
+                    {getPageOgImage(editingPage.og_json_str) ? (
+                      <img
+                        alt="Open Graph preview"
+                        src={getPageOgImage(editingPage.og_json_str)}
+                        style={{
+                          width: "84px",
+                          height: "48px",
+                          objectFit: "cover",
+                          borderRadius: "6px",
+                          border: "1px solid var(--adm-border)",
+                          background: "#f8fafc",
+                          flexShrink: 0,
+                        }}
+                      />
+                    ) : null}
+                    <input
+                      className="adm-input"
+                      id="edOgImage"
+                      placeholder="/assets/images/og-share-preview.png"
+                      style={{ flex: "1 1 240px" }}
+                      value={getPageOgImage(editingPage.og_json_str)}
+                      onChange={(e) => setPageOgImage(e.target.value)}
+                    />
+                    <button
+                      className="adm-btn adm-btn-secondary"
+                      type="button"
+                      onClick={() => openMediaPicker("", 0, "page-og")}
+                    >
+                      Pick from Media
+                    </button>
+                    <label
+                      className="adm-btn adm-btn-primary"
+                      style={{ cursor: uploadingImage ? "wait" : "pointer" }}
+                    >
+                      {uploadingImage ? "Uploading..." : "Upload Local OG Image"}
+                      <input
+                        accept="image/*"
+                        disabled={uploadingImage}
+                        style={{ display: "none" }}
+                        type="file"
+                        onChange={async (e) => {
+                          const file = e.target.files?.[0];
+                          e.target.value = "";
+                          if (!file) return;
+                          const uploadedPath = await uploadLocalImage(file, "seo");
+                          if (uploadedPath) setPageOgImage(uploadedPath);
+                        }}
+                      />
+                    </label>
+                  </div>
+                </div>
+
+                <div className="adm-field">
                   <label htmlFor="edOg">Open Graph Tags (JSON)</label>
                   <textarea
                     className="adm-textarea"
@@ -2233,7 +3321,9 @@ export function AdminDashboard({
                 <p style={{ marginTop: 0, color: "#475569", fontSize: "13.5px" }}>
                   All JSON-LD schemas, page stylesheets, and custom head scripts below are
                   rendered strictly inside <code>&lt;head&gt;</code>, never inside{" "}
-                  <code>&lt;body&gt;</code>.
+                  <code>&lt;body&gt;</code>. Dynamic <code>FAQPage</code> JSON-LD from{" "}
+                  <strong>Page FAQs</strong> (or Global/Default FAQs) is also merged
+                  automatically inside <code>&lt;head&gt;</code> on SSR View Source.
                 </p>
 
                 <div className="adm-field">
@@ -2287,11 +3377,12 @@ export function AdminDashboard({
 
                 <div className="adm-field">
                   <label htmlFor="edHeadScripts">
-                    Custom &lt;head&gt; Script Content (JS only, optional)
+                    Custom &lt;head&gt; Scripts / Snippets (optional)
                   </label>
                   <textarea
                     className="adm-textarea"
                     id="edHeadScripts"
+                    placeholder='<script>...</script> or custom JS'
                     style={{ minHeight: "100px" }}
                     value={editingPage.head_scripts}
                     onChange={(e) =>
@@ -2334,6 +3425,23 @@ export function AdminDashboard({
                     }
                   />
                 </div>
+              </div>
+            )}
+
+            {editorTab === "faqs" && (
+              <div>
+                {editingPage.isNew || !editingPage.slug.trim() ? (
+                  <p style={{ color: "#64748b", margin: 0 }}>
+                    Save this new page first (with a valid URL slug), then you can
+                    add and manage page-specific FAQs here.
+                  </p>
+                ) : (
+                  <PageFaqsManager
+                    pageSlug={editingPage.slug}
+                    onChanged={loadOverview}
+                    onToast={showToast}
+                  />
+                )}
               </div>
             )}
 
@@ -2454,8 +3562,8 @@ export function AdminDashboard({
                     <tbody>
                       {inquiries.map((inq) => (
                         <tr key={inq.id}>
-                          <th>{inq.inquiry_ref}</th>
-                          <td>
+                          <th data-label="Ref">{inq.inquiry_ref}</th>
+                          <td data-label="Patient & Contact">
                             <div style={{ fontWeight: 700 }}>{inq.name}</div>
                             <div>{inq.phone}</div>
                             {inq.email ? (
@@ -2464,7 +3572,7 @@ export function AdminDashboard({
                               </div>
                             ) : null}
                           </td>
-                          <td>
+                          <td data-label="Details">
                             <div>{inq.service || inq.form_type}</div>
                             {inq.city ? (
                               <div style={{ fontSize: "12px", color: "#64748b" }}>
@@ -2477,7 +3585,7 @@ export function AdminDashboard({
                               </div>
                             ) : null}
                           </td>
-                          <td>
+                          <td data-label="Status">
                             <select
                               aria-label={`Status for ${inq.name}`}
                               className="adm-select"
@@ -2493,7 +3601,7 @@ export function AdminDashboard({
                               <option value="closed">closed</option>
                             </select>
                           </td>
-                          <td>
+                          <td data-label="Staff Notes">
                             <input
                               aria-label={`Notes for ${inq.name}`}
                               className="adm-input"
@@ -2508,9 +3616,9 @@ export function AdminDashboard({
                               }}
                             />
                           </td>
-                          <td>
+                          <td data-label="Actions">
                             <button
-                              className="adm-btn adm-btn-danger"
+                              className="adm-btn adm-btn-danger adm-btn-sm"
                               type="button"
                               onClick={() => deleteInquiry(inq.id)}
                             >
@@ -2591,12 +3699,14 @@ export function AdminDashboard({
                   <tbody>
                     {pagedRedirects.map((r) => (
                       <tr key={r.id}>
-                        <th>{r.source_path}</th>
-                        <td>{r.destination_path}</td>
-                        <td>{r.permanent ? "301/308 Permanent" : "302 Temporary"}</td>
-                        <td>
+                        <th data-label="Source Path">{r.source_path}</th>
+                        <td data-label="Destination Path">{r.destination_path}</td>
+                        <td data-label="Type">
+                          {r.permanent ? "301/308 Permanent" : "302 Temporary"}
+                        </td>
+                        <td data-label="Action">
                           <button
-                            className="adm-btn adm-btn-danger"
+                            className="adm-btn adm-btn-danger adm-btn-sm"
                             type="button"
                             onClick={() => deleteRedirect(r.id)}
                           >
@@ -2611,9 +3721,13 @@ export function AdminDashboard({
 
               <PaginationBar
                 itemLabel="redirects"
-                limit={REDIR_LIMIT}
+                limit={redirLimit}
                 offset={redirOffset}
                 total={redirects.length}
+                onLimitChange={(l) => {
+                  setRedirOffset(0);
+                  setRedirLimit(l);
+                }}
                 onPageChange={setRedirOffset}
               />
             </div>
@@ -2632,7 +3746,7 @@ export function AdminDashboard({
                   aria-label="Search images"
                   className="adm-input"
                   placeholder="Filter images by filename..."
-                  style={{ maxWidth: "360px" }}
+                  style={{ maxWidth: "320px" }}
                   type="search"
                   value={mediaQuery}
                   onChange={(e) => {
@@ -2640,50 +3754,78 @@ export function AdminDashboard({
                     setMediaQuery(e.target.value);
                   }}
                 />
-              </div>
-              <div
-                style={{
-                  display: "grid",
-                  gridTemplateColumns: "repeat(auto-fill, minmax(180px, 1fr))",
-                  gap: "14px",
-                }}
-              >
-                {mediaFiles.map((f) => (
-                  <div
-                    key={f.path}
-                    style={{
-                      border: "1px solid #e2e8f0",
-                      borderRadius: "10px",
-                      padding: "10px",
-                      background: "#ffffff",
+                <select
+                  aria-label="Target upload folder"
+                  className="adm-select"
+                  style={{ maxWidth: "180px" }}
+                  value={mediaUploadFolder}
+                  onChange={(e) =>
+                    setMediaUploadFolder(
+                      e.target.value as "seo" | "blog" | "uploads"
+                    )
+                  }
+                >
+                  <option value="seo">Folder: /images/seo/</option>
+                  <option value="blog">Folder: /images/blog/</option>
+                  <option value="uploads">Folder: /images/uploads/</option>
+                </select>
+                <label
+                  className="adm-btn adm-btn-primary"
+                  style={{ cursor: uploadingImage ? "wait" : "pointer" }}
+                >
+                  {uploadingImage ? "Uploading..." : "+ Upload Local Image"}
+                  <input
+                    accept="image/*"
+                    disabled={uploadingImage}
+                    style={{ display: "none" }}
+                    type="file"
+                    onChange={async (e) => {
+                      const file = e.target.files?.[0];
+                      e.target.value = "";
+                      if (!file) return;
+                      const uploadedPath = await uploadLocalImage(
+                        file,
+                        mediaUploadFolder
+                      );
+                      if (uploadedPath) {
+                        setMediaOffset(0);
+                        loadMedia();
+                      }
                     }}
-                  >
-                    <img
-                      alt={f.name}
-                      loading="lazy"
-                      src={f.path}
-                      style={{
-                        width: "100%",
-                        height: "110px",
-                        objectFit: "cover",
-                        borderRadius: "6px",
-                        marginBottom: "8px",
-                        background: "#f1f5f9",
-                      }}
-                    />
-                    <div
-                      style={{
-                        fontSize: "12px",
-                        fontWeight: 600,
-                        wordBreak: "break-all",
-                        marginBottom: "6px",
-                      }}
-                    >
-                      {f.path}
+                  />
+                </label>
+              </div>
+              <div className="adm-media-grid">
+                {mediaFiles.map((f) => (
+                  <div className="adm-media-card" key={f.path}>
+                    <div>
+                      <img
+                        alt={f.name}
+                        loading="lazy"
+                        src={f.path}
+                        style={{
+                          width: "100%",
+                          height: "110px",
+                          objectFit: "cover",
+                          borderRadius: "6px",
+                          marginBottom: "8px",
+                          background: "#f1f5f9",
+                        }}
+                      />
+                      <div
+                        style={{
+                          fontSize: "12px",
+                          fontWeight: 600,
+                          wordBreak: "break-all",
+                          marginBottom: "8px",
+                        }}
+                      >
+                        {f.path}
+                      </div>
                     </div>
                     <button
-                      className="adm-btn adm-btn-secondary"
-                      style={{ width: "100%", minHeight: "34px", fontSize: "12px" }}
+                      className="adm-btn adm-btn-secondary adm-btn-sm"
+                      style={{ width: "100%" }}
                       type="button"
                       onClick={() => {
                         navigator.clipboard?.writeText(f.path);
@@ -2715,7 +3857,7 @@ export function AdminDashboard({
         {section === "settings" && (
           <>
             <div className="adm-topbar">
-              <h1>Global Site &amp; Head SEO Settings</h1>
+              <h1>Global Header, Footer Scripts &amp; SEO Settings</h1>
               <button
                 className="adm-btn adm-btn-primary"
                 disabled={savingSettings}
@@ -2725,24 +3867,464 @@ export function AdminDashboard({
                 {savingSettings ? "Saving..." : "Save Settings"}
               </button>
             </div>
+
             <div className="adm-card">
-              {Object.entries(settings).map(([key, val]) => (
-                <div className="adm-field" key={key}>
-                  <label htmlFor={`set-${key}`}>{key}</label>
-                  <input
-                    className="adm-input"
-                    id={`set-${key}`}
-                    value={val}
-                    onChange={(e) =>
-                      setSettings({ ...settings, [key]: e.target.value })
-                    }
-                  />
+              <div className="adm-tablist" role="tablist" aria-label="Settings sections">
+                <button
+                  aria-selected={settingsPage === 0}
+                  className="adm-tab"
+                  role="tab"
+                  type="button"
+                  onClick={() => setSettingsPage(0)}
+                >
+                  1. Header &amp; Footer Scripts
+                </button>
+                <button
+                  aria-selected={settingsPage === 1}
+                  className="adm-tab"
+                  role="tab"
+                  type="button"
+                  onClick={() => setSettingsPage(1)}
+                >
+                  2. Sitemap, Robots &amp; LLMs.txt
+                </button>
+                <button
+                  aria-selected={settingsPage === 2}
+                  className="adm-tab"
+                  role="tab"
+                  type="button"
+                  onClick={() => setSettingsPage(2)}
+                >
+                  3. Site &amp; Head SEO Config
+                </button>
+              </div>
+
+              {settingsPage === 0 && (
+                <div>
+                  <h2 style={{ marginTop: 0 }}>Global Header &amp; Footer Scripts</h2>
+                  <p style={{ marginTop: 0, color: "#475569", fontSize: "13.5px" }}>
+                    Paste tracking, analytics, verification, or widget snippets below (e.g.
+                    Google Tag Manager, Google Analytics, Meta Pixel, Microsoft Clarity,
+                    chat widgets). Scripts saved here are injected on every public page.
+                  </p>
+
+                  <div className="adm-field">
+                    <label htmlFor="set-global_header_scripts">
+                      Global Header Scripts (rendered inside <code>&lt;head&gt;</code>)
+                    </label>
+                    <textarea
+                      className="adm-textarea"
+                      id="set-global_header_scripts"
+                      placeholder={`<!-- Example: Google Analytics / Tag Manager / Meta Pixel -->\n<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n  gtag('config', 'G-XXXXXXXXXX');\n</script>`}
+                      style={{ minHeight: "160px" }}
+                      value={settings.global_header_scripts ?? ""}
+                      onChange={(e) =>
+                        setSettings({
+                          ...settings,
+                          global_header_scripts: e.target.value,
+                        })
+                      }
+                    />
+                  </div>
+
+                  <div className="adm-field" style={{ marginBottom: 0 }}>
+                    <label htmlFor="set-global_footer_scripts">
+                      Global Footer Scripts (rendered before <code>&lt;/body&gt;</code>)
+                    </label>
+                    <textarea
+                      className="adm-textarea"
+                      id="set-global_footer_scripts"
+                      placeholder={`<!-- Example: GTM noscript, chat widget, or deferred scripts -->\n<script>\n  // Custom footer script\n</script>`}
+                      style={{ minHeight: "160px" }}
+                      value={settings.global_footer_scripts ?? ""}
+                      onChange={(e) =>
+                        setSettings({
+                          ...settings,
+                          global_footer_scripts: e.target.value,
+                        })
+                      }
+                    />
+                  </div>
                 </div>
-              ))}
+              )}
+
+              {settingsPage === 1 && (
+                <div>
+                  <div
+                    style={{
+                      display: "flex",
+                      flexWrap: "wrap",
+                      justifyContent: "space-between",
+                      alignItems: "center",
+                      gap: "10px",
+                      marginBottom: "10px",
+                    }}
+                  >
+                    <h2 style={{ margin: 0 }}>
+                      Dynamic SEO &amp; AI Files (<code>sitemap.xml</code>,{" "}
+                      <code>robots.txt</code>, <code>llms.txt</code>)
+                    </h2>
+                    <div className="adm-row-actions">
+                      <a
+                        className="adm-btn adm-btn-secondary adm-btn-sm"
+                        href="/sitemap.xml"
+                        rel="noopener noreferrer"
+                        target="_blank"
+                      >
+                        sitemap.xml ↗
+                      </a>
+                      <a
+                        className="adm-btn adm-btn-secondary adm-btn-sm"
+                        href="/robots.txt"
+                        rel="noopener noreferrer"
+                        target="_blank"
+                      >
+                        robots.txt ↗
+                      </a>
+                      <a
+                        className="adm-btn adm-btn-secondary adm-btn-sm"
+                        href="/llms.txt"
+                        rel="noopener noreferrer"
+                        target="_blank"
+                      >
+                        llms.txt ↗
+                      </a>
+                      <a
+                        className="adm-btn adm-btn-secondary adm-btn-sm"
+                        href="/llms.text"
+                        rel="noopener noreferrer"
+                        target="_blank"
+                      >
+                        llms.text ↗
+                      </a>
+                    </div>
+                  </div>
+                  <p style={{ marginTop: 0, color: "#475569", fontSize: "13.5px" }}>
+                    All three files are generated dynamically from MySQL. Leave{" "}
+                    <code>robots.txt</code> or <code>llms.txt</code> blank to use the
+                    automatic MySQL-driven output, or customize them below.
+                  </p>
+
+                  <div className="adm-field">
+                    <label htmlFor="set-robots_txt">
+                      Dynamic <code>robots.txt</code> Directives (optional override)
+                    </label>
+                    <textarea
+                      className="adm-textarea"
+                      id="set-robots_txt"
+                      placeholder={`User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\nDisallow: /config/\nDisallow: /includes/\nSitemap: {{SITE_URL}}/sitemap.xml`}
+                      style={{ minHeight: "135px" }}
+                      value={settings.robots_txt ?? ""}
+                      onChange={(e) =>
+                        setSettings({ ...settings, robots_txt: e.target.value })
+                      }
+                    />
+                  </div>
+
+                  <div className="adm-field">
+                    <label htmlFor="set-llms_txt">
+                      Dynamic <code>/llms.txt</code> &amp; <code>/llms.text</code> Content
+                      (optional; supports <code>{"{{SITE_URL}}"}</code> and{" "}
+                      <code>{"{{DYNAMIC_PAGES}}"}</code>)
+                    </label>
+                    <textarea
+                      className="adm-textarea"
+                      id="set-llms_txt"
+                      placeholder={`Leave blank to auto-generate llms.txt from all active MySQL pages, specialties, locations, and blog posts.\n\nOr write custom Markdown and insert {{DYNAMIC_PAGES}} where the dynamic page directory should appear.`}
+                      style={{ minHeight: "145px" }}
+                      value={settings.llms_txt ?? ""}
+                      onChange={(e) =>
+                        setSettings({ ...settings, llms_txt: e.target.value })
+                      }
+                    />
+                  </div>
+
+                  <div className="adm-field" style={{ marginBottom: 0 }}>
+                    <label htmlFor="set-sitemap_exclude_slugs">
+                      Sitemap Excluded Slugs (comma or space separated; <code>noindex</code>{" "}
+                      pages are already excluded automatically)
+                    </label>
+                    <input
+                      className="adm-input"
+                      id="set-sitemap_exclude_slugs"
+                      placeholder="e.g. thank-you, draft-page"
+                      value={settings.sitemap_exclude_slugs ?? ""}
+                      onChange={(e) =>
+                        setSettings({
+                          ...settings,
+                          sitemap_exclude_slugs: e.target.value,
+                        })
+                      }
+                    />
+                  </div>
+                </div>
+              )}
+
+              {settingsPage === 2 && (
+                <div>
+                  <h2 style={{ marginTop: 0 }}>Global Site &amp; Head SEO Configuration</h2>
+                  {[
+                    { key: "site_name", label: "Site Name" },
+                    { key: "site_url", label: "Primary Site URL" },
+                    {
+                      key: "google_site_verification",
+                      label: "Google Site Verification Meta Token",
+                    },
+                    { key: "gtm_id", label: "Google Tag Manager ID (Reference)" },
+                    { key: "ga_id", label: "Google Analytics Measurement ID (Reference)" },
+                  ].map((item) => (
+                    <div className="adm-field" key={item.key}>
+                      <label htmlFor={`set-${item.key}`}>{item.label}</label>
+                      <input
+                        className="adm-input"
+                        id={`set-${item.key}`}
+                        value={settings[item.key] ?? ""}
+                        onChange={(e) =>
+                          setSettings({ ...settings, [item.key]: e.target.value })
+                        }
+                      />
+                    </div>
+                  ))}
+
+                  <div className="adm-field">
+                    <label htmlFor="set-default_og_image">
+                      Default Open Graph Share Image (<code>default_og_image</code>)
+                    </label>
+                    <div
+                      style={{
+                        display: "flex",
+                        flexWrap: "wrap",
+                        gap: "10px",
+                        alignItems: "center",
+                      }}
+                    >
+                      {settings.default_og_image ? (
+                        <img
+                          alt="Default Open Graph preview"
+                          src={settings.default_og_image}
+                          style={{
+                            width: "84px",
+                            height: "48px",
+                            objectFit: "cover",
+                            borderRadius: "6px",
+                            border: "1px solid var(--adm-border)",
+                            background: "#f8fafc",
+                            flexShrink: 0,
+                          }}
+                        />
+                      ) : null}
+                      <input
+                        className="adm-input"
+                        id="set-default_og_image"
+                        placeholder="/assets/images/og-share-preview.png"
+                        style={{ flex: "1 1 240px" }}
+                        value={settings.default_og_image ?? ""}
+                        onChange={(e) =>
+                          setSettings({
+                            ...settings,
+                            default_og_image: e.target.value,
+                          })
+                        }
+                      />
+                      <button
+                        className="adm-btn adm-btn-secondary"
+                        type="button"
+                        onClick={() => openMediaPicker("", 0, "default-og")}
+                      >
+                        Pick Image
+                      </button>
+                      <label
+                        className="adm-btn adm-btn-primary"
+                        style={{ cursor: uploadingImage ? "wait" : "pointer" }}
+                      >
+                        {uploadingImage ? "Uploading..." : "Upload Local OG Image"}
+                        <input
+                          accept="image/*"
+                          disabled={uploadingImage}
+                          style={{ display: "none" }}
+                          type="file"
+                          onChange={async (e) => {
+                            const file = e.target.files?.[0];
+                            e.target.value = "";
+                            if (!file) return;
+                            const uploadedPath = await uploadLocalImage(file, "seo");
+                            if (uploadedPath) {
+                              setSettings((prev) => ({
+                                ...prev,
+                                default_og_image: uploadedPath,
+                              }));
+                            }
+                          }}
+                        />
+                      </label>
+                    </div>
+                  </div>
+
+                  <div
+                    style={{
+                      marginTop: "22px",
+                      paddingTop: "18px",
+                      borderTop: "1px solid var(--adm-border)",
+                    }}
+                  >
+                    <h2 style={{ marginTop: 0 }}>
+                      Cloudflare Turnstile (Contact &amp; Appointment Form CAPTCHA)
+                    </h2>
+                    <p style={{ marginTop: 0, color: "#475569", fontSize: "13.5px" }}>
+                      Controls the Turnstile widget rendered on contact, appointment,
+                      and location inquiry forms and server-side verification in{" "}
+                      <code>/api/submit-inquiry/</code>.
+                    </p>
+
+                    <div className="adm-grid-2">
+                      <div className="adm-field">
+                        <label htmlFor="set-turnstile_enabled">
+                          Turnstile Status
+                        </label>
+                        <select
+                          className="adm-select"
+                          id="set-turnstile_enabled"
+                          value={settings.turnstile_enabled ?? "true"}
+                          onChange={(e) =>
+                            setSettings({
+                              ...settings,
+                              turnstile_enabled: e.target.value,
+                            })
+                          }
+                        >
+                          <option value="true">Enabled</option>
+                          <option value="false">Disabled</option>
+                        </select>
+                      </div>
+
+                      <div className="adm-field">
+                        <label htmlFor="set-turnstile_site_key">
+                          Cloudflare Turnstile Site Key (Public)
+                        </label>
+                        <input
+                          className="adm-input"
+                          id="set-turnstile_site_key"
+                          placeholder="0x4AAAAAAGhDFeKEsUoPWhNj"
+                          value={settings.turnstile_site_key ?? ""}
+                          onChange={(e) =>
+                            setSettings({
+                              ...settings,
+                              turnstile_site_key: e.target.value,
+                            })
+                          }
+                        />
+                      </div>
+                    </div>
+
+                    <div className="adm-field">
+                      <label htmlFor="set-turnstile_secret_key">
+                        Cloudflare Turnstile Secret Key (Server Verification)
+                      </label>
+                      <input
+                        autoComplete="off"
+                        className="adm-input"
+                        id="set-turnstile_secret_key"
+                        placeholder="Enter Turnstile secret key (or set TURNSTILE_SECRET_KEY in .env)"
+                        type="password"
+                        value={settings.turnstile_secret_key ?? ""}
+                        onChange={(e) =>
+                          setSettings({
+                            ...settings,
+                            turnstile_secret_key: e.target.value,
+                          })
+                        }
+                      />
+                    </div>
+                  </div>
+
+                  <div
+                    style={{
+                      marginTop: "22px",
+                      paddingTop: "18px",
+                      borderTop: "1px solid var(--adm-border)",
+                    }}
+                  >
+                    <h2 style={{ marginTop: 0 }}>
+                      Dynamic <code>FAQPage</code> Schema (&lt;head&gt;) Behavior
+                    </h2>
+                    <div className="adm-field">
+                      <label htmlFor="set-faq_global_fallback">
+                        Global / Default FAQ Schema Fallback for All Pages
+                      </label>
+                      <select
+                        className="adm-select"
+                        id="set-faq_global_fallback"
+                        value={settings.faq_global_fallback ?? "true"}
+                        onChange={(e) =>
+                          setSettings({
+                            ...settings,
+                            faq_global_fallback: e.target.value,
+                          })
+                        }
+                      >
+                        <option value="true">
+                          Enabled — emit dynamic FAQPage JSON-LD in &lt;head&gt; on every
+                          page (page FAQs → global FAQs → default FAQs)
+                        </option>
+                        <option value="false">
+                          Page / Global only — only emit FAQPage schema when page-specific or
+                          global FAQs exist
+                        </option>
+                      </select>
+                    </div>
+                  </div>
+
+                  {Object.entries(settings)
+                    .filter(
+                      ([key]) =>
+                        ![
+                          "global_header_scripts",
+                          "global_footer_scripts",
+                          "robots_txt",
+                          "llms_txt",
+                          "sitemap_exclude_slugs",
+                          "turnstile_enabled",
+                          "turnstile_site_key",
+                          "turnstile_secret_key",
+                          "faq_global_fallback",
+                          "site_name",
+                          "site_url",
+                          "google_site_verification",
+                          "default_og_image",
+                          "gtm_id",
+                          "ga_id",
+                        ].includes(key)
+                    )
+                    .map(([key, val]) => (
+                      <div className="adm-field" key={key}>
+                        <label htmlFor={`set-${key}`}>{key}</label>
+                        <input
+                          className="adm-input"
+                          id={`set-${key}`}
+                          value={val}
+                          onChange={(e) =>
+                            setSettings({ ...settings, [key]: e.target.value })
+                          }
+                        />
+                      </div>
+                    ))}
+                </div>
+              )}
+
+              <PaginationBar
+                itemLabel="settings groups"
+                limit={1}
+                offset={settingsPage}
+                total={3}
+                onPageChange={(nextOffset) =>
+                  setSettingsPage(Math.min(2, Math.max(0, nextOffset)) as 0 | 1 | 2)
+                }
+              />
             </div>
           </>
         )}
-      </main>
+        </main>
+      </div>
 
       {/* Native <dialog> delete confirmation */}
       <dialog
@@ -2794,7 +4376,11 @@ export function AdminDashboard({
           }}
         >
           <h2 id="media-picker-title" style={{ margin: 0 }}>
-            Select Featured Image
+            {pickerTarget === "page-og" || pickerTarget === "blog-og"
+              ? "Select Open Graph Share Image"
+              : pickerTarget === "default-og"
+              ? "Select Default Open Graph Image"
+              : "Select Featured Image"}
           </h2>
           <button
             className="adm-btn adm-btn-secondary"
@@ -2811,16 +4397,37 @@ export function AdminDashboard({
             placeholder="Search images..."
             type="search"
             value={pickerQuery}
-            onChange={(e) => openMediaPicker(e.target.value)}
+            onChange={(e) => openMediaPicker(e.target.value, 0)}
           />
+          <label
+            className="adm-btn adm-btn-primary"
+            style={{ cursor: uploadingImage ? "wait" : "pointer" }}
+          >
+            {uploadingImage ? "Uploading..." : "+ Upload from Computer"}
+            <input
+              accept="image/*"
+              disabled={uploadingImage}
+              style={{ display: "none" }}
+              type="file"
+              onChange={async (e) => {
+                const file = e.target.files?.[0];
+                e.target.value = "";
+                if (!file) return;
+                const folder = pickerTarget === "blog" ? "blog" : "seo";
+                const uploadedPath = await uploadLocalImage(file, folder);
+                if (uploadedPath) {
+                  applyPickedImagePath(uploadedPath, pickerTarget);
+                  mediaPickerRef.current?.close();
+                }
+              }}
+            />
+          </label>
         </div>
         <div
           style={{
             display: "grid",
             gridTemplateColumns: "repeat(auto-fill, minmax(140px, 1fr))",
             gap: "10px",
-            maxHeight: "55vh",
-            overflowY: "auto",
           }}
         >
           {pickerImages.map((img) => (
@@ -2836,9 +4443,7 @@ export function AdminDashboard({
               }}
               type="button"
               onClick={() => {
-                if (editingBlog) {
-                  setEditingBlog({ ...editingBlog, featured_image: img.path });
-                }
+                applyPickedImagePath(img.path, pickerTarget);
                 mediaPickerRef.current?.close();
               }}
             >
@@ -2859,6 +4464,13 @@ export function AdminDashboard({
             </button>
           ))}
         </div>
+        <PaginationBar
+          itemLabel="images"
+          limit={PICKER_LIMIT}
+          offset={pickerOffset}
+          total={pickerTotal}
+          onPageChange={(nextOffset) => openMediaPicker(pickerQuery, nextOffset)}
+        />
       </dialog>
     </div>
   );
