@@ -479,28 +479,40 @@ export async function getRedirectMatch(
   };
 }
 
-const FAQ_CONTAINER_PATTERNS: Array<{
-  regex: RegExp;
-  render: (faqs: FaqItem[]) => string;
-}> = [
-  {
-    regex: /(<div class="hsp-faq-grid"[^>]*>)[\s\S]*?(<\/div>\s*<\/div>\s*<\/section>)/i,
-    render: (faqs) =>
-      faqs
-        .map(
-          (f, i) => `
-          <div class="hsp-faq-card${i === 0 ? " active" : ""}">
-            <button aria-expanded="${i === 0 ? "true" : "false"}" class="hsp-faq-btn" type="button">
+function renderHspFaqCards(faqs: FaqItem[], startIdx = 0): string {
+  return faqs
+    .map(
+      (f, i) => `
+          <div class="hsp-faq-card${startIdx === 0 && i === 0 ? " active" : ""}">
+            <button aria-expanded="${startIdx === 0 && i === 0 ? "true" : "false"}" class="hsp-faq-btn" type="button">
               <span>${escapeHtml(f.question)}</span>
               <span aria-hidden="true" class="hsp-faq-sign">+</span>
             </button>
             <div class="hsp-faq-body"><p>${escapeHtml(f.answer)}</p></div>
           </div>`
-        )
-        .join(""),
+    )
+    .join("");
+}
+
+const FAQ_CONTAINER_PATTERNS: Array<{
+  regex: RegExp;
+  render: (faqs: FaqItem[]) => string;
+}> = [
+  {
+    regex: /(<div class="hsp-faq-2col-row"[^>]*>)(?:(?!<\/section>)[\s\S])*?(<\/div>\s*<\/div>\s*<\/section>)/i,
+    render: (faqs) => {
+      const mid = Math.ceil(faqs.length / 2);
+      const col1 = renderHspFaqCards(faqs.slice(0, mid), 0);
+      const col2 = renderHspFaqCards(faqs.slice(mid), mid);
+      return `<div class="hsp-faq-col">${col1}</div><div class="hsp-faq-col">${col2}</div>`;
+    },
   },
   {
-    regex: /(<div class="rirs-faq-grid"[^>]*>)[\s\S]*?(<\/div>\s*<\/div>\s*<\/section>)/i,
+    regex: /(<div class="hsp-faq-grid"[^>]*>)(?:(?!<\/section>)[\s\S])*?(<\/div>\s*<\/div>\s*<\/section>)/i,
+    render: (faqs) => renderHspFaqCards(faqs, 0),
+  },
+  {
+    regex: /(<div class="rirs-faq-(?:list|grid)"[^>]*>)(?:(?!<\/section>)[\s\S])*?(<\/div>\s*<\/div>\s*<\/section>)/i,
     render: (faqs) =>
       faqs
         .map(
@@ -513,7 +525,7 @@ const FAQ_CONTAINER_PATTERNS: Array<{
         .join(""),
   },
   {
-    regex: /(<div class="pcnl-faq-grid"[^>]*>)[\s\S]*?(<\/div>\s*<\/div>\s*<\/section>)/i,
+    regex: /(<div class="pcnl-faq-(?:list|grid)"[^>]*>)(?:(?!<\/section>)[\s\S])*?(<\/div>\s*<\/div>\s*<\/section>)/i,
     render: (faqs) =>
       faqs
         .map(
@@ -526,7 +538,7 @@ const FAQ_CONTAINER_PATTERNS: Array<{
         .join(""),
   },
   {
-    regex: /(<div class="gb-faq-grid"[^>]*>)[\s\S]*?(<\/div>\s*<\/div>\s*<\/section>)/i,
+    regex: /(<div class="gb-faq-(?:list|grid)"[^>]*>)(?:(?!<\/section>)[\s\S])*?(<\/div>\s*<\/div>\s*<\/section>)/i,
     render: (faqs) =>
       faqs
         .map(
@@ -539,7 +551,7 @@ const FAQ_CONTAINER_PATTERNS: Array<{
         .join(""),
   },
   {
-    regex: /(<div class="loc-faq-list"[^>]*>)[\s\S]*?(<\/div>\s*<\/div>\s*<\/section>)/i,
+    regex: /(<div class="loc-faq-list"[^>]*>)(?:(?!<\/section>)[\s\S])*?(<\/div>\s*(?:<\/div>\s*)?<\/section>)/i,
     render: (faqs) =>
       faqs
         .map(
@@ -552,7 +564,7 @@ const FAQ_CONTAINER_PATTERNS: Array<{
         .join(""),
   },
   {
-    regex: /(<div class="lap-uro-faq-list"[^>]*>)[\s\S]*?(<\/div>\s*<\/div>\s*<\/div>\s*<\/section>)/i,
+    regex: /(<div class="lap-uro-faq-list"[^>]*>)(?:(?!<\/section>)[\s\S])*?(<\/div>\s*<\/div>\s*<\/div>\s*<\/section>)/i,
     render: (faqs) =>
       faqs
         .map(
@@ -565,6 +577,9 @@ const FAQ_CONTAINER_PATTERNS: Array<{
         .join(""),
   },
 ];
+
+const INLINE_FAQ_SECTION_RE =
+  /<(?:section|div)\b[^>]*class=["'][^"']*(?:hsp-full-faq-section|rirs-faq-section|pcnl-faq-section|gb-faq-section|loc-faq-section|eu-faq-container|ed-faq-container|holep-faq-grid|khs-faq-container|lap-surg-faq-container|lap-uro-faq-list|post-faqs-wrapper|faq-header-title)[^"']*["'][^>]*>|<h[2-5]\b[^>]*>(?:\s*<[^>]+>)*\s*(?:Frequently Asked Questions(?:\s*\(FAQs?\))?|FAQ[’']?s?)\s*(?:<\/[^>]+>\s*)*<\/h[2-5]>|<(?:b|strong)\b[^>]*>\s*(?:Frequently Asked Questions|FAQ[’']?s?)\s*<\/(?:b|strong)>/i;
 
 export function prepareMainHtml(
   page: DbPageRecord,
@@ -619,6 +634,9 @@ export function prepareMainHtml(
         break;
       }
     }
+  }
+  if (!hasInlineFaqContainer && INLINE_FAQ_SECTION_RE.test(html)) {
+    hasInlineFaqContainer = true;
   }
 
   return { html, hasInlineFaqContainer };
