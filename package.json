@@ -3,9 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "node server.mjs",
     "build": "next build",
-    "start": "next start",
+    "start": "NODE_ENV=production node server.mjs",
+    "dev:next": "next dev",
+    "start:next": "next start",
     "typecheck": "tsc --noEmit",
     "db:seed": "node scripts/seed-mysql.mjs"
   },
