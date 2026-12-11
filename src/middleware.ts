@@ -18,9 +18,10 @@ const HAS_EXTENSION_RE = /\.[a-z0-9]+$/i;
 export function middleware(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
   const rawPathname = extractRawPathname(request.url, pathname);
+  const rawTarget = `${rawPathname}${search || ""}`;
 
-  // Redirect or rewrite malformed URLs (e.g. "///", "/rirs//", or special characters) to 404
-  if (isMalformedOrSpecialUrl(rawPathname)) {
+  // Redirect or rewrite malformed URLs (e.g. "///", "/??", or special characters) to 404
+  if (isMalformedOrSpecialUrl(rawTarget)) {
     const targetUrl = new URL(urlValidationConfig.notFoundPath, request.url);
     if (urlValidationConfig.invalidUrlMode === "rewrite") {
       return NextResponse.rewrite(targetUrl, { status: 404 });

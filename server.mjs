@@ -2,7 +2,6 @@ import http from "node:http";
 import { parse as parseUrl } from "node:url";
 import next from "next";
 import {
-  extractRawPathname,
   isMalformedOrSpecialUrl,
   urlValidationConfig,
 } from "./src/config/url-rules.mjs";
@@ -18,11 +17,10 @@ app.prepare().then(() => {
   const server = http.createServer(async (req, res) => {
     try {
       const rawUrl = req.url || "/";
-      const rawPathname = extractRawPathname(rawUrl, "/");
 
-      // Intercept repeated slashes (e.g. https://khoslastonekidney.com////)
-      // and special characters BEFORE Next.js's internal base-server normalizer runs.
-      if (isMalformedOrSpecialUrl(rawPathname)) {
+      // Intercept repeated slashes (e.g. https://khoslastonekidney.com////),
+      // malformed query strings (/??), and special characters BEFORE Next.js normalizes them.
+      if (isMalformedOrSpecialUrl(rawUrl)) {
         if (urlValidationConfig.invalidUrlMode === "rewrite") {
           res.statusCode = 404;
           await app.render(req, res, "/404", {});

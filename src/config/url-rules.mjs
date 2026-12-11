@@ -14,6 +14,9 @@ export const urlValidationConfig = {
   // Only allow standard slug characters [a-zA-Z0-9_-] separated by single slashes
   allowedPagePathPattern: /^\/(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9_-]*$/,
 
+  // Allowed query string characters for key=value parameters (UTM, gclid, fbclid, etc.)
+  allowedQueryPattern: /^[a-zA-Z0-9_=&.%+\-,:/]*$/,
+
   // Explicit non-slug paths that contain dots and are valid
   allowedExactPaths: new Set([
     "/contact-us.php",
@@ -47,8 +50,49 @@ export function extractRawPathname(requestUrl, fallbackPathname = "/") {
   return match?.[1] || fallbackPathname || "/";
 }
 
-export function isMalformedOrSpecialUrl(rawPathname) {
-  if (!rawPathname) return false;
+export function extractRawQuery(requestUrl) {
+  if (!requestUrl) return "";
+  const qIdx = requestUrl.indexOf("?");
+  if (qIdx === -1) return "";
+  const hIdx = requestUrl.indexOf("#", qIdx);
+  return hIdx === -1 ? requestUrl.slice(qIdx) : requestUrl.slice(qIdx, hIdx);
+}
+
+export function isMalformedQuery(rawQuery, rawPathname) {
+  if (!rawQuery) return false;
+
+  // Skip strict query validation for internal API/Next.js/Admin calls
+  if (
+    rawPathname.startsWith("/_next/") ||
+    rawPathname.startsWith("/api/") ||
+    rawPathname.startsWith("/admin/")
+  ) {
+    return false;
+  }
+
+  // Reject bare "?" (e.g. "https://khoslastonekidney.com/?") or multiple "?" (e.g. "/??")
+  if (rawQuery === "?" || rawQuery.slice(1).includes("?")) {
+    return true;
+  }
+
+  const queryBody = rawQuery.slice(1);
+  // Reject queries with no "=" (e.g. "/?abc", "/?@@", "/?!!")
+  if (!queryBody.includes("=")) {
+    return true;
+  }
+
+  // Reject special characters outside safe query value set (blocks <, >, ', ", @, $, !, ;, (, ), {, }, etc.)
+  if (!urlValidationConfig.allowedQueryPattern.test(queryBody)) {
+    return true;
+  }
+
+  return false;
+}
+
+export function isMalformedOrSpecialUrl(rawUrlOrPath) {
+  if (!rawUrlOrPath) return false;
+  const rawPathname = extractRawPathname(rawUrlOrPath, "/");
+  const rawQuery = extractRawQuery(rawUrlOrPath);
 
   // 1. Block multiple consecutive slashes anywhere (e.g., //// or /rirs//)
   if (urlValidationConfig.rejectMultipleSlashes && rawPathname.includes("//")) {
@@ -57,6 +101,11 @@ export function isMalformedOrSpecialUrl(rawPathname) {
 
   // 2. Block backslashes
   if (rawPathname.includes("\\")) {
+    return true;
+  }
+
+  // 3. Block malformed query strings (e.g., /?, /??, /?@@, /?<script>)
+  if (isMalformedQuery(rawQuery, rawPathname)) {
     return true;
   }
 
