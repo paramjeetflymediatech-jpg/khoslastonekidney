@@ -1,5 +1,10 @@
 import type { NextRequest } from "next/server";
 import { NextResponse } from "next/server";
+import {
+  extractRawPathname,
+  isMalformedOrSpecialUrl,
+  urlValidationConfig,
+} from "@/config/url-validation";
 
 const LLMS_PATHS = new Set([
   "/llms.txt",
@@ -12,6 +17,16 @@ const HAS_EXTENSION_RE = /\.[a-z0-9]+$/i;
 
 export function middleware(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
+  const rawPathname = extractRawPathname(request.url, pathname);
+
+  // Redirect or rewrite malformed URLs (e.g. "///", "/rirs//", or special characters) to 404
+  if (isMalformedOrSpecialUrl(rawPathname)) {
+    const targetUrl = new URL(urlValidationConfig.notFoundPath, request.url);
+    if (urlValidationConfig.invalidUrlMode === "rewrite") {
+      return NextResponse.rewrite(targetUrl, { status: 404 });
+    }
+    return NextResponse.redirect(targetUrl, 302);
+  }
 
   if (LLMS_PATHS.has(pathname.toLowerCase())) {
     return NextResponse.rewrite(new URL("/api/llms/", request.url));
