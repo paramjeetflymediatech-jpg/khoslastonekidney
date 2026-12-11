@@ -624,6 +624,16 @@ export function prepareMainHtml(
     }
   }
 
+  // Wrap raw tables that do not already sit inside a responsive scroll wrapper
+  html = html.replace(
+    /(<div[^>]*class=["'][^"']*(?:table-responsive|khosla-table-scroll)[^"']*["'][^>]*>[\s\S]*?<\/div>)|(<table\b[^>]*>[\s\S]*?<\/table>)/gi,
+    (match, alreadyWrapped: string | undefined, rawTable: string | undefined) => {
+      if (alreadyWrapped) return alreadyWrapped;
+      if (rawTable) return `<div class="khosla-table-scroll">${rawTable}</div>`;
+      return match;
+    }
+  );
+
   // Inject dynamic MySQL FAQs into native FAQ containers if present
   let hasInlineFaqContainer = false;
   if (faqs.length > 0) {
