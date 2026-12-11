@@ -324,6 +324,9 @@ export function SiteFooter() {
           <p className="copyright-text">
             © 2026 Khosla Stone Kidney &amp; Surgical Centre. All Rights Reserved.
           </p>
+          <p className="copyright-text">
+            Designed and Developed by Flymedia Technology
+          </p>
           <div className="footer-bottom-meta">
             <span className="footer-meta-pill">NABH Pre-Accredited</span>
             <span aria-hidden="true" className="footer-meta-divider">
