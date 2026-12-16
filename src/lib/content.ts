@@ -27,7 +27,10 @@ const LEGACY_404_FALLBACKS: Record<string, string> = {
 };
 
 function stripSiteOrigin(url: string): string {
-  return url.replace(/^https?:\/\/(?:www\.)?khoslastonekidney\.com/i, "");
+  return url
+    .replace(/^https?:\/\/(?:www\.)?khoslastonekidney\.com/i, "")
+    .replace(/^https?:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?/i, "")
+    .replace(/^\/api\/media\//i, "/");
 }
 
 function normalizeLocalAssetUrl(raw: string | null | undefined): string {
@@ -39,7 +42,11 @@ function normalizeLocalAssetUrl(raw: string | null | undefined): string {
 
 function isLocalPublicAssetPresent(relPath: string): boolean {
   if (!relPath || /^https?:\/\//i.test(relPath)) return false;
-  const trimmed = relPath.split("?")[0].split("#")[0].replace(/^\/+/, "");
+  const trimmed = relPath
+    .replace(/^\/api\/media\//i, "/")
+    .split("?")[0]
+    .split("#")[0]
+    .replace(/^\/+/, "");
   if (!trimmed) return false;
   const publicDir = path.join(process.cwd(), "public");
   if (fs.existsSync(path.join(publicDir, trimmed))) return true;

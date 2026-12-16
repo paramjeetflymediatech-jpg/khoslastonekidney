@@ -49,12 +49,25 @@ const nextConfig: NextConfig = {
     return loadRedirects();
   },
   async rewrites() {
-    return [
-      {
-        source: "/api/submit-inquiry.php",
-        destination: "/api/submit-inquiry/",
-      },
-    ];
+    return {
+      beforeFiles: [
+        {
+          source: "/api/submit-inquiry.php",
+          destination: "/api/submit-inquiry/",
+        },
+      ],
+      afterFiles: [],
+      fallback: [
+        {
+          source: "/assets/images/:path*",
+          destination: "/api/media/assets/images/:path*/",
+        },
+        {
+          source: "/uploads/:path*",
+          destination: "/api/media/uploads/:path*/",
+        },
+      ],
+    };
   },
 };
 

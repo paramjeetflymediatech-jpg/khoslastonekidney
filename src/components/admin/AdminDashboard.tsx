@@ -785,12 +785,46 @@ export function AdminDashboard({
     });
   };
 
+  const syncBlogFeaturedImage = (prev: EditableBlog | null, imagePath: string): EditableBlog | null => {
+    if (!prev) return prev;
+    let ogObj: Record<string, string> = {};
+    try {
+      const parsed = JSON.parse(prev.og_json_str || "{}");
+      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+        ogObj = { ...(parsed as Record<string, string>) };
+      }
+    } catch {
+      ogObj = {};
+    }
+    if (!ogObj["og:image"] || ogObj["og:image"].endsWith("/og-share-preview.png")) {
+      ogObj["og:image"] = imagePath;
+    }
+    let twObj: Record<string, string> = {};
+    try {
+      const parsed = JSON.parse(prev.twitter_json_str || "{}");
+      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+        twObj = { ...(parsed as Record<string, string>) };
+      }
+    } catch {
+      twObj = {};
+    }
+    if (!twObj["twitter:image"] || twObj["twitter:image"].endsWith("/og-share-preview.png")) {
+      twObj["twitter:image"] = imagePath;
+    }
+    return {
+      ...prev,
+      featured_image: imagePath,
+      og_json_str: JSON.stringify(ogObj, null, 2),
+      twitter_json_str: JSON.stringify(twObj, null, 2),
+    };
+  };
+
   const applyPickedImagePath = (
     imagePath: string,
     target: "blog" | "blog-og" | "page-og" | "default-og" = pickerTarget
   ) => {
-    if (target === "blog" && editingBlog) {
-      setEditingBlog({ ...editingBlog, featured_image: imagePath });
+    if (target === "blog") {
+      setEditingBlog((prev) => syncBlogFeaturedImage(prev, imagePath));
     } else if (target === "blog-og") {
       setBlogOgImage(imagePath);
     } else if (target === "page-og") {
@@ -2224,9 +2258,7 @@ export function AdminDashboard({
                           if (!file) return;
                           const uploadedPath = await uploadLocalImage(file, "blog");
                           if (uploadedPath) {
-                            setEditingBlog((prev) =>
-                              prev ? { ...prev, featured_image: uploadedPath } : prev
-                            );
+                            setEditingBlog((prev) => syncBlogFeaturedImage(prev, uploadedPath));
                           }
                         }}
                       />

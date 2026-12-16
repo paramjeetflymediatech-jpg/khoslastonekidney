@@ -79,61 +79,73 @@ export function buildBlogMainHtml(params: {
       (_m, attrs: string) =>
         `<article${attrs}>${
           featuredImage
-            ? `<div class="post-featured-image" style="margin-bottom:24px;"><img src="${safeImg}" alt="${safeTitle}" style="width:100%;height:auto;border-radius:12px;object-fit:cover;max-height:460px;" /></div>`
+            ? `<div class="post-featured-media"><img alt="${safeTitle}" class="post-featured-img" loading="lazy" src="${safeImg}"/></div>`
             : ""
-        }<div class="post-article-body">${cleanArticleHtml}</div></article>`
+        }<div class="post-content-body">${cleanArticleHtml}</div></article>`
     );
     return updated;
   }
 
   return `
 <section class="blog-hero-banner" id="blogHeroBanner">
+  <div aria-hidden="true" class="blog-hero-overlay-glow"></div>
   <div class="blog-hero-container">
-    <nav aria-label="Breadcrumb" class="blog-breadcrumb">
-      <a href="/">Home</a>
-      <span aria-hidden="true">»</span>
-      <a href="/blog/">Clinical Blogs</a>
-      <span aria-hidden="true">»</span>
-      <span>${safeTitle}</span>
+    <nav aria-label="Breadcrumb" class="blog-breadcrumb-nav">
+      <ol class="blog-breadcrumb-list">
+        <li><a href="/">Home</a></li>
+        <li aria-hidden="true" class="blog-breadcrumb-separator">»</li>
+        <li><a href="/blog/">Clinical Blogs</a></li>
+        <li aria-hidden="true" class="blog-breadcrumb-separator">»</li>
+        <li aria-current="page" class="blog-breadcrumb-current">${safeTitle}</li>
+      </ol>
     </nav>
-    <div class="blog-hero-badges">
-      <span class="blog-badge">${safeBadge}</span>
-      <span class="blog-verified-pill">Medically Verified Publication</span>
+    <div class="blog-hero-badge-row">
+      <span class="blog-hero-cat-tag"><i class="fa-solid fa-notes-medical"></i> ${safeBadge}</span>
+      <span class="blog-hero-verified-tag"><i class="fa-solid fa-circle-check" style="color:#2dd4bf;"></i> Medically Verified Publication</span>
     </div>
-    <h1 class="blog-hero-title">${safeTitle}</h1>
-    <div class="blog-hero-meta">
-      <span>By <strong>${safeAuthor}</strong></span>
-      <span aria-hidden="true">•</span>
-      <span>${safeDate}</span>
-      <span aria-hidden="true">•</span>
-      <span>${safeRead}</span>
+    <h1 class="blog-hero-main-title">${safeTitle}</h1>
+    <div class="blog-hero-meta-bar">
+      <div class="blog-hero-author-group">
+        <img alt="${safeAuthor}" class="blog-hero-author-avatar" src="/assets/images/doctor.jpeg"/>
+        <span>By <strong>${safeAuthor}</strong></span>
+      </div>
+      <div class="blog-hero-meta-item">
+        <i class="fa-regular fa-calendar" style="color:#2dd4bf;"></i>
+        <span>${safeDate}</span>
+      </div>
+      <div class="blog-hero-meta-item">
+        <i class="fa-regular fa-clock" style="color:#2dd4bf;"></i>
+        <span>${safeRead}</span>
+      </div>
     </div>
   </div>
 </section>
 <main class="post-main-container" id="mainContent">
   <div class="post-wrap">
-    <article class="post-article-card">
-      ${
-        featuredImage
-          ? `<div class="post-featured-image" style="margin-bottom:24px;"><img src="${safeImg}" alt="${safeTitle}" style="width:100%;height:auto;border-radius:12px;object-fit:cover;max-height:460px;" /></div>`
-          : ""
-      }
-      <div class="post-article-body">
-        ${cleanArticleHtml}
-      </div>
-    </article>
-    <aside class="post-sidebar">
-      <div class="sidebar-cta-card" style="background:#082836;color:#fff;padding:24px;border-radius:14px;">
-        <h3 style="margin:0 0 10px;color:#fff;font-size:20px;">Need Specialist Advice?</h3>
-        <p style="margin:0 0 16px;color:#cbd5e1;font-size:14px;line-height:1.6;">
-          Consult Dr. Rajesh Khosla (Senior Urologist) at Khosla Stone Kidney &amp; Surgical Centre, Ludhiana.
-        </p>
-        <a href="/book-appointment/" class="btn-appointment" style="width:100%;justify-content:center;">Book Appointment</a>
-        <p style="margin:14px 0 0;font-size:13px;color:#5eead4;">
-          Surgical Helpline: <a href="tel:+919878027290" style="color:#fff;font-weight:700;">+91-98780-27290</a>
-        </p>
-      </div>
-    </aside>
+    <div class="post-layout-grid">
+      <article class="post-article-card">
+        ${
+          featuredImage
+            ? `<div class="post-featured-media"><img alt="${safeTitle}" class="post-featured-img" loading="lazy" src="${safeImg}"/></div>`
+            : ""
+        }
+        <div class="post-content-body">
+          ${cleanArticleHtml}
+        </div>
+      </article>
+      <aside class="post-sidebar">
+        <div class="cta-widget-box">
+          <h3>Need Specialist Advice?</h3>
+          <p>
+            Consult Dr. Rajesh Khosla (Senior Urologist) at Khosla Stone Kidney &amp; Surgical Centre, Ludhiana.
+          </p>
+          <a href="/book-appointment/" class="cta-widget-btn">Book Appointment</a>
+          <p style="margin:14px 0 0;font-size:13px;color:#5eead4;">
+            Surgical Helpline: <a href="tel:+919878027290" style="color:#fff;font-weight:700;">+91-98780-27290</a>
+          </p>
+        </div>
+      </aside>
+    </div>
   </div>
 </main>`.trim();
 }
@@ -199,15 +211,16 @@ export function buildArticleMeta(params: {
     /\/+$/,
     ""
   );
-  const localPath = params.featuredImage.startsWith("http")
+  const rawImg = (params.featuredImage || "").trim();
+  const localPath = rawImg.startsWith("http")
     ? (() => {
         try {
-          return new URL(params.featuredImage).pathname;
+          return new URL(rawImg).pathname.replace(/^\/api\/media\//i, "/");
         } catch {
           return "/assets/images/og-share-preview.png";
         }
       })()
-    : params.featuredImage || "/assets/images/og-share-preview.png";
+    : rawImg.replace(/^\/api\/media\//i, "/") || "/assets/images/og-share-preview.png";
 
   return {
     title: params.title,
@@ -216,8 +229,8 @@ export function buildArticleMeta(params: {
     modified_date: new Date().toISOString().slice(0, 10),
     reading_time: params.readingTime || "4 min read",
     category_badge: params.categoryBadge || "Urology Insights",
-    featured_image: params.featuredImage.startsWith("http")
-      ? params.featuredImage
+    featured_image: rawImg.startsWith("http")
+      ? rawImg
       : `${baseUrl}${localPath.startsWith("/") ? "" : "/"}${localPath}`,
     featured_image_local: localPath,
   };

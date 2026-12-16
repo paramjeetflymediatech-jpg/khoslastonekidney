@@ -221,14 +221,19 @@ export async function POST(request: Request) {
       body.og_json && typeof body.og_json === "object" && !Array.isArray(body.og_json)
         ? (body.og_json as Record<string, string>)
         : null;
+    const customOgImg = bodyOg?.["og:image"]?.trim();
+    const effectiveOgImage =
+      customOgImg && !customOgImg.endsWith("/og-share-preview.png")
+        ? customOgImg
+        : articleMeta.featured_image;
     const ogJson = {
       "og:site_name": "Khosla Stone Kidney & Surgical Centre",
       "og:type": "article",
       "og:title": seoTitle,
       "og:description": seoDescription,
       "og:url": canonicalUrl,
-      "og:image": articleMeta.featured_image,
       ...(bodyOg || {}),
+      "og:image": effectiveOgImage,
     };
 
     const bodyTwitter =
@@ -237,18 +242,22 @@ export async function POST(request: Request) {
       !Array.isArray(body.twitter_json)
         ? (body.twitter_json as Record<string, string>)
         : null;
+    const customTwImg = bodyTwitter?.["twitter:image"]?.trim();
     const twitterJson = {
       "twitter:card": "summary_large_image",
       "twitter:title": seoTitle,
       "twitter:description": seoDescription,
-      "twitter:image": ogJson["og:image"] || articleMeta.featured_image,
       ...(bodyTwitter || {}),
+      "twitter:image":
+        customTwImg && !customTwImg.endsWith("/og-share-preview.png")
+          ? customTwImg
+          : effectiveOgImage,
     };
 
     const pool = getPool();
-    // Inherit blog detail CSS from an existing blog post so styling matches seamlessly
+    // Inherit blog detail CSS from the latest styled blog post so layout & image styling match seamlessly
     const [tplRows] = await pool.query<Array<RowDataPacket & { inline_styles_json: unknown }>>(
-      `SELECT inline_styles_json FROM pages WHERE category = 'blog' AND inline_styles_json IS NOT NULL AND JSON_LENGTH(inline_styles_json) > 0 LIMIT 1`
+      `SELECT inline_styles_json FROM pages WHERE category = 'blog' AND inline_styles_json IS NOT NULL AND JSON_LENGTH(inline_styles_json) > 0 ORDER BY id DESC LIMIT 1`
     );
     const inheritedStyles = tplRows[0]
       ? parseJsonSafe<string[]>(tplRows[0].inline_styles_json, [])
