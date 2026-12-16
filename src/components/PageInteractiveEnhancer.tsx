@@ -856,6 +856,24 @@ export function PageInteractiveEnhancer({
       cleanups.push(() => form.removeEventListener("submit", onSubmit));
     });
 
+    // 11. Client-side fragment/hash guard for malformed hashes (e.g. /##, /#, /#@!)
+    const validateHash = () => {
+      const p = window.location.pathname;
+      if (p === "/404/" || p === "/404") return;
+      const href = window.location.href;
+      const hash = window.location.hash;
+      if (href.includes("#")) {
+        const isTextFragment = hash.startsWith("#:~:text=");
+        const isSafeAnchor = /^#[a-zA-Z0-9_-]+$/.test(hash);
+        if (!hash || hash.indexOf("#", 1) !== -1 || (!isTextFragment && !isSafeAnchor)) {
+          window.location.replace("/404/");
+        }
+      }
+    };
+    validateHash();
+    window.addEventListener("hashchange", validateHash);
+    cleanups.push(() => window.removeEventListener("hashchange", validateHash));
+
     return () => {
       isDisposed = true;
       cleanups.forEach((fn) => fn());

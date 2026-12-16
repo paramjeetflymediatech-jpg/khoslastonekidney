@@ -153,6 +153,14 @@ export default async function RootLayout({
         {renderSnippetNodes(headScripts, "head", "page-head", {
           "data-khosla-head": "1",
         })}
+
+        {/* Client-side guard for malformed fragments (e.g. /##, /#, /#??) which browsers never send to the server */}
+        <script
+          data-khosla-head="1"
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var p=window.location.pathname;if(p==="/404/"||p==="/404")return;var h=window.location.href,hs=window.location.hash;if(h.indexOf("#")!==-1){if(!hs||hs.indexOf("#",1)!==-1||(hs.indexOf(":~:text=")!==1&&!/^#[a-zA-Z0-9_-]+$/.test(hs))){window.location.replace("/404/");}}}catch(e){}})();`,
+          }}
+        />
       </head>
       <body>
         <SiteHeader />
