@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import type { RowDataPacket } from "mysql2";
 import { requireAdminApi } from "@/lib/admin-auth";
+import { invalidateContentCache } from "@/lib/cache-store";
 import { getSiteSettings } from "@/lib/content";
 import { getPool } from "@/lib/db";
 
@@ -187,6 +188,7 @@ export async function POST(request: Request) {
       ]
     );
 
+    invalidateContentCache();
     return NextResponse.json({ ok: true, slug: rawSlug, url }, { status: 201 });
   } catch (err) {
     const code = (err as { code?: string } | null)?.code;

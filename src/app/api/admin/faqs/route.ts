@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import type { RowDataPacket } from "mysql2";
 import { requireAdminApi } from "@/lib/admin-auth";
+import { invalidateContentCache } from "@/lib/cache-store";
 import { getPool } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
@@ -76,7 +77,8 @@ export async function POST(request: Request) {
     const isActive = body.is_active === false ? 0 : 1;
 
     if (!question || !answer) {
-      return NextResponse.json(
+      invalidateContentCache();
+    return NextResponse.json(
         { error: "Both question and answer are required." },
         { status: 400 }
       );
@@ -88,12 +90,14 @@ export async function POST(request: Request) {
       [pageSlug, question, answer, sortOrder, isActive]
     );
 
+    invalidateContentCache();
     return NextResponse.json(
       { ok: true, id: Number((res as { insertId?: number }).insertId || 0) },
       { status: 201 }
     );
   } catch (err) {
     const message = err instanceof Error ? err.message : "Failed to create FAQ";
+    invalidateContentCache();
     return NextResponse.json({ error: message }, { status: 400 });
   }
 }

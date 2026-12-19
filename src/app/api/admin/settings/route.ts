@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import type { RowDataPacket } from "mysql2";
 import { requireAdminApi } from "@/lib/admin-auth";
+import { invalidateContentCache } from "@/lib/cache-store";
 import { getPool } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
@@ -45,5 +46,6 @@ export async function PUT(request: Request) {
     );
   }
 
+  invalidateContentCache();
   return NextResponse.json({ ok: true });
 }

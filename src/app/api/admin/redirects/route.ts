@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import type { RowDataPacket } from "mysql2";
 import { requireAdminApi } from "@/lib/admin-auth";
+import { invalidateContentCache } from "@/lib/cache-store";
 import { getPool } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
@@ -45,6 +46,7 @@ export async function POST(request: Request) {
     [source, dest, body.permanent === false ? 0 : 1]
   );
 
+  invalidateContentCache();
   return NextResponse.json({ ok: true }, { status: 201 });
 }
 
@@ -59,5 +61,6 @@ export async function DELETE(request: Request) {
   }
   const pool = getPool();
   await pool.execute(`DELETE FROM redirects WHERE id = ?`, [id]);
+  invalidateContentCache();
   return NextResponse.json({ ok: true });
 }

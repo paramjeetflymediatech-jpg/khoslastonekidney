@@ -7,6 +7,7 @@ import {
   buildBlogPostingSchema,
   normalizeInnerArticleHtml,
 } from "@/lib/blog-template";
+import { invalidateContentCache } from "@/lib/cache-store";
 import { getSiteSettings, resolveBlogFeaturedImage } from "@/lib/content";
 import { getPool } from "@/lib/db";
 
@@ -329,6 +330,7 @@ export async function PATCH(
       ]
     );
 
+    invalidateContentCache();
     return NextResponse.json({ ok: true, slug });
   } catch (err) {
     const message = err instanceof Error ? err.message : "Failed to update blog post";
@@ -353,6 +355,7 @@ export async function DELETE(
     if (res.affectedRows === 0) {
       return NextResponse.json({ error: "Blog post not found" }, { status: 404 });
     }
+    invalidateContentCache();
     return NextResponse.json({ ok: true });
   } catch (err) {
     const message = err instanceof Error ? err.message : "Failed to delete blog post";

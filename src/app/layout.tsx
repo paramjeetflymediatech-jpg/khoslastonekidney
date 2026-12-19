@@ -120,14 +120,55 @@ export default async function RootLayout({
   return (
     <html className={`${dmSans.variable} ${lora.variable}`} lang="en">
       <head>
-        <link
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-          rel="stylesheet"
-        />
+        <link crossOrigin="anonymous" href="https://cdnjs.cloudflare.com" rel="preconnect" />
+        {slug === "index" ? (
+          <>
+            <link
+              as="image"
+              fetchPriority="high"
+              href="/assets/images/banner/banner1-mobile.webp"
+              media="(max-width: 768px)"
+              rel="preload"
+            />
+            <link
+              as="image"
+              fetchPriority="high"
+              href="/assets/images/banner/banner1.webp"
+              media="(min-width: 769px)"
+              rel="preload"
+            />
+          </>
+        ) : null}
+
         <link href="/assets/css/style.css" rel="stylesheet" />
         <link href="/assets/css/responsive.css" rel="stylesheet" />
         <link href="/assets/css/home-clean-theme.css" rel="stylesheet" />
-        <link href="/assets/css/logo-marquee.css" rel="stylesheet" />
+
+        {/* Non-blocking delivery for below-the-fold marquee CSS and external Font Awesome */}
+        <link
+          href="/assets/css/logo-marquee.css"
+          id="marquee-stylesheet"
+          media="print"
+          rel="stylesheet"
+        />
+        <link
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+          id="fa-stylesheet"
+          media="print"
+          rel="stylesheet"
+        />
+        <noscript>
+          <link href="/assets/css/logo-marquee.css" rel="stylesheet" />
+          <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+            rel="stylesheet"
+          />
+        </noscript>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){["marquee-stylesheet","fa-stylesheet"].forEach(function(id){var el=document.getElementById(id);if(!el)return;if(el.sheet)el.media="all";else el.addEventListener("load",function(){el.media="all";});});})();`,
+          }}
+        />
 
         {/* Dynamic per-page stylesheets from MySQL (kept strictly in <head>) */}
         {extraCss.map((href) => (

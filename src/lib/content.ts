@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { cache } from "react";
 import type { RowDataPacket } from "mysql2";
+import { cachedQuery } from "@/lib/cache-store";
 import { getPool } from "@/lib/db";
 import type {
   ArticleMeta,
@@ -254,42 +255,48 @@ function rowToPage(row: PageRow): DbPageRecord {
   };
 }
 
+const CONTENT_TTL_MS = 5 * 60 * 1000;
+
 export const getPageBySlug = cache(
   async (slug: string): Promise<DbPageRecord | null> => {
-    const pool = getPool();
-    const [rows] = await pool.query<PageRow[]>(
-      `SELECT * FROM pages WHERE slug = ? AND is_redirect = 0 LIMIT 1`,
-      [slug]
-    );
-    if (!rows || rows.length === 0) return null;
-    return rowToPage(rows[0]);
+    return cachedQuery(`page:${slug}`, CONTENT_TTL_MS, async () => {
+      const pool = getPool();
+      const [rows] = await pool.query<PageRow[]>(
+        `SELECT * FROM pages WHERE slug = ? AND is_redirect = 0 LIMIT 1`,
+        [slug]
+      );
+      if (!rows || rows.length === 0) return null;
+      return rowToPage(rows[0]);
+    });
   }
 );
 
 export const getPageFaqs = cache(async (slug: string): Promise<FaqItem[]> => {
-  const pool = getPool();
-  const [rows] = await pool.query<FaqRow[]>(
-    `SELECT id, page_slug, question, answer, sort_order, is_active
-     FROM faqs
-     WHERE is_active = 1 AND (page_slug = ? OR page_slug = 'global')
-     ORDER BY CASE WHEN page_slug = ? THEN 0 ELSE 1 END, sort_order ASC, id ASC`,
-    [slug, slug]
-  );
-  if (rows.length > 0) return rows;
+  return cachedQuery(`faqs:${slug}`, CONTENT_TTL_MS, async () => {
+    const pool = getPool();
+    const [rows] = await pool.query<FaqRow[]>(
+      `SELECT id, page_slug, question, answer, sort_order, is_active
+       FROM faqs
+       WHERE is_active = 1 AND (page_slug = ? OR page_slug = 'global')
+       ORDER BY CASE WHEN page_slug = ? THEN 0 ELSE 1 END, sort_order ASC, id ASC`,
+      [slug, slug]
+    );
+    if (rows.length > 0) return rows;
 
-  const settings = await getSiteSettings().catch(() => ({} as Record<string, string>));
-  if (settings.faq_global_fallback === "false") {
-    return [];
-  }
+    const settings = await getSiteSettings().catch(() => ({} as Record<string, string>));
+    if (settings.faq_global_fallback === "false") {
+      return [];
+    }
 
-  const [fallbackRows] = await pool.query<FaqRow[]>(
-    `SELECT id, page_slug, question, answer, sort_order, is_active
-     FROM faqs
-     WHERE is_active = 1 AND page_slug = 'index'
-     ORDER BY sort_order ASC, id ASC
-     LIMIT 5`
-  );
-  return fallbackRows;
+    const [fallbackRows] = await pool.query<FaqRow[]>(
+      `SELECT id, page_slug, question, answer, sort_order, is_active
+       FROM faqs
+       WHERE is_active = 1 AND page_slug = 'index'
+       ORDER BY sort_order ASC, id ASC
+       LIMIT 5`
+    );
+    return fallbackRows;
+  });
 });
 
 function isFaqType(typeVal: unknown): boolean {
@@ -343,104 +350,112 @@ export function mergeDynamicFaqSchema(
 }
 
 export const getSiteSettings = cache(async (): Promise<Record<string, string>> => {
-  const pool = getPool();
-  const [rows] = await pool.query<
-    Array<RowDataPacket & { setting_key: string; setting_value: string }>
-  >(`SELECT setting_key, setting_value FROM site_settings`);
-  const out: Record<string, string> = {};
-  for (const r of rows) {
-    out[r.setting_key] = r.setting_value ?? "";
-  }
-  return out;
+  return cachedQuery("site_settings", CONTENT_TTL_MS, async () => {
+    const pool = getPool();
+    const [rows] = await pool.query<
+      Array<RowDataPacket & { setting_key: string; setting_value: string }>
+    >(`SELECT setting_key, setting_value FROM site_settings`);
+    const out: Record<string, string> = {};
+    for (const r of rows) {
+      out[r.setting_key] = r.setting_value ?? "";
+    }
+    return out;
+  });
 });
 
 export const getBlogsCount = cache(async (): Promise<number> => {
-  const pool = getPool();
-  const [rows] = await pool.query<Array<RowDataPacket & { total: number }>>(
-    `SELECT COUNT(*) AS total FROM pages WHERE category = 'blog' AND is_redirect = 0`
-  );
-  return Number(rows[0]?.total || 0);
+  return cachedQuery("blogs_count", CONTENT_TTL_MS, async () => {
+    const pool = getPool();
+    const [rows] = await pool.query<Array<RowDataPacket & { total: number }>>(
+      `SELECT COUNT(*) AS total FROM pages WHERE category = 'blog' AND is_redirect = 0`
+    );
+    return Number(rows[0]?.total || 0);
+  });
 });
 
 export const getBlogsSummary = cache(async (): Promise<BlogSummaryItem[]> => {
-  const pool = getPool();
-  const [rows] = await pool.query<PageRow[]>(
-    `SELECT slug, url, h1, seo_title, seo_description, word_count, article_meta_json, og_json, images_json, updated_at
-     FROM pages
-     WHERE category = 'blog' AND is_redirect = 0
-     ORDER BY id DESC`
-  );
-  return rows.map((row) => {
-    const meta = parseJsonField<ArticleMeta>(row.article_meta_json, {});
-    const ogJson = parseJsonField<Record<string, string>>(row.og_json, {});
-    const imgs = parseJsonField<Array<{ local_path?: string; resolved_url?: string }>>(
-      row.images_json,
-      []
+  return cachedQuery("blogs_summary", CONTENT_TTL_MS, async () => {
+    const pool = getPool();
+    const [rows] = await pool.query<PageRow[]>(
+      `SELECT slug, url, h1, seo_title, seo_description, word_count, article_meta_json, og_json, images_json, updated_at
+       FROM pages
+       WHERE category = 'blog' AND is_redirect = 0
+       ORDER BY id DESC`
     );
-    const fallbackLocal = resolveBlogFeaturedImage({ meta, ogJson, images: imgs });
+    return rows.map((row) => {
+      const meta = parseJsonField<ArticleMeta>(row.article_meta_json, {});
+      const ogJson = parseJsonField<Record<string, string>>(row.og_json, {});
+      const imgs = parseJsonField<Array<{ local_path?: string; resolved_url?: string }>>(
+        row.images_json,
+        []
+      );
+      const fallbackLocal = resolveBlogFeaturedImage({ meta, ogJson, images: imgs });
 
-    return {
-      slug: row.slug,
-      url: row.url,
-      title: row.h1 || row.seo_title,
-      seo_title: row.seo_title,
-      description: row.seo_description || "",
-      published_date: meta.published_date || null,
-      modified_date: meta.modified_date || null,
-      author: meta.author || "Dr. Rajesh Khosla",
-      reading_time: meta.reading_time || null,
-      featured_image: meta.featured_image || null,
-      featured_image_local: fallbackLocal,
-      category_badge: meta.category_badge || "Urology Care",
-      word_count: row.word_count || 0,
-      json_path: "",
-    };
+      return {
+        slug: row.slug,
+        url: row.url,
+        title: row.h1 || row.seo_title,
+        seo_title: row.seo_title,
+        description: row.seo_description || "",
+        published_date: meta.published_date || null,
+        modified_date: meta.modified_date || null,
+        author: meta.author || "Dr. Rajesh Khosla",
+        reading_time: meta.reading_time || null,
+        featured_image: meta.featured_image || null,
+        featured_image_local: fallbackLocal,
+        category_badge: meta.category_badge || "Urology Care",
+        word_count: row.word_count || 0,
+        json_path: "",
+      };
+    });
   });
 });
 
 export const getSitemapEntries = cache(async (): Promise<SitemapEntry[]> => {
-  const pool = getPool();
-  const [rows, settings] = await Promise.all([
-    pool.query<Array<PageRow & { fallback_lastmod: string | null }>>(
-      `SELECT url, slug, category, sitemap_lastmod,
-              DATE_FORMAT(updated_at, '%Y-%m-%d') AS fallback_lastmod,
-              sitemap_changefreq, sitemap_priority
-       FROM pages
-       WHERE is_redirect = 0
-         AND (robots IS NULL OR LOWER(robots) NOT LIKE '%noindex%')
-       ORDER BY FIELD(category, 'core', 'specialty', 'location', 'blog', 'other'), id ASC`
-    ),
-    getSiteSettings().catch(() => ({} as Record<string, string>)),
-  ]);
+  return cachedQuery("sitemap_entries", CONTENT_TTL_MS, async () => {
+    const pool = getPool();
+    const [rows, settings] = await Promise.all([
+      pool.query<Array<PageRow & { fallback_lastmod: string | null }>>(
+        `SELECT url, slug, category, sitemap_lastmod,
+                DATE_FORMAT(updated_at, '%Y-%m-%d') AS fallback_lastmod,
+                sitemap_changefreq, sitemap_priority
+         FROM pages
+         WHERE is_redirect = 0
+           AND (robots IS NULL OR LOWER(robots) NOT LIKE '%noindex%')
+         ORDER BY FIELD(category, 'core', 'specialty', 'location', 'blog', 'other'), id ASC`
+      ),
+      getSiteSettings().catch(() => ({} as Record<string, string>)),
+    ]);
 
-  const [pageRows] = rows;
-  const baseUrl = (settings.site_url || "https://khoslastonekidney.com").replace(
-    /\/+$/,
-    ""
-  );
-  const excludedSlugs = new Set(
-    (settings.sitemap_exclude_slugs || "")
-      .split(/[\s,]+/)
-      .map((s) => s.trim().replace(/^\/+|\/+$/g, ""))
-      .filter(Boolean)
-  );
+    const [pageRows] = rows;
+    const baseUrl = (settings.site_url || "https://khoslastonekidney.com").replace(
+      /\/+$/,
+      ""
+    );
+    const excludedSlugs = new Set(
+      (settings.sitemap_exclude_slugs || "")
+        .split(/[\s,]+/)
+        .map((s) => s.trim().replace(/^\/+|\/+$/g, ""))
+        .filter(Boolean)
+    );
 
-  return pageRows
-    .filter((r) => !excludedSlugs.has(r.slug))
-    .map((r) => {
-      const normalizedUrl =
-        r.slug === "index"
-          ? `${baseUrl}/`
-          : `${baseUrl}/${r.slug}/`;
-      return {
-        url: normalizedUrl,
-        slug: r.slug,
-        category: r.category,
-        lastmod: r.sitemap_lastmod || r.fallback_lastmod || "",
-        changefreq: r.sitemap_changefreq || "weekly",
-        priority: String(r.sitemap_priority ?? (r.slug === "index" ? "1.0" : "0.8")),
-      };
-    });
+    return pageRows
+      .filter((r) => !excludedSlugs.has(r.slug))
+      .map((r) => {
+        const normalizedUrl =
+          r.slug === "index"
+            ? `${baseUrl}/`
+            : `${baseUrl}/${r.slug}/`;
+        return {
+          url: normalizedUrl,
+          slug: r.slug,
+          category: r.category,
+          lastmod: r.sitemap_lastmod || r.fallback_lastmod || "",
+          changefreq: r.sitemap_changefreq || "weekly",
+          priority: String(r.sitemap_priority ?? (r.slug === "index" ? "1.0" : "0.8")),
+        };
+      });
+  });
 });
 
 export interface LlmsPageSummary {
@@ -451,39 +466,43 @@ export interface LlmsPageSummary {
 }
 
 export const getLlmsPages = cache(async (): Promise<LlmsPageSummary[]> => {
-  const pool = getPool();
-  const [rows] = await pool.query<PageRow[]>(
-    `SELECT slug, category, h1, seo_title, seo_description
-     FROM pages
-     WHERE is_redirect = 0
-       AND (robots IS NULL OR LOWER(robots) NOT LIKE '%noindex%')
-     ORDER BY FIELD(category, 'core', 'specialty', 'location', 'other', 'blog'), id DESC`
-  );
+  return cachedQuery("llms_pages", CONTENT_TTL_MS, async () => {
+    const pool = getPool();
+    const [rows] = await pool.query<PageRow[]>(
+      `SELECT slug, category, h1, seo_title, seo_description
+       FROM pages
+       WHERE is_redirect = 0
+         AND (robots IS NULL OR LOWER(robots) NOT LIKE '%noindex%')
+       ORDER BY FIELD(category, 'core', 'specialty', 'location', 'other', 'blog'), id DESC`
+    );
 
-  return rows.map((r) => ({
-    slug: r.slug,
-    category: r.category,
-    title: (r.h1 || r.seo_title || r.slug).replace(/\s+/g, " ").trim(),
-    description: (r.seo_description || "").replace(/\s+/g, " ").trim(),
-  }));
+    return rows.map((r) => ({
+      slug: r.slug,
+      category: r.category,
+      title: (r.h1 || r.seo_title || r.slug).replace(/\s+/g, " ").trim(),
+      description: (r.seo_description || "").replace(/\s+/g, " ").trim(),
+    }));
+  });
 });
 
 export async function getRedirectMatch(
   pathname: string
 ): Promise<{ destination: string; permanent: boolean } | null> {
-  const pool = getPool();
-  const alt = pathname.endsWith("/") ? pathname.slice(0, -1) || "/" : `${pathname}/`;
-  const [rows] = await pool.query<
-    Array<RowDataPacket & { destination_path: string; permanent: number }>
-  >(
-    `SELECT destination_path, permanent FROM redirects WHERE source_path IN (?, ?) LIMIT 1`,
-    [pathname, alt]
-  );
-  if (!rows || rows.length === 0) return null;
-  return {
-    destination: rows[0].destination_path,
-    permanent: Boolean(rows[0].permanent),
-  };
+  return cachedQuery(`redirect:${pathname}`, CONTENT_TTL_MS, async () => {
+    const pool = getPool();
+    const alt = pathname.endsWith("/") ? pathname.slice(0, -1) || "/" : `${pathname}/`;
+    const [rows] = await pool.query<
+      Array<RowDataPacket & { destination_path: string; permanent: number }>
+    >(
+      `SELECT destination_path, permanent FROM redirects WHERE source_path IN (?, ?) LIMIT 1`,
+      [pathname, alt]
+    );
+    if (!rows || rows.length === 0) return null;
+    return {
+      destination: rows[0].destination_path,
+      permanent: Boolean(rows[0].permanent),
+    };
+  });
 }
 
 function renderHspFaqCards(faqs: FaqItem[], startIdx = 0): string {

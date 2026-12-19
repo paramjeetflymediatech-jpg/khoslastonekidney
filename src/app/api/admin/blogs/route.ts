@@ -7,6 +7,7 @@ import {
   buildBlogPostingSchema,
   normalizeInnerArticleHtml,
 } from "@/lib/blog-template";
+import { invalidateContentCache } from "@/lib/cache-store";
 import { getSiteSettings, resolveBlogFeaturedImage } from "@/lib/content";
 import { getPool } from "@/lib/db";
 
@@ -298,6 +299,7 @@ export async function POST(request: Request) {
       ]
     );
 
+    invalidateContentCache();
     return NextResponse.json({ ok: true, slug: rawSlug, url }, { status: 201 });
   } catch (err) {
     const code = (err as { code?: string } | null)?.code;

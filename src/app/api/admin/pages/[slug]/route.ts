@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import type { ResultSetHeader, RowDataPacket } from "mysql2";
 import { requireAdminApi } from "@/lib/admin-auth";
+import { invalidateContentCache } from "@/lib/cache-store";
 import { getPool } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
@@ -124,6 +125,7 @@ export async function PATCH(
       return NextResponse.json({ error: "Page not found" }, { status: 404 });
     }
 
+    invalidateContentCache();
     return NextResponse.json({ ok: true, slug });
   } catch (err) {
     const message = err instanceof Error ? err.message : "Failed to update page";
@@ -155,6 +157,7 @@ export async function DELETE(
     if (res.affectedRows === 0) {
       return NextResponse.json({ error: "Page not found" }, { status: 404 });
     }
+    invalidateContentCache();
     return NextResponse.json({ ok: true });
   } catch (err) {
     const message = err instanceof Error ? err.message : "Failed to delete page";
