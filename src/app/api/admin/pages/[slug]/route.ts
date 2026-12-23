@@ -164,7 +164,6 @@ export async function PATCH(
       return NextResponse.json({ error: "No fields to update" }, { status: 400 });
     }
 
-    const pool = getPool();
     const [res] = await pool.execute<ResultSetHeader>(
       `UPDATE pages SET ${updates.join(", ")} WHERE slug = ?`,
       [...values, slug]
