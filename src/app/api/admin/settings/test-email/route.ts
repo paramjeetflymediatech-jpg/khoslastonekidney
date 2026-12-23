@@ -1,13 +1,19 @@
 import { NextResponse } from "next/server";
-import { requireAdminApi } from "@/lib/admin-auth";
+import { requireAdminApi, requireAdminRole } from "@/lib/admin-auth";
 import { getSiteSettings } from "@/lib/content";
 import { sendTestSmtpEmail } from "@/lib/mailer";
+import { verifySameOriginRequest } from "@/lib/security";
 
 export const dynamic = "force-dynamic";
 
 export async function POST(request: Request) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
+  const roleError = requireAdminRole(auth.session, "admin");
+  if (roleError) return roleError;
 
   try {
     const body = (await request.json().catch(() => ({}))) as {

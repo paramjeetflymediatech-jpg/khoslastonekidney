@@ -2,10 +2,16 @@ import fs from "node:fs";
 import path from "node:path";
 import { NextResponse } from "next/server";
 import { requireAdminApi } from "@/lib/admin-auth";
+import {
+  validateUploadedImageBuffer,
+  verifySameOriginRequest,
+} from "@/lib/security";
 
 export const dynamic = "force-dynamic";
 
-const IMAGE_EXTS = new Set([".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg", ".avif"]);
+// Disallow .svg uploads to prevent stored XSS on same-origin assets
+const IMAGE_EXTS = new Set([".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif"]);
+const LISTABLE_EXTS = new Set([".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg", ".avif"]);
 const ALLOWED_FOLDERS = new Set(["seo", "blog", "uploads"]);
 const MAX_UPLOAD_BYTES = 5 * 1024 * 1024; // 5 MB
 
@@ -32,7 +38,7 @@ export async function GET(request: Request) {
         walk(full);
       } else if (entry.isFile()) {
         const ext = path.extname(entry.name).toLowerCase();
-        if (!IMAGE_EXTS.has(ext)) continue;
+        if (!LISTABLE_EXTS.has(ext)) continue;
         const rel = "/" + path.relative(path.join(process.cwd(), "public"), full).replace(/\\/g, "/");
         if (!query || rel.toLowerCase().includes(query)) {
           const stat = fs.statSync(full);
@@ -54,6 +60,9 @@ export async function GET(request: Request) {
 }
 
 export async function POST(request: Request) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
 
@@ -90,7 +99,7 @@ export async function POST(request: Request) {
       return NextResponse.json(
         {
           error:
-            "Unsupported image format. Allowed: PNG, JPG, JPEG, WEBP, GIF, SVG, AVIF.",
+            "Unsupported image format. Allowed: PNG, JPG, JPEG, WEBP, GIF, AVIF (SVG disabled for XSS safety).",
         },
         { status: 400 }
       );
@@ -113,7 +122,7 @@ export async function POST(request: Request) {
         .slice(0, 80) || "image";
 
     const uniqueName = `${safeBase}-${Date.now().toString(36)}${ext}`;
-    const targetDir = path.join(
+    const targetDir = path.resolve(
       process.cwd(),
       "public",
       "assets",
@@ -122,8 +131,17 @@ export async function POST(request: Request) {
     );
     fs.mkdirSync(targetDir, { recursive: true });
 
-    const targetPath = path.join(targetDir, uniqueName);
     const buffer = Buffer.from(await file.arrayBuffer());
+    const signatureError = validateUploadedImageBuffer(buffer, ext);
+    if (signatureError) {
+      return NextResponse.json({ error: signatureError }, { status: 400 });
+    }
+
+    const targetPath = path.resolve(targetDir, uniqueName);
+    if (!targetPath.startsWith(targetDir + path.sep)) {
+      return NextResponse.json({ error: "Invalid target path." }, { status: 400 });
+    }
+
     fs.writeFileSync(targetPath, buffer);
 
     const publicPath = `/assets/images/${folder}/${uniqueName}`;

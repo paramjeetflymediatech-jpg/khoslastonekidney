@@ -1,9 +1,15 @@
 import { NextResponse } from "next/server";
 import type { RowDataPacket } from "mysql2";
-import { requireAdminApi } from "@/lib/admin-auth";
+import { requireAdminApi, requireAdminRole } from "@/lib/admin-auth";
 import { invalidateContentCache } from "@/lib/cache-store";
 import { getSiteSettings } from "@/lib/content";
 import { getPool } from "@/lib/db";
+import {
+  sanitizeAdminHtml,
+  scanContentForSpam,
+  validateJsonLdSchemas,
+  verifySameOriginRequest,
+} from "@/lib/security";
 
 export const dynamic = "force-dynamic";
 
@@ -71,6 +77,9 @@ export async function GET(request: Request) {
 }
 
 export async function POST(request: Request) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
 
@@ -104,9 +113,9 @@ export async function POST(request: Request) {
     const url =
       rawSlug === "index" ? `${baseUrl}/` : `${baseUrl}/${rawSlug}/`;
 
-    const mainHtml = String(body.main_html || "")
-      .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "")
-      .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, "");
+    const mainHtml = sanitizeAdminHtml(String(body.main_html || ""), {
+      allowEmbeds: safeCategory !== "blog",
+    });
     const plainText = mainHtml.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
     const wordCount = plainText ? plainText.split(/\s+/).length : 0;
 
@@ -117,7 +126,30 @@ export async function POST(request: Request) {
     const robots = String(body.robots || "index, follow").trim() || "index, follow";
     const h1 = String(body.h1 || seoTitle).trim();
 
-    const jsonLd = Array.isArray(body.json_ld_schemas) ? body.json_ld_schemas : [];
+    const spamReason = scanContentForSpam({
+      slug: rawSlug,
+      title: h1,
+      seoTitle,
+      seoDescription: seoDesc,
+      html: mainHtml,
+    });
+    if (spamReason) {
+      return NextResponse.json({ error: spamReason }, { status: 400 });
+    }
+
+    if (typeof body.head_scripts === "string" && body.head_scripts.trim()) {
+      const roleError = requireAdminRole(auth.session, "admin");
+      if (roleError) return roleError;
+    }
+
+    let jsonLd: Array<Record<string, unknown>> = [];
+    if (body.json_ld_schemas !== undefined) {
+      const check = validateJsonLdSchemas(body.json_ld_schemas);
+      if (!check.valid) {
+        return NextResponse.json({ error: check.error }, { status: 400 });
+      }
+      jsonLd = check.normalized;
+    }
     const ogJson =
       body.og_json && typeof body.og_json === "object"
         ? body.og_json

@@ -3,6 +3,7 @@ import type { RowDataPacket } from "mysql2";
 import { requireAdminApi } from "@/lib/admin-auth";
 import { invalidateContentCache } from "@/lib/cache-store";
 import { getPool } from "@/lib/db";
+import { scanContentForSpam, verifySameOriginRequest } from "@/lib/security";
 
 export const dynamic = "force-dynamic";
 
@@ -56,6 +57,9 @@ export async function GET(request: Request) {
 }
 
 export async function POST(request: Request) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
 
@@ -77,11 +81,19 @@ export async function POST(request: Request) {
     const isActive = body.is_active === false ? 0 : 1;
 
     if (!question || !answer) {
-      invalidateContentCache();
-    return NextResponse.json(
+      return NextResponse.json(
         { error: "Both question and answer are required." },
         { status: 400 }
       );
+    }
+
+    const spamReason = scanContentForSpam({
+      slug: pageSlug,
+      title: question,
+      html: answer,
+    });
+    if (spamReason) {
+      return NextResponse.json({ error: spamReason }, { status: 400 });
     }
 
     const pool = getPool();

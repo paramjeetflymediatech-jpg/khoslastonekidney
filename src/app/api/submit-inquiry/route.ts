@@ -1,10 +1,37 @@
 import { NextResponse } from "next/server";
 import { getSiteSettings } from "@/lib/content";
 import { getPool } from "@/lib/db";
+import { extractClientIpFromHeaders } from "@/lib/ip-utils";
 import { sendInquiryNotificationEmails } from "@/lib/mailer";
+import {
+  checkRateLimit,
+  detectInquirySpam,
+  verifySameOriginRequest,
+} from "@/lib/security";
 import { verifyTurnstileToken } from "@/lib/turnstile";
 
+let warnedMissingTurnstileSecret = false;
+
 export async function POST(request: Request) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
+  const clientIp = extractClientIpFromHeaders(request.headers);
+  const ipRate = checkRateLimit(`inquiry:ip:${clientIp}`, 5, 15 * 60 * 1000);
+  if (!ipRate.allowed) {
+    return NextResponse.json(
+      {
+        success: false,
+        status: "error",
+        message: `Too many submissions from your connection. Please wait ${ipRate.retryAfterSec} seconds or call +91-98780-27290.`,
+      },
+      {
+        status: 429,
+        headers: { "Retry-After": String(ipRate.retryAfterSec) },
+      }
+    );
+  }
+
   try {
     const contentType = request.headers.get("content-type") || "";
     const payload: Record<string, string> = {};
@@ -12,14 +39,24 @@ export async function POST(request: Request) {
     if (contentType.includes("application/json")) {
       const json = (await request.json()) as Record<string, unknown>;
       for (const [k, v] of Object.entries(json)) {
-        if (v !== undefined && v !== null) payload[k] = String(v).trim();
+        if (v !== undefined && v !== null) payload[k] = String(v).trim().slice(0, 2000);
       }
     } else {
       const formData = await request.formData();
       for (const [k, v] of formData.entries()) {
-        if (typeof v === "string") payload[k] = v.trim();
+        if (typeof v === "string") payload[k] = v.trim().slice(0, 2000);
       }
     }
+
+    const honeypot =
+      payload.ks_hp_website || payload.website_url || payload.company_website || "";
+    const rawFormTs = Number(payload.ks_form_ts || "0");
+    const elapsedMs =
+      Number.isFinite(rawFormTs) && rawFormTs > 0 ? Date.now() - rawFormTs : null;
+    delete payload.ks_hp_website;
+    delete payload.website_url;
+    delete payload.company_website;
+    delete payload.ks_form_ts;
 
     const turnstileToken = payload["cf-turnstile-response"] || "";
     delete payload["cf-turnstile-response"];
@@ -31,6 +68,13 @@ export async function POST(request: Request) {
       process.env.TURNSTILE_SECRET_KEY ||
       ""
     ).trim();
+
+    if (turnstileEnabled && !turnstileSecret && !warnedMissingTurnstileSecret) {
+      warnedMissingTurnstileSecret = true;
+      console.warn(
+        "[security] Turnstile is enabled but TURNSTILE_SECRET_KEY is empty. Configure it in Admin -> Settings or .env."
+      );
+    }
 
     if (turnstileEnabled && turnstileSecret) {
       if (!turnstileToken) {
@@ -45,16 +89,10 @@ export async function POST(request: Request) {
         );
       }
 
-      const forwardedFor = request.headers.get("x-forwarded-for");
-      const remoteIp =
-        forwardedFor?.split(",")[0]?.trim() ||
-        request.headers.get("x-real-ip") ||
-        null;
-
       const verify = await verifyTurnstileToken({
         token: turnstileToken,
         secretKey: turnstileSecret,
-        remoteIp,
+        remoteIp: clientIp !== "unknown" ? clientIp : null,
       });
 
       if (!verify.success) {
@@ -70,8 +108,9 @@ export async function POST(request: Request) {
       }
     }
 
-    const name =
-      payload.name || payload.full_name || payload.patient_name || "";
+    const name = (
+      payload.name || payload.full_name || payload.patient_name || ""
+    ).slice(0, 120);
     const rawPhone =
       payload.phone || payload.mobile || payload.contact_number || "";
     const cleanPhone = rawPhone.replace(/\D/g, "");
@@ -103,14 +142,68 @@ export async function POST(request: Request) {
       );
     }
 
+    const phoneRate = checkRateLimit(`inquiry:phone:${cleanPhone}`, 3, 60 * 60 * 1000);
+    if (!phoneRate.allowed) {
+      return NextResponse.json(
+        {
+          success: false,
+          status: "error",
+          message:
+            "An inquiry for this mobile number was recently received. Our team will reach out shortly or call +91-98780-27290.",
+        },
+        { status: 429 }
+      );
+    }
+
+    if (payload.privacy_consent !== undefined && payload.privacy_consent !== "accepted") {
+      return NextResponse.json(
+        {
+          success: false,
+          status: "error",
+          message: "Please accept the privacy consent notice before submitting.",
+        },
+        { status: 400 }
+      );
+    }
+
     const inquiryId = `KH-${Date.now().toString(36).toUpperCase()}`;
-    const formType =
-      payload.form_type || payload.source || payload.page || "inquiry";
-    const email = payload.email || null;
-    const city = payload.city || payload.location || null;
-    const service = payload.service || payload.treatment || payload.department || null;
-    const preferredDate = payload.preferred_date || payload.date || null;
-    const message = payload.message || payload.symptoms || payload.notes || null;
+    const formType = (
+      payload.form_type || payload.source || payload.page || "inquiry"
+    ).slice(0, 64);
+    const email = payload.email ? payload.email.slice(0, 160) : null;
+    const city = payload.city || payload.location ? (payload.city || payload.location).slice(0, 128) : null;
+    const service =
+      payload.service || payload.treatment || payload.department
+        ? (payload.service || payload.treatment || payload.department).slice(0, 200)
+        : null;
+    const preferredDate =
+      payload.preferred_date || payload.date
+        ? (payload.preferred_date || payload.date).slice(0, 64)
+        : null;
+    const message =
+      payload.message || payload.symptoms || payload.notes
+        ? (payload.message || payload.symptoms || payload.notes).slice(0, 1500)
+        : null;
+
+    const spamReason = detectInquirySpam({
+      name,
+      email,
+      city,
+      service,
+      message,
+      honeypot,
+      elapsedMs,
+    });
+    if (spamReason) {
+      return NextResponse.json(
+        {
+          success: false,
+          status: "error",
+          message: spamReason,
+        },
+        { status: 400 }
+      );
+    }
 
     const pool = getPool();
     await pool.execute(

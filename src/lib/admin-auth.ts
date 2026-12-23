@@ -3,6 +3,7 @@ import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 import type { RowDataPacket } from "mysql2";
 import { getPool } from "@/lib/db";
+import { extractClientIpFromHeaders, isIpInAllowlist } from "@/lib/ip-utils";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -34,11 +35,21 @@ function getEnvValue(key: string): string | undefined {
   return undefined;
 }
 
+let warnedWeakSecret = false;
+
 function getSessionSecret(): string {
-  const secret = getEnvValue("ADMIN_SESSION_SECRET");
-  if (secret) return secret;
+  const secret = (getEnvValue("ADMIN_SESSION_SECRET") || "").trim();
+  if (secret && secret !== "change_this" && secret.length >= 24) {
+    return secret;
+  }
+  if (!warnedWeakSecret && process.env.NODE_ENV === "production") {
+    warnedWeakSecret = true;
+    console.warn(
+      "[security] ADMIN_SESSION_SECRET is missing or weak; set a random 32+ char value in .env."
+    );
+  }
   const fallbackSeed = `${getEnvValue("MYSQL_PASSWORD") || "khosla"}:${getEnvValue("ADMIN_PASSWORD") || "local-dev-secret"}`;
-  return crypto.createHash("sha256").update(fallbackSeed).digest("hex");
+  return crypto.createHash("sha256").update(`khosla-session:${fallbackSeed}`).digest("hex");
 }
 
 export function hashPassword(password: string): string {
@@ -116,6 +127,19 @@ export async function requireAdminApi(): Promise<
   return { session, error: null };
 }
 
+export function requireAdminRole(
+  session: AdminSession,
+  role: "admin"
+): NextResponse | null {
+  if (session.role !== role) {
+    return NextResponse.json(
+      { error: "Forbidden: administrator privileges required." },
+      { status: 403 }
+    );
+  }
+  return null;
+}
+
 export function buildSessionCookieHeader(token: string) {
   return {
     name: ADMIN_COOKIE_NAME,
@@ -136,7 +160,8 @@ interface AdminUserRow extends RowDataPacket {
 }
 
 const LOGIN_ATTEMPT_WINDOW_MS = 15 * 60 * 1000;
-const LOGIN_MAX_ATTEMPTS = 10;
+const LOGIN_MAX_ATTEMPTS_IP = 10;
+const LOGIN_MAX_ATTEMPTS_USER = 5;
 
 declare global {
   var __khoslaAdminLoginAttempts:
@@ -152,47 +177,21 @@ function getAttemptMap() {
 }
 
 export function getClientIp(request: Request): string {
-  const xff = request.headers.get("x-forwarded-for") || "";
-  const first = xff.split(",")[0]?.trim();
-  return (
-    first ||
-    request.headers.get("cf-connecting-ip")?.trim() ||
-    request.headers.get("x-real-ip")?.trim() ||
-    "unknown"
-  );
+  return extractClientIpFromHeaders(request.headers);
 }
 
-export function isAdminIpAllowed(clientIp: string): boolean {
-  const raw = (getEnvValue("ADMIN_ALLOWED_IPS") || "").trim();
-  if (!raw) return true;
-  const normalized = clientIp.replace(/^::ffff:/i, "").trim();
-  if (
-    normalized === "127.0.0.1" ||
-    normalized === "::1" ||
-    normalized === "localhost"
-  ) {
-    return true;
-  }
-  const allowList = raw
-    .split(/[,\s]+/)
-    .map((s) => s.trim().replace(/^::ffff:/i, ""))
-    .filter(Boolean);
-  return allowList.some((allowed) =>
-    allowed.endsWith(".") ? normalized.startsWith(allowed) : normalized === allowed
-  );
+export function isAdminIpAllowed(clientIp: string, headers?: Headers): boolean {
+  return isIpInAllowlist(clientIp, getEnvValue("ADMIN_ALLOWED_IPS"), headers);
 }
 
-export function checkLoginRateLimit(clientIp: string): {
-  allowed: boolean;
-  retryAfterSec?: number;
-} {
+function checkBucket(key: string, limit: number): { allowed: boolean; retryAfterSec?: number } {
   const map = getAttemptMap();
   const now = Date.now();
-  const rec = map.get(clientIp);
+  const rec = map.get(key);
   if (!rec || now >= rec.resetAt) {
     return { allowed: true };
   }
-  if (rec.count >= LOGIN_MAX_ATTEMPTS) {
+  if (rec.count >= limit) {
     return {
       allowed: false,
       retryAfterSec: Math.max(1, Math.ceil((rec.resetAt - now) / 1000)),
@@ -201,19 +200,55 @@ export function checkLoginRateLimit(clientIp: string): {
   return { allowed: true };
 }
 
-export function recordFailedLogin(clientIp: string): void {
+function bumpBucket(key: string): void {
   const map = getAttemptMap();
   const now = Date.now();
-  const rec = map.get(clientIp);
+  if (map.size > 2000) {
+    for (const [k, v] of map.entries()) {
+      if (v.resetAt <= now) map.delete(k);
+    }
+  }
+  const rec = map.get(key);
   if (!rec || now >= rec.resetAt) {
-    map.set(clientIp, { count: 1, resetAt: now + LOGIN_ATTEMPT_WINDOW_MS });
+    map.set(key, { count: 1, resetAt: now + LOGIN_ATTEMPT_WINDOW_MS });
   } else {
     rec.count += 1;
   }
 }
 
-export function clearFailedLogins(clientIp: string): void {
-  getAttemptMap().delete(clientIp);
+export function checkLoginRateLimit(
+  clientIp: string,
+  username?: string
+): {
+  allowed: boolean;
+  retryAfterSec?: number;
+} {
+  const ipCheck = checkBucket(`ip:${clientIp}`, LOGIN_MAX_ATTEMPTS_IP);
+  if (!ipCheck.allowed) return ipCheck;
+
+  const cleanUser = (username || "").trim().toLowerCase();
+  if (cleanUser) {
+    const userCheck = checkBucket(`user:${clientIp}:${cleanUser}`, LOGIN_MAX_ATTEMPTS_USER);
+    if (!userCheck.allowed) return userCheck;
+  }
+  return { allowed: true };
+}
+
+export function recordFailedLogin(clientIp: string, username?: string): void {
+  bumpBucket(`ip:${clientIp}`);
+  const cleanUser = (username || "").trim().toLowerCase();
+  if (cleanUser) {
+    bumpBucket(`user:${clientIp}:${cleanUser}`);
+  }
+}
+
+export function clearFailedLogins(clientIp: string, username?: string): void {
+  const map = getAttemptMap();
+  map.delete(`ip:${clientIp}`);
+  const cleanUser = (username || "").trim().toLowerCase();
+  if (cleanUser) {
+    map.delete(`user:${clientIp}:${cleanUser}`);
+  }
 }
 
 function decodeBase32(base32: string): Buffer {
@@ -318,10 +353,17 @@ export async function authenticateAdmin(
     };
   }
 
-  // Bootstrap fallback if admin_users table is empty and env credentials match
+  // Bootstrap fallback if admin_users table is empty and strong env credentials match
   const envUser = process.env.ADMIN_USER || "admin";
   const envPass = process.env.ADMIN_PASSWORD;
-  if (envPass && username === envUser && password === envPass) {
+  const isWeakDefaultPass = envPass === "123456" || envPass === "admin123" || envPass === "password";
+  if (
+    envPass &&
+    envPass.length >= 8 &&
+    !(process.env.NODE_ENV === "production" && isWeakDefaultPass) &&
+    username === envUser &&
+    password === envPass
+  ) {
     const [countRows] = await pool.query<Array<RowDataPacket & { cnt: number }>>(
       `SELECT COUNT(*) AS cnt FROM admin_users`
     );

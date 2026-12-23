@@ -5,6 +5,7 @@ import {
   isMalformedOrSpecialUrl,
   urlValidationConfig,
 } from "@/config/url-validation";
+import { extractClientIpFromHeaders, isIpInAllowlist } from "@/lib/ip-utils";
 
 const LLMS_PATHS = new Set([
   "/llms.txt",
@@ -33,29 +34,13 @@ export function middleware(request: NextRequest) {
     return NextResponse.rewrite(new URL("/api/llms/", request.url));
   }
 
-  // Optional IP restriction for Admin routes when ADMIN_ALLOWED_IPS is set
-  if (pathname.startsWith("/admin") || pathname.startsWith("/api/admin")) {
+  // Optional IP restriction + strict noindex/no-store headers for Admin routes
+  const isAdminRoute = pathname.startsWith("/admin") || pathname.startsWith("/api/admin");
+  if (isAdminRoute) {
     const allowedRaw = (process.env.ADMIN_ALLOWED_IPS || "").trim();
     if (allowedRaw) {
-      const forwarded = request.headers.get("x-forwarded-for") || "";
-      const clientIp = (
-        forwarded.split(",")[0]?.trim() ||
-        request.headers.get("cf-connecting-ip")?.trim() ||
-        request.headers.get("x-real-ip")?.trim() ||
-        "unknown"
-      ).replace(/^::ffff:/i, "");
-      const isLocal =
-        clientIp === "127.0.0.1" || clientIp === "::1" || clientIp === "localhost";
-      const allowList = allowedRaw
-        .split(/[,\s]+/)
-        .map((s) => s.trim().replace(/^::ffff:/i, ""))
-        .filter(Boolean);
-      const allowed =
-        isLocal ||
-        allowList.some((entry) =>
-          entry.endsWith(".") ? clientIp.startsWith(entry) : clientIp === entry
-        );
-      if (!allowed) {
+      const clientIp = extractClientIpFromHeaders(request.headers);
+      if (!isIpInAllowlist(clientIp, allowedRaw, request.headers)) {
         return new NextResponse("Forbidden", { status: 403 });
       }
     }
@@ -76,11 +61,18 @@ export function middleware(request: NextRequest) {
   const requestHeaders = new Headers(request.headers);
   requestHeaders.set("x-pathname", pathname);
 
-  return NextResponse.next({
+  const response = NextResponse.next({
     request: {
       headers: requestHeaders,
     },
   });
+
+  if (isAdminRoute) {
+    response.headers.set("X-Robots-Tag", "noindex, nofollow, noarchive");
+    response.headers.set("Cache-Control", "private, no-cache, no-store, max-age=0, must-revalidate");
+  }
+
+  return response;
 }
 
 export const config = {

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import type { RowDataPacket } from "mysql2";
-import { requireAdminApi } from "@/lib/admin-auth";
+import { requireAdminApi, requireAdminRole } from "@/lib/admin-auth";
 import {
   buildArticleMeta,
   buildBlogMainHtml,
@@ -10,6 +10,13 @@ import {
 import { invalidateContentCache } from "@/lib/cache-store";
 import { getSiteSettings, resolveBlogFeaturedImage } from "@/lib/content";
 import { getPool } from "@/lib/db";
+import {
+  isSafeMediaOrImageUrl,
+  sanitizeAdminHtml,
+  scanContentForSpam,
+  validateJsonLdSchemas,
+  verifySameOriginRequest,
+} from "@/lib/security";
 
 export const dynamic = "force-dynamic";
 
@@ -96,6 +103,9 @@ export async function GET(request: Request) {
 }
 
 export async function POST(request: Request) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
 
@@ -132,10 +142,7 @@ export async function POST(request: Request) {
     }
 
     const articleHtml = normalizeInnerArticleHtml(
-      String(body.article_html || "")
-        .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "")
-        .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, "")
-        .trim()
+      sanitizeAdminHtml(String(body.article_html || ""), { allowEmbeds: false })
     );
 
     if (!articleHtml) {
@@ -143,6 +150,47 @@ export async function POST(request: Request) {
         { error: "Blog article content is required." },
         { status: 400 }
       );
+    }
+
+    const featuredImage = String(
+      body.featured_image || "/assets/images/og-share-preview.webp"
+    ).trim();
+    if (!isSafeMediaOrImageUrl(featuredImage)) {
+      return NextResponse.json(
+        { error: "Featured image must be a local path or HTTPS URL." },
+        { status: 400 }
+      );
+    }
+
+    const seoTitle = String(
+      body.seo_title || `${title} | Khosla Stone Kidney & Surgical Centre`
+    ).trim();
+    const plainText = articleHtml.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    const seoDescription = String(
+      body.seo_description || plainText.slice(0, 160)
+    ).trim();
+
+    const spamReason = scanContentForSpam({
+      slug: rawSlug,
+      title,
+      seoTitle,
+      seoDescription,
+      html: articleHtml,
+    });
+    if (spamReason) {
+      return NextResponse.json({ error: spamReason }, { status: 400 });
+    }
+
+    if (typeof body.head_scripts === "string" && body.head_scripts.trim()) {
+      const roleError = requireAdminRole(auth.session, "admin");
+      if (roleError) return roleError;
+    }
+
+    if (body.json_ld_schemas !== undefined) {
+      const check = validateJsonLdSchemas(body.json_ld_schemas);
+      if (!check.valid) {
+        return NextResponse.json({ error: check.error }, { status: 400 });
+      }
     }
 
     const settings = await getSiteSettings().catch(() => ({} as Record<string, string>));
@@ -161,22 +209,12 @@ export async function POST(request: Request) {
         })
     ).trim();
     const categoryBadge = String(body.category_badge || "Urology Insights").trim();
-    const featuredImage = String(
-      body.featured_image || "/assets/images/og-share-preview.webp"
-    ).trim();
 
-    const plainText = articleHtml.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
     const wordCount = plainText ? plainText.split(/\s+/).length : 0;
     const autoReadMin = Math.max(1, Math.ceil(wordCount / 200));
     const readingTime = String(body.reading_time || `${autoReadMin} min read`).trim();
 
     const url = `${baseUrl}/${rawSlug}/`;
-    const seoTitle = String(
-      body.seo_title || `${title} | Khosla Stone Kidney & Surgical Centre`
-    ).trim();
-    const seoDescription = String(
-      body.seo_description || plainText.slice(0, 160)
-    ).trim();
     const seoKeywords = String(body.seo_keywords || "").trim();
     const canonicalUrl = String(body.canonical_url || url).trim();
     const robots = String(body.robots || "index, follow").trim() || "index, follow";

@@ -1,8 +1,12 @@
 import { NextResponse } from "next/server";
 import type { RowDataPacket } from "mysql2";
-import { requireAdminApi } from "@/lib/admin-auth";
+import { requireAdminApi, requireAdminRole } from "@/lib/admin-auth";
 import { invalidateContentCache } from "@/lib/cache-store";
 import { getPool } from "@/lib/db";
+import {
+  isSafeInternalRedirectPath,
+  verifySameOriginRequest,
+} from "@/lib/security";
 
 export const dynamic = "force-dynamic";
 
@@ -18,8 +22,13 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
+  const roleError = requireAdminRole(auth.session, "admin");
+  if (roleError) return roleError;
 
   const body = (await request.json()) as {
     source_path?: string;
@@ -29,9 +38,9 @@ export async function POST(request: Request) {
 
   const source = (body.source_path || "").trim();
   const dest = (body.destination_path || "").trim();
-  if (!source.startsWith("/") || !dest.startsWith("/")) {
+  if (!isSafeInternalRedirectPath(source) || !isSafeInternalRedirectPath(dest)) {
     return NextResponse.json(
-      { error: "Both source and destination paths must start with /." },
+      { error: "Both source and destination must be safe internal paths starting with / (not //)." },
       { status: 400 }
     );
   }
@@ -51,8 +60,13 @@ export async function POST(request: Request) {
 }
 
 export async function DELETE(request: Request) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
+  const roleError = requireAdminRole(auth.session, "admin");
+  if (roleError) return roleError;
 
   const { searchParams } = new URL(request.url);
   const id = Number(searchParams.get("id"));

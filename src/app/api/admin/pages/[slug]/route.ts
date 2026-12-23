@@ -1,8 +1,14 @@
 import { NextResponse } from "next/server";
 import type { ResultSetHeader, RowDataPacket } from "mysql2";
-import { requireAdminApi } from "@/lib/admin-auth";
+import { requireAdminApi, requireAdminRole } from "@/lib/admin-auth";
 import { invalidateContentCache } from "@/lib/cache-store";
 import { getPool } from "@/lib/db";
+import {
+  sanitizeAdminHtml,
+  scanContentForSpam,
+  validateJsonLdSchemas,
+  verifySameOriginRequest,
+} from "@/lib/security";
 
 export const dynamic = "force-dynamic";
 
@@ -35,18 +41,61 @@ export async function PATCH(
   request: Request,
   context: { params: Promise<{ slug: string }> }
 ) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
 
   const { slug } = await context.params;
   try {
     const body = (await request.json()) as Record<string, unknown>;
+    const pool = getPool();
+    const [existingRows] = await pool.query<RowDataPacket[]>(
+      `SELECT category, head_scripts FROM pages WHERE slug = ? LIMIT 1`,
+      [slug]
+    );
+    if (!existingRows || existingRows.length === 0) {
+      return NextResponse.json({ error: "Page not found" }, { status: 404 });
+    }
+    const existingRow = existingRows[0];
+    const effectiveCategory =
+      typeof body.category === "string" ? body.category : String(existingRow.category || "other");
+
     const mainHtml =
       typeof body.main_html === "string"
-        ? body.main_html
-            .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "")
-            .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, "")
+        ? sanitizeAdminHtml(body.main_html, {
+            allowEmbeds: effectiveCategory !== "blog",
+          })
         : undefined;
+
+    const spamReason = scanContentForSpam({
+      slug,
+      title: typeof body.h1 === "string" ? body.h1 : undefined,
+      seoTitle: typeof body.seo_title === "string" ? body.seo_title : undefined,
+      seoDescription:
+        typeof body.seo_description === "string" ? body.seo_description : undefined,
+      html: mainHtml,
+    });
+    if (spamReason) {
+      return NextResponse.json({ error: spamReason }, { status: 400 });
+    }
+
+    if (
+      body.head_scripts !== undefined &&
+      String(body.head_scripts || "").trim() !== String(existingRow.head_scripts || "").trim()
+    ) {
+      const roleError = requireAdminRole(auth.session, "admin");
+      if (roleError) return roleError;
+    }
+
+    if (body.json_ld_schemas !== undefined) {
+      const check = validateJsonLdSchemas(body.json_ld_schemas);
+      if (!check.valid) {
+        return NextResponse.json({ error: check.error }, { status: 400 });
+      }
+      body.json_ld_schemas = check.normalized;
+    }
 
     const updates: string[] = [];
     const values: Array<string | number | null> = [];
@@ -134,9 +183,12 @@ export async function PATCH(
 }
 
 export async function DELETE(
-  _request: Request,
+  request: Request,
   context: { params: Promise<{ slug: string }> }
 ) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
 

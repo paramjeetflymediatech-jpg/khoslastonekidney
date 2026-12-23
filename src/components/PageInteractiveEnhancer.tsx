@@ -687,6 +687,17 @@ export function PageInteractiveEnhancer({
         statusBox.setAttribute("aria-live", "polite");
       }
 
+      // Inject anti-bot honeypot & form render timestamp for server-side spam filtering
+      if (!form.querySelector('input[name="ks_hp_website"]')) {
+        const hpWrap = document.createElement("div");
+        hpWrap.setAttribute("aria-hidden", "true");
+        hpWrap.style.cssText =
+          "position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none;";
+        hpWrap.innerHTML = `<label>Website<input type="text" name="ks_hp_website" tabindex="-1" autocomplete="off" value="" /></label><input type="hidden" name="ks_form_ts" value="${Date.now()}" />`;
+        form.appendChild(hpWrap);
+        cleanups.push(() => hpWrap.remove());
+      }
+
       // Ensure explicit privacy & DPDP consent notice/checkbox is present before submit
       let consentWrap = form.querySelector<HTMLElement>(".ks-consent-wrap");
       if (!consentWrap && submitBtn) {
@@ -706,7 +717,7 @@ export function PageInteractiveEnhancer({
       }
 
       const validateInput = (el: HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement) => {
-        if (el.type === "hidden" || el.disabled) return true;
+        if (el.type === "hidden" || el.disabled || el.name === "ks_hp_website") return true;
         if (el instanceof HTMLInputElement && el.type === "checkbox") {
           const validCheck = el.checkValidity();
           el.setAttribute("aria-invalid", validCheck ? "false" : "true");

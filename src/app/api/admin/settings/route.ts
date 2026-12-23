@@ -1,8 +1,9 @@
 import { NextResponse } from "next/server";
 import type { RowDataPacket } from "mysql2";
-import { requireAdminApi } from "@/lib/admin-auth";
+import { requireAdminApi, requireAdminRole } from "@/lib/admin-auth";
 import { invalidateContentCache } from "@/lib/cache-store";
 import { getPool } from "@/lib/db";
+import { verifySameOriginRequest } from "@/lib/security";
 
 export const dynamic = "force-dynamic";
 
@@ -23,8 +24,13 @@ export async function GET() {
 }
 
 export async function PUT(request: Request) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
+  const roleError = requireAdminRole(auth.session, "admin");
+  if (roleError) return roleError;
 
   const body = (await request.json()) as {
     settings?: Record<string, string>;

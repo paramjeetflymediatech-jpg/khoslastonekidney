@@ -11,26 +11,20 @@ import {
   signSessionToken,
   verifyTwoFactorCode,
 } from "@/lib/admin-auth";
+import { verifySameOriginRequest } from "@/lib/security";
 
 export const dynamic = "force-dynamic";
 
 export async function POST(request: Request) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
   try {
     const clientIp = getClientIp(request);
-    if (!isAdminIpAllowed(clientIp)) {
+    if (!isAdminIpAllowed(clientIp, request.headers)) {
       return NextResponse.json(
         { error: "Access denied from this IP address." },
         { status: 403 }
-      );
-    }
-
-    const rate = checkLoginRateLimit(clientIp);
-    if (!rate.allowed) {
-      return NextResponse.json(
-        {
-          error: `Too many failed login attempts. Try again in ${rate.retryAfterSec} seconds.`,
-        },
-        { status: 429 }
       );
     }
 
@@ -43,6 +37,21 @@ export async function POST(request: Request) {
     const password = body.password || "";
     const twoFactorCode = (body.twoFactorCode || "").trim();
 
+    const rate = checkLoginRateLimit(clientIp, username);
+    if (!rate.allowed) {
+      return NextResponse.json(
+        {
+          error: `Too many failed login attempts. Try again in ${rate.retryAfterSec} seconds.`,
+        },
+        {
+          status: 429,
+          headers: rate.retryAfterSec
+            ? { "Retry-After": String(rate.retryAfterSec) }
+            : undefined,
+        }
+      );
+    }
+
     if (!username || !password) {
       return NextResponse.json(
         { error: "Username and password are required." },
@@ -52,7 +61,7 @@ export async function POST(request: Request) {
 
     const session = await authenticateAdmin(username, password);
     if (!session) {
-      recordFailedLogin(clientIp);
+      recordFailedLogin(clientIp, username);
       return NextResponse.json(
         { error: "Invalid username or password." },
         { status: 401 }
@@ -70,7 +79,7 @@ export async function POST(request: Request) {
         );
       }
       if (!verifyTwoFactorCode(twoFactorCode)) {
-        recordFailedLogin(clientIp);
+        recordFailedLogin(clientIp, username);
         return NextResponse.json(
           {
             requiresTwoFactor: true,
@@ -81,7 +90,7 @@ export async function POST(request: Request) {
       }
     }
 
-    clearFailedLogins(clientIp);
+    clearFailedLogins(clientIp, username);
     const token = signSessionToken(session);
     const response = NextResponse.json({
       ok: true,

@@ -3,6 +3,7 @@ import type { ResultSetHeader } from "mysql2";
 import { requireAdminApi } from "@/lib/admin-auth";
 import { invalidateContentCache } from "@/lib/cache-store";
 import { getPool } from "@/lib/db";
+import { scanContentForSpam, verifySameOriginRequest } from "@/lib/security";
 
 export const dynamic = "force-dynamic";
 
@@ -10,6 +11,9 @@ export async function PATCH(
   request: Request,
   context: { params: Promise<{ id: string }> }
 ) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
 
@@ -43,6 +47,15 @@ export async function PATCH(
       updates.push("answer = ?");
       params.push(body.answer.trim());
     }
+
+    const spamReason = scanContentForSpam({
+      slug: typeof body.page_slug === "string" ? body.page_slug : undefined,
+      title: typeof body.question === "string" ? body.question : undefined,
+      html: typeof body.answer === "string" ? body.answer : undefined,
+    });
+    if (spamReason) {
+      return NextResponse.json({ error: spamReason }, { status: 400 });
+    }
     if (body.sort_order !== undefined && Number.isFinite(Number(body.sort_order))) {
       updates.push("sort_order = ?");
       params.push(Number(body.sort_order));
@@ -75,9 +88,12 @@ export async function PATCH(
 }
 
 export async function DELETE(
-  _request: Request,
+  request: Request,
   context: { params: Promise<{ id: string }> }
 ) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
 

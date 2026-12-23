@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import type { ResultSetHeader, RowDataPacket } from "mysql2";
-import { requireAdminApi } from "@/lib/admin-auth";
+import { requireAdminApi, requireAdminRole } from "@/lib/admin-auth";
 import {
   buildArticleMeta,
   buildBlogMainHtml,
@@ -10,6 +10,13 @@ import {
 import { invalidateContentCache } from "@/lib/cache-store";
 import { getSiteSettings, resolveBlogFeaturedImage } from "@/lib/content";
 import { getPool } from "@/lib/db";
+import {
+  isSafeMediaOrImageUrl,
+  sanitizeAdminHtml,
+  scanContentForSpam,
+  validateJsonLdSchemas,
+  verifySameOriginRequest,
+} from "@/lib/security";
 
 export const dynamic = "force-dynamic";
 
@@ -94,6 +101,9 @@ export async function PATCH(
   request: Request,
   context: { params: Promise<{ slug: string }> }
 ) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
 
@@ -145,12 +155,17 @@ export async function PATCH(
           images: existingImages,
         })
     ).trim();
+    if (!isSafeMediaOrImageUrl(featuredImage)) {
+      return NextResponse.json(
+        { error: "Featured image must be a local path or HTTPS URL." },
+        { status: 400 }
+      );
+    }
 
     const articleHtml = normalizeInnerArticleHtml(
-      String(body.article_html ?? existing.article_html ?? "")
-        .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "")
-        .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, "")
-        .trim()
+      sanitizeAdminHtml(String(body.article_html ?? existing.article_html ?? ""), {
+        allowEmbeds: false,
+      })
     );
 
     if (!articleHtml) {
@@ -158,6 +173,34 @@ export async function PATCH(
         { error: "Blog article content is required." },
         { status: 400 }
       );
+    }
+
+    const seoTitle = String(body.seo_title || existing.seo_title || title).trim();
+    const seoDescription = String(
+      body.seo_description ?? existing.seo_description ?? ""
+    ).trim();
+
+    const spamReason = scanContentForSpam({
+      slug,
+      title,
+      seoTitle,
+      seoDescription,
+      html: articleHtml,
+    });
+    if (spamReason) {
+      return NextResponse.json({ error: spamReason }, { status: 400 });
+    }
+
+    if (body.head_scripts !== undefined && String(body.head_scripts || "").trim() !== String(existing.head_scripts || "").trim()) {
+      const roleError = requireAdminRole(auth.session, "admin");
+      if (roleError) return roleError;
+    }
+
+    if (body.json_ld_schemas !== undefined) {
+      const check = validateJsonLdSchemas(body.json_ld_schemas);
+      if (!check.valid) {
+        return NextResponse.json({ error: check.error }, { status: 400 });
+      }
     }
 
     const settings = await getSiteSettings().catch(() => ({} as Record<string, string>));
@@ -177,10 +220,6 @@ export async function PATCH(
         `${Math.max(1, Math.ceil(wordCount / 200))} min read`
     ).trim();
 
-    const seoTitle = String(body.seo_title || existing.seo_title || title).trim();
-    const seoDescription = String(
-      body.seo_description ?? existing.seo_description ?? ""
-    ).trim();
     const seoKeywords = String(
       body.seo_keywords ?? existing.seo_keywords ?? ""
     ).trim();
@@ -339,9 +378,12 @@ export async function PATCH(
 }
 
 export async function DELETE(
-  _request: Request,
+  request: Request,
   context: { params: Promise<{ slug: string }> }
 ) {
+  const originError = verifySameOriginRequest(request);
+  if (originError) return originError;
+
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
 
