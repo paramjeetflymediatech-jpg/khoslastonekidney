@@ -59,7 +59,7 @@ export function buildBlogMainHtml(params: {
   const safeRead = escapeHtml(readingTime || "4 min read");
   const safeBadge = escapeHtml(categoryBadge || "Urology Insights");
   const safeImg = escapeHtml(
-    featuredImage || "/assets/images/og-share-preview.png"
+    featuredImage || "/assets/images/og-share-preview.webp"
   );
 
   // If updating an existing blog post that already has the hospital's rich sidebar/layout,
@@ -217,10 +217,10 @@ export function buildArticleMeta(params: {
         try {
           return new URL(rawImg).pathname.replace(/^\/api\/media\//i, "/");
         } catch {
-          return "/assets/images/og-share-preview.png";
+          return "/assets/images/og-share-preview.webp";
         }
       })()
-    : rawImg.replace(/^\/api\/media\//i, "/") || "/assets/images/og-share-preview.png";
+    : rawImg.replace(/^\/api\/media\//i, "/") || "/assets/images/og-share-preview.webp";
 
   return {
     title: params.title,

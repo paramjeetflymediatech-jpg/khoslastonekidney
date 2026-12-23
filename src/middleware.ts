@@ -33,6 +33,34 @@ export function middleware(request: NextRequest) {
     return NextResponse.rewrite(new URL("/api/llms/", request.url));
   }
 
+  // Optional IP restriction for Admin routes when ADMIN_ALLOWED_IPS is set
+  if (pathname.startsWith("/admin") || pathname.startsWith("/api/admin")) {
+    const allowedRaw = (process.env.ADMIN_ALLOWED_IPS || "").trim();
+    if (allowedRaw) {
+      const forwarded = request.headers.get("x-forwarded-for") || "";
+      const clientIp = (
+        forwarded.split(",")[0]?.trim() ||
+        request.headers.get("cf-connecting-ip")?.trim() ||
+        request.headers.get("x-real-ip")?.trim() ||
+        "unknown"
+      ).replace(/^::ffff:/i, "");
+      const isLocal =
+        clientIp === "127.0.0.1" || clientIp === "::1" || clientIp === "localhost";
+      const allowList = allowedRaw
+        .split(/[,\s]+/)
+        .map((s) => s.trim().replace(/^::ffff:/i, ""))
+        .filter(Boolean);
+      const allowed =
+        isLocal ||
+        allowList.some((entry) =>
+          entry.endsWith(".") ? clientIp.startsWith(entry) : clientIp === entry
+        );
+      if (!allowed) {
+        return new NextResponse("Forbidden", { status: 403 });
+      }
+    }
+  }
+
   // Preserve trailingSlash: true redirects for page routes without blocking file/API routes
   if (
     pathname !== "/" &&

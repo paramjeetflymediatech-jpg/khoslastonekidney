@@ -687,8 +687,31 @@ export function PageInteractiveEnhancer({
         statusBox.setAttribute("aria-live", "polite");
       }
 
+      // Ensure explicit privacy & DPDP consent notice/checkbox is present before submit
+      let consentWrap = form.querySelector<HTMLElement>(".ks-consent-wrap");
+      if (!consentWrap && submitBtn) {
+        consentWrap = document.createElement("div");
+        consentWrap.className = "ks-consent-wrap";
+        consentWrap.style.margin = "12px 0 14px";
+        consentWrap.style.fontSize = "13px";
+        consentWrap.style.lineHeight = "1.5";
+        consentWrap.style.color = "#334155";
+        const consentId = `consent-${form.id || "form"}-${Math.random()
+          .toString(36)
+          .slice(2, 7)}`;
+        consentWrap.innerHTML = `<label for="${consentId}" style="display:flex;align-items:flex-start;gap:8px;cursor:pointer;font-weight:500;"><input id="${consentId}" name="privacy_consent" type="checkbox" value="accepted" required style="margin-top:3px;width:16px;height:16px;flex-shrink:0;accent-color:#0f766e;" /><span>I consent to Khosla Stone Kidney &amp; Surgical Centre collecting and using my contact details and shared symptoms solely to schedule my consultation or respond to my inquiry, in accordance with our <a href="/privacy-policy/" style="color:#0f766e;font-weight:600;text-decoration:underline;">Privacy Policy</a>.</span></label>`;
+        submitBtn.parentElement?.insertBefore(consentWrap, submitBtn);
+        const insertedWrap = consentWrap;
+        cleanups.push(() => insertedWrap.remove());
+      }
+
       const validateInput = (el: HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement) => {
         if (el.type === "hidden" || el.disabled) return true;
+        if (el instanceof HTMLInputElement && el.type === "checkbox") {
+          const validCheck = el.checkValidity();
+          el.setAttribute("aria-invalid", validCheck ? "false" : "true");
+          return validCheck;
+        }
         const val = (el.value || "").trim();
         let valid = el.checkValidity();
 

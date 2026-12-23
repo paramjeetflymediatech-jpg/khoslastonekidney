@@ -162,7 +162,7 @@ export async function POST(request: Request) {
     ).trim();
     const categoryBadge = String(body.category_badge || "Urology Insights").trim();
     const featuredImage = String(
-      body.featured_image || "/assets/images/og-share-preview.png"
+      body.featured_image || "/assets/images/og-share-preview.webp"
     ).trim();
 
     const plainText = articleHtml.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();

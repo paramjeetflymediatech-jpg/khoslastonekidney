@@ -126,7 +126,7 @@ export async function POST(request: Request) {
             "og:description": seoDesc,
             "og:url": canonical,
             "og:type": safeCategory === "blog" ? "article" : "website",
-            "og:image": `${baseUrl}/assets/images/og-share-preview.png`,
+            "og:image": `${baseUrl}/assets/images/og-share-preview.webp`,
           };
     const twitterJson =
       body.twitter_json && typeof body.twitter_json === "object"

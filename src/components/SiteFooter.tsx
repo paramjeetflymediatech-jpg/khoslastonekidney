@@ -328,6 +328,12 @@ export function SiteFooter() {
             Designed and Developed by Flymedia Technology
           </p>
           <div className="footer-bottom-meta">
+            <Link className="footer-meta-text" href="/privacy-policy/" style={{ textDecoration: "underline" }}>
+              Privacy Policy
+            </Link>
+            <span aria-hidden="true" className="footer-meta-divider">
+              •
+            </span>
             <span className="footer-meta-pill">NABH Pre-Accredited</span>
             <span aria-hidden="true" className="footer-meta-divider">
               •

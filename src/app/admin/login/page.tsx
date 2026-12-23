@@ -8,6 +8,8 @@ export default function AdminLoginPage() {
   const router = useRouter();
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
+  const [twoFactorCode, setTwoFactorCode] = useState("");
+  const [needsTwoFactor, setNeedsTwoFactor] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
@@ -25,9 +27,22 @@ export default function AdminLoginPage() {
       const res = await fetch("/api/admin/auth/login/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ username: username.trim(), password }),
+        body: JSON.stringify({
+          username: username.trim(),
+          password,
+          twoFactorCode: twoFactorCode.trim() || undefined,
+        }),
       });
-      const data = (await res.json()) as { error?: string; ok?: boolean };
+      const data = (await res.json()) as {
+        error?: string;
+        ok?: boolean;
+        requiresTwoFactor?: boolean;
+      };
+      if (data.requiresTwoFactor && !data.ok) {
+        setNeedsTwoFactor(true);
+        setError(data.error || "Please enter your 2-step verification code.");
+        return;
+      }
       if (!res.ok || !data.ok) {
         setError(data.error || "Sign in failed.");
         return;
@@ -125,6 +140,25 @@ export default function AdminLoginPage() {
               onChange={(e) => setPassword(e.target.value)}
             />
           </div>
+
+          {needsTwoFactor ? (
+            <div className="adm-field">
+              <label htmlFor="adminTwoFactor">2-Step Verification Code</label>
+              <input
+                autoComplete="one-time-code"
+                className="adm-input"
+                enterKeyHint="done"
+                id="adminTwoFactor"
+                inputMode="numeric"
+                name="twoFactorCode"
+                placeholder="6-digit authenticator code or PIN"
+                required
+                type="text"
+                value={twoFactorCode}
+                onChange={(e) => setTwoFactorCode(e.target.value)}
+              />
+            </div>
+          ) : null}
 
           <button
             className="adm-btn adm-btn-primary"

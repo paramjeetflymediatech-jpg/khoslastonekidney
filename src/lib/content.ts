@@ -13,12 +13,12 @@ import type {
 } from "@/types/site";
 
 const LEGACY_404_FALLBACKS: Record<string, string> = {
-  "/assets/images/blog/Kidney-Stone.png": "/assets/images/og-share-preview.png",
+  "/assets/images/blog/Kidney-Stone.png": "/assets/images/og-share-preview.webp",
   "/assets/images/general/banner-urology.jpg": "/assets/images/banner/banner1.webp",
   "/wp-content/uploads/2022/06/about-us-1.jpg": "/assets/images/banner/banner1.webp",
   "/wp-content/uploads/2022/06/about-us-2-2.jpg": "/assets/images/banner/banner1.webp",
   "/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg":
-    "/assets/images/our team/our-team..rajesh-khosla.avif",
+    "/assets/images/our team/our-team..rajesh-khosla.webp",
   "/wp-content/uploads/2022/06/virtual-tour3.jpg":
     "/assets/images/vitrual-tour/virtual-tour1.webp",
   "/wp-content/uploads/2022/06/virtual-tour8.jpg":
@@ -110,7 +110,7 @@ export function resolveBlogFeaturedImage(params: {
     }
   }
 
-  return "/assets/images/og-share-preview.png";
+  return "/assets/images/og-share-preview.webp";
 }
 
 interface PageRow extends RowDataPacket {
@@ -411,6 +411,51 @@ export const getBlogsSummary = cache(async (): Promise<BlogSummaryItem[]> => {
   });
 });
 
+export const getRelatedBlogs = cache(
+  async (slug: string, count = 6): Promise<BlogSummaryItem[]> => {
+    const all = await getBlogsSummary();
+    if (all.length <= 1) return [];
+    const idx = all.findIndex((b) => b.slug === slug);
+    const baseIdx = idx === -1 ? 0 : idx;
+    const total = all.length;
+    const offsets = [1, 2, 3, 7, 29, 73];
+    const picked: BlogSummaryItem[] = [];
+    const seen = new Set<string>([slug]);
+
+    for (const off of offsets) {
+      if (picked.length >= count) break;
+      const item = all[(baseIdx + off) % total];
+      if (item && !seen.has(item.slug)) {
+        seen.add(item.slug);
+        picked.push(item);
+      }
+    }
+    for (let i = 0; i < total && picked.length < count; i++) {
+      const item = all[i];
+      if (item && !seen.has(item.slug)) {
+        seen.add(item.slug);
+        picked.push(item);
+      }
+    }
+    return picked;
+  }
+);
+
+export function detectPageLanguage(
+  page?: {
+    content?: { h1?: string; text?: string };
+    seo?: { title?: string };
+  } | null
+): "hi" | "pa" | "en" {
+  if (!page) return "en";
+  const sample = `${page.content?.h1 || ""} ${page.seo?.title || ""} ${(
+    page.content?.text || ""
+  ).slice(0, 600)}`;
+  if (/[\u0A00-\u0A7F]/.test(sample)) return "pa";
+  if (/[\u0900-\u097F]/.test(sample)) return "hi";
+  return "en";
+}
+
 export const getSitemapEntries = cache(async (): Promise<SitemapEntry[]> => {
   return cachedQuery("sitemap_entries", CONTENT_TTL_MS, async () => {
     const pool = getPool();
@@ -649,6 +694,18 @@ export function prepareMainHtml(
       }
     }
   }
+
+  // Lazy-load non-critical / below-the-fold images unless already configured
+  html = html.replace(/<img\b([^>]*)>/gi, (full, attrs: string) => {
+    if (
+      /\bloading\s*=/i.test(attrs) ||
+      /\bfetchpriority\s*=\s*["']high["']/i.test(attrs) ||
+      /\bhsp-slide-img\b/i.test(attrs)
+    ) {
+      return full;
+    }
+    return `<img loading="lazy"${attrs}>`;
+  });
 
   // Wrap raw tables that do not already sit inside a responsive scroll wrapper
   html = html.replace(

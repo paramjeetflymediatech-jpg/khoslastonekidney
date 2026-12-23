@@ -1,0 +1,71 @@
+{
+  "url": "https://khoslastonekidney.com/privacy-policy/",
+  "final_url": "https://khoslastonekidney.com/privacy-policy/",
+  "slug": "privacy-policy",
+  "category": "core",
+  "status_code": 200,
+  "sitemap": {
+    "url": "https://khoslastonekidney.com/privacy-policy/",
+    "slug": "privacy-policy",
+    "category": "core",
+    "lastmod": "2026-12-23",
+    "changefreq": "monthly",
+    "priority": "0.60"
+  },
+  "seo": {
+    "title": "Privacy Policy | Khosla Stone Kidney & Surgical Centre",
+    "description": "Learn how Khosla Stone Kidney & Surgical Centre, Ludhiana collects, protects, and uses patient contact and appointment request details under applicable Indian data protection rules.",
+    "keywords": "privacy policy, khosla stone kidney, patient data privacy",
+    "canonical": "https://khoslastonekidney.com/privacy-policy/",
+    "robots": "index, follow",
+    "og": {
+      "og:site_name": "Khosla Stone Kidney & Surgical Centre",
+      "og:type": "website",
+      "og:title": "Privacy Policy | Khosla Stone Kidney & Surgical Centre",
+      "og:description": "Learn how Khosla Stone Kidney & Surgical Centre, Ludhiana collects, protects, and uses patient contact and appointment request details under applicable Indian data protection rules.",
+      "og:url": "https://khoslastonekidney.com/privacy-policy/",
+      "og:image": "https://khoslastonekidney.com/assets/images/og-share-preview.webp"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Privacy Policy | Khosla Stone Kidney & Surgical Centre",
+      "twitter:description": "Learn how Khosla Stone Kidney & Surgical Centre, Ludhiana collects, protects, and uses patient contact and appointment request details under applicable Indian data protection rules.",
+      "twitter:image": "https://khoslastonekidney.com/assets/images/og-share-preview.webp"
+    },
+    "other_meta": {},
+    "json_ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Privacy Policy",
+        "description": "Learn how Khosla Stone Kidney & Surgical Centre, Ludhiana collects, protects, and uses patient contact and appointment request details under applicable Indian data protection rules.",
+        "url": "https://khoslastonekidney.com/privacy-policy/"
+      }
+    ]
+  },
+  "content": {
+    "h1": "Privacy Policy",
+    "headings": [],
+    "breadcrumbs": [
+      "Home",
+      "Privacy Policy"
+    ],
+    "word_count": 220,
+    "text": "Learn how Khosla Stone Kidney & Surgical Centre, Ludhiana collects, protects, and uses patient contact and appointment request details under applicable Indian data protection rules.",
+    "main_html": "<section style=\"background:linear-gradient(135deg,#081d28 0%,#0d3b4f 100%);color:#ffffff;padding:56px 0;\">\n  <div class=\"container\" style=\"max-width:1040px;margin:0 auto;padding:0 20px;\">\n    <p style=\"margin:0 0 10px;font-size:13px;color:#5eead4;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;\">Patient Data &amp; Privacy Notice</p>\n    <h1 style=\"font-family:var(--font-lora),Georgia,serif;font-size:clamp(28px,3.2vw,40px);margin:0 0 12px;color:#ffffff;\">Privacy Policy</h1>\n    <p style=\"margin:0;color:#cbd5e1;font-size:15.5px;max-width:720px;line-height:1.65;\">Effective Date: December 23, 2026 • Khosla Stone Kidney &amp; Surgical Centre, 451 Model Town, Ludhiana, Punjab.</p>\n  </div>\n</section>\n<main id=\"mainContent\" style=\"background:#f8fafc;padding:48px 0 72px;\">\n  <div class=\"container\" style=\"max-width:1040px;margin:0 auto;padding:0 20px;\">\n    <article style=\"background:#ffffff;border:1px solid #e2e8f0;border-radius:16px;padding:34px 38px;color:#334155;line-height:1.8;font-size:16px;\">\n      <h2 style=\"font-family:var(--font-lora),Georgia,serif;color:#0a2540;margin-top:0;\">1. Information We Collect</h2>\n      <p>When you submit an appointment request or contact inquiry on <strong>khoslastonekidney.com</strong>, we collect only the details you voluntarily provide: your name, mobile phone number, optional email address, preferred consultation date, city, selected department, and brief symptoms or notes.</p>\n\n      <h2 style=\"font-family:var(--font-lora),Georgia,serif;color:#0a2540;\">2. Purpose of Processing &amp; Consent</h2>\n      <p>Your personal and health-related inquiry details are used strictly to coordinate medical appointments, callback requests, diagnostic guidance, and hospital communication from our care team. We do not sell, rent, or share patient inquiry details with third-party marketers.</p>\n\n      <h2 style=\"font-family:var(--font-lora),Georgia,serif;color:#0a2540;\">3. Security &amp; Retention</h2>\n      <p>Form submissions are protected by HTTPS transport encryption, Cloudflare Turnstile anti-spam verification, and access-controlled database storage. Records are retained only as long as necessary to fulfill patient scheduling and legal obligations.</p>\n\n      <h2 style=\"font-family:var(--font-lora),Georgia,serif;color:#0a2540;\">4. Your Rights Under Indian Data Protection Law</h2>\n      <p>In alignment with India&rsquo;s Digital Personal Data Protection (DPDP) framework, you may request access to, correction of, or erasure of your inquiry records at any time by contacting our hospital desk.</p>\n\n      <h2 style=\"font-family:var(--font-lora),Georgia,serif;color:#0a2540;\">5. Contact &amp; Grievance Desk</h2>\n      <p>For privacy questions or data removal requests, please contact:<br/>\n      <strong>Khosla Stone Kidney &amp; Surgical Centre</strong><br/>\n      451, Near Char Khamba Chowk, Model Town, Ludhiana, Punjab 141002<br/>\n      Phone: <a href=\"tel:+919878027290\" style=\"color:#0f766e;font-weight:600;\">+91-98780-27290</a> / <a href=\"tel:+919815825257\" style=\"color:#0f766e;font-weight:600;\">+91-98158-25257</a><br/>\n      Email: <a href=\"mailto:khosladeepika@rocketmail.com\" style=\"color:#0f766e;font-weight:600;\">khosladeepika@rocketmail.com</a></p>\n    </article>\n  </div>\n</main>",
+    "inline_styles": [],
+    "inline_scripts": []
+  },
+  "media": {
+    "images": [],
+    "background_images": [],
+    "embeds": [],
+    "documents": [],
+    "video_links_in_scripts": [],
+    "stylesheets": []
+  },
+  "links": {
+    "internal": [],
+    "external": []
+  }
+}

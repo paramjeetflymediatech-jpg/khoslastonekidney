@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { detectPageLanguage } from "@/lib/content";
 import type { PageData } from "@/types/site";
 
 const SITE_URL = "https://khoslastonekidney.com";
-const DEFAULT_OG_IMAGE = "/assets/images/og-share-preview.png";
+const DEFAULT_OG_IMAGE = "/assets/images/og-share-preview.webp";
 
 function toLocalOrAbsoluteImage(rawUrl?: string): string {
   if (!rawUrl) return DEFAULT_OG_IMAGE;
@@ -51,6 +52,9 @@ export function buildPageMetadata(page: PageData): Metadata {
 
   const noIndex = seo.robots.toLowerCase().includes("noindex");
   const noFollow = seo.robots.toLowerCase().includes("nofollow");
+  const pageLang = detectPageLanguage(page);
+  const ogLocale =
+    pageLang === "hi" ? "hi_IN" : pageLang === "pa" ? "pa_IN" : "en_IN";
 
   return {
     title: {
@@ -75,7 +79,7 @@ export function buildPageMetadata(page: PageData): Metadata {
       url: `${SITE_URL}${canonicalPath}`,
       siteName: seo.og["og:site_name"] || "Khosla Stone Kidney & Surgical Centre",
       type: isArticle ? "article" : "website",
-      locale: "en_IN",
+      locale: ogLocale,
       images: [
         {
           url: ogImage,

@@ -26,6 +26,42 @@ body {
   contain: layout style;
 }
 
+/* Accessible >= 24x24px touch target on carousel pagination dots while keeping crisp 10px indicator */
+.hsp-carousel-dots {
+  gap: 4px !important;
+}
+
+.hsp-dot {
+  width: 24px !important;
+  height: 24px !important;
+  min-width: 24px !important;
+  min-height: 24px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer;
+}
+
+.hsp-dot::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(15, 23, 42, 0.35);
+  transition: all 0.2s ease;
+}
+
+.hsp-dot.active::before {
+  width: 20px;
+  background: #14b8a6;
+  border-color: #ffffff;
+}
+
 .hsp-quick-marquee-wrapper {
   min-height: 54px;
   contain: layout style;
@@ -37,11 +73,14 @@ body {
 }
 
 .hsp-stage-section,
+.hsp-unified-about-section,
+.hsp-dual-trust-section,
 .hsp-testi-section,
 .hsp-full-faq-section,
-.hsp-blog-section {
+.hsp-blog-section,
+.hsp-cashless-section {
   content-visibility: auto;
-  contain-intrinsic-size: auto 520px;
+  contain-intrinsic-size: auto 480px;
 }
 
 .page-content-root,

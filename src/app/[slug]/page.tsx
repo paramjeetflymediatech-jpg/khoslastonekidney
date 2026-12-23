@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { notFound, permanentRedirect, redirect } from "next/navigation";
 import { DynamicFaqSection } from "@/components/DynamicFaqSection";
+import { RelatedBlogsSection } from "@/components/RelatedBlogsSection";
 import {
   getPageBySlug,
   getPageFaqs,
   getRedirectMatch,
+  getRelatedBlogs,
   prepareMainHtml,
 } from "@/lib/content";
 import { buildPageMetadata } from "@/lib/seo";
@@ -42,6 +44,9 @@ export default async function DynamicSitePage({
     notFound();
   }
 
+  const relatedBlogs =
+    page.category === "blog" ? await getRelatedBlogs(page.slug, 6) : [];
+
   const { html: contentHtml, hasInlineFaqContainer } = prepareMainHtml(
     page,
     faqs
@@ -52,6 +57,9 @@ export default async function DynamicSitePage({
       <div dangerouslySetInnerHTML={{ __html: contentHtml }} />
       {!hasInlineFaqContainer && faqs.length > 0 ? (
         <DynamicFaqSection faqs={faqs} />
+      ) : null}
+      {relatedBlogs.length > 0 ? (
+        <RelatedBlogsSection blogs={relatedBlogs} />
       ) : null}
     </>
   );

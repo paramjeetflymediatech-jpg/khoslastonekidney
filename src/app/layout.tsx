@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans, Lora } from "next/font/google";
 import { headers } from "next/headers";
+import Script from "next/script";
 import { HeadSyncOnNavigation } from "@/components/HeadSyncOnNavigation";
 import { JsonLdScripts } from "@/components/JsonLdScripts";
 import { PageInteractiveEnhancer } from "@/components/PageInteractiveEnhancer";
@@ -8,6 +9,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import {
+  detectPageLanguage,
   getPageBySlug,
   getPageFaqs,
   getSiteSettings,
@@ -15,6 +17,10 @@ import {
   pathnameToSlug,
 } from "@/lib/content";
 import { renderSnippetNodes } from "@/lib/script-snippets";
+import "../../public/assets/css/style.css";
+import "../../public/assets/css/responsive.css";
+import "../../public/assets/css/home-clean-theme.css";
+import "../../public/assets/css/logo-marquee.css";
 import "./globals.css";
 
 export const dynamic = "force-dynamic";
@@ -116,9 +122,14 @@ export default async function RootLayout({
     process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ||
     ""
   ).trim();
+  const pageLang = detectPageLanguage(currentPage);
+  const gaId = (siteSettings.ga_id || "").trim();
+  const gtmId = (siteSettings.gtm_id || "").trim();
+  const hasValidGa = /^G-[A-Z0-9]+$/i.test(gaId) && !globalHeaderScripts.includes(gaId);
+  const hasValidGtm = /^GTM-[A-Z0-9]+$/i.test(gtmId) && !globalHeaderScripts.includes(gtmId);
 
   return (
-    <html className={`${dmSans.variable} ${lora.variable}`} lang="en">
+    <html className={`${dmSans.variable} ${lora.variable}`} lang={pageLang}>
       <head>
         <link crossOrigin="anonymous" href="https://cdnjs.cloudflare.com" rel="preconnect" />
         {slug === "index" ? (
@@ -140,35 +151,12 @@ export default async function RootLayout({
           </>
         ) : null}
 
-        <link href="/assets/css/style.css" rel="stylesheet" />
-        <link href="/assets/css/responsive.css" rel="stylesheet" />
-        <link href="/assets/css/home-clean-theme.css" rel="stylesheet" />
-
-        {/* Non-blocking delivery for below-the-fold marquee CSS and external Font Awesome */}
-        <link
-          href="/assets/css/logo-marquee.css"
-          id="marquee-stylesheet"
-          media="print"
-          rel="stylesheet"
-        />
-        <link
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-          id="fa-stylesheet"
-          media="print"
-          rel="stylesheet"
-        />
         <noscript>
-          <link href="/assets/css/logo-marquee.css" rel="stylesheet" />
           <link
             href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
             rel="stylesheet"
           />
         </noscript>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(){["marquee-stylesheet","fa-stylesheet"].forEach(function(id){var el=document.getElementById(id);if(!el)return;if(el.sheet)el.media="all";else el.addEventListener("load",function(){el.media="all";});});})();`,
-          }}
-        />
 
         {/* Dynamic per-page stylesheets from MySQL (kept strictly in <head>) */}
         {extraCss.map((href) => (
@@ -216,6 +204,22 @@ export default async function RootLayout({
 
         {/* Global Footer Scripts configured in Admin Panel */}
         {renderSnippetNodes(globalFooterScripts, "footer", "global-footer")}
+        {hasValidGtm ? (
+          <Script id="khosla-gtm" strategy="lazyOnload">
+            {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${gtmId}');`}
+          </Script>
+        ) : null}
+        {hasValidGa && !hasValidGtm ? (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}
+              strategy="lazyOnload"
+            />
+            <Script id="khosla-ga4" strategy="lazyOnload">
+              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${gaId}');`}
+            </Script>
+          </>
+        ) : null}
       </body>
     </html>
   );

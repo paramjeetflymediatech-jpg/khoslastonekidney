@@ -14,11 +14,37 @@ export function HeadSyncOnNavigation() {
   const isInitialMount = useRef(true);
 
   useEffect(() => {
+    // Load non-critical Font Awesome icons when idle after hydration (avoids blocking LCP & TBT)
+    let idleHandle: number | null = null;
+    const injectFontAwesome = () => {
+      if (!document.getElementById("fa-stylesheet")) {
+        const faLink = document.createElement("link");
+        faLink.id = "fa-stylesheet";
+        faLink.rel = "stylesheet";
+        faLink.href =
+          "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css";
+        document.head.appendChild(faLink);
+      }
+    };
+    if (typeof window.requestIdleCallback === "function") {
+      idleHandle = window.requestIdleCallback(injectFontAwesome, { timeout: 1200 });
+    } else {
+      idleHandle = window.setTimeout(injectFontAwesome, 150);
+    }
+
     // SSR already placed the initial page's <link>, <style>, and <script type="application/ld+json"> inside <head>.
     // Only sync <head> dynamically after client-side <Link> route transitions.
     if (isInitialMount.current) {
       isInitialMount.current = false;
-      return;
+      return () => {
+        if (idleHandle !== null) {
+          if (typeof window.cancelIdleCallback === "function") {
+            window.cancelIdleCallback(idleHandle);
+          } else {
+            window.clearTimeout(idleHandle);
+          }
+        }
+      };
     }
 
     let cancelled = false;

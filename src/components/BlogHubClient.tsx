@@ -2,13 +2,23 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import { BLOG_PAGE_SIZE } from "@/lib/blog-constants";
 import type { BlogSummaryItem } from "@/types/site";
 
-const PAGE_SIZE = 24;
+function pageHref(pageNum: number): string {
+  return pageNum <= 1 ? "/blog/" : `/blog/page/${pageNum}/`;
+}
 
-export function BlogHubClient({ blogs }: { blogs: BlogSummaryItem[] }) {
+export function BlogHubClient({
+  blogs,
+  initialPage = 1,
+}: {
+  blogs: BlogSummaryItem[];
+  initialPage?: number;
+}) {
+  const safeInit = Number.isFinite(initialPage) && initialPage >= 1 ? initialPage : 1;
   const [query, setQuery] = useState("");
-  const [page, setPage] = useState(1);
+  const [page, setPage] = useState(safeInit);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -22,10 +32,11 @@ export function BlogHubClient({ blogs }: { blogs: BlogSummaryItem[] }) {
     );
   }, [blogs, query]);
 
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
-  const safePage = Math.min(page, totalPages);
-  const sliceStart = (safePage - 1) * PAGE_SIZE;
-  const pageItems = filtered.slice(sliceStart, sliceStart + PAGE_SIZE);
+  const totalPages = Math.max(1, Math.ceil(filtered.length / BLOG_PAGE_SIZE));
+  const activePage = query.trim() ? page : safeInit;
+  const safePage = Math.min(Math.max(1, activePage), totalPages);
+  const sliceStart = (safePage - 1) * BLOG_PAGE_SIZE;
+  const pageItems = filtered.slice(sliceStart, sliceStart + BLOG_PAGE_SIZE);
 
   const pageNumbers = useMemo(() => {
     const nums: Array<number | "ellipsis"> = [];
@@ -106,7 +117,7 @@ export function BlogHubClient({ blogs }: { blogs: BlogSummaryItem[] }) {
                 const href = `/${post.slug}/`;
                 const imgSrc =
                   post.featured_image_local ||
-                  "/assets/images/og-share-preview.png";
+                  "/assets/images/og-share-preview.webp";
                 return (
                   <article className="blog-card" key={post.slug}>
                     <div className="blog-card-thumb">
@@ -178,62 +189,126 @@ export function BlogHubClient({ blogs }: { blogs: BlogSummaryItem[] }) {
                 marginTop: "44px",
               }}
             >
-              <button
-                className="blog-search-clear"
-                disabled={safePage <= 1}
-                type="button"
-                onClick={() => {
-                  setPage((p) => Math.max(1, p - 1));
-                  window.scrollTo({ top: 240, behavior: "smooth" });
-                }}
-              >
-                ← Prev
-              </button>
-
-              {pageNumbers.map((num, idx) =>
-                num === "ellipsis" ? (
-                  <span
-                    key={`el-${idx}`}
-                    style={{ padding: "0 6px", color: "#64748b" }}
-                  >
-                    …
-                  </span>
-                ) : (
+              {query.trim() ? (
+                <>
                   <button
-                    key={num}
-                    aria-current={num === safePage ? "page" : undefined}
                     className="blog-search-clear"
-                    style={
-                      num === safePage
-                        ? {
-                            background: "#0f766e",
-                            color: "#ffffff",
-                            borderColor: "#0f766e",
-                          }
-                        : undefined
-                    }
+                    disabled={safePage <= 1}
                     type="button"
                     onClick={() => {
-                      setPage(num);
+                      setPage((p) => Math.max(1, p - 1));
                       window.scrollTo({ top: 240, behavior: "smooth" });
                     }}
                   >
-                    {num}
+                    ← Prev
                   </button>
-                )
-              )}
 
-              <button
-                className="blog-search-clear"
-                disabled={safePage >= totalPages}
-                type="button"
-                onClick={() => {
-                  setPage((p) => Math.min(totalPages, p + 1));
-                  window.scrollTo({ top: 240, behavior: "smooth" });
-                }}
-              >
-                Next →
-              </button>
+                  {pageNumbers.map((num, idx) =>
+                    num === "ellipsis" ? (
+                      <span
+                        key={`el-${idx}`}
+                        style={{ padding: "0 6px", color: "#64748b" }}
+                      >
+                        …
+                      </span>
+                    ) : (
+                      <button
+                        key={num}
+                        aria-current={num === safePage ? "page" : undefined}
+                        className="blog-search-clear"
+                        style={
+                          num === safePage
+                            ? {
+                                background: "#0f766e",
+                                color: "#ffffff",
+                                borderColor: "#0f766e",
+                              }
+                            : undefined
+                        }
+                        type="button"
+                        onClick={() => {
+                          setPage(num);
+                          window.scrollTo({ top: 240, behavior: "smooth" });
+                        }}
+                      >
+                        {num}
+                      </button>
+                    )
+                  )}
+
+                  <button
+                    className="blog-search-clear"
+                    disabled={safePage >= totalPages}
+                    type="button"
+                    onClick={() => {
+                      setPage((p) => Math.min(totalPages, p + 1));
+                      window.scrollTo({ top: 240, behavior: "smooth" });
+                    }}
+                  >
+                    Next →
+                  </button>
+                </>
+              ) : (
+                <>
+                  {safePage > 1 ? (
+                    <Link className="blog-search-clear" href={pageHref(safePage - 1)}>
+                      ← Prev
+                    </Link>
+                  ) : (
+                    <span
+                      aria-disabled="true"
+                      className="blog-search-clear"
+                      style={{ opacity: 0.45, pointerEvents: "none" }}
+                    >
+                      ← Prev
+                    </span>
+                  )}
+
+                  {pageNumbers.map((num, idx) =>
+                    num === "ellipsis" ? (
+                      <span
+                        key={`el-${idx}`}
+                        style={{ padding: "0 6px", color: "#64748b" }}
+                      >
+                        …
+                      </span>
+                    ) : (
+                      <Link
+                        key={num}
+                        aria-current={num === safePage ? "page" : undefined}
+                        className="blog-search-clear"
+                        href={pageHref(num)}
+                        style={
+                          num === safePage
+                            ? {
+                                background: "#0f766e",
+                                color: "#ffffff",
+                                borderColor: "#0f766e",
+                                textDecoration: "none",
+                              }
+                            : { textDecoration: "none" }
+                        }
+                      >
+                        {num}
+                      </Link>
+                    )
+                  )}
+
+                  {safePage < totalPages ? (
+                    <Link className="blog-search-clear" href={pageHref(safePage + 1)}>
+                      Next →
+                    </Link>
+                  ) : (
+                    <span
+                      aria-disabled="true"
+                      className="blog-search-clear"
+                      style={{ opacity: 0.45, pointerEvents: "none" }}
+                    >
+                      Next →
+                    </span>
+                  )}
+                </>
+              )}
             </nav>
           ) : null}
         </div>

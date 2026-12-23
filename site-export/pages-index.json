@@ -2000,22 +2000,6 @@
     "is_redirect": false
   },
   {
-    "url": "https://khoslastonekidney.com/major-reasons-for-prostate-cancer/",
-    "final_url": "https://khoslastonekidney.com/major-reasons-for-prostate-cancer/",
-    "slug": "major-reasons-for-prostate-cancer",
-    "category": "blog",
-    "status_code": 200,
-    "title": "Is inflammation one of the major reasons for prostate cancer? | Khosla Stone Kidney & Surgical Centre",
-    "description": "Are you worried about your prostate health? Get medical assistance at the earliest. The expert team of urologists at Khosla Stone Kidney & Surgical Centre will guide you towards making the right choice.",
-    "canonical": "https://khoslastonekidney.com/major-reasons-for-prostate-cancer/",
-    "h1": "Is inflammation one of the major reasons for prostate cancer?",
-    "word_count": 429,
-    "image_count": 4,
-    "json_path": "pages/blog/major-reasons-for-prostate-cancer.json",
-    "raw_html_path": "raw-html/blog/major-reasons-for-prostate-cancer.html",
-    "is_redirect": false
-  },
-  {
     "url": "https://khoslastonekidney.com/men-prostate-enlargement-symptoms/",
     "final_url": "https://khoslastonekidney.com/men-prostate-enlargement-symptoms/",
     "slug": "men-prostate-enlargement-symptoms",
@@ -4462,5 +4446,15 @@
     "json_path": "pages/specialty/trans-urethral-surgery.json",
     "raw_html_path": "raw-html/specialty/trans-urethral-surgery.html",
     "is_redirect": false
+  },
+  {
+    "url": "https://khoslastonekidney.com/privacy-policy/",
+    "final_url": "https://khoslastonekidney.com/privacy-policy/",
+    "slug": "privacy-policy",
+    "category": "core",
+    "title": "Privacy Policy | Khosla Stone Kidney & Surgical Centre",
+    "canonical": "https://khoslastonekidney.com/privacy-policy/",
+    "is_redirect": false,
+    "json_path": "pages/core/privacy-policy.json"
   }
 ]

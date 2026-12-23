@@ -32,6 +32,7 @@ export const urlValidationConfig = {
   // Static/framework/API prefixes bypassed by page-slug special character checks
   bypassPrefixes: [
     "/_next/",
+    "/__nextjs",
     "/api/",
     "/assets/",
     "/wp-content/",

@@ -135,6 +135,164 @@ interface AdminUserRow extends RowDataPacket {
   role: "admin" | "editor";
 }
 
+const LOGIN_ATTEMPT_WINDOW_MS = 15 * 60 * 1000;
+const LOGIN_MAX_ATTEMPTS = 10;
+
+declare global {
+  var __khoslaAdminLoginAttempts:
+    | Map<string, { count: number; resetAt: number }>
+    | undefined;
+}
+
+function getAttemptMap() {
+  if (!globalThis.__khoslaAdminLoginAttempts) {
+    globalThis.__khoslaAdminLoginAttempts = new Map();
+  }
+  return globalThis.__khoslaAdminLoginAttempts;
+}
+
+export function getClientIp(request: Request): string {
+  const xff = request.headers.get("x-forwarded-for") || "";
+  const first = xff.split(",")[0]?.trim();
+  return (
+    first ||
+    request.headers.get("cf-connecting-ip")?.trim() ||
+    request.headers.get("x-real-ip")?.trim() ||
+    "unknown"
+  );
+}
+
+export function isAdminIpAllowed(clientIp: string): boolean {
+  const raw = (getEnvValue("ADMIN_ALLOWED_IPS") || "").trim();
+  if (!raw) return true;
+  const normalized = clientIp.replace(/^::ffff:/i, "").trim();
+  if (
+    normalized === "127.0.0.1" ||
+    normalized === "::1" ||
+    normalized === "localhost"
+  ) {
+    return true;
+  }
+  const allowList = raw
+    .split(/[,\s]+/)
+    .map((s) => s.trim().replace(/^::ffff:/i, ""))
+    .filter(Boolean);
+  return allowList.some((allowed) =>
+    allowed.endsWith(".") ? normalized.startsWith(allowed) : normalized === allowed
+  );
+}
+
+export function checkLoginRateLimit(clientIp: string): {
+  allowed: boolean;
+  retryAfterSec?: number;
+} {
+  const map = getAttemptMap();
+  const now = Date.now();
+  const rec = map.get(clientIp);
+  if (!rec || now >= rec.resetAt) {
+    return { allowed: true };
+  }
+  if (rec.count >= LOGIN_MAX_ATTEMPTS) {
+    return {
+      allowed: false,
+      retryAfterSec: Math.max(1, Math.ceil((rec.resetAt - now) / 1000)),
+    };
+  }
+  return { allowed: true };
+}
+
+export function recordFailedLogin(clientIp: string): void {
+  const map = getAttemptMap();
+  const now = Date.now();
+  const rec = map.get(clientIp);
+  if (!rec || now >= rec.resetAt) {
+    map.set(clientIp, { count: 1, resetAt: now + LOGIN_ATTEMPT_WINDOW_MS });
+  } else {
+    rec.count += 1;
+  }
+}
+
+export function clearFailedLogins(clientIp: string): void {
+  getAttemptMap().delete(clientIp);
+}
+
+function decodeBase32(base32: string): Buffer {
+  const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567";
+  const cleaned = base32.toUpperCase().replace(/=+$/, "").replace(/[^A-Z2-7]/g, "");
+  let bits = 0;
+  let value = 0;
+  const bytes: number[] = [];
+  for (const ch of cleaned) {
+    const idx = alphabet.indexOf(ch);
+    if (idx === -1) continue;
+    value = (value << 5) | idx;
+    bits += 5;
+    if (bits >= 8) {
+      bytes.push((value >>> (bits - 8)) & 255);
+      bits -= 8;
+    }
+  }
+  return Buffer.from(bytes);
+}
+
+function computeHotp(secretBuf: Buffer, counter: number): string {
+  const buf = Buffer.alloc(8);
+  let val = counter;
+  for (let i = 7; i >= 0; i--) {
+    buf[i] = val & 0xff;
+    val = Math.floor(val / 256);
+  }
+  const hmac = crypto.createHmac("sha1", secretBuf).update(buf).digest();
+  const offset = hmac[hmac.length - 1] & 0x0f;
+  const code =
+    ((hmac[offset] & 0x7f) << 24) |
+    ((hmac[offset + 1] & 0xff) << 16) |
+    ((hmac[offset + 2] & 0xff) << 8) |
+    (hmac[offset + 3] & 0xff);
+  return String(code % 1_000_000).padStart(6, "0");
+}
+
+export function isTwoFactorEnabled(): boolean {
+  return Boolean(
+    (getEnvValue("ADMIN_TOTP_SECRET") || "").trim() ||
+      (getEnvValue("ADMIN_LOGIN_PIN") || "").trim()
+  );
+}
+
+export function verifyTwoFactorCode(code: string): boolean {
+  const cleanCode = (code || "").replace(/\s+/g, "");
+  const pin = (getEnvValue("ADMIN_LOGIN_PIN") || "").trim();
+  const totpSecret = (getEnvValue("ADMIN_TOTP_SECRET") || "").trim();
+
+  if (!pin && !totpSecret) return true;
+  if (!cleanCode) return false;
+
+  if (pin) {
+    const a = Buffer.from(cleanCode);
+    const b = Buffer.from(pin);
+    if (a.length === b.length && crypto.timingSafeEqual(a, b)) return true;
+  }
+
+  if (totpSecret && /^\d{6}$/.test(cleanCode)) {
+    const keyBuf = decodeBase32(totpSecret);
+    if (keyBuf.length > 0) {
+      const step = Math.floor(Date.now() / 1000 / 30);
+      for (const delta of [-1, 0, 1]) {
+        const expected = computeHotp(keyBuf, step + delta);
+        if (
+          crypto.timingSafeEqual(
+            Buffer.from(cleanCode),
+            Buffer.from(expected)
+          )
+        ) {
+          return true;
+        }
+      }
+    }
+  }
+  return false;
+}
+
 export async function authenticateAdmin(
   username: string,
   password: string

@@ -563,7 +563,7 @@ export function AdminDashboard({
       }),
       reading_time: "4 min read",
       category_badge: "Urology Insights",
-      featured_image: "/assets/images/og-share-preview.png",
+      featured_image: "/assets/images/og-share-preview.webp",
       seo_title: "",
       seo_description: "",
       seo_keywords: "",
@@ -574,7 +574,7 @@ export function AdminDashboard({
         {
           "og:site_name": "Khosla Stone Kidney & Surgical Centre",
           "og:type": "article",
-          "og:image": "/assets/images/og-share-preview.png",
+          "og:image": "/assets/images/og-share-preview.webp",
         },
         null,
         2
@@ -582,7 +582,7 @@ export function AdminDashboard({
       twitter_json_str: JSON.stringify(
         {
           "twitter:card": "summary_large_image",
-          "twitter:image": "/assets/images/og-share-preview.png",
+          "twitter:image": "/assets/images/og-share-preview.webp",
         },
         null,
         2
@@ -618,7 +618,7 @@ export function AdminDashboard({
         reading_time: String(b.reading_time || ""),
         category_badge: String(b.category_badge || "Urology Insights"),
         featured_image: String(
-          b.featured_image || "/assets/images/og-share-preview.png"
+          b.featured_image || "/assets/images/og-share-preview.webp"
         ),
         seo_title: String(b.seo_title || ""),
         seo_description: String(b.seo_description || ""),
@@ -1025,7 +1025,7 @@ export function AdminDashboard({
           "og:site_name": "Khosla Stone Kidney & Surgical Centre",
           "og:type": "website",
           "og:image":
-            "https://khoslastonekidney.com/assets/images/og-share-preview.png",
+            "https://khoslastonekidney.com/assets/images/og-share-preview.webp",
         },
         null,
         2
@@ -2469,7 +2469,7 @@ export function AdminDashboard({
                     <input
                       className="adm-input"
                       id="blogOgImgInput"
-                      placeholder="/assets/images/og-share-preview.png"
+                      placeholder="/assets/images/og-share-preview.webp"
                       style={{ flex: "1 1 240px" }}
                       value={getPageOgImage(editingBlog.og_json_str)}
                       onChange={(e) => setBlogOgImage(e.target.value)}
@@ -3313,7 +3313,7 @@ export function AdminDashboard({
                     <input
                       className="adm-input"
                       id="edOgImage"
-                      placeholder="/assets/images/og-share-preview.png"
+                      placeholder="/assets/images/og-share-preview.webp"
                       style={{ flex: "1 1 240px" }}
                       value={getPageOgImage(editingPage.og_json_str)}
                       onChange={(e) => setPageOgImage(e.target.value)}
@@ -4176,7 +4176,7 @@ export function AdminDashboard({
                       <input
                         className="adm-input"
                         id="set-default_og_image"
-                        placeholder="/assets/images/og-share-preview.png"
+                        placeholder="/assets/images/og-share-preview.webp"
                         style={{ flex: "1 1 240px" }}
                         value={settings.default_og_image ?? ""}
                         onChange={(e) =>

@@ -54,7 +54,7 @@
         "alternateName": "Khosla Hospital",
         "url": "https://khoslastonekidney.com/",
         "logo": "https://khoslastonekidney.com/assets/images/logo/logo-khosla.webp",
-        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
+        "image": "https://khoslastonekidney.com/assets/images/banner/banner1.webp",
         "description": "Find the best Kidney Hospital in Ludhiana, Punjab where the most trusted and Award winning Khosla Stone Kidney & Surgical Centre provides urology, nephrology, and kidney treatments at an affordable cost.",
         "telephone": "+91-98158-25257",
         "emergencyTelephone": "+91-98780-27290",
@@ -84,7 +84,7 @@
               "Saturday"
             ],
             "opens": "09:00",
-            "closes": "20:00"
+            "closes": "14:00"
           },
           {
             "@type": "OpeningHoursSpecification",
@@ -117,82 +117,24 @@
         ]
       },
       {
-        "@context": "http://schema.org",
-        "@type": "Product",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5",
-          "reviewCount": "150"
-        },
-        "description": "Find the best urologist in Ludhiana, Punjab, where the most trusted and Award winning Urology Kidney Hospital in Ludhiana, Khosla Stone Kidney & Surgical Centre, provides urology, nephrology, and gallstones stones, kidney stones, and treatments at an affordable cost.",
-        "brand": {
-          "@type": "Brand",
-          "name": "Khosla Stone Kidney & Surgical Centre"
-        },
-        "name": "Urologist Treatments",
-        "sku": "1",
-        "mpn": "1",
-        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-1.jpg",
-        "offers": {
-          "@type": "AggregateOffer",
-          "priceCurrency": "INR",
-          "lowPrice": "2000",
-          "highPrice": "200000",
-          "offerCount": "2"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": {
-              "@type": "Person",
-              "name": "Jaspal Singh"
-            },
-            "datePublished": "2023-06-03",
-            "description": "Best doctor for urology. Dr Rajesh Khosla Urologist in Ludhiana is well qualified and very hard working. He has a very vast knowledge about his profession. This hospital has a very kind and generous staff. I would recommend this hospital for all your urology and general surgeries.",
-            "name": "Jaspal Singh",
-            "reviewRating": {
-              "@type": "Rating",
-              "bestRating": "5",
-              "ratingValue": "1",
-              "worstRating": "1"
-            }
-          },
-          {
-            "@type": "Review",
-            "author": {
-              "@type": "Person",
-              "name": "Jas Pavan"
-            },
-            "datePublished": "2023-06-01",
-            "description": "Wonderful experience with khosla hospital. Dr.Rajesh khosla Urologist in Ludhiana is a wonderful surgeon, and the staff was always helpful and kind. They ensured I had a smooth prep, surgery, and follow-up. I am so glad I chose khosla hospital and would highly recommend to anyone.",
-            "reviewRating": {
-              "@type": "Rating",
-              "bestRating": "5",
-              "ratingValue": "4",
-              "worstRating": "1"
-            }
-          }
-        ]
-      },
-      {
         "@context": "http://schema.org/",
         "@type": "Physician",
         "name": "Dr. Rajesh Khosla",
         "url": "https://khoslastonekidney.com/advanced-urology/",
         "currenciesAccepted": "INR",
-        "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/our-team..rajesh-khosla.jpg",
+        "image": "https://khoslastonekidney.com/assets/images/our%20team/our-team..rajesh-khosla.webp",
         "photo": [
           {
             "@type": "CreativeWork",
-            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+            "url": "https://khoslastonekidney.com/assets/images/banner/banner1.webp"
           },
           {
             "@type": "CreativeWork",
-            "url": "https://khoslastonekidney.com/wp-content/uploads/2022/06/virtual-tour8.jpg"
+            "url": "https://khoslastonekidney.com/assets/images/vitrual-tour/virtual-tour8.avif"
           }
         ],
         "openingHours": [
-          "open 24 hours"
+          "Mo-Sa 09:00-14:00"
         ],
         "address": {
           "@type": "PostalAddress",
@@ -215,7 +157,7 @@
             "addressLocality": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
             "addressRegion": "ludhiana"
           },
-          "image": "https://khoslastonekidney.com/wp-content/uploads/2022/06/about-us-2-2.jpg"
+          "image": "https://khoslastonekidney.com/assets/images/banner/banner1.webp"
         },
         "medicalSpecialty": "Urologist",
         "availableService": {
@@ -224,7 +166,29 @@
         }
       },
       {
-        "_raw": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MedicalWebPage\",\n  \"name\": \"What Is The Common Difference Between RIRS And PCNL Surgery?\",\n  \"description\": \"For RIRS And PCNL Surgery Get in touch with Khosla Kidney Hospital and book an appointment for an Initial consultation. We are a highly reputed hospital that works for patients\\' needs.\",\n  \"url\": \"https://khoslastonekidney.com/what-is-the-common-difference-between-rirs-and-pcnl-surgery/\",\n  \"author\": {\n    \"@type\": \"Physician\",\n    \"name\": \"Dr. Rajesh Khosla\",\n    \"medicalSpecialty\": \"Urology\",\n    \"worksFor\": {\n      \"@type\": \"Hospital\",\n      \"name\": \"Khosla Stone Kidney & Surgical Centre\",\n      \"telephone\": \"+91-98780-27290\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"streetAddress\": \"451, Khosla Hospital, Near Char Khamba Chowk, Model Town\",\n        \"addressLocality\": \"Ludhiana\",\n        \"addressRegion\": \"Punjab\",\n        \"postalCode\": \"141002\",\n        \"addressCountry\": \"IN\"\n      }\n    }\n  }\n}"
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "name": "What Is The Common Difference Between RIRS And PCNL Surgery?",
+        "description": "For RIRS And PCNL Surgery Get in touch with Khosla Kidney Hospital and book an appointment for an Initial consultation. We are a highly reputed hospital that works for patients' needs.",
+        "url": "https://khoslastonekidney.com/what-is-the-common-difference-between-rirs-and-pcnl-surgery/",
+        "author": {
+          "@type": "Physician",
+          "name": "Dr. Rajesh Khosla",
+          "medicalSpecialty": "Urology",
+          "worksFor": {
+            "@type": "Hospital",
+            "name": "Khosla Stone Kidney & Surgical Centre",
+            "telephone": "+91-98780-27290",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "451, Khosla Hospital, Near Char Khamba Chowk, Model Town",
+              "addressLocality": "Ludhiana",
+              "addressRegion": "Punjab",
+              "postalCode": "141002",
+              "addressCountry": "IN"
+            }
+          }
+        }
       }
     ]
   },
