@@ -156,13 +156,13 @@ export async function POST(request: Request) {
     );
     fs.mkdirSync(targetDir, { recursive: true });
 
-    const buffer = Buffer.from(await file.arrayBuffer());
+    const buffer: Buffer = Buffer.from(await file.arrayBuffer());
     const signatureError = validateUploadedImageBuffer(buffer, ext);
     if (signatureError) {
       return NextResponse.json({ error: signatureError }, { status: 400 });
     }
 
-    let finalBuffer = buffer;
+    let finalBuffer: Buffer = buffer;
     let finalUniqueName = uniqueName;
     if (ext !== ".gif" && buffer.length > 200 * 1024) {
       const webpBuffer = await tryCompressToWebp(buffer);
