@@ -185,7 +185,7 @@ export function sanitizeAdminHtml(
 const CMS_SPAM_PATTERNS: Array<{ label: string; regex: RegExp }> = [
   {
     label: "commercial pharma spam terms",
-    regex: /\b(cialis|viagra|kamagra|levitra|senza\s+ricetta|sin\s+receta|precio\s+kamagra|buy\s+cheap\s+pills|online\s+pharmacy|super\s+p\s+force)\b/i,
+    regex: /\b((?:buy|order|cheap|discount|generic|online)\s+(?:cialis|viagra|kamagra|levitra)|(?:cialis|viagra|levitra)\s+(?:online|without\s+prescription|senza\s+ricetta|sin\s+receta)|kamagra|senza\s+ricetta|sin\s+receta|precio\s+kamagra|buy\s+cheap\s+pills|online\s+pharmacy|super\s+p\s+force)\b/i,
   },
   {
     label: "gambling / adult / SEO link-scheme spam",

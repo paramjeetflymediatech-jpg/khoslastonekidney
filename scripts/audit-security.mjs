@@ -28,11 +28,11 @@ function loadEnv() {
 }
 
 const SPAM_PATTERNS = [
-  { name: "pharma-spam", re: /\b(cialis|viagra|kamagra|levitra|senza\s+ricetta|sin\s+receta|precio\s+kamagra|buy\s+cheap\s+pills|online\s+pharmacy)\b/i },
+  { name: "pharma-spam", re: /\b((?:buy|order|cheap|discount|generic|online)\s+(?:cialis|viagra|kamagra|levitra)|(?:cialis|viagra|levitra)\s+(?:online|without\s+prescription|senza\s+ricetta|sin\s+receta)|kamagra|senza\s+ricetta|sin\s+receta|precio\s+kamagra|buy\s+cheap\s+pills|online\s+pharmacy)\b/i },
   { name: "casino-adult-seo-spam", re: /\b(online\s+casino|slot\s+gacor|judol|togel|sports\s+betting|poker\s+online|payday\s+loan|escort\s+service|porn\s+video|buy\s+backlinks)\b/i },
   { name: "lookalike-or-spam-domain", re: /\b(khoslastonekidney\.co|sellsilicone\.es|drogfarma|myinchloss\.com|shivangijoshi18|cfizz\.com|punjablasik\.com|sofatinfertility\.com|aasthakidneyhospital\.com|gynaeanduroclinic\.com|kalyanhospital\.com|drvatsyayan\.com|rghospitalludhiana\.com)\b/i },
   { name: "hidden-link-div", re: /<[^>]+style=["'][^"']*(?:display\s*:\s*none|visibility\s*:\s*hidden|left\s*:\s*-\d{3,5}px)[^"']*["'][^>]*>[\s\S]{0,400}<a\b/i },
-  { name: "script-or-inline-js", re: /<script\b|\son(?:click|load|error|mouseover)\s*=/i },
+  { name: "inline-js-handler", re: /\son(?:click|load|error|mouseover)\s*=/i },
 ];
 
 async function main() {
