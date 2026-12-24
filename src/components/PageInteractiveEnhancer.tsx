@@ -619,6 +619,40 @@ export function PageInteractiveEnhancer({
       });
     }
 
+    // 9b. Push structured conversion events (phone_click, whatsapp_click) to GTM dataLayer
+    const pushDataLayerEvent = (payload: Record<string, string>) => {
+      if (typeof window === "undefined") return;
+      const win = window as Window & { dataLayer?: Array<Record<string, unknown>> };
+      win.dataLayer = win.dataLayer || [];
+      win.dataLayer.push({
+        page_path: window.location.pathname,
+        ...payload,
+      });
+    };
+
+    const onGlobalConversionClick = (e: MouseEvent) => {
+      const target = e.target as HTMLElement | null;
+      const anchor = target?.closest?.("a");
+      if (!anchor) return;
+      const href = (anchor.getAttribute("href") || "").trim();
+      if (href.toLowerCase().startsWith("tel:")) {
+        pushDataLayerEvent({
+          event: "phone_click",
+          phone_number: href.slice(4),
+        });
+      } else if (
+        /wa\.me|api\.whatsapp\.com|whatsapp/i.test(href) ||
+        anchor.classList.contains("whatsapp-float")
+      ) {
+        pushDataLayerEvent({
+          event: "whatsapp_click",
+          link_url: href,
+        });
+      }
+    };
+    document.addEventListener("click", onGlobalConversionClick);
+    cleanups.push(() => document.removeEventListener("click", onGlobalConversionClick));
+
     // 10. Cloudflare Turnstile + Inquiry, Contact, and Appointment Forms
     const turnstileContainers = Array.from(
       root.querySelectorAll<HTMLElement>(".cf-turnstile")
@@ -840,6 +874,11 @@ export function PageInteractiveEnhancer({
           if (statusBox) {
             statusBox.style.display = "block";
             if (res.ok && (data.success || data.status === "success")) {
+              pushDataLayerEvent({
+                event: "inquiry_submit",
+                form_id: form.id || "inquiry",
+                inquiry_id: data.inquiry_id || "",
+              });
               if (form.id === "appointmentForm") {
                 statusBox.className = "bk-alert-box success";
                 statusBox.innerHTML = `<div class="bk-alert-title"><i class="fa-solid fa-circle-check"></i> Appointment Request Received!</div><p class="bk-alert-desc">${

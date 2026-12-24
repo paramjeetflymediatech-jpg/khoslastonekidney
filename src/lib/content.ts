@@ -191,13 +191,97 @@ export function pathnameToSlug(pathname: string): string {
   return clean.replace(/\//g, "__");
 }
 
+function sanitizeJsonLdNode(node: unknown): unknown {
+  if (typeof node === "string") {
+    let updated = node;
+    for (const [legacyPath, fallbackPath] of Object.entries(LEGACY_404_FALLBACKS)) {
+      if (updated.includes(legacyPath)) {
+        const encodedFallback = fallbackPath.replace(/ /g, "%20");
+        updated = updated.split(legacyPath).join(encodedFallback);
+      }
+    }
+    if (updated === "20:00") return "14:00";
+    if (updated === "Mo-Sa 09:00-20:00" || updated === "Mo-Su 09:00-20:00") {
+      return "Mo-Sa 09:00-14:00";
+    }
+    return updated;
+  }
+
+  if (Array.isArray(node)) {
+    return node.map((item) => sanitizeJsonLdNode(item));
+  }
+
+  if (node && typeof node === "object") {
+    const record = node as Record<string, unknown>;
+    const out: Record<string, unknown> = {};
+    for (const [k, v] of Object.entries(record)) {
+      if (k === "@graph" && Array.isArray(v)) {
+        out[k] = v
+          .filter((item) => {
+            if (!item || typeof item !== "object") return true;
+            const t = (item as Record<string, unknown>)["@type"];
+            return t !== "Product" && !(Array.isArray(t) && t.includes("Product"));
+          })
+          .map((item) => sanitizeJsonLdNode(item));
+      } else {
+        out[k] = sanitizeJsonLdNode(v);
+      }
+    }
+    return out;
+  }
+
+  return node;
+}
+
+function isProductSchemaBlock(block: Record<string, unknown>): boolean {
+  const t = block["@type"];
+  if (t === "Product" || (Array.isArray(t) && t.includes("Product"))) {
+    return true;
+  }
+  return false;
+}
+
+export function sanitizeJsonLdSchemas(
+  rawSchemas: Array<Record<string, unknown>>
+): Array<Record<string, unknown>> {
+  const cleaned: Array<Record<string, unknown>> = [];
+  for (const item of rawSchemas || []) {
+    if (!item || typeof item !== "object" || Array.isArray(item)) continue;
+    let obj: Record<string, unknown> = item;
+
+    if ("_raw" in obj && typeof obj._raw === "string") {
+      try {
+        const parsed = JSON.parse(obj._raw.replace(/[\u0000-\u001F]+/g, " ")) as unknown;
+        if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) continue;
+        obj = parsed as Record<string, unknown>;
+      } catch {
+        // Drop unparseable _raw JSON-LD blocks so <head> never emits broken syntax
+        continue;
+      }
+    }
+
+    if (isProductSchemaBlock(obj)) {
+      continue;
+    }
+
+    const sanitized = sanitizeJsonLdNode(obj);
+    if (sanitized && typeof sanitized === "object" && !Array.isArray(sanitized)) {
+      const rec = sanitized as Record<string, unknown>;
+      if (Array.isArray(rec["@graph"]) && rec["@graph"].length === 0) continue;
+      cleaned.push(rec);
+    }
+  }
+  return cleaned;
+}
+
 function rowToPage(row: PageRow): DbPageRecord {
   const extraCss = parseJsonField<string[]>(row.extra_css_json, []);
   const inlineStyles = parseJsonField<string[]>(row.inline_styles_json, []);
-  const jsonLd = parseJsonField<Array<Record<string, unknown>>>(
+  const rawJsonLd = parseJsonField<Array<Record<string, unknown>>>(
     row.json_ld_schemas,
     []
   );
+  const jsonLd = sanitizeJsonLdSchemas(rawJsonLd);
 
   return {
     url: row.url,
@@ -438,6 +522,47 @@ export const getRelatedBlogs = cache(
       }
     }
     return picked;
+  }
+);
+
+export const getTopicMatchedBlogs = cache(
+  async (slug: string, topicHint = "", count = 6): Promise<BlogSummaryItem[]> => {
+    const all = await getBlogsSummary();
+    if (all.length === 0) return [];
+
+    const stopWords = new Set([
+      "in", "and", "for", "of", "the", "to", "with", "near", "best",
+      "treatment", "surgery", "hospital", "centre", "center", "doctor",
+      "urologist", "ludhiana", "punjab", "india", "cost", "khosla",
+    ]);
+    const tokens = `${slug} ${topicHint}`
+      .toLowerCase()
+      .replace(/[^a-z0-9\s-]/g, " ")
+      .split(/[\s-]+/)
+      .filter((t) => t.length >= 3 && !stopWords.has(t));
+
+    // Hash slug so different location/core pages spread links across distinct blogs
+    let seed = 0;
+    for (let i = 0; i < slug.length; i++) {
+      seed = (seed * 31 + slug.charCodeAt(i)) >>> 0;
+    }
+
+    const scored = all.map((b, idx) => {
+      const hay = `${b.slug} ${b.title} ${b.category_badge || ""}`.toLowerCase();
+      let score = 0;
+      for (const tok of tokens) {
+        if (hay.includes(tok)) score += 3;
+      }
+      const spreadIdx = (idx + seed) % all.length;
+      return { item: b, score, spreadIdx };
+    });
+
+    scored.sort((a, b) => {
+      if (b.score !== a.score) return b.score - a.score;
+      return a.spreadIdx - b.spreadIdx;
+    });
+
+    return scored.slice(0, count).map((s) => s.item);
   }
 );
 

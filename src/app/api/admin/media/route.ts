@@ -13,7 +13,32 @@ export const dynamic = "force-dynamic";
 const IMAGE_EXTS = new Set([".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif"]);
 const LISTABLE_EXTS = new Set([".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg", ".avif"]);
 const ALLOWED_FOLDERS = new Set(["seo", "blog", "uploads"]);
-const MAX_UPLOAD_BYTES = 5 * 1024 * 1024; // 5 MB
+const MAX_UPLOAD_BYTES = 5 * 1024 * 1024; // 5 MB raw upload cap (auto-compressed when sharp is present)
+const MAX_UNCOMPRESSED_BYTES = 1500 * 1024; // 1.5 MB cap if sharp is unavailable
+
+interface SharpInstance {
+  rotate: () => SharpInstance;
+  resize: (opts: { width: number; withoutEnlargement: boolean }) => SharpInstance;
+  webp: (opts: { quality: number }) => SharpInstance;
+  toBuffer: () => Promise<Buffer>;
+}
+
+async function tryCompressToWebp(buffer: Buffer): Promise<Buffer | null> {
+  try {
+    const mod = (await (Function('return import("sharp")')() as Promise<{
+      default?: (input: Buffer) => SharpInstance;
+    }>)) as { default?: (input: Buffer) => SharpInstance };
+    const sharpFn = mod?.default;
+    if (typeof sharpFn !== "function") return null;
+    return await sharpFn(buffer)
+      .rotate()
+      .resize({ width: 1600, withoutEnlargement: true })
+      .webp({ quality: 82 })
+      .toBuffer();
+  } catch {
+    return null;
+  }
+}
 
 export async function GET(request: Request) {
   const auth = await requireAdminApi();
@@ -137,20 +162,40 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: signatureError }, { status: 400 });
     }
 
-    const targetPath = path.resolve(targetDir, uniqueName);
+    let finalBuffer = buffer;
+    let finalUniqueName = uniqueName;
+    if (ext !== ".gif" && buffer.length > 200 * 1024) {
+      const webpBuffer = await tryCompressToWebp(buffer);
+      if (webpBuffer && webpBuffer.length < buffer.length) {
+        finalBuffer = webpBuffer;
+        finalUniqueName = `${safeBase}-${Date.now().toString(36)}.webp`;
+      }
+    }
+
+    if (finalBuffer.length > MAX_UNCOMPRESSED_BYTES) {
+      return NextResponse.json(
+        {
+          error:
+            "Image exceeds 1.5 MB after optimization. Please compress or convert to WebP (<500 KB) before uploading.",
+        },
+        { status: 400 }
+      );
+    }
+
+    const targetPath = path.resolve(targetDir, finalUniqueName);
     if (!targetPath.startsWith(targetDir + path.sep)) {
       return NextResponse.json({ error: "Invalid target path." }, { status: 400 });
     }
 
-    fs.writeFileSync(targetPath, buffer);
+    fs.writeFileSync(targetPath, finalBuffer);
 
-    const publicPath = `/assets/images/${folder}/${uniqueName}`;
+    const publicPath = `/assets/images/${folder}/${finalUniqueName}`;
     return NextResponse.json(
       {
         ok: true,
         path: publicPath,
-        name: uniqueName,
-        bytes: buffer.length,
+        name: finalUniqueName,
+        bytes: finalBuffer.length,
       },
       { status: 201 }
     );

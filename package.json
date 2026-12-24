@@ -10,7 +10,8 @@
     "start:next": "next start",
     "typecheck": "tsc --noEmit",
     "db:seed": "node scripts/seed-mysql.mjs",
-    "db:security-audit": "node scripts/audit-security.mjs"
+    "db:security-audit": "node scripts/audit-security.mjs",
+    "db:fix-audit": "node scripts/fix-live-audit.mjs"
   },
   "dependencies": {
     "ckeditor5": "^49.2.1",

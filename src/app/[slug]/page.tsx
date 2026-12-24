@@ -7,6 +7,7 @@ import {
   getPageFaqs,
   getRedirectMatch,
   getRelatedBlogs,
+  getTopicMatchedBlogs,
   prepareMainHtml,
 } from "@/lib/content";
 import { buildPageMetadata } from "@/lib/seo";
@@ -45,7 +46,15 @@ export default async function DynamicSitePage({
   }
 
   const relatedBlogs =
-    page.category === "blog" ? await getRelatedBlogs(page.slug, 6) : [];
+    page.category === "blog"
+      ? await getRelatedBlogs(page.slug, 6)
+      : page.category === "specialty" || page.category === "location"
+      ? await getTopicMatchedBlogs(
+          page.slug,
+          page.content.h1 || page.seo.title,
+          6
+        )
+      : [];
 
   const { html: contentHtml, hasInlineFaqContainer } = prepareMainHtml(
     page,
