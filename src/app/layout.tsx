@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { DM_Sans, Lora } from "next/font/google";
 import { headers } from "next/headers";
-import Script from "next/script";
 import { HeadSyncOnNavigation } from "@/components/HeadSyncOnNavigation";
 import { JsonLdScripts } from "@/components/JsonLdScripts";
 import { PageInteractiveEnhancer } from "@/components/PageInteractiveEnhancer";
@@ -178,6 +177,30 @@ export default async function RootLayout({
         {/* Global Header Scripts configured in Admin Panel */}
         {renderSnippetNodes(globalHeaderScripts, "head", "global-head")}
 
+        {/* Google Tag Manager & Google Analytics (gtag.js) inside <head> */}
+        {hasValidGtm ? (
+          <script
+            id="khosla-gtm"
+            dangerouslySetInnerHTML={{
+              __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${gtmId}');`,
+            }}
+          />
+        ) : null}
+        {hasValidGa ? (
+          <>
+            <script
+              async
+              src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}
+            />
+            <script
+              id="khosla-ga4"
+              dangerouslySetInnerHTML={{
+                __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${gaId}');`,
+              }}
+            />
+          </>
+        ) : null}
+
         {/* Optional custom per-page head scripts from MySQL */}
         {renderSnippetNodes(headScripts, "head", "page-head", {
           "data-khosla-head": "1",
@@ -192,6 +215,16 @@ export default async function RootLayout({
         />
       </head>
       <body>
+        {hasValidGtm ? (
+          <noscript>
+            <iframe
+              height="0"
+              src={`https://www.googletagmanager.com/ns.html?id=${gtmId}`}
+              style={{ display: "none", visibility: "hidden" }}
+              width="0"
+            />
+          </noscript>
+        ) : null}
         <SiteHeader />
         <div className="page-content-root">{children}</div>
         <WhatsAppFloat />
@@ -204,22 +237,6 @@ export default async function RootLayout({
 
         {/* Global Footer Scripts configured in Admin Panel */}
         {renderSnippetNodes(globalFooterScripts, "footer", "global-footer")}
-        {hasValidGtm ? (
-          <Script id="khosla-gtm" strategy="lazyOnload">
-            {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${gtmId}');`}
-          </Script>
-        ) : null}
-        {hasValidGa && !hasValidGtm ? (
-          <>
-            <Script
-              src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}
-              strategy="lazyOnload"
-            />
-            <Script id="khosla-ga4" strategy="lazyOnload">
-              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${gaId}');`}
-            </Script>
-          </>
-        ) : null}
       </body>
     </html>
   );
