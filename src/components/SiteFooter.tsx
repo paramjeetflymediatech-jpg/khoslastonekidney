@@ -17,11 +17,11 @@ const FOOTER_SERVICES = [
 ];
 
 const FOOTER_LOCATIONS = [
-  { label: "Best Urologist Near Moga", href: "/best-urologist-near-moga/" },
-  { label: "Best Urologist in Srinagar", href: "/urologist-in-srinagar/" },
-  { label: "Best Urologist Near Bathinda", href: "/best-urologist-near-bathinda/" },
-  { label: "Best Urologist Near Patiala", href: "/best-urologist-near-patiala/" },
-  { label: "Best Urologist Near Jagraon", href: "/best-urologist-near-jagraon/" },
+  { label: "Urologist Near Moga", href: "/best-urologist-near-moga/" },
+  { label: "Urologist for Srinagar Patients", href: "/urologist-in-srinagar/" },
+  { label: "Urologist Near Bathinda", href: "/best-urologist-near-bathinda/" },
+  { label: "Urologist Near Patiala", href: "/best-urologist-near-patiala/" },
+  { label: "Urologist Near Jagraon", href: "/best-urologist-near-jagraon/" },
 ];
 
 export function SiteFooter() {

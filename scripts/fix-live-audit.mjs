@@ -180,6 +180,84 @@ async function main() {
   });
 
   try {
+    const exportDir = path.join(process.cwd(), "site-export", "pages");
+    let complianceSynced = 0;
+    if (fs.existsSync(exportDir)) {
+      const jsonFiles = [];
+      const walkExport = (dir) => {
+        for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+          const full = path.join(dir, entry.name);
+          if (entry.isDirectory()) walkExport(full);
+          else if (entry.isFile() && entry.name.endsWith(".json")) jsonFiles.push(full);
+        }
+      };
+      walkExport(exportDir);
+
+      for (const fp of jsonFiles) {
+        const raw = JSON.parse(fs.readFileSync(fp, "utf8"));
+        if (!raw.slug) continue;
+        const seo = raw.seo || {};
+        const content = raw.content || {};
+        const sm = raw.sitemap || {};
+        const isRedirect = raw.url && raw.final_url && raw.url !== raw.final_url ? 1 : 0;
+        const [existing] = await conn.query(`SELECT id FROM pages WHERE slug = ? LIMIT 1`, [raw.slug]);
+        if (existing.length > 0) {
+          await conn.execute(
+            `UPDATE pages SET seo_title = ?, seo_description = ?, seo_keywords = ?, og_json = ?, twitter_json = ?, json_ld_schemas = ?, h1 = ?, word_count = ?, plain_text = ?, main_html = ?, article_html = ? WHERE slug = ?`,
+            [
+              seo.title || "",
+              seo.description || "",
+              seo.keywords || "",
+              JSON.stringify(seo.og || {}),
+              JSON.stringify(seo.twitter || {}),
+              JSON.stringify(seo.json_ld || []),
+              content.h1 || "",
+              content.word_count || 0,
+              content.text || "",
+              content.main_html || "",
+              content.article_html || null,
+              raw.slug,
+            ]
+          );
+          complianceSynced += 1;
+        } else if (!isRedirect) {
+          await conn.execute(
+            `INSERT INTO pages (slug, url, final_url, category, is_redirect, seo_title, seo_description, seo_keywords, canonical_url, robots, og_json, twitter_json, other_meta_json, json_ld_schemas, head_scripts, h1, headings_json, breadcrumbs_json, word_count, plain_text, main_html, inline_styles_json, extra_css_json, article_meta_json, article_html, images_json, links_json, sitemap_lastmod, sitemap_changefreq, sitemap_priority) VALUES (?, ?, ?, ?, 0, ?, ?, ?, ?, ?, ?, ?, ?, ?, NULL, ?, ?, ?, ?, ?, ?, ?, '[]', ?, ?, ?, ?, ?, ?, ?)`,
+            [
+              raw.slug,
+              raw.url || `https://khoslastonekidney.com/${raw.slug}/`,
+              raw.final_url || raw.url || `https://khoslastonekidney.com/${raw.slug}/`,
+              raw.category || "other",
+              seo.title || "",
+              seo.description || "",
+              seo.keywords || "",
+              seo.canonical || raw.final_url || raw.url || "",
+              seo.robots || "index, follow",
+              JSON.stringify(seo.og || {}),
+              JSON.stringify(seo.twitter || {}),
+              JSON.stringify(seo.other_meta || {}),
+              JSON.stringify(seo.json_ld || []),
+              content.h1 || "",
+              JSON.stringify(content.headings || []),
+              JSON.stringify(content.breadcrumbs || []),
+              content.word_count || 0,
+              content.text || "",
+              content.main_html || "",
+              JSON.stringify(content.inline_styles || []),
+              content.article_meta ? JSON.stringify(content.article_meta) : null,
+              content.article_html || null,
+              JSON.stringify((raw.media && raw.media.images) || []),
+              JSON.stringify(raw.links || {}),
+              sm.lastmod || new Date().toISOString().slice(0, 10),
+              sm.changefreq || "weekly",
+              Number.parseFloat(sm.priority || "0.8") || 0.8,
+            ]
+          );
+          complianceSynced += 1;
+        }
+      }
+    }
+
     const rewrites = await convertOversizedImages();
     for (const r of rewrites) {
       console.log(`[IMG] ${r.oldRel} (${r.oldKb} KB) -> ${r.newRel} (${r.newKb} KB)`);
@@ -236,7 +314,7 @@ async function main() {
       }
     }
 
-    console.log(`Updated json_ld_schemas on ${schemaUpdated} rows, image paths on ${imgUpdated} rows.`);
+    console.log(`Synced ${complianceSynced} cleaned export records, cleaned json_ld_schemas on ${schemaUpdated} rows, updated image paths on ${imgUpdated} rows.`);
     console.log("Restart Node/PM2 server to clear cached queries cleanly.");
   } finally {
     await conn.end();

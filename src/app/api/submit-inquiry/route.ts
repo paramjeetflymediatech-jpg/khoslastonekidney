@@ -155,7 +155,7 @@ export async function POST(request: Request) {
       );
     }
 
-    if (payload.privacy_consent !== undefined && payload.privacy_consent !== "accepted") {
+    if (payload.privacy_consent !== "accepted") {
       return NextResponse.json(
         {
           success: false,

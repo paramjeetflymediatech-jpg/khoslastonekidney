@@ -55,11 +55,11 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     metadataBase: new URL(siteUrl),
     title: {
-      default: "Best Urologist in Ludhiana | Urology Hospital Near Punjab",
+      default: "Urologist in Ludhiana | Urology Hospital in Punjab",
       template: "%s",
     },
     description:
-      "Find the best urologist in Ludhiana at Punjab's top urology hospital, where you can get treatment for kidney stones, gallbladder stones, and other problems.",
+      "Consult experienced urologists in Ludhiana at Khosla Stone Kidney & Surgical Centre for kidney stone, gallbladder stone, and urology surgical care.",
     icons: {
       icon: [
         { url: "/assets/images/logo/favicon.png", type: "image/png" },
