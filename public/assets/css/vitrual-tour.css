@@ -28,8 +28,7 @@
     padding: 0 20px;
 }
 
-/* Google Fonts Import */
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap');
+/* Fonts are self-hosted via next/font/google in layout.tsx */
 
 /* 1. HERO BANNER SECTION */
 .kst-hero-banner {
