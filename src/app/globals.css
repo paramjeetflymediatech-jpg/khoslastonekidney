@@ -394,3 +394,56 @@ i[class*=" fa-"] {
     scroll-behavior: auto !important;
   }
 }
+
+/* Specialists / Our Team Portrait & Responsive Safeguards */
+.page-content-root .kst-team-wrapper .kst-doc-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.page-content-root .kst-team-wrapper .kst-img-frame {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 4.4;
+  height: auto;
+  overflow: hidden;
+}
+
+.page-content-root .kst-team-wrapper .kst-img-frame .kst-doc-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.page-content-root .kst-team-wrapper .kst-card-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
+
+.page-content-root .kst-team-wrapper .kst-doc-designation {
+  margin-top: auto;
+}
+
+@media (max-width: 1050px) {
+  .page-content-root .kst-team-wrapper .kst-intro-grid {
+    grid-template-columns: 1fr;
+  }
+  .page-content-root .kst-team-wrapper .kst-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 720px;
+  }
+}
+
+@media (max-width: 575px) {
+  .page-content-root .kst-team-wrapper .kst-team-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+  .page-content-root .kst-team-wrapper .kst-img-frame {
+    aspect-ratio: 4 / 4.3;
+  }
+}

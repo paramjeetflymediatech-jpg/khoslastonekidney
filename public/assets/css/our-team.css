@@ -103,10 +103,10 @@
 .kst-banner-title {
     margin: 0 0 16px;
     color: var(--color-white);
-    font-size: clamp(38px, 4vw, 50px);
+    font-size: clamp(28px, 4vw, 50px);
     font-weight: 600;
-    line-height: 1.08;
-    letter-spacing: -1.5px;
+    line-height: 1.12;
+    letter-spacing: -1.2px;
 }
 
 .kst-banner-subtitle {
@@ -226,10 +226,14 @@
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 22px;
+    align-items: stretch;
 }
 
 .kst-doc-card {
+    display: flex;
+    flex-direction: column;
     min-width: 0;
+    height: 100%;
     overflow: hidden;
     border: 1px solid var(--color-border-light);
     border-radius: 10px;
@@ -246,10 +250,10 @@
 
 .kst-img-frame {
     position: relative;
-    display: flex;
-    align-items: flex-end;
-    justify-content: center;
-    height: 250px;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 4.4;
+    height: auto;
     overflow: hidden;
     background: linear-gradient(145deg, #eaf5fa, #f7fbfd);
 }
@@ -259,12 +263,13 @@
     right: 0;
     bottom: 0;
     left: 0;
-    height: 35%;
+    height: 30%;
     background: linear-gradient(transparent, rgba(6, 59, 92, .06));
     content: "";
     pointer-events: none;
 }
 
+.kst-team-wrapper .kst-img-frame .kst-doc-img,
 .kst-doc-img {
     display: block;
     width: 100%;
@@ -279,32 +284,36 @@
 }
 
 .kst-card-info {
-    padding: 22px 19px 24px;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    padding: 20px 18px 22px;
 }
 
 .kst-doc-name {
-    margin: 0 0 10px;
+    margin: 0 0 8px;
     color: var(--color-deep-navy);
-    font-size: 17px;
+    font-size: 16.5px;
     font-weight: 700;
-    line-height: 1.4;
+    line-height: 1.35;
 }
 
 .kst-doc-qual {
     min-height: 42px;
-    margin-bottom: 11px;
+    margin-bottom: 12px;
     color: var(--color-body-muted);
-    font-size: 12px;
-    line-height: 1.7;
+    font-size: 12.5px;
+    line-height: 1.65;
 }
 
 .kst-doc-designation {
+    margin-top: auto;
     padding-top: 12px;
     border-top: 1px solid var(--color-border-light);
     color: var(--color-primary-blue);
     font-size: 13px;
     font-weight: 600;
-    line-height: 1.65;
+    line-height: 1.55;
 }
 
 /* Urological care content */
@@ -454,35 +463,32 @@
 }
 
 @media (max-width: 1050px) {
+    .kst-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
     .kst-team-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 20px;
-    }
-    .kst-img-frame {
-        height: 300px;
     }
 }
 
 @media (max-width: 760px) {
     .kst-container {
-        width: min(100% - 32px, 600px);
+        width: min(100% - 32px, 720px);
     }
     .kst-hero-banner {
-        padding: 22px 0 60px;
+        padding: 22px 0 52px;
     }
     .kst-breadcrumb-nav {
-        margin-bottom: 38px;
+        margin-bottom: 28px;
     }
     .kst-team-intro-section,
     .kst-care-section {
-        padding: 54px 0;
-    }
-    .kst-intro-grid {
-        grid-template-columns: 1fr;
-        gap: 25px;
+        padding: 50px 0;
     }
     .kst-team-section {
-        padding: 52px 0 58px;
+        padding: 48px 0 56px;
     }
     .kst-section-header {
         margin-bottom: 30px;
@@ -491,23 +497,34 @@
     .kst-pillar-grid {
         grid-template-columns: 1fr;
     }
+    .kst-team-closing {
+        padding: 0 0 56px;
+    }
     .kst-closing-panel {
         align-items: flex-start;
         flex-direction: column;
-        padding: 25px;
+        padding: 24px 20px;
+        gap: 18px;
+    }
+    .kst-closing-link {
+        width: 100%;
     }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 575px) {
+    .kst-container {
+        width: calc(100% - 28px);
+    }
     .kst-team-grid {
         grid-template-columns: 1fr;
         gap: 18px;
+        max-width: 400px;
     }
     .kst-img-frame {
-        height: 310px;
+        aspect-ratio: 4 / 4.3;
     }
     .kst-card-info {
-        padding: 20px;
+        padding: 18px 18px 20px;
     }
     .kst-doc-qual {
         min-height: 0;
@@ -517,7 +534,14 @@
         letter-spacing: 1px;
     }
     .kst-banner-title {
-        letter-spacing: -.7px;
+        letter-spacing: -.5px;
+    }
+    .kst-care-list li {
+        padding: 15px 15px 15px 42px;
+    }
+    .kst-care-list li::before {
+        top: 18px;
+        left: 15px;
     }
 }
 
@@ -545,11 +569,13 @@
 @media (max-width: 1050px) {
     .kst-team-section .kst-team-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 720px;
     }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 575px) {
     .kst-team-section .kst-team-grid {
         grid-template-columns: 1fr;
+        max-width: 400px;
     }
 }

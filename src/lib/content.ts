@@ -799,7 +799,7 @@ export function prepareMainHtml(
   html = html.replace(
     /src=["']\s*(?:\.\.\/)?(assets|uploads)\/([^"']+)["']/gi,
     (_match, folder: string, rest: string) =>
-      `src="/${folder}/${rest.trim()}"`
+      `src="/${folder}/${rest.trim().replace(/ /g, "%20")}"`
   );
 
   // Route legacy PHP inquiry endpoint to Next.js API Route Handler

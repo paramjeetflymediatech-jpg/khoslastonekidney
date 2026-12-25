@@ -16,6 +16,7 @@ import {
   pathnameToSlug,
 } from "@/lib/content";
 import { renderSnippetNodes } from "@/lib/script-snippets";
+import { versionCssHref } from "@/lib/asset-href";
 import "../../public/assets/css/style.css";
 import "../../public/assets/css/responsive.css";
 import "../../public/assets/css/home-clean-theme.css";
@@ -159,7 +160,7 @@ export default async function RootLayout({
 
         {/* Dynamic per-page stylesheets from MySQL (kept strictly in <head>) */}
         {extraCss.map((href) => (
-          <link key={href} data-khosla-head="1" href={href} rel="stylesheet" />
+          <link key={href} data-khosla-head="1" href={versionCssHref(href)} rel="stylesheet" />
         ))}
 
         {/* Dynamic per-page CSS styles from MySQL (kept strictly in <head>) */}

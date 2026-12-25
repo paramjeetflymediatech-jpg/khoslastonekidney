@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
+import { versionCssHref } from "@/lib/asset-href";
 
 interface HeadPayload {
   json_ld?: Array<Record<string, unknown>>;
@@ -85,7 +86,7 @@ export function HeadSyncOnNavigation() {
         for (const href of data.extra_css || []) {
           const link = document.createElement("link");
           link.rel = "stylesheet";
-          link.href = href;
+          link.href = versionCssHref(href);
           link.setAttribute("data-khosla-head", "1");
           head.appendChild(link);
         }
