@@ -881,6 +881,16 @@ export function prepareMainHtml(
     'action="/api/submit-inquiry/"'
   );
 
+  // Ensure embedded iframes (e.g. YouTube) send origin referrer (prevents Error 153
+  // when upstream Nginx sets Referrer-Policy: same-origin) and avoid empty src="".
+  html = html.replace(/<iframe\b([^>]*)>/gi, (_full, attrs: string) => {
+    let nextAttrs = attrs.replace(/\bsrc\s*=\s*["']\s*["']/i, 'src="about:blank"');
+    if (!/\breferrerpolicy\s*=/i.test(nextAttrs)) {
+      nextAttrs = `${nextAttrs} referrerpolicy="strict-origin-when-cross-origin"`;
+    }
+    return `<iframe${nextAttrs}>`;
+  });
+
   // Map known legacy 404 image references to safe local assets
   for (const [brokenPath, fallback] of Object.entries(LEGACY_404_FALLBACKS)) {
     if (html.includes(brokenPath)) {

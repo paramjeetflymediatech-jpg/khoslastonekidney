@@ -550,11 +550,22 @@ export function PageInteractiveEnhancer({
     const vgTriggers = Array.from(root.querySelectorAll<HTMLElement>(".play-video-trigger"));
     if (vgModal && vgIframe && vgModalTitle && vgTriggers.length > 0) {
       let lastFocused: HTMLElement | null = null;
+      const YT_ALLOW_POLICY =
+        "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+
+      // Ensure YouTube receives the page origin referrer even if upstream HTTP headers
+      // include Referrer-Policy: same-origin (prevents YouTube Error 153).
+      vgIframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+      vgIframe.referrerPolicy = "strict-origin-when-cross-origin";
+      vgIframe.setAttribute("allow", YT_ALLOW_POLICY);
+      if (!vgIframe.getAttribute("src")) {
+        vgIframe.src = "about:blank";
+      }
 
       const closeModal = () => {
         vgModal.classList.remove("active");
         vgModal.setAttribute("aria-hidden", "true");
-        vgIframe.src = "";
+        vgIframe.src = "about:blank";
         lastFocused?.focus();
       };
 
@@ -565,6 +576,9 @@ export function PageInteractiveEnhancer({
           const title = trigger.getAttribute("data-title") || "Hospital Surgical Video";
           if (ytId) {
             lastFocused = trigger;
+            vgIframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+            vgIframe.referrerPolicy = "strict-origin-when-cross-origin";
+            vgIframe.setAttribute("allow", YT_ALLOW_POLICY);
             vgIframe.src = `https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0`;
             vgModalTitle.textContent = title;
             vgModal.classList.add("active");

@@ -134,6 +134,7 @@ export default async function RootLayout({
   return (
     <html className={`${dmSans.variable} ${lora.variable}`} lang={pageLang}>
       <head>
+        <meta content="strict-origin-when-cross-origin" name="referrer" />
         <link crossOrigin="anonymous" href="https://cdnjs.cloudflare.com" rel="preconnect" />
         {slug === "index" ? (
           <>
