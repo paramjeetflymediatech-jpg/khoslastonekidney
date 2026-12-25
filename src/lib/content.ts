@@ -58,6 +58,79 @@ function isLocalPublicAssetPresent(relPath: string): boolean {
   }
 }
 
+const EXTRA_CSS_CACHE = new Map<string, string>();
+const ASSETS_RELATIVE_URL_RE = /url\(\s*(['"]?)\.\.\/([^)"']+)\1\s*\)/gi;
+
+function rewriteRelativeCssUrls(css: string, publicRelPath: string): string {
+  const dir = path.posix.dirname(`/${publicRelPath}`);
+  if (dir === "/assets/css") {
+    return css.replace(
+      ASSETS_RELATIVE_URL_RE,
+      (_match, quote: string, target: string) =>
+        `url(${quote}/assets/${target.replace(/^\/+/, "")}${quote})`
+    );
+  }
+  return css;
+}
+
+/**
+ * Resolves local `/assets/css/` stylesheets into inlined CSS strings (cached in
+ * production) so SSR and client-side navigation avoid extra render-blocking HTTP
+ * requests for page-specific stylesheets.
+ */
+export function resolveExtraCssForHead(extraCss: string[]): {
+  inlineCss: string[];
+  externalLinks: string[];
+} {
+  const inlineCss: string[] = [];
+  const externalLinks: string[] = [];
+  const publicDir = path.resolve(process.cwd(), "public");
+  const seen = new Set<string>();
+
+  for (const rawHref of extraCss || []) {
+    const href = (rawHref || "").trim();
+    if (!href || seen.has(href)) continue;
+    seen.add(href);
+
+    if (/^https?:\/\//i.test(href) || !href.startsWith("/")) {
+      externalLinks.push(href);
+      continue;
+    }
+
+    const cleanRel = href.split("?")[0].split("#")[0].replace(/^\/+/, "");
+    if (!cleanRel.endsWith(".css")) {
+      externalLinks.push(href);
+      continue;
+    }
+
+    if (process.env.NODE_ENV === "production") {
+      const cached = EXTRA_CSS_CACHE.get(cleanRel);
+      if (cached !== undefined) {
+        if (cached) inlineCss.push(cached);
+        continue;
+      }
+    }
+
+    try {
+      const resolved = path.resolve(publicDir, decodeURIComponent(cleanRel));
+      if (!resolved.startsWith(`${publicDir}${path.sep}`) || !fs.existsSync(resolved)) {
+        externalLinks.push(href);
+        continue;
+      }
+      const rawCss = fs.readFileSync(resolved, "utf8");
+      const normalized = rewriteRelativeCssUrls(rawCss, cleanRel).trim();
+      if (process.env.NODE_ENV === "production") {
+        EXTRA_CSS_CACHE.set(cleanRel, normalized);
+      }
+      if (normalized) inlineCss.push(normalized);
+    } catch {
+      externalLinks.push(href);
+    }
+  }
+
+  return { inlineCss, externalLinks };
+}
+
 function isBogusAuthorBlogThumb(url: string): boolean {
   const lower = url.toLowerCase();
   return (

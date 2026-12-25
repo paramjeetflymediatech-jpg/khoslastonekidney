@@ -14,6 +14,7 @@ import {
   getSiteSettings,
   mergeDynamicFaqSchema,
   pathnameToSlug,
+  resolveExtraCssForHead,
 } from "@/lib/content";
 import { renderSnippetNodes } from "@/lib/script-snippets";
 import { versionCssHref } from "@/lib/asset-href";
@@ -108,6 +109,8 @@ export default async function RootLayout({
   }
 
   const extraCss = currentPage?.extra_css || [];
+  const { inlineCss: inlinedExtraCss, externalLinks: externalExtraCss } =
+    resolveExtraCssForHead(extraCss);
   const inlineStyles = currentPage?.content.inline_styles || [];
   const jsonLdSchemas = mergeDynamicFaqSchema(
     currentPage?.seo.json_ld || [],
@@ -151,15 +154,23 @@ export default async function RootLayout({
           </>
         ) : null}
 
-        <noscript>
-          <link
-            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-            rel="stylesheet"
-          />
-        </noscript>
+        {/* Keep <noscript> Font Awesome inside raw HTML so React 19 does not hoist it as render-blocking */}
+        <noscript
+          dangerouslySetInnerHTML={{
+            __html:
+              '<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />',
+          }}
+        />
 
-        {/* Dynamic per-page stylesheets from MySQL (kept strictly in <head>) */}
-        {extraCss.map((href) => (
+        {/* Dynamic per-page local stylesheets inlined directly into <head> (zero extra CSS request) */}
+        {inlinedExtraCss.map((cssText, idx) => (
+          <style
+            key={`extra-css-${idx}`}
+            data-khosla-head="1"
+            dangerouslySetInnerHTML={{ __html: cssText }}
+          />
+        ))}
+        {externalExtraCss.map((href) => (
           <link key={href} data-khosla-head="1" href={versionCssHref(href)} rel="stylesheet" />
         ))}
 
