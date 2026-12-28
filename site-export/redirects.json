@@ -40,5 +40,12 @@
     "original_url": "https://khoslastonekidney.com/advanced-urology/",
     "final_url": "https://khoslastonekidney.com/",
     "permanent": true
+  },
+  {
+    "source": "/major-reasons-for-prostate-cancer/",
+    "destination": "/blog/",
+    "original_url": "https://khoslastonekidney.com/major-reasons-for-prostate-cancer/",
+    "final_url": "https://khoslastonekidney.com/blog/",
+    "permanent": true
   }
 ]
