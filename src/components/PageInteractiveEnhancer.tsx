@@ -908,7 +908,7 @@ export function PageInteractiveEnhancer({
           return null;
         }
 
-        if (el.type === "date") {
+        if (el instanceof HTMLInputElement && el.type === "date") {
           if (el.required && !val) {
             return "Please select your preferred appointment date.";
           }
