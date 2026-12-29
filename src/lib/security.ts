@@ -230,7 +230,7 @@ export function scanContentForSpam(fields: {
 const INQUIRY_SPAM_URL_RE = /(https?:\/\/|www\.|bit\.ly\/|tinyurl\.com\/|t\.me\/|wa\.me\/|mailto:)/i;
 const INQUIRY_HTML_RE = /<\s*(?:a|script|iframe|img|form|object|meta|link)\b/i;
 const INQUIRY_SPAM_TERMS_RE =
-  /\b(seo\s+service|backlink|guest\s+post|link\s+exchange|crypto|bitcoin|forex|casino|slot|viagra|cialis|kamagra|marketing\s+agency|domain\s+authority|web\s+traffic|adult\s+content|porn)\b/i;
+  /\b(seo\s+service|backlink|guest\s+post|link\s+exchange|crypto|bitcoin|forex|casino|slot\s+gacor|online\s+slot|casino\s+slot|viagra|cialis|kamagra|marketing\s+agency|domain\s+authority|web\s+traffic|adult\s+content|porn)\b/i;
 
 export function detectInquirySpam(fields: {
   name: string;
@@ -249,7 +249,7 @@ export function detectInquirySpam(fields: {
     typeof fields.elapsedMs === "number" &&
     Number.isFinite(fields.elapsedMs) &&
     fields.elapsedMs >= 0 &&
-    fields.elapsedMs < 1200
+    fields.elapsedMs < 400
   ) {
     return "Please wait a moment before submitting the form.";
   }

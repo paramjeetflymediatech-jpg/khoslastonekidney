@@ -3,6 +3,7 @@ import { getSiteSettings } from "@/lib/content";
 import { getPool } from "@/lib/db";
 import { extractClientIpFromHeaders } from "@/lib/ip-utils";
 import { sendInquiryNotificationEmails } from "@/lib/mailer";
+import { normalizeIndianMobile } from "@/lib/phone";
 import {
   checkRateLimit,
   detectInquirySpam,
@@ -17,7 +18,7 @@ export async function POST(request: Request) {
   if (originError) return originError;
 
   const clientIp = extractClientIpFromHeaders(request.headers);
-  const ipRate = checkRateLimit(`inquiry:ip:${clientIp}`, 5, 15 * 60 * 1000);
+  const ipRate = checkRateLimit(`inquiry:ip:${clientIp}`, 15, 15 * 60 * 1000);
   if (!ipRate.allowed) {
     return NextResponse.json(
       {
@@ -50,13 +51,14 @@ export async function POST(request: Request) {
 
     const honeypot =
       payload.ks_hp_website || payload.website_url || payload.company_website || "";
-    const rawFormTs = Number(payload.ks_form_ts || "0");
+    const rawElapsedMs = Number(payload.ks_elapsed_ms ?? "");
     const elapsedMs =
-      Number.isFinite(rawFormTs) && rawFormTs > 0 ? Date.now() - rawFormTs : null;
+      Number.isFinite(rawElapsedMs) && rawElapsedMs >= 0 ? rawElapsedMs : null;
     delete payload.ks_hp_website;
     delete payload.website_url;
     delete payload.company_website;
     delete payload.ks_form_ts;
+    delete payload.ks_elapsed_ms;
 
     const turnstileToken = payload["cf-turnstile-response"] || "";
     delete payload["cf-turnstile-response"];
@@ -119,10 +121,12 @@ export async function POST(request: Request) {
 
     const name = (
       payload.name || payload.full_name || payload.patient_name || ""
-    ).slice(0, 120);
+    )
+      .trim()
+      .slice(0, 120);
     const rawPhone =
       payload.phone || payload.mobile || payload.contact_number || "";
-    const cleanPhone = rawPhone.replace(/\D/g, "");
+    const cleanPhone = normalizeIndianMobile(rawPhone);
 
     if (
       !name ||
@@ -139,7 +143,7 @@ export async function POST(request: Request) {
       );
     }
 
-    if (!/^[6-9]\d{9}$/.test(cleanPhone)) {
+    if (!cleanPhone) {
       return NextResponse.json(
         {
           success: false,
@@ -151,7 +155,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const phoneRate = checkRateLimit(`inquiry:phone:${cleanPhone}`, 3, 60 * 60 * 1000);
+    const phoneRate = checkRateLimit(`inquiry:phone:${cleanPhone}`, 5, 60 * 60 * 1000);
     if (!phoneRate.allowed) {
       return NextResponse.json(
         {

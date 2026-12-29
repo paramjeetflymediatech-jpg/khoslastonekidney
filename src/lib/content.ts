@@ -881,6 +881,20 @@ export function prepareMainHtml(
     'action="/api/submit-inquiry/"'
   );
 
+  // Relax legacy phone maxlength/pattern so +91 / 0 / spaces / hyphens work cleanly
+  html = html.replace(/<input\b([^>]*\bname=["']phone["'][^>]*)>/gi, (_full, attrs: string) => {
+    const updated = attrs
+      .replace(/\bmaxlength=["']\d+["']/gi, 'maxlength="20"')
+      .replace(/\bminlength=["']\d+["']/gi, 'minlength="10"')
+      .replace(/\s*\bpattern=["'][^"']*["']/gi, "");
+    return `<input${updated}>`;
+  });
+
+  // Allow valid 2+ character names (matching API validation)
+  html = html.replace(/<input\b([^>]*\bid=["']cName["'][^>]*)>/gi, (_full, attrs: string) =>
+    `<input${attrs.replace(/\bminlength=["']3["']/gi, 'minlength="2"')}>`
+  );
+
   // Ensure embedded iframes (e.g. YouTube) send origin referrer (prevents Error 153
   // when upstream Nginx sets Referrer-Policy: same-origin) and avoid empty src="".
   html = html.replace(/<iframe\b([^>]*)>/gi, (_full, attrs: string) => {

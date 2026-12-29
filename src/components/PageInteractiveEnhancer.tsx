@@ -2,6 +2,7 @@
 
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect } from "react";
+import { normalizeIndianMobile } from "@/lib/phone";
 
 const STATIC_EXT_RE =
   /\.(?:pdf|png|jpe?g|webp|gif|svg|ico|avif|mp4|webm|zip|docx?|xlsx?|css|js)$/i;
@@ -673,6 +674,7 @@ export function PageInteractiveEnhancer({
       root.querySelectorAll<HTMLElement>(".cf-turnstile")
     );
     const renderedWidgetIds = new Map<HTMLElement, string>();
+    const erroredWidgets = new WeakSet<HTMLElement>();
 
     if (!turnstileEnabled) {
       root
@@ -702,6 +704,9 @@ export function PageInteractiveEnhancer({
             widgetId = ts.render(container, {
               sitekey,
               theme,
+              callback: () => {
+                erroredWidgets.delete(container);
+              },
               "expired-callback": () => {
                 if (widgetId) {
                   try {
@@ -712,12 +717,12 @@ export function PageInteractiveEnhancer({
                 }
               },
               "error-callback": () => {
-                // Keep widget recoverable on transient Cloudflare challenge failure
+                erroredWidgets.add(container);
               },
             });
             renderedWidgetIds.set(container, widgetId);
           } catch {
-            // ignore duplicate render attempt
+            erroredWidgets.add(container);
           }
         });
       });
@@ -741,6 +746,17 @@ export function PageInteractiveEnhancer({
       )
     );
     forms.forEach((form) => {
+      // Disable native HTML5 blocking popups so custom normalization & field-specific errors always run
+      form.noValidate = true;
+
+      const formMountPerf =
+        typeof performance !== "undefined" ? performance.now() : 0;
+      const now = new Date();
+      const todayIso = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(
+        2,
+        "0"
+      )}-${String(now.getDate()).padStart(2, "0")}`;
+
       const statusBox =
         form.querySelector<HTMLElement>("#bkStatusAlert, #mainFormStatus, #locFormStatus") ||
         root.querySelector<HTMLElement>("#bkStatusAlert, #mainFormStatus, #locFormStatus");
@@ -752,13 +768,47 @@ export function PageInteractiveEnhancer({
         statusBox.setAttribute("aria-live", "polite");
       }
 
-      // Inject anti-bot honeypot & form render timestamp for server-side spam filtering
+      // Normalize restrictive legacy HTML input constraints that reject valid data
+      form
+        .querySelectorAll<HTMLInputElement>('input[name="phone"], input[type="tel"]')
+        .forEach((tel) => {
+          tel.removeAttribute("pattern");
+          tel.removeAttribute("minlength");
+          tel.maxLength = 20;
+        });
+      form
+        .querySelectorAll<HTMLInputElement>('input[name="name"]')
+        .forEach((nameEl) => {
+          if (nameEl.minLength > 2) nameEl.minLength = 2;
+        });
+      const dateInput = form.querySelector<HTMLInputElement>('input[type="date"]');
+      if (dateInput) {
+        dateInput.min = todayIso;
+        if (!dateInput.value || dateInput.value < todayIso) {
+          dateInput.value = todayIso;
+          dateInput.defaultValue = todayIso;
+        }
+      }
+
+      // Harden existing static honeypot inputs against browser autofill false-positives
+      form
+        .querySelectorAll<HTMLInputElement>(
+          'input[name="website_url"], input[name="hospital_dept_hp"]'
+        )
+        .forEach((hp) => {
+          hp.setAttribute("autocomplete", "new-password");
+          hp.setAttribute("data-lpignore", "true");
+          hp.setAttribute("data-1p-ignore", "true");
+        });
+
+      // Inject anti-bot honeypot without tempting password/address autofill
       if (!form.querySelector('input[name="ks_hp_website"]')) {
         const hpWrap = document.createElement("div");
         hpWrap.setAttribute("aria-hidden", "true");
         hpWrap.style.cssText =
           "position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none;";
-        hpWrap.innerHTML = `<label>Website<input type="text" name="ks_hp_website" tabindex="-1" autocomplete="off" value="" /></label><input type="hidden" name="ks_form_ts" value="${Date.now()}" />`;
+        hpWrap.innerHTML =
+          '<input type="text" name="ks_hp_website" tabindex="-1" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" value="" />';
         form.appendChild(hpWrap);
         cleanups.push(() => hpWrap.remove());
       }
@@ -781,26 +831,114 @@ export function PageInteractiveEnhancer({
         cleanups.push(() => insertedWrap.remove());
       }
 
-      const validateInput = (el: HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement) => {
-        if (el.type === "hidden" || el.disabled || el.name === "ks_hp_website") return true;
+      const HONEYPOT_NAMES = new Set([
+        "ks_hp_website",
+        "website_url",
+        "hospital_dept_hp",
+        "company_website",
+      ]);
+
+      const getFieldError = (
+        el: HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
+      ): string | null => {
+        if (
+          el.type === "hidden" ||
+          el.disabled ||
+          HONEYPOT_NAMES.has(el.name) ||
+          el.name === "cf-turnstile-response"
+        ) {
+          return null;
+        }
+
         if (el instanceof HTMLInputElement && el.type === "checkbox") {
-          const validCheck = el.checkValidity();
-          el.setAttribute("aria-invalid", validCheck ? "false" : "true");
-          return validCheck;
-        }
-        const val = (el.value || "").trim();
-        let valid = el.checkValidity();
-
-        if (valid && (el.name.toLowerCase().includes("phone") || el.type === "tel")) {
-          const digits = val.replace(/\D/g, "");
-          valid = /^[6-9]\d{9}$/.test(digits);
-        }
-        if (valid && el.name.toLowerCase().includes("name")) {
-          valid = !/^(test|testing|trial|dummy|asdf)$/i.test(val);
+          if (el.required && !el.checked) {
+            return el.name === "privacy_consent"
+              ? "Please tick the Privacy Policy consent checkbox before submitting."
+              : "Please check the required confirmation box.";
+          }
+          return null;
         }
 
-        el.setAttribute("aria-invalid", valid ? "false" : "true");
-        return valid;
+        if (el instanceof HTMLInputElement && el.type === "radio") {
+          if (!el.checkValidity()) {
+            return "Please select a preferred option.";
+          }
+          return null;
+        }
+
+        const rawVal = el.value || "";
+        const val = rawVal.trim();
+        if (
+          (el instanceof HTMLInputElement &&
+            el.type !== "date" &&
+            el.type !== "checkbox" &&
+            el.type !== "radio") ||
+          el instanceof HTMLTextAreaElement
+        ) {
+          if (el.value !== val) el.value = val;
+        }
+
+        const fieldName = el.name.toLowerCase();
+
+        if (fieldName.includes("phone") || el.type === "tel") {
+          const normalized = normalizeIndianMobile(val);
+          if (!normalized) {
+            return "Please enter a valid 10-digit Indian mobile number starting with 6, 7, 8, or 9.";
+          }
+          return null;
+        }
+
+        if (fieldName === "name" || fieldName.includes("full_name")) {
+          if (val.length < 2) {
+            return "Please enter your full name (at least 2 characters).";
+          }
+          if (/^(test|testing|trial|dummy|asdf)$/i.test(val)) {
+            return "Please enter your actual full name.";
+          }
+          return null;
+        }
+
+        if (el.type === "email" || fieldName === "email") {
+          if (el.required && !val) {
+            return "Please enter your email address.";
+          }
+          if (val && !/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]{2,}$/.test(val)) {
+            return "Please enter a valid email address (or leave it blank).";
+          }
+          return null;
+        }
+
+        if (el.type === "date") {
+          if (el.required && !val) {
+            return "Please select your preferred appointment date.";
+          }
+          if (val && el.min && val < el.min) {
+            return "Please select today or an upcoming appointment date.";
+          }
+          return null;
+        }
+
+        if (el.required && !val) {
+          if (fieldName === "city") return "Please enter your city or district.";
+          if (fieldName === "message") return "Please describe your symptoms or query.";
+          if (fieldName === "doctor") return "Please select a doctor.";
+          if (fieldName === "service") return "Please select a department or treatment.";
+          return "Please fill in all required fields.";
+        }
+
+        if (!el.checkValidity()) {
+          return el.validationMessage || "Please check the highlighted field.";
+        }
+
+        return null;
+      };
+
+      const validateInput = (
+        el: HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
+      ): string | null => {
+        const err = getFieldError(el);
+        el.setAttribute("aria-invalid", err ? "true" : "false");
+        return err;
       };
 
       const inputs = Array.from(
@@ -816,11 +954,18 @@ export function PageInteractiveEnhancer({
         const onInput = () => {
           inp.setAttribute("aria-invalid", "false");
         };
+        const onChange = () => {
+          if (inp.type === "checkbox" || inp.type === "date" || inp.tagName === "SELECT") {
+            validateInput(inp);
+          }
+        };
         inp.addEventListener("blur", onBlur);
         inp.addEventListener("input", onInput);
+        inp.addEventListener("change", onChange);
         cleanups.push(() => {
           inp.removeEventListener("blur", onBlur);
           inp.removeEventListener("input", onInput);
+          inp.removeEventListener("change", onChange);
         });
       });
 
@@ -840,10 +985,13 @@ export function PageInteractiveEnhancer({
       const onSubmit = async (e: Event) => {
         e.preventDefault();
         let firstInvalid: HTMLElement | null = null;
+        let firstErrorMessage: string | null = null;
 
         for (const inp of inputs) {
-          if (!validateInput(inp) && !firstInvalid) {
+          const err = validateInput(inp);
+          if (err && !firstInvalid) {
             firstInvalid = inp;
+            firstErrorMessage = err;
           }
         }
 
@@ -856,7 +1004,9 @@ export function PageInteractiveEnhancer({
                 ? "bk-alert-box error"
                 : "form-status-msg is-error";
             statusBox.textContent =
-              "Please check the highlighted fields (enter your full name and a valid 10-digit mobile number starting with 6-9).";
+              firstErrorMessage ||
+              "Please check the highlighted fields before submitting.";
+            statusBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
           }
           return;
         }
@@ -885,14 +1035,30 @@ export function PageInteractiveEnhancer({
               form.id === "appointmentForm"
                 ? "bk-alert-box error"
                 : "form-status-msg is-error";
-            statusBox.textContent =
-              "Please complete the Cloudflare security check before submitting.";
+            statusBox.textContent = erroredWidgets.has(formTurnstileEl)
+              ? "Cloudflare security check could not verify. Please reload the page or disable ad/tracker blockers and try again."
+              : "Please complete the Cloudflare security check before submitting.";
             statusBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
           }
           return;
         }
 
         const formData = new FormData(form);
+        // Send cleaned 10-digit Indian mobile number & monotonic client elapsed ms
+        form
+          .querySelectorAll<HTMLInputElement>('input[name="phone"], input[type="tel"]')
+          .forEach((tel) => {
+            const cleanTel = normalizeIndianMobile(tel.value);
+            if (cleanTel && tel.name) {
+              formData.set(tel.name, cleanTel);
+            }
+          });
+        if (typeof performance !== "undefined" && formMountPerf > 0) {
+          formData.set(
+            "ks_elapsed_ms",
+            String(Math.max(0, Math.round(performance.now() - formMountPerf)))
+          );
+        }
         if (turnstileToken) {
           formData.set("cf-turnstile-response", turnstileToken);
         }
