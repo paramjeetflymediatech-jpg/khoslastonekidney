@@ -105,14 +105,26 @@ export async function POST(request: Request) {
           errorCodes: codes,
           hostname: verify.hostname || null,
         });
+        const isConfigError =
+          codes.includes("invalid-input-secret") ||
+          codes.includes("missing-input-secret");
         const isExpiredOrUsed = codes.includes("timeout-or-duplicate");
+        const isNetworkError =
+          codes.includes("network-error") ||
+          codes.some((c) => c.startsWith("http-"));
+        const codeSuffix = codes.length > 0 ? ` (${codes.join(", ")})` : "";
         return NextResponse.json(
           {
             success: false,
             status: "error",
-            message: isExpiredOrUsed
-              ? "Security check expired or was already used. Please complete the CAPTCHA again."
-              : "Security verification failed or expired. Please complete the CAPTCHA again.",
+            captcha_error: codes[0] || "verification-failed",
+            message: isConfigError
+              ? `Cloudflare Turnstile server key mismatch${codeSuffix}. Please verify Site Key and Secret Key in Admin -> Settings.`
+              : isExpiredOrUsed
+                ? `Security check expired or already submitted${codeSuffix}. Please wait for the checkmark and try again.`
+                : isNetworkError
+                  ? `Could not reach Cloudflare verification servers${codeSuffix}. Please try again.`
+                  : `Security verification failed${codeSuffix}. Please complete the CAPTCHA again.`,
           },
           { status: 400 }
         );
@@ -128,16 +140,12 @@ export async function POST(request: Request) {
       payload.phone || payload.mobile || payload.contact_number || "";
     const cleanPhone = normalizeIndianMobile(rawPhone);
 
-    if (
-      !name ||
-      name.length < 2 ||
-      /^(test|testing|trial|dummy|asdf)$/i.test(name)
-    ) {
+    if (!name || name.length < 2) {
       return NextResponse.json(
         {
           success: false,
           status: "error",
-          message: "Please enter your valid full name.",
+          message: "Please enter your valid full name (at least 2 characters).",
         },
         { status: 400 }
       );

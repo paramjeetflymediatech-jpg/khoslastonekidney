@@ -674,6 +674,7 @@ export function PageInteractiveEnhancer({
       root.querySelectorAll<HTMLElement>(".cf-turnstile")
     );
     const renderedWidgetIds = new Map<HTMLElement, string>();
+    const verifiedTokens = new WeakMap<HTMLElement, string>();
     const erroredWidgets = new WeakSet<HTMLElement>();
 
     if (!turnstileEnabled) {
@@ -704,10 +705,12 @@ export function PageInteractiveEnhancer({
             widgetId = ts.render(container, {
               sitekey,
               theme,
-              callback: () => {
+              callback: (token: string) => {
                 erroredWidgets.delete(container);
+                if (token) verifiedTokens.set(container, token);
               },
               "expired-callback": () => {
+                verifiedTokens.delete(container);
                 if (widgetId) {
                   try {
                     ts.reset(widgetId);
@@ -717,6 +720,7 @@ export function PageInteractiveEnhancer({
                 }
               },
               "error-callback": () => {
+                verifiedTokens.delete(container);
                 erroredWidgets.add(container);
               },
             });
@@ -892,9 +896,6 @@ export function PageInteractiveEnhancer({
           if (val.length < 2) {
             return "Please enter your full name (at least 2 characters).";
           }
-          if (/^(test|testing|trial|dummy|asdf)$/i.test(val)) {
-            return "Please enter your actual full name.";
-          }
           return null;
         }
 
@@ -972,6 +973,7 @@ export function PageInteractiveEnhancer({
       const resetFormTurnstile = () => {
         const tsContainer = form.querySelector<HTMLElement>(".cf-turnstile");
         if (!tsContainer) return;
+        verifiedTokens.delete(tsContainer);
         const widgetId = renderedWidgetIds.get(tsContainer);
         if (widgetId) {
           try {
@@ -1020,6 +1022,7 @@ export function PageInteractiveEnhancer({
         );
         const turnstileToken = (
           (turnstileWidgetId && window.turnstile?.getResponse?.(turnstileWidgetId)) ||
+          (formTurnstileEl && verifiedTokens.get(formTurnstileEl)) ||
           turnstileResponseInput?.value ||
           ""
         ).trim();
