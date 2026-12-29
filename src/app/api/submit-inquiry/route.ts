@@ -89,19 +89,28 @@ export async function POST(request: Request) {
         );
       }
 
+      // Pass remoteip only when Cloudflare Edge supplied cf-connecting-ip to avoid IPv4/IPv6 proxy mismatches
+      const cfEdgeIp = (request.headers.get("cf-connecting-ip") || "").trim() || null;
       const verify = await verifyTurnstileToken({
         token: turnstileToken,
         secretKey: turnstileSecret,
-        remoteIp: clientIp !== "unknown" ? clientIp : null,
+        remoteIp: cfEdgeIp,
       });
 
       if (!verify.success) {
+        const codes = verify.errorCodes || [];
+        console.warn("[turnstile] Verification failed:", {
+          errorCodes: codes,
+          hostname: verify.hostname || null,
+        });
+        const isExpiredOrUsed = codes.includes("timeout-or-duplicate");
         return NextResponse.json(
           {
             success: false,
             status: "error",
-            message:
-              "Security verification failed or expired. Please complete the CAPTCHA again.",
+            message: isExpiredOrUsed
+              ? "Security check expired or was already used. Please complete the CAPTCHA again."
+              : "Security verification failed or expired. Please complete the CAPTCHA again.",
           },
           { status: 400 }
         );

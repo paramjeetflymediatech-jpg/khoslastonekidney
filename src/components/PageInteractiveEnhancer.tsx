@@ -17,6 +17,7 @@ interface TurnstileApi {
       "error-callback"?: () => void;
     }
   ) => string;
+  getResponse?: (widgetId?: string) => string;
   reset: (widgetId?: string) => void;
   remove: (widgetId: string) => void;
 }
@@ -697,7 +698,23 @@ export function PageInteractiveEnhancer({
 
           container.innerHTML = "";
           try {
-            const widgetId = ts.render(container, { sitekey, theme });
+            let widgetId = "";
+            widgetId = ts.render(container, {
+              sitekey,
+              theme,
+              "expired-callback": () => {
+                if (widgetId) {
+                  try {
+                    ts.reset(widgetId);
+                  } catch {
+                    // ignore reset error on unmount
+                  }
+                }
+              },
+              "error-callback": () => {
+                // Keep widget recoverable on transient Cloudflare challenge failure
+              },
+            });
             renderedWidgetIds.set(container, widgetId);
           } catch {
             // ignore duplicate render attempt
@@ -845,14 +862,22 @@ export function PageInteractiveEnhancer({
         }
 
         const formTurnstileEl = form.querySelector<HTMLElement>(".cf-turnstile");
+        const turnstileWidgetId = formTurnstileEl
+          ? renderedWidgetIds.get(formTurnstileEl)
+          : undefined;
         const turnstileResponseInput = form.querySelector<HTMLInputElement>(
           'input[name="cf-turnstile-response"]'
         );
+        const turnstileToken = (
+          (turnstileWidgetId && window.turnstile?.getResponse?.(turnstileWidgetId)) ||
+          turnstileResponseInput?.value ||
+          ""
+        ).trim();
         if (
           turnstileEnabled &&
           formTurnstileEl &&
-          renderedWidgetIds.has(formTurnstileEl) &&
-          !turnstileResponseInput?.value
+          turnstileWidgetId &&
+          !turnstileToken
         ) {
           if (statusBox) {
             statusBox.style.display = "block";
@@ -868,6 +893,9 @@ export function PageInteractiveEnhancer({
         }
 
         const formData = new FormData(form);
+        if (turnstileToken) {
+          formData.set("cf-turnstile-response", turnstileToken);
+        }
         if (submitBtn) {
           submitBtn.disabled = true;
           submitBtn.textContent = "Submitting Request...";
