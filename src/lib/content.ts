@@ -895,6 +895,14 @@ export function prepareMainHtml(
     `<input${attrs.replace(/\bminlength=["']3["']/gi, 'minlength="2"')}>`
   );
 
+  // Keep only Morning (9 AM - 2 PM) slot on Book Appointment form (also applies to live DB HTML)
+  if (html.includes("bk-slot-options")) {
+    html = html.replace(
+      /<div\s+class=["']bk-slot-options["'][^>]*>[\s\S]*?<\/div>\s*(?=<\/div>\s*<\/div>)/i,
+      `<div class="bk-slot-options"><label class="bk-slot-label"><input checked="" name="time_slot" type="radio" value="Morning (09:00 AM - 02:00 PM)"/><div class="bk-slot-box"><i class="fa-regular fa-sun bk-slot-icon" style="color: #f59e0b;"></i><strong>Morning</strong><span>9 AM - 2 PM</span></div></label></div>`
+    );
+  }
+
   // Ensure embedded iframes (e.g. YouTube) send origin referrer (prevents Error 153
   // when upstream Nginx sets Referrer-Policy: same-origin) and avoid empty src="".
   html = html.replace(/<iframe\b([^>]*)>/gi, (_full, attrs: string) => {

@@ -447,3 +447,7 @@ i[class*=" fa-"] {
     aspect-ratio: 4 / 4.3;
   }
 }
+
+.bk-slot-options:has(> .bk-slot-label:only-child) {
+  grid-template-columns: 1fr !important;
+}
