@@ -8,9 +8,30 @@ import {
   urlValidationConfig,
 } from "./src/config/url-rules.mjs";
 
+function readCliArg(names) {
+  const args = process.argv.slice(2);
+  for (let i = 0; i < args.length; i += 1) {
+    const arg = args[i];
+    if (names.includes(arg) && args[i + 1]) {
+      return args[i + 1].trim();
+    }
+    for (const name of names) {
+      if (arg.startsWith(`${name}=`)) {
+        return arg.slice(name.length + 1).trim();
+      }
+    }
+  }
+  return "";
+}
+
 const dev = process.env.NODE_ENV !== "production";
-const hostname = process.env.HOSTNAME || "0.0.0.0";
-const port = Number(process.env.PORT || 3000);
+// Linux shells auto-populate process.env.HOSTNAME with the machine FQDN (e.g. *.secureserver.net),
+// so honor explicit -H/--hostname flags or HOST instead of binding to the public FQDN.
+const hostname =
+  readCliArg(["-H", "--hostname", "--host"]) || process.env.HOST || "0.0.0.0";
+const cliPort = Number(readCliArg(["-p", "--port"]));
+const port =
+  Number.isFinite(cliPort) && cliPort > 0 ? cliPort : Number(process.env.PORT || 3000);
 
 const app = next({ dev, hostname, port });
 const handle = app.getRequestHandler();
